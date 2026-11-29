@@ -30,7 +30,7 @@ test("Pause indexing pauses until Resume indexing", async () => {
     await chooseFromTrayMenu("Pause indexing");
     await chooseFromTrayMenu("Open Valafind");
     await waitFor(launcher, 5000);
-    const paused = await waitFor(() => { const s = readScreen(); return s.includes("Indexing paused") && s.includes("Paused by you") ? s : null; }, 8000, 500);
+    const paused = await waitFor(() => { const s = readScreen(); const flat = s.replace(/\s+/g, ""); return flat.includes("Indexingpaused") && flat.includes("Pausedbyyou") ? s : null; }, 8000, 500);
     expect(paused).toContain("Resume");
     await openTrayMenu();
     expect(readScreen(null)).toContain("Resume indexing");

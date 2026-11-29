@@ -660,4 +660,55 @@
   <data name="SettingsStartAtLoginWindowsStore" xml:space="preserve">
     <value>Windows がログイン時に Valafind を起動します。変更するには、設定 › アプリ › スタートアップ を開いてください。</value>
   </data>
+  <data name="IndexPhase1Intro" xml:space="preserve">
+    <value>よく使うファイルを種類ごとに。</value>
+  </data>
+  <data name="IndexPhase2Intro" xml:space="preserve">
+    <value>その他すべてを同じ順番で。</value>
+  </data>
+  <data name="IndexTabNow" xml:space="preserve">
+    <value>実行中</value>
+  </data>
+  <data name="IndexStageOf" xml:space="preserve">
+    <value>ステップ {0}/4</value>
+  </data>
+  <data name="IndexStageDocuments" xml:space="preserve">
+    <value>書類</value>
+  </data>
+  <data name="IndexStagePictures" xml:space="preserve">
+    <value>写真</value>
+  </data>
+  <data name="IndexStageAudio" xml:space="preserve">
+    <value>オーディオ</value>
+  </data>
+  <data name="IndexStageVideo" xml:space="preserve">
+    <value>ビデオ</value>
+  </data>
+  <data name="IndexStageDone" xml:space="preserve">
+    <value>完了</value>
+  </data>
+  <data name="IndexStageNow" xml:space="preserve">
+    <value>インデックス作成中</value>
+  </data>
+  <data name="IndexStagePaused" xml:space="preserve">
+    <value>一時停止中</value>
+  </data>
+  <data name="IndexStageNext" xml:space="preserve">
+    <value>次</value>
+  </data>
+  <data name="IndexStageQueued" xml:space="preserve">
+    <value>待機中</value>
+  </data>
+  <data name="IndexStageCloud" xml:space="preserve">
+    <value>クラウドから {0}/{1}</value>
+  </data>
+  <data name="IndexCloudCount" xml:space="preserve">
+    <value>オンライン専用ファイル {0}/{1} 件をインデックス作成済み</value>
+  </data>
+  <data name="IndexCloudExplain" xml:space="preserve">
+    <value>各ファイルは一度だけダウンロードして読み取り、その後オンライン専用に戻します。</value>
+  </data>
+  <data name="IndexCloudOnDevice" xml:space="preserve">
+    <value>{0} 件をこのデバイスに一時保存中</value>
+  </data>
 </root>

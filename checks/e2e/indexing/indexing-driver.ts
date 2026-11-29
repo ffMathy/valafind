@@ -98,7 +98,8 @@ export async function clickText(phrase: string, region: () => Box | null = () =>
 
 /** Whether OCR'd text shows `word`: case is ignored, and so is OCR's usual mix-up of "c" and "e". */
 export function listed(seen: string, word: string): boolean {
-  const norm = (s: string) => s.toLowerCase().replace(/e/g, "c");
+  // OCR may glue words ("Pausedby you"), as the search checks allow too: compare without the spaces.
+  const norm = (s: string) => s.toLowerCase().replace(/e/g, "c").replace(/\s+/g, "");
   return norm(seen).includes(norm(word));
 }
 
@@ -169,7 +170,10 @@ export const indexPanelShown = () => /Phase 2/.test(resultsText());
 export async function meterTooltip(label: "CPU" | "Disk"): Promise<string> {
   const box = launcher();
   if (!box) throw new Error("the launcher is closed");
-  const x = box.x + 970, y = box.y + box.height - (label === "CPU" ? 167 : 149);
+  // The meters sit in the panel's header, each to the right of its label: hover the bar, not the label.
+  const at = find(label, { ...box, y: box.y + 60, height: box.height - 60 });
+  if (!at) throw new Error(`the ${label} meter is not on the screen`);
+  const x = Math.round(at.x + 48), y = Math.round(at.y);
   xdotool("mousemove", String(x), String(y));
   await sleep(1800);
   const text = readRegion({ id: "root", x: x - 120, y: y + 4, width: 300, height: 40 });

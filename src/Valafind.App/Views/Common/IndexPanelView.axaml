@@ -1,7 +1,10 @@
-<!-- Index progress, shared by all launchers: Phase 1 (frequently used), Phase 2 (all files) and the live state with
-     CPU / disk pressure. Colours and shape come from the hosting view's resources:
-     VfIndexPanelBrush, VfIndexPanelBorderBrush, VfIndexPanelRadius, VfGoodBrush, VfGoodBarBrush, VfBusyBrush,
-     VfBusyBarBrush, VfErrorBrush (plus the common VfText/Subtle/Divider/Track/Accent brushes). -->
+<!-- Index progress, shared by all launchers: the two phases as tabs (Phase 1, frequently used; Phase 2, all files), the
+     open phase's four stages (documents, pictures, audio, video), the online-only files read from the cloud, and the
+     live state with CPU / disk pressure. Colours and shape come from the hosting view's resources:
+     VfIndexPanelBrush, VfIndexPanelBorderBrush, VfIndexPanelRadius, VfIndexTabBrush, VfIndexNowBrush,
+     VfIndexDonePillBrush, VfIndexPausedPillBrush, VfCloudBrush, VfCloudSoftBrush, VfCloudTrackBrush,
+     VfCloudBorderBrush, VfGoodBrush, VfGoodBarBrush, VfBusyBrush, VfBusyBarBrush, VfErrorBrush (plus the common
+     VfText/Subtle/Divider/Track/Accent/OnAccent brushes). -->
 <UserControl xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:l="using:Valafind.App.Localization"
@@ -44,118 +47,379 @@
     <Style Selector="c|MeterBar.pressure.high">
       <Setter Property="Fill" Value="{DynamicResource VfBusyBarBrush}" />
     </Style>
+
+    <!-- Phase tabs: a closed tab is grey and sits on the card's top line; the open one is the card's colour, has a blue
+         line along its top and no line at its bottom, so it opens into the card. -->
+    <Style Selector="Border.tab">
+      <Setter Property="Background" Value="{DynamicResource VfIndexTabBrush}" />
+      <Setter Property="BorderBrush" Value="{DynamicResource VfIndexPanelBorderBrush}" />
+      <Setter Property="BorderThickness" Value="1" />
+      <Setter Property="CornerRadius" Value="10,10,0,0" />
+      <Setter Property="Padding" Value="14,10" />
+    </Style>
+    <Style Selector="Border.tab.open">
+      <Setter Property="Background" Value="{DynamicResource VfIndexPanelBrush}" />
+      <Setter Property="BorderThickness" Value="1,1,1,0" />
+    </Style>
+    <Style Selector="Border.tabLine">
+      <Setter Property="Height" Value="3" />
+      <Setter Property="VerticalAlignment" Value="Top" />
+      <Setter Property="CornerRadius" Value="10,10,0,0" />
+      <Setter Property="Background" Value="{DynamicResource VfAccentBrush}" />
+      <Setter Property="IsVisible" Value="False" />
+    </Style>
+    <Style Selector="Border.tab.open Border.tabLine">
+      <Setter Property="IsVisible" Value="True" />
+    </Style>
+    <!-- The tab's circle: green with a check once done, blue with its number while under way, a grey ring before. -->
+    <Style Selector="Border.dot">
+      <Setter Property="Width" Value="22" />
+      <Setter Property="Height" Value="22" />
+      <Setter Property="CornerRadius" Value="11" />
+      <Setter Property="Background" Value="{DynamicResource VfAccentBrush}" />
+      <Setter Property="TextElement.Foreground" Value="{DynamicResource VfOnAccentBrush}" />
+      <Setter Property="VerticalAlignment" Value="Center" />
+    </Style>
+    <Style Selector="Border.dot.done">
+      <Setter Property="Background" Value="{DynamicResource VfGoodBarBrush}" />
+    </Style>
+    <Style Selector="Border.dot.later">
+      <Setter Property="Background" Value="Transparent" />
+      <Setter Property="BorderBrush" Value="{DynamicResource VfSubtleBrush}" />
+      <Setter Property="BorderThickness" Value="1.5" />
+      <Setter Property="TextElement.Foreground" Value="{DynamicResource VfSubtleBrush}" />
+    </Style>
+
+    <!-- Stage cards and their status pills. -->
+    <Style Selector="Border.stage">
+      <Setter Property="CornerRadius" Value="10" />
+      <Setter Property="Padding" Value="14,12" />
+      <Setter Property="BorderThickness" Value="1" />
+      <Setter Property="BorderBrush" Value="{DynamicResource VfIndexPanelBorderBrush}" />
+      <Setter Property="Background" Value="{DynamicResource VfIndexPanelBrush}" />
+    </Style>
+    <Style Selector="Border.stage.current">
+      <Setter Property="Padding" Value="13,11" />
+      <Setter Property="BorderThickness" Value="2" />
+      <Setter Property="BorderBrush" Value="{DynamicResource VfAccentBrush}" />
+      <Setter Property="Background" Value="{DynamicResource VfIndexNowBrush}" />
+    </Style>
+    <Style Selector="Border.stage TextBlock.stageText">
+      <Setter Property="Foreground" Value="{DynamicResource VfTextBrush}" />
+    </Style>
+    <Style Selector="Border.stage.later TextBlock.stageText">
+      <Setter Property="Foreground" Value="{DynamicResource VfSubtleBrush}" />
+    </Style>
+    <Style Selector="Border.pill">
+      <Setter Property="CornerRadius" Value="10" />
+      <Setter Property="Padding" Value="8,3" />
+      <Setter Property="Background" Value="{DynamicResource VfTrackBrush}" />
+      <Setter Property="TextElement.Foreground" Value="{DynamicResource VfSubtleBrush}" />
+      <Setter Property="TextElement.FontSize" Value="11" />
+      <Setter Property="TextElement.FontWeight" Value="SemiBold" />
+      <Setter Property="VerticalAlignment" Value="Center" />
+    </Style>
+    <Style Selector="Border.pill.done">
+      <Setter Property="Background" Value="{DynamicResource VfIndexDonePillBrush}" />
+      <Setter Property="TextElement.Foreground" Value="{DynamicResource VfGoodBrush}" />
+    </Style>
+    <Style Selector="Border.pill.now">
+      <Setter Property="Background" Value="{DynamicResource VfAccentBrush}" />
+      <Setter Property="TextElement.Foreground" Value="{DynamicResource VfOnAccentBrush}" />
+    </Style>
+    <Style Selector="Border.pill.paused">
+      <Setter Property="Background" Value="{DynamicResource VfIndexPausedPillBrush}" />
+      <Setter Property="TextElement.Foreground" Value="{DynamicResource VfBusyBrush}" />
+    </Style>
+    <Style Selector="c|MeterBar.stageBar">
+      <Setter Property="Fill" Value="{DynamicResource VfAccentBrush}" />
+    </Style>
+    <Style Selector="c|MeterBar.stageBar.done">
+      <Setter Property="Fill" Value="{DynamicResource VfGoodBarBrush}" />
+    </Style>
   </UserControl.Styles>
 
   <!-- Only while indexing is in progress (or paused / waiting for the model); an up-to-date index is shown as a small
        check in the launcher's footer instead. -->
   <StackPanel Spacing="8">
-    <TextBlock Classes="indexTitle" Margin="4,0" Text="{x:Static l:Strings.IndexTitle}" />
-
-    <Border x:Name="Panel" Background="{DynamicResource VfIndexPanelBrush}" BorderBrush="{DynamicResource VfIndexPanelBorderBrush}"
-            BorderThickness="1" CornerRadius="{DynamicResource VfIndexPanelRadius}" ClipToBounds="True">
-      <DockPanel>
-      <!-- Indexed files per type, live -->
-      <Border DockPanel.Dock="Bottom" x:Name="KindCounts" BorderThickness="0,1,0,0" BorderBrush="{DynamicResource VfDividerBrush}"
-              Padding="16,8" IsVisible="{Binding Status.HasKindCounts}" ToolTip.Tip="{Binding Status.KindCountsText}">
-        <ItemsControl ItemsSource="{Binding Status.KindCounts}">
-          <!-- Hide the item containers of empty groups, so they take no wrap spacing. -->
-          <ItemsControl.Styles>
-            <Style Selector="ItemsControl > ContentPresenter" x:DataType="vm:KindCountViewModel">
-              <Setter Property="IsVisible" Value="{Binding HasFiles}" />
-            </Style>
-          </ItemsControl.Styles>
-          <ItemsControl.ItemsPanel>
-            <ItemsPanelTemplate>
-              <WrapPanel ItemSpacing="16" LineSpacing="4" />
-            </ItemsPanelTemplate>
-          </ItemsControl.ItemsPanel>
-          <ItemsControl.ItemTemplate>
-            <DataTemplate x:DataType="vm:KindCountViewModel">
-              <StackPanel Orientation="Horizontal" Spacing="5">
-                <TextBlock Text="{Binding Label}" FontSize="12" Foreground="{DynamicResource VfSubtleBrush}" />
-                <TextBlock Classes="num" Text="{Binding CountText}" FontSize="12" FontWeight="SemiBold"
-                           Foreground="{DynamicResource VfTextBrush}" />
-              </StackPanel>
-            </DataTemplate>
-          </ItemsControl.ItemTemplate>
-        </ItemsControl>
-      </Border>
-      <Grid ColumnDefinitions="*,*,*">
-        <!-- Phase 1 -->
-        <StackPanel Margin="16,11" Spacing="6">
-          <StackPanel Orientation="Horizontal" Spacing="6">
-            <c:StrokeIcon Data="{StaticResource VfIconCheck}" Width="14" Height="14" StrokeThickness="2.6"
-                          Foreground="{DynamicResource VfGoodBrush}" VerticalAlignment="Center"
-                          IsVisible="{Binding Status.IsFrequentComplete}" />
-            <TextBlock Text="{x:Static l:Strings.IndexPhase1}" FontSize="12.5" FontWeight="SemiBold" VerticalAlignment="Center"
-                       TextTrimming="CharacterEllipsis" />
-          </StackPanel>
-          <c:MeterBar Height="6" Radius="3" Value="{Binding Status.FrequentFraction}" Track="{DynamicResource VfTrackBrush}"
-                      Fill="{DynamicResource VfGoodBarBrush}" />
-          <TextBlock Classes="num" FontSize="12" Foreground="{DynamicResource VfSubtleBrush}">
-            <Run Text="{Binding Status.FrequentFilesText}" />
-          </TextBlock>
-        </StackPanel>
-
-        <!-- Phase 2 -->
-        <Border Grid.Column="1" BorderThickness="1,0,0,0" BorderBrush="{DynamicResource VfDividerBrush}">
-          <StackPanel Margin="16,11" Spacing="6">
-            <DockPanel>
-              <TextBlock DockPanel.Dock="Right" Classes="num" Text="{Binding Status.AllPercentText}" FontSize="12.5" FontWeight="SemiBold" />
-              <TextBlock FontSize="12.5" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding IndexScopeDetail}">
-                <Run Text="{Binding Phase2Text}" />
-              </TextBlock>
-            </DockPanel>
-            <c:MeterBar Height="6" Radius="3" Value="{Binding Status.AllFraction}" Track="{DynamicResource VfTrackBrush}"
-                        Fill="{DynamicResource VfAccentBrush}" />
-            <TextBlock Classes="num" Text="{Binding Status.AllCaptionText}" FontSize="12" Foreground="{DynamicResource VfSubtleBrush}"
-                       TextTrimming="CharacterEllipsis" />
-          </StackPanel>
-        </Border>
-
-        <!-- State + pressure -->
-        <Border Grid.Column="2" BorderThickness="1,0,0,0" BorderBrush="{DynamicResource VfDividerBrush}">
-          <StackPanel Margin="16,11" Spacing="6">
-            <DockPanel>
-              <Panel DockPanel.Dock="Right" IsVisible="{Binding $parent[common:IndexPanelView].ShowResumeButton}">
-                <Button x:Name="ResumeButton" Classes="vf action primary" Padding="10,2" MinHeight="22"
-                        FontSize="11.5" Content="{Binding Status.ResumeActionText}" Command="{Binding ResumeNowCommand}"
-                        VerticalAlignment="Center" Margin="8,-3,0,-3"
-                        IsVisible="{Binding Status.ShowBanner}" />
-              </Panel>
-              <TextBlock Classes="tone" Classes.busy="{Binding Status.IsToneBusy}" Classes.paused="{Binding Status.IsTonePaused}"
-                         Classes.good="{Binding Status.IsToneGood}" Classes.error="{Binding Status.IsToneError}"
-                         Text="{Binding Status.ShortStateText}" FontSize="12.5" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"
-                         VerticalAlignment="Center" />
-            </DockPanel>
-            <Grid ColumnDefinitions="Auto,*,58" RowDefinitions="Auto,Auto,Auto" ColumnSpacing="6" RowSpacing="4"
+    <!-- Title, state and the pressure meters. -->
+    <DockPanel Margin="4,0">
+      <TextBlock Classes="indexTitle" Text="{x:Static l:Strings.IndexTitle}" VerticalAlignment="Center" />
+      <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Spacing="8" VerticalAlignment="Center"
                   TextElement.FontSize="11.5" TextElement.Foreground="{DynamicResource VfSubtleBrush}">
-              <TextBlock Text="{x:Static l:Strings.IndexCpu}" VerticalAlignment="Center" />
-              <!-- The tick on each meter is the level indexing steers towards (a little under the limit). -->
-              <c:MeterBar Grid.Column="1" Classes="pressure" Classes.high="{Binding Status.IsCpuHigh}" Height="4" Radius="2"
-                          VerticalAlignment="Center" Value="{Binding Status.CpuFraction}" Track="{DynamicResource VfTrackBrush}"
-                          Marker="{Binding Status.CpuTargetFraction}" MarkerBrush="{DynamicResource VfTextBrush}"
-                          ToolTip.Tip="{Binding Status.CpuTargetText}" />
-              <TextBlock Grid.Column="2" Classes="num" Text="{Binding Status.CpuText}" HorizontalAlignment="Right" />
-              <TextBlock Grid.Row="1" Text="{x:Static l:Strings.IndexDisk}" VerticalAlignment="Center" />
-              <c:MeterBar Grid.Row="1" Grid.Column="1" Classes="pressure" Classes.high="{Binding Status.IsDiskHigh}" Height="4"
-                          Radius="2" VerticalAlignment="Center" Value="{Binding Status.DiskFraction}" Track="{DynamicResource VfTrackBrush}"
-                          Marker="{Binding Status.DiskTargetFraction}" MarkerBrush="{DynamicResource VfTextBrush}"
-                          ToolTip.Tip="{Binding Status.DiskTargetText}" />
-              <TextBlock Grid.Row="1" Grid.Column="2" Classes="num" Text="{Binding Status.DiskText}" HorizontalAlignment="Right" />
-              <!-- Only where the platform reports GPU utilisation. -->
-              <TextBlock Grid.Row="2" Text="{x:Static l:Strings.IndexGpu}" VerticalAlignment="Center" IsVisible="{Binding Status.HasGpu}" />
-              <c:MeterBar Grid.Row="2" Grid.Column="1" Classes="pressure" Classes.high="{Binding Status.IsGpuHigh}" Height="4"
-                          Radius="2" VerticalAlignment="Center" Value="{Binding Status.GpuFraction}" Track="{DynamicResource VfTrackBrush}"
-                          Marker="{Binding Status.GpuTargetFraction}" MarkerBrush="{DynamicResource VfTextBrush}"
-                          ToolTip.Tip="{Binding Status.GpuTargetText}" IsVisible="{Binding Status.HasGpu}" />
-              <TextBlock Grid.Row="2" Grid.Column="2" Classes="num" Text="{Binding Status.GpuText}" HorizontalAlignment="Right"
-                         IsVisible="{Binding Status.HasGpu}" />
-            </Grid>
-          </StackPanel>
+        <Panel IsVisible="{Binding $parent[common:IndexPanelView].ShowResumeButton}">
+          <Button x:Name="ResumeButton" Classes="vf action primary" Padding="10,2" MinHeight="22"
+                  FontSize="11.5" Content="{Binding Status.ResumeActionText}" Command="{Binding ResumeNowCommand}"
+                  VerticalAlignment="Center" Margin="0,-3,4,-3"
+                  IsVisible="{Binding Status.ShowBanner}" />
+        </Panel>
+        <Ellipse Width="8" Height="8" VerticalAlignment="Center"
+                 Fill="{DynamicResource VfGoodBrush}" IsVisible="{Binding Status.IsToneGood}" />
+        <Ellipse Width="8" Height="8" VerticalAlignment="Center"
+                 Fill="{DynamicResource VfBusyBrush}" IsVisible="{Binding Status.IsPaused}" />
+        <Ellipse Width="8" Height="8" VerticalAlignment="Center"
+                 Fill="{DynamicResource VfErrorBrush}" IsVisible="{Binding Status.IsToneError}" />
+        <TextBlock Classes="tone" Classes.busy="{Binding Status.IsToneBusy}" Classes.paused="{Binding Status.IsTonePaused}"
+                   Classes.good="{Binding Status.IsToneGood}" Classes.error="{Binding Status.IsToneError}"
+                   Text="{Binding Status.ShortStateText}" FontSize="12.5" FontWeight="SemiBold" VerticalAlignment="Center"
+                   Margin="0,0,8,0" />
+        <!-- The tick on each meter is the level indexing steers towards (a little under the limit). -->
+        <TextBlock Text="{x:Static l:Strings.IndexCpu}" VerticalAlignment="Center" />
+        <c:MeterBar Classes="pressure" Classes.high="{Binding Status.IsCpuHigh}" Width="56" Height="4" Radius="2"
+                    VerticalAlignment="Center" Value="{Binding Status.CpuFraction}" Track="{DynamicResource VfTrackBrush}"
+                    Marker="{Binding Status.CpuTargetFraction}" MarkerBrush="{DynamicResource VfTextBrush}"
+                    ToolTip.Tip="{Binding Status.CpuTargetText}" />
+        <TextBlock Classes="num" Text="{Binding Status.CpuText}" Foreground="{DynamicResource VfTextBrush}"
+                   VerticalAlignment="Center" Margin="0,0,6,0" />
+        <TextBlock Text="{x:Static l:Strings.IndexDisk}" VerticalAlignment="Center" />
+        <c:MeterBar Classes="pressure" Classes.high="{Binding Status.IsDiskHigh}" Width="56" Height="4" Radius="2"
+                    VerticalAlignment="Center" Value="{Binding Status.DiskFraction}" Track="{DynamicResource VfTrackBrush}"
+                    Marker="{Binding Status.DiskTargetFraction}" MarkerBrush="{DynamicResource VfTextBrush}"
+                    ToolTip.Tip="{Binding Status.DiskTargetText}" />
+        <TextBlock Classes="num" Text="{Binding Status.DiskText}" Foreground="{DynamicResource VfTextBrush}"
+                   VerticalAlignment="Center" />
+        <!-- Only where the platform reports GPU utilisation. -->
+        <TextBlock Text="{x:Static l:Strings.IndexGpu}" VerticalAlignment="Center" Margin="6,0,0,0"
+                   IsVisible="{Binding Status.HasGpu}" />
+        <c:MeterBar Classes="pressure" Classes.high="{Binding Status.IsGpuHigh}" Width="56" Height="4" Radius="2"
+                    VerticalAlignment="Center" Value="{Binding Status.GpuFraction}" Track="{DynamicResource VfTrackBrush}"
+                    Marker="{Binding Status.GpuTargetFraction}" MarkerBrush="{DynamicResource VfTextBrush}"
+                    ToolTip.Tip="{Binding Status.GpuTargetText}" IsVisible="{Binding Status.HasGpu}" />
+        <TextBlock Classes="num" Text="{Binding Status.GpuText}" Foreground="{DynamicResource VfTextBrush}"
+                   VerticalAlignment="Center" IsVisible="{Binding Status.HasGpu}" />
+      </StackPanel>
+      <Panel />
+    </DockPanel>
+
+    <StackPanel x:Name="Panel">
+      <!-- The phases as tabs. The open one (the phase under way) has no bottom line, so it opens into the card. -->
+      <Grid ColumnDefinitions="2*,6,3*">
+        <Border Classes="tab" Classes.open="{Binding Status.IsPhase1Open}">
+          <Panel>
+            <Border Classes="tabLine" Margin="-14,-10,-14,0" />
+            <StackPanel Orientation="Horizontal" Spacing="10">
+              <Border Classes="dot" Classes.done="{Binding Status.IsFrequentComplete}">
+                <Panel>
+                  <c:StrokeIcon Data="{StaticResource VfIconCheck}" Width="12" Height="12" StrokeThickness="3"
+                                Foreground="{DynamicResource VfOnAccentBrush}" IsVisible="{Binding Status.IsFrequentComplete}" />
+                  <TextBlock Text="1" FontSize="11" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"
+                             IsVisible="{Binding !Status.IsFrequentComplete}" />
+                </Panel>
+              </Border>
+              <StackPanel VerticalAlignment="Center">
+                <TextBlock Text="{x:Static l:Strings.IndexPhase1}" FontSize="12.5" FontWeight="SemiBold"
+                           Foreground="{DynamicResource VfTextBrush}" TextTrimming="CharacterEllipsis" />
+                <TextBlock Classes="num" Text="{Binding Status.FrequentCaptionText}" FontSize="11.5"
+                           Foreground="{DynamicResource VfSubtleBrush}" TextTrimming="CharacterEllipsis" />
+              </StackPanel>
+            </StackPanel>
+          </Panel>
+        </Border>
+        <Border Grid.Column="1" BorderThickness="0,0,0,1" BorderBrush="{DynamicResource VfIndexPanelBorderBrush}" />
+        <Border Grid.Column="2" Classes="tab" Classes.open="{Binding Status.IsPhase2Open}">
+          <Panel>
+            <Border Classes="tabLine" Margin="-14,-10,-14,0" />
+            <DockPanel>
+              <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Spacing="8" VerticalAlignment="Center"
+                          IsVisible="{Binding Status.IsPhase2Open}">
+                <Border Classes="pill now">
+                  <TextBlock Text="{x:Static l:Strings.IndexTabNow}" />
+                </Border>
+                <TextBlock Classes="num" Text="{Binding Status.AllPercentText}" FontSize="12.5" FontWeight="SemiBold"
+                           Foreground="{DynamicResource VfTextBrush}" VerticalAlignment="Center" />
+              </StackPanel>
+              <StackPanel Orientation="Horizontal" Spacing="10">
+                <Border Classes="dot" Classes.later="{Binding Status.IsPhase2Later}">
+                  <TextBlock Text="2" FontSize="11" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                </Border>
+                <StackPanel VerticalAlignment="Center">
+                  <TextBlock FontSize="12.5" FontWeight="SemiBold" Foreground="{DynamicResource VfTextBrush}"
+                             TextTrimming="CharacterEllipsis" ToolTip.Tip="{Binding IndexScopeDetail}"
+                             Text="{Binding Phase2Text}" />
+                  <TextBlock Classes="num" Text="{Binding Status.AllCaptionText}" FontSize="11.5"
+                             Foreground="{DynamicResource VfSubtleBrush}" TextTrimming="CharacterEllipsis" />
+                </StackPanel>
+              </StackPanel>
+            </DockPanel>
+          </Panel>
         </Border>
       </Grid>
-      </DockPanel>
-    </Border>
+
+      <!-- The open phase: its line, its four stages, and the online-only files it reads through the cloud. -->
+      <Border Background="{DynamicResource VfIndexPanelBrush}" BorderBrush="{DynamicResource VfIndexPanelBorderBrush}"
+              BorderThickness="1,0,1,1" CornerRadius="0,0,12,12" ClipToBounds="True">
+        <StackPanel>
+          <TextBlock Margin="16,14,16,0" FontSize="12.5" Foreground="{DynamicResource VfTextBrush}"
+                     Text="{Binding Status.PhaseIntroText}" TextTrimming="CharacterEllipsis" />
+          <!-- The four stages in the index order, joined by arrows. -->
+          <Grid x:Name="Stages" Margin="16,12,16,14" ColumnDefinitions="*,Auto,*,Auto,*,Auto,*">
+            <Panel Grid.Column="0" DataContext="{Binding Status.Stages[0]}">
+            <Border Classes="stage" x:DataType="vm:StageViewModel" Classes.current="{Binding IsCurrent}"
+                    Classes.later="{Binding IsLater}" ToolTip.Tip="{Binding ToolTip}">
+              <StackPanel Spacing="7">
+                <TextBlock Text="{Binding StepText}" FontSize="11" FontWeight="SemiBold"
+                           Foreground="{DynamicResource VfSubtleBrush}" TextTrimming="CharacterEllipsis" />
+                <TextBlock Classes="stageText" Text="{Binding Name}" FontSize="13.5" FontWeight="SemiBold"
+                           TextTrimming="CharacterEllipsis" />
+                <Border Classes="pill" Classes.done="{Binding IsDone}" Classes.now="{Binding IsNow}"
+                        Classes.paused="{Binding IsPaused}" HorizontalAlignment="Left">
+                  <TextBlock Text="{Binding StatusText}" TextTrimming="CharacterEllipsis" />
+                </Border>
+                <Grid ColumnDefinitions="*,Auto">
+                  <TextBlock Grid.Column="0" Classes="num stageText" TextTrimming="CharacterEllipsis" VerticalAlignment="Bottom">
+                    <Run Text="{Binding CountBeforeText}" FontSize="12.5" Foreground="{DynamicResource VfSubtleBrush}" />
+                    <Run Text="{Binding DoneText}" FontSize="20" FontWeight="SemiBold" />
+                    <Run Text="{Binding CountAfterText}" FontSize="12.5" Foreground="{DynamicResource VfSubtleBrush}" />
+                  </TextBlock>
+                  <TextBlock Grid.Column="1" Classes="num stageText" Text="{Binding PercentText}" FontSize="12.5"
+                             FontWeight="SemiBold" VerticalAlignment="Bottom" Margin="6,0,0,2" />
+                </Grid>
+                <c:MeterBar Classes="stageBar" Classes.done="{Binding IsDone}" Height="6" Radius="3"
+                            Value="{Binding Fraction}" Track="{DynamicResource VfTrackBrush}" />
+                <StackPanel Orientation="Horizontal" Spacing="6" IsVisible="{Binding HasCloud}">
+                  <c:StrokeIcon Data="{StaticResource VfIconCloud}" Width="14" Height="14" StrokeThickness="2"
+                                Foreground="{DynamicResource VfCloudBrush}" VerticalAlignment="Center" />
+                  <TextBlock Classes="num" Text="{Binding CloudText}" FontSize="12" Foreground="{DynamicResource VfSubtleBrush}"
+                             TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
+                </StackPanel>
+              </StackPanel>
+            </Border>
+            </Panel>
+            <c:StrokeIcon Grid.Column="1" Data="{StaticResource VfIconChevronRight}" Width="14" Height="14"
+                          StrokeThickness="2" Foreground="{DynamicResource VfSubtleBrush}" Margin="3,0"
+                          VerticalAlignment="Center" />
+            <Panel Grid.Column="2" DataContext="{Binding Status.Stages[1]}">
+            <Border Classes="stage" x:DataType="vm:StageViewModel" Classes.current="{Binding IsCurrent}"
+                    Classes.later="{Binding IsLater}" ToolTip.Tip="{Binding ToolTip}">
+              <StackPanel Spacing="7">
+                <TextBlock Text="{Binding StepText}" FontSize="11" FontWeight="SemiBold"
+                           Foreground="{DynamicResource VfSubtleBrush}" TextTrimming="CharacterEllipsis" />
+                <TextBlock Classes="stageText" Text="{Binding Name}" FontSize="13.5" FontWeight="SemiBold"
+                           TextTrimming="CharacterEllipsis" />
+                <Border Classes="pill" Classes.done="{Binding IsDone}" Classes.now="{Binding IsNow}"
+                        Classes.paused="{Binding IsPaused}" HorizontalAlignment="Left">
+                  <TextBlock Text="{Binding StatusText}" TextTrimming="CharacterEllipsis" />
+                </Border>
+                <Grid ColumnDefinitions="*,Auto">
+                  <TextBlock Grid.Column="0" Classes="num stageText" TextTrimming="CharacterEllipsis" VerticalAlignment="Bottom">
+                    <Run Text="{Binding CountBeforeText}" FontSize="12.5" Foreground="{DynamicResource VfSubtleBrush}" />
+                    <Run Text="{Binding DoneText}" FontSize="20" FontWeight="SemiBold" />
+                    <Run Text="{Binding CountAfterText}" FontSize="12.5" Foreground="{DynamicResource VfSubtleBrush}" />
+                  </TextBlock>
+                  <TextBlock Grid.Column="1" Classes="num stageText" Text="{Binding PercentText}" FontSize="12.5"
+                             FontWeight="SemiBold" VerticalAlignment="Bottom" Margin="6,0,0,2" />
+                </Grid>
+                <c:MeterBar Classes="stageBar" Classes.done="{Binding IsDone}" Height="6" Radius="3"
+                            Value="{Binding Fraction}" Track="{DynamicResource VfTrackBrush}" />
+                <StackPanel Orientation="Horizontal" Spacing="6" IsVisible="{Binding HasCloud}">
+                  <c:StrokeIcon Data="{StaticResource VfIconCloud}" Width="14" Height="14" StrokeThickness="2"
+                                Foreground="{DynamicResource VfCloudBrush}" VerticalAlignment="Center" />
+                  <TextBlock Classes="num" Text="{Binding CloudText}" FontSize="12" Foreground="{DynamicResource VfSubtleBrush}"
+                             TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
+                </StackPanel>
+              </StackPanel>
+            </Border>
+            </Panel>
+            <c:StrokeIcon Grid.Column="3" Data="{StaticResource VfIconChevronRight}" Width="14" Height="14"
+                          StrokeThickness="2" Foreground="{DynamicResource VfSubtleBrush}" Margin="3,0"
+                          VerticalAlignment="Center" />
+            <Panel Grid.Column="4" DataContext="{Binding Status.Stages[2]}">
+            <Border Classes="stage" x:DataType="vm:StageViewModel" Classes.current="{Binding IsCurrent}"
+                    Classes.later="{Binding IsLater}" ToolTip.Tip="{Binding ToolTip}">
+              <StackPanel Spacing="7">
+                <TextBlock Text="{Binding StepText}" FontSize="11" FontWeight="SemiBold"
+                           Foreground="{DynamicResource VfSubtleBrush}" TextTrimming="CharacterEllipsis" />
+                <TextBlock Classes="stageText" Text="{Binding Name}" FontSize="13.5" FontWeight="SemiBold"
+                           TextTrimming="CharacterEllipsis" />
+                <Border Classes="pill" Classes.done="{Binding IsDone}" Classes.now="{Binding IsNow}"
+                        Classes.paused="{Binding IsPaused}" HorizontalAlignment="Left">
+                  <TextBlock Text="{Binding StatusText}" TextTrimming="CharacterEllipsis" />
+                </Border>
+                <Grid ColumnDefinitions="*,Auto">
+                  <TextBlock Grid.Column="0" Classes="num stageText" TextTrimming="CharacterEllipsis" VerticalAlignment="Bottom">
+                    <Run Text="{Binding CountBeforeText}" FontSize="12.5" Foreground="{DynamicResource VfSubtleBrush}" />
+                    <Run Text="{Binding DoneText}" FontSize="20" FontWeight="SemiBold" />
+                    <Run Text="{Binding CountAfterText}" FontSize="12.5" Foreground="{DynamicResource VfSubtleBrush}" />
+                  </TextBlock>
+                  <TextBlock Grid.Column="1" Classes="num stageText" Text="{Binding PercentText}" FontSize="12.5"
+                             FontWeight="SemiBold" VerticalAlignment="Bottom" Margin="6,0,0,2" />
+                </Grid>
+                <c:MeterBar Classes="stageBar" Classes.done="{Binding IsDone}" Height="6" Radius="3"
+                            Value="{Binding Fraction}" Track="{DynamicResource VfTrackBrush}" />
+                <StackPanel Orientation="Horizontal" Spacing="6" IsVisible="{Binding HasCloud}">
+                  <c:StrokeIcon Data="{StaticResource VfIconCloud}" Width="14" Height="14" StrokeThickness="2"
+                                Foreground="{DynamicResource VfCloudBrush}" VerticalAlignment="Center" />
+                  <TextBlock Classes="num" Text="{Binding CloudText}" FontSize="12" Foreground="{DynamicResource VfSubtleBrush}"
+                             TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
+                </StackPanel>
+              </StackPanel>
+            </Border>
+            </Panel>
+            <c:StrokeIcon Grid.Column="5" Data="{StaticResource VfIconChevronRight}" Width="14" Height="14"
+                          StrokeThickness="2" Foreground="{DynamicResource VfSubtleBrush}" Margin="3,0"
+                          VerticalAlignment="Center" />
+            <Panel Grid.Column="6" DataContext="{Binding Status.Stages[3]}">
+            <Border Classes="stage" x:DataType="vm:StageViewModel" Classes.current="{Binding IsCurrent}"
+                    Classes.later="{Binding IsLater}" ToolTip.Tip="{Binding ToolTip}">
+              <StackPanel Spacing="7">
+                <TextBlock Text="{Binding StepText}" FontSize="11" FontWeight="SemiBold"
+                           Foreground="{DynamicResource VfSubtleBrush}" TextTrimming="CharacterEllipsis" />
+                <TextBlock Classes="stageText" Text="{Binding Name}" FontSize="13.5" FontWeight="SemiBold"
+                           TextTrimming="CharacterEllipsis" />
+                <Border Classes="pill" Classes.done="{Binding IsDone}" Classes.now="{Binding IsNow}"
+                        Classes.paused="{Binding IsPaused}" HorizontalAlignment="Left">
+                  <TextBlock Text="{Binding StatusText}" TextTrimming="CharacterEllipsis" />
+                </Border>
+                <Grid ColumnDefinitions="*,Auto">
+                  <TextBlock Grid.Column="0" Classes="num stageText" TextTrimming="CharacterEllipsis" VerticalAlignment="Bottom">
+                    <Run Text="{Binding CountBeforeText}" FontSize="12.5" Foreground="{DynamicResource VfSubtleBrush}" />
+                    <Run Text="{Binding DoneText}" FontSize="20" FontWeight="SemiBold" />
+                    <Run Text="{Binding CountAfterText}" FontSize="12.5" Foreground="{DynamicResource VfSubtleBrush}" />
+                  </TextBlock>
+                  <TextBlock Grid.Column="1" Classes="num stageText" Text="{Binding PercentText}" FontSize="12.5"
+                             FontWeight="SemiBold" VerticalAlignment="Bottom" Margin="6,0,0,2" />
+                </Grid>
+                <c:MeterBar Classes="stageBar" Classes.done="{Binding IsDone}" Height="6" Radius="3"
+                            Value="{Binding Fraction}" Track="{DynamicResource VfTrackBrush}" />
+                <StackPanel Orientation="Horizontal" Spacing="6" IsVisible="{Binding HasCloud}">
+                  <c:StrokeIcon Data="{StaticResource VfIconCloud}" Width="14" Height="14" StrokeThickness="2"
+                                Foreground="{DynamicResource VfCloudBrush}" VerticalAlignment="Center" />
+                  <TextBlock Classes="num" Text="{Binding CloudText}" FontSize="12" Foreground="{DynamicResource VfSubtleBrush}"
+                             TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
+                </StackPanel>
+              </StackPanel>
+            </Border>
+            </Panel>
+          </Grid>
+
+          <!-- Online-only files: downloaded once, read, then made online-only again. -->
+          <Border x:Name="CloudStrip" IsVisible="{Binding Status.HasCloud}" Background="{DynamicResource VfCloudSoftBrush}"
+                  BorderBrush="{DynamicResource VfCloudBorderBrush}" BorderThickness="0,1,0,0" Padding="16,11">
+            <DockPanel>
+              <Border DockPanel.Dock="Right" IsVisible="{Binding Status.HasCloudOnDevice}" CornerRadius="12" Padding="10,4"
+                      Background="{DynamicResource VfIndexPanelBrush}" BorderBrush="{DynamicResource VfCloudBorderBrush}"
+                      BorderThickness="1" Margin="12,0,0,0" VerticalAlignment="Center">
+                <TextBlock Classes="num" Text="{Binding Status.CloudOnDeviceText}" FontSize="12" FontWeight="SemiBold"
+                           Foreground="{DynamicResource VfCloudBrush}" />
+              </Border>
+              <StackPanel Orientation="Horizontal" Spacing="12" VerticalAlignment="Center">
+                <c:StrokeIcon Data="{StaticResource VfIconCloud}" Width="18" Height="18" StrokeThickness="2"
+                              Foreground="{DynamicResource VfCloudBrush}" VerticalAlignment="Center" />
+                <TextBlock Classes="num" FontSize="12" Foreground="{DynamicResource VfTextBrush}" VerticalAlignment="Center">
+                  <Run Text="{Binding Status.CloudBeforeText}" />
+                  <Run Text="{Binding Status.CloudDoneText}" FontWeight="Bold" />
+                  <Run Text="{Binding Status.CloudAfterText}" />
+                </TextBlock>
+                <c:MeterBar Width="100" Height="6" Radius="3" Value="{Binding Status.CloudFraction}"
+                            Track="{DynamicResource VfCloudTrackBrush}" Fill="{DynamicResource VfCloudBrush}"
+                            VerticalAlignment="Center" />
+                <TextBlock Text="{x:Static l:Strings.IndexCloudExplain}" FontSize="12" Foreground="{DynamicResource VfSubtleBrush}"
+                           TextTrimming="CharacterEllipsis" VerticalAlignment="Center" />
+              </StackPanel>
+            </DockPanel>
+          </Border>
+        </StackPanel>
+      </Border>
+    </StackPanel>
   </StackPanel>
 </UserControl>

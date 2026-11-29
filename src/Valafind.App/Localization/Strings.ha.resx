@@ -660,4 +660,55 @@
   <data name="SettingsStartAtLoginWindowsStore" xml:space="preserve">
     <value>Windows yana fara Valafind lokacin da ka shiga. Canza wannan a Saituna › Manhajoji › Farawa.</value>
   </data>
+  <data name="IndexPhase1Intro" xml:space="preserve">
+    <value>Fayilolin da kuka fi amfani da su, iri bayan iri.</value>
+  </data>
+  <data name="IndexPhase2Intro" xml:space="preserve">
+    <value>Duk sauran, a jeri ɗaya.</value>
+  </data>
+  <data name="IndexTabNow" xml:space="preserve">
+    <value>Yanzu</value>
+  </data>
+  <data name="IndexStageOf" xml:space="preserve">
+    <value>Zango na {0} cikin 4</value>
+  </data>
+  <data name="IndexStageDocuments" xml:space="preserve">
+    <value>Takardu</value>
+  </data>
+  <data name="IndexStagePictures" xml:space="preserve">
+    <value>Hotuna</value>
+  </data>
+  <data name="IndexStageAudio" xml:space="preserve">
+    <value>Sauti</value>
+  </data>
+  <data name="IndexStageVideo" xml:space="preserve">
+    <value>Bidiyo</value>
+  </data>
+  <data name="IndexStageDone" xml:space="preserve">
+    <value>An gama</value>
+  </data>
+  <data name="IndexStageNow" xml:space="preserve">
+    <value>Ana fihirisa yanzu</value>
+  </data>
+  <data name="IndexStagePaused" xml:space="preserve">
+    <value>An dakatar</value>
+  </data>
+  <data name="IndexStageNext" xml:space="preserve">
+    <value>Na gaba</value>
+  </data>
+  <data name="IndexStageQueued" xml:space="preserve">
+    <value>A layi</value>
+  </data>
+  <data name="IndexStageCloud" xml:space="preserve">
+    <value>{0} cikin {1} daga gajimare</value>
+  </data>
+  <data name="IndexCloudCount" xml:space="preserve">
+    <value>An yi fihirisar fayiloli {0} cikin {1} da ke kan layi kawai</value>
+  </data>
+  <data name="IndexCloudExplain" xml:space="preserve">
+    <value>Ana sauke kowanne sau ɗaya, a karanta, sannan a mayar da shi kan layi kawai.</value>
+  </data>
+  <data name="IndexCloudOnDevice" xml:space="preserve">
+    <value>{0} a kan wannan na'ura a yanzu</value>
+  </data>
 </root>

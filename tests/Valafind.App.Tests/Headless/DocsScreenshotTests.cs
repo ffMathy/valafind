@@ -10,6 +10,8 @@ using Avalonia.Styling;
 using Valafind.App.Services;
 using Valafind.App.ViewModels;
 using Valafind.App.Views;
+using Valafind.App.Views.Common;
+using Avalonia.VisualTree;
 using Valafind.Core.Abstractions;
 using Valafind.Core.Configuration;
 using Xunit;
@@ -89,6 +91,41 @@ public sealed class DocsScreenshotTests(HeadlessFixture fixture)
             Assert.Equal(ShotWidth, frame.PixelSize.Width);
             SaveExtra(frame, file);
         }, TestContext.Current.CancellationToken);
+
+    /// <summary>The index panel on its own (README, "Stays out of your way"): Phase 2 on its pictures, the documents
+    /// done, and online-only files read through the cloud.</summary>
+    [Fact]
+    public Task RendersIndexPanelScreenshot() =>
+        fixture.Session.Dispatch(() =>
+        {
+            var vm = Launcher(UiFlavor.Windows);
+            vm.UpdateStatus(DesignData.PanelStatus);
+            const double scale = 2;
+            var content = Shot(LauncherView(UiFlavor.Windows, vm, 1.0, 70, 26), Backdrop(UiFlavor.Windows));
+            var frame = Capture(content, scale);
+            var panel = content.GetVisualDescendants().OfType<IndexPanelView>().Single(v => v.IsEffectivelyVisible);
+            var at = panel.TranslatePoint(new Point(0, 0), content) ?? throw new InvalidOperationException("panel not laid out");
+            const double pad = 14;
+            var area = new PixelRect(
+                (int)Math.Round((at.X - pad) * scale), (int)Math.Round((at.Y - pad) * scale),
+                (int)Math.Round((panel.Bounds.Width + 2 * pad) * scale), (int)Math.Round((panel.Bounds.Height + 2 * pad) * scale));
+            Save(Crop(frame, area), "indexing-pace.png");
+        }, TestContext.Current.CancellationToken);
+
+    private static Bitmap Crop(Bitmap frame, PixelRect area)
+    {
+        var stride = area.Width * 4;
+        var buffer = System.Runtime.InteropServices.Marshal.AllocHGlobal(stride * area.Height);
+        try
+        {
+            frame.CopyPixels(area, buffer, stride * area.Height, stride);
+            return new Bitmap(PixelFormat.Bgra8888, AlphaFormat.Premul, buffer, area.Size, new Vector(96, 96), stride);
+        }
+        finally
+        {
+            System.Runtime.InteropServices.Marshal.FreeHGlobal(buffer);
+        }
+    }
 
     [Fact]
     public Task RendersFirstRunScreenshot() =>

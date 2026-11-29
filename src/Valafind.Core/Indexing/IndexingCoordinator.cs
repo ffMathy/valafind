@@ -81,6 +81,8 @@ public sealed partial class IndexingCoordinator : IIndexingService
     internal const string MetaPhase1Count = "phase1_count";
     internal const string MetaPhase2Complete = "phase2_complete";
     internal const string MetaPhase2Count = "phase2_count";
+    internal const string MetaPhase1Stages = "phase1_stages";
+    internal const string MetaPhase2Stages = "phase2_stages";
     internal const string MetaLastFullScan = "phase2_last_full_scan_utc";
     internal const string MetaModelId = "indexing_model_id";
     internal const string MetaConfig = "indexing_config";
@@ -137,6 +139,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
     private Activity _activity = Activity.Starting;
     private IndexPhase _phase = IndexPhase.Frequent;
     private long _frequentDone, _frequentTotal, _allDone, _allTotal;
+    private readonly StageCounter _frequentStages = new(), _allStages = new();
     private volatile bool _discoveryComplete;
     private volatile string? _currentFile;
     private int _consecutiveModelFailures;
@@ -151,9 +154,11 @@ public sealed partial class IndexingCoordinator : IIndexingService
     // Kind order (IndexOrder): the rank the running pass has reached; files of a higher rank found meanwhile wait in
     // _deferred. NotOrdering when no pass is running (watcher changes are then handled as they come).
     private const int NotOrdering = int.MaxValue;
+    // How long after the last watcher change indexing still counts as busy (Environment.TickCount64 milliseconds).
+    private static readonly TimeSpan ChangeSettle = TimeSpan.FromSeconds(1);
+    private long _lastChangeTicks = long.MinValue / 4;
     private volatile int _stage = NotOrdering;
     private readonly DeferredFiles _deferred;
-    private HashSet<string>? _frequentMedia;
     private bool _sweepUnsupportedLogged;
     private int _watchLimitLogged;
 
@@ -424,6 +429,8 @@ public sealed partial class IndexingCoordinator : IIndexingService
             var count = ParseLong(TryGetMeta(MetaPhase1Count));
             Interlocked.Exchange(ref _frequentTotal, count);
             Interlocked.Exchange(ref _frequentDone, count);
+            // Without stored stages, the pass was finished by a version whose Phase 1 held documents only.
+            _frequentStages.SetComplete(StageCounter.Parse(TryGetMeta(MetaPhase1Stages)) ?? [count, 0, 0, 0]);
             return;
         }
 
@@ -446,12 +453,19 @@ public sealed partial class IndexingCoordinator : IIndexingService
             frequent = [];
         }
 
-        // Documents only: frequently used pictures, audio and video come right after the documents of Phase 2 (first
-        // within their kind), so no media is embedded before every document is.
-        _frequentMedia = new HashSet<string>(frequent.Where(p => IndexOrder.Rank(p) > IndexOrder.Documents), _pathComparer);
-        frequent = frequent.Where(p => IndexOrder.Rank(p) == IndexOrder.Documents).ToList();
+        // Every kind, in the index order: the frequently used documents, then pictures, then audio, then video, best
+        // first within each kind (the sort is stable).
+        frequent = frequent.OrderBy(IndexOrder.Rank).ToList();
         Interlocked.Exchange(ref _frequentTotal, frequent.Count);
         Interlocked.Exchange(ref _frequentDone, 0);
+        _frequentStages.Reset();
+        var frequentByStage = new long[IndexOrder.Videos + 1];
+        foreach (var path in frequent)
+        {
+            var rank = IndexOrder.Rank(path);
+            frequentByStage[rank]++;
+            _frequentStages.Found(rank);
+        }
         IndexingLog.Phase1Started(_logger, frequent.Count);
         Publish();
         _stage = IndexOrder.Documents;
@@ -460,12 +474,21 @@ public sealed partial class IndexingCoordinator : IIndexingService
             foreach (var path in frequent)
             {
                 cancellationToken.ThrowIfCancellationRequested();
+                var rank = IndexOrder.Rank(path);
+                if (rank > _stage)
+                {
+                    // The next kind starts only when every file of the previous kind is done.
+                    _workers.WaitIdle(cancellationToken);
+                    _stage = rank;
+                }
                 DrainPending(cancellationToken);
+                var ticket = _frequentStages.For(rank);
                 Dispatch(path, IndexPhase.Frequent, cancellationToken, () =>
                 {
+                    ticket.Done();
                     Interlocked.Increment(ref _frequentDone);
                     Publish();
-                });
+                }, ticket.Cloud);
             }
             _workers.WaitIdle(cancellationToken);
         }
@@ -475,6 +498,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
         }
 
         TrySetMeta(MetaPhase1Count, frequent.Count.ToString(CultureInfo.InvariantCulture));
+        TrySetMeta(MetaPhase1Stages, StageCounter.Format(frequentByStage));
         TrySetMeta(MetaPhase1Complete, "1");
     }
 
@@ -487,6 +511,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
             var count = ParseLong(TryGetMeta(MetaPhase2Count));
             Interlocked.Exchange(ref _allTotal, count);
             Interlocked.Exchange(ref _allDone, count);
+            _allStages.SetComplete(StageCounter.Parse(TryGetMeta(MetaPhase2Stages)) ?? StagesInIndex());
             _discoveryComplete = true;
             // Changes since the last run (and a due daily re-walk) are picked up by the start-up check, which waits
             // StartupCheckDelay so it does not compete with everything else starting at login.
@@ -510,11 +535,13 @@ public sealed partial class IndexingCoordinator : IIndexingService
     {
         var visible = entryPhase != IndexPhase.Incremental;
         long walked = 0, done = 0;
+        var walkedByStage = new long[IndexOrder.Videos + 1];
         if (visible)
         {
             _phase = IndexPhase.All;
             Interlocked.Exchange(ref _allDone, 0);
             Interlocked.Exchange(ref _allTotal, 0);
+            _allStages.Reset();
             _discoveryComplete = false;
         }
         else
@@ -565,9 +592,12 @@ public sealed partial class IndexingCoordinator : IIndexingService
                     if (pending.Count >= CheckBatchSize || _time.GetElapsedTime(pendingSince) >= DiscoveryBatchMaxAge)
                         Flush();
                     Interlocked.Increment(ref walked);
+                    var stage = IndexOrder.Rank(file.Path);
+                    Interlocked.Increment(ref walkedByStage[stage]);
                     if (visible)
                     {
                         Interlocked.Increment(ref _allTotal);
+                        _allStages.Found(stage);
                         Publish();
                     }
                 }
@@ -592,11 +622,14 @@ public sealed partial class IndexingCoordinator : IIndexingService
             }
         }, cancellationToken, TaskCreationOptions.LongRunning, TaskScheduler.Default);
 
-        void CountDone()
+        // Per stage only while the pass shows (a quiet re-walk keeps the last totals until it ends).
+        StageCounter.Ticket? Ticket(int rank) => visible ? _allStages.For(rank) : null;
+        void CountDone(StageCounter.Ticket? ticket)
         {
             Interlocked.Increment(ref done);
             if (visible)
             {
+                ticket?.Done();
                 Interlocked.Increment(ref _allDone);
                 Publish();
             }
@@ -620,20 +653,21 @@ public sealed partial class IndexingCoordinator : IIndexingService
                         {
                             cancellationToken.ThrowIfCancellationRequested();
                             DrainPending(cancellationToken);
-                            if (unchanged[i])
-                            {
-                                CountDone();
-                                continue;
-                            }
                             var path = batch[i].Path;
                             var rank = IndexOrder.Rank(path);
+                            if (unchanged[i])
+                            {
+                                CountDone(Ticket(rank));
+                                continue;
+                            }
                             if (rank > IndexOrder.Documents)
                             {
                                 _deferred.Add(rank, path, entryPhase);
                                 continue;
                             }
 
-                            Dispatch(path, entryPhase, cancellationToken, CountDone);
+                            var ticket = Ticket(rank);
+                            Dispatch(path, entryPhase, cancellationToken, () => CountDone(ticket), ticket is null ? null : ticket.Cloud);
                         }
                     }
                 }
@@ -655,14 +689,20 @@ public sealed partial class IndexingCoordinator : IIndexingService
             for (var rank = IndexOrder.Images; rank <= IndexOrder.Videos; rank++)
             {
                 _stage = rank;
-                // Frequently used files first within their kind; files the watchers add meanwhile join the end.
-                _deferred.PromoteFirst(rank, _frequentMedia);
                 while (_deferred.TryTake(rank, out var path, out var phase))
                 {
                     cancellationToken.ThrowIfCancellationRequested();
                     DrainPending(cancellationToken);
                     // A watcher change is not part of the walk's count.
-                    Dispatch(path, phase, cancellationToken, phase == entryPhase ? CountDone : null);
+                    if (phase == entryPhase)
+                    {
+                        var ticket = Ticket(rank);
+                        Dispatch(path, phase, cancellationToken, () => CountDone(ticket), ticket is null ? null : ticket.Cloud);
+                    }
+                    else
+                    {
+                        Dispatch(path, phase, cancellationToken);
+                    }
                 }
                 _workers.WaitIdle(cancellationToken);
             }
@@ -671,7 +711,6 @@ public sealed partial class IndexingCoordinator : IIndexingService
         {
             _stage = NotOrdering;
         }
-        _frequentMedia = null;
         cancellationToken.ThrowIfCancellationRequested();
 
         // Every file on this device is indexed. The walk counts as complete only once the online-only files it found
@@ -683,6 +722,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
         {
             Interlocked.Exchange(ref _allTotal, total);
             Interlocked.Exchange(ref _allDone, Interlocked.Read(ref done));
+            _allStages.SetComplete(walkedByStage);
             _discoveryComplete = true;
             Publish();
         }
@@ -690,6 +730,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
         {
             _fullScanThisSession = true;
             TrySetMeta(MetaPhase2Count, total.ToString(CultureInfo.InvariantCulture));
+            TrySetMeta(MetaPhase2Stages, StageCounter.Format(walkedByStage));
             TrySetMeta(MetaPhase2Complete, "1");
             TrySetMeta(MetaLastFullScan, _time.GetUtcNow().ToString("O", CultureInfo.InvariantCulture));
             SweepStale(null, cancellationToken);
@@ -894,6 +935,13 @@ public sealed partial class IndexingCoordinator : IIndexingService
 
             if (_pending.Count == 0 && !CloudLaneBusy)
             {
+                // Files saved one after another arrive a moment apart: up to date only once changes settle.
+                var settling = (long)ChangeSettle.TotalMilliseconds - (Environment.TickCount64 - Interlocked.Read(ref _lastChangeTicks));
+                if (settling > 0)
+                {
+                    WaitHandle.WaitAny(handles, TimeSpan.FromMilliseconds(settling));
+                    continue;
+                }
                 SetActivity(Activity.Idle);
                 _gate.SetIdle(true);
                 ReleaseMediaModel();
@@ -1053,7 +1101,9 @@ public sealed partial class IndexingCoordinator : IIndexingService
             }
         }
         _workers.WaitIdle(cancellationToken);
-        if (previous != Activity.Working)
+        Interlocked.Exchange(ref _lastChangeTicks, Environment.TickCount64);
+        // From idle, stay working: the loop goes idle once changes have settled (ChangeSettle).
+        if (previous is not (Activity.Working or Activity.Idle))
             SetActivity(previous);
     }
 
@@ -1101,7 +1151,30 @@ public sealed partial class IndexingCoordinator : IIndexingService
         if (rank > _stage)
             _deferred.Add(rank, path, IndexPhase.Incremental);
         else
+            DispatchWatched(path, cancellationToken);
+    }
+
+    /// <summary>Indexes a file the watcher reported. While no pass runs, a file the index doesn't have yet joins
+    /// Phase 2's counts and its stage's, so the panel shows it being done.</summary>
+    private void DispatchWatched(string path, CancellationToken cancellationToken)
+    {
+        var known = false;
+        if (_stage == NotOrdering)
+            TryStore(() => known = _store.GetFingerprint(path) is not null, "lookup");
+        if (_stage != NotOrdering || known)
+        {
             Dispatch(path, IndexPhase.Incremental, cancellationToken);
+            return;
+        }
+        var rank = IndexOrder.Rank(path);
+        _allStages.Found(rank);
+        Interlocked.Increment(ref _allTotal);
+        var ticket = _allStages.For(rank);
+        Dispatch(path, IndexPhase.Incremental, cancellationToken, () =>
+        {
+            ticket.Done();
+            Interlocked.Increment(ref _allDone);
+        }, ticket.Cloud);
     }
 
     private void RemovePath(string path)
@@ -1131,7 +1204,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
             if (IndexOrder.Rank(file) > IndexOrder.Documents)
                 media.Add(file); // after the documents of this directory
             else
-                Dispatch(file, IndexPhase.Incremental, cancellationToken);
+                DispatchWatched(file, cancellationToken);
         }
         _workers.WaitIdle(cancellationToken);
 
@@ -1200,7 +1273,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
     /// towards the pace of) the workers. <paramref name="onDone"/> runs once the file is handled, on either thread.</summary>
     /// <remarks>An online-only file goes to the cloud lane (<see cref="EnqueueCloud"/>) and this returns at once: waiting
     /// for the cloud never holds back the files on this device.</remarks>
-    private void Dispatch(string path, IndexPhase phase, CancellationToken cancellationToken, Action? onDone = null)
+    private void Dispatch(string path, IndexPhase phase, CancellationToken cancellationToken, Action? onDone = null, Action? onCloud = null)
     {
         if (Prepare(path, out _) is not { } prepared)
         {
@@ -1210,6 +1283,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
         if (prepared.OnlineOnly && _cloudLaneRunning)
         {
             // Everything else (can it be downloaded? requested ahead?) is decided on the cloud lane.
+            onCloud?.Invoke();
             EnqueueCloud(path, phase, onDone);
             return;
         }
@@ -1887,7 +1961,20 @@ public sealed partial class IndexingCoordinator : IIndexingService
             _discoveryComplete, _gate.LastSample, _activity == Activity.Working ? _currentFile : null)
         {
             IndexedByKind = FileCountsByKind(),
+            FrequentStages = _frequentStages.Snapshot(),
+            AllStages = _allStages.Snapshot(),
+            Stage = _stage is var stage && stage != NotOrdering ? stage : null,
+            CloudOnDevice = _prefetch is { } prefetch ? Math.Max(0, prefetch.Count - prefetch.Waiting) : 0,
         };
+    }
+
+    /// <summary>The files in the index per stage: the totals of a Phase 2 finished before they were stored.</summary>
+    private long[] StagesInIndex()
+    {
+        var totals = new long[IndexOrder.Videos + 1];
+        foreach (var (kind, count) in FileCountsByKind())
+            totals[IndexOrder.Rank(kind)] += count;
+        return totals;
     }
 
     private IReadOnlyDictionary<FileKind, long> FileCountsByKind()

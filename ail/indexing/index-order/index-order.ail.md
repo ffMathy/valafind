@@ -1,12 +1,13 @@
 # Index order
 
-Phase 1 (files used often), Phase 2 (everything else), and within each pass documents, then pictures, then audio,
+Phase 1 (files used often), Phase 2 (everything else), and within each phase documents, then pictures, then audio,
 then video.
 
 ```ail
 node IndexOrder : fn   level: system
-  why   On the processor a large home folder takes days to index, so what the user writes and reads must be
-        searchable before the photo library, and the slow video work must come last.   <- Indexing
+  why   On the processor a large home folder takes days to index, so the files the user uses most must be searchable
+        first, whatever their kind; and within each phase what the user writes and reads must be searchable before
+        the photo library, and the slow video work must come last.   <- Indexing
   what
     type Phase = "frequent" | "all" | "incremental"
     DOCUMENTS: integer = 0
@@ -22,13 +23,14 @@ node IndexOrder : fn   level: system
       rank("/home/u/memo.mp3") => 2
       rank("/home/u/holiday.mp4") => 3
     Start: the index is reset (both phases marked not done) when the model differs from the one stored or the index
-      holds no files. Phase 1 runs unless it was completed before; it indexes only the frequent documents and keeps the
-      frequent pictures, audio and video for Phase 2.
+      holds no files. Phase 1 runs unless it was completed before; it indexes the frequent files kind by kind:
+      documents, then pictures, then audio, then video, best first within each kind. The next kind starts only when
+      every file of the previous kind is done.
     Phase 2 runs unless it was completed before and the roots and excludes are unchanged. Its walk hands files over in
       batches of 256 (or whatever it has after 1 s); unchanged files (same size, and a modification time equal or within
       2 s when one side has whole seconds) are counted done after one lookup for the whole batch. Documents are indexed
-      as they are found; pictures, audio and video are kept and indexed afterwards, in that order, frequent ones first
-      within their kind. The next kind starts only when every file of the previous kind is done.
+      as they are found; pictures, audio and video are kept and indexed afterwards, in that order. The next kind starts
+      only when every file of the previous kind is done. Files Phase 1 indexed are unchanged, so they count as done.
     A change reported by the watchers during a pass waits until the pass reaches its kind.
     Up to as many files as the pace allows are indexed at once (at most the number of processors, at most 8); audio
       and video are decoded one file at a time.
@@ -37,8 +39,11 @@ node IndexOrder : fn   level: system
       a root that is missing or empty, like an unplugged drive, are kept).
     Each pass's progress (done and total, and whether the walk is still counting) feeds the index panel.
   how
-    decide Phase 1 holds only documents; frequent media go first within their kind in Phase 2
-      because no media is embedded before every document is (code comment)
+    decide Phase 1 runs all four kinds, in the same order as Phase 2
+      because the owner wants the pictures, recordings and videos the user uses most searchable before the rest of
+        the home folder (owner, 2026-11-29)
+      rejected Phase 1 holds only documents, and frequent media go first within their kind in Phase 2, because then
+        no frequently used picture is searchable before every document in the home folder is
     decide documents, pictures, audio, video
       because "everything you write and read is searchable before it starts on your photo library, and the slow video work comes last" (README)
     decide one kind finishes before the next starts, also for watcher changes

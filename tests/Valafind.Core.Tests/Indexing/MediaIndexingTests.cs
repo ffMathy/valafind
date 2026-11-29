@@ -68,19 +68,23 @@ public class MediaIndexingTests
         await WaitFor(() => coordinator.Status.State == IndexingState.UpToDate, "up to date");
 
         var upserts = store.Snapshot().Where(l => l.Op == "upsert").Select(l => l.Path).ToList();
-        // Kinds never mix; within a kind, files may finish in any order (they are indexed in parallel), though the
-        // frequent song is started first among the audio files (see Deferred_files_keep_order_drop_duplicates_and_promote_frequent).
+        // Phase 1 runs the kinds in order too (the frequent note, then the frequent song), then Phase 2 does the rest.
+        // Kinds never mix; within a kind, files may finish in any order (they are indexed in parallel).
         Assert.Equal(8, upserts.Count);
         Assert.Equal(frequentNote, upserts[0]);
-        Assert.Equal(new[] { note, memo }.Order(), upserts[1..3].Order());
-        Assert.Equal(new[] { photo, photo2 }.Order(), upserts[3..5].Order());
-        Assert.Equal(new[] { frequentSong, song }.Order(), upserts[5..7].Order());
+        Assert.Equal(frequentSong, upserts[1]);
+        Assert.Equal(new[] { note, memo }.Order(), upserts[2..4].Order());
+        Assert.Equal(new[] { photo, photo2 }.Order(), upserts[4..6].Order());
+        Assert.Equal(song, upserts[6]);
         Assert.Equal(video, upserts[7]);
-        // Phase 1 covered the frequent documents only.
-        Assert.Equal(1, coordinator.Status.FrequentTotal);
+        Assert.Equal(2, coordinator.Status.FrequentTotal);
         Assert.Equal(8, coordinator.Status.AllDone);
         Assert.Equal(8, coordinator.Status.AllTotal);
-        Assert.Equal(IndexPhase.All, store.Get(frequentSong).Entry.Phase);
+        Assert.Equal(IndexPhase.Frequent, store.Get(frequentSong).Entry.Phase);
+        // Progress per stage (documents, pictures, audio, video) for each phase.
+        Assert.Equal([(1L, 1L), (0L, 0L), (1L, 1L), (0L, 0L)], coordinator.Status.FrequentStages.Select(st => (st.Done, st.Total)));
+        Assert.Equal([(3L, 3L), (2L, 2L), (2L, 2L), (1L, 1L)], coordinator.Status.AllStages.Select(st => (st.Done, st.Total)));
+        Assert.All(coordinator.Status.AllStages, st => Assert.Equal(0, st.CloudTotal));
 
         // Content vectors next to the name vector: 1 for a picture, 1 per clip for audio, frames + clips for video.
         Assert.Equal(2, store.Get(photo).Chunks.Count);
@@ -92,8 +96,9 @@ public class MediaIndexingTests
         Assert.Equal([FakeMediaModel.ImageVector], store.Get(photo).Chunks.Skip(1).Select(c => c.Vector));
         Assert.Equal(Enumerable.Range(0, 4).Select(i => (float)i).ToArray(), store.Get(photo).Chunks[1].Vector);
 
-        // Media were embedded in kind order too, and the encoders were released once idle.
-        Assert.Equal(["image", "image", "audio", "audio", "audio", "audio", "video", "audio"], model.Calls.ToArray());
+        // Media were embedded in kind order too (the frequent song in Phase 1 first), and the encoders were released
+        // once idle.
+        Assert.Equal(["audio", "audio", "image", "image", "audio", "audio", "video", "audio"], model.Calls.ToArray());
         await WaitFor(() => model.Releases > 0, "media released when idle");
     }
 
@@ -165,7 +170,7 @@ public class MediaIndexingTests
     }
 
     [Fact]
-    public void Deferred_files_keep_order_drop_duplicates_and_promote_frequent()
+    public void Deferred_files_keep_order_and_drop_duplicates()
     {
         var deferred = new DeferredFiles(StringComparer.Ordinal);
         deferred.Add(IndexOrder.Audio, "a", IndexPhase.All);
@@ -174,12 +179,11 @@ public class MediaIndexingTests
         deferred.Add(IndexOrder.Audio, "b", IndexPhase.Incremental);
         deferred.Add(IndexOrder.Images, "p", IndexPhase.All);
         Assert.Equal(4, deferred.Count);
-        deferred.PromoteFirst(IndexOrder.Audio, new HashSet<string> { "c", "b" });
 
         var taken = new List<(string, IndexPhase)>();
         while (deferred.TryTake(IndexOrder.Audio, out var path, out var phase))
             taken.Add((path, phase));
-        Assert.Equal([("b", IndexPhase.All), ("c", IndexPhase.Incremental), ("a", IndexPhase.All)], taken);
+        Assert.Equal([("a", IndexPhase.All), ("b", IndexPhase.All), ("c", IndexPhase.Incremental)], taken);
         Assert.True(deferred.TryTake(IndexOrder.Images, out var image, out _));
         Assert.Equal("p", image);
         Assert.Equal(0, deferred.Count);

@@ -660,4 +660,55 @@
   <data name="SettingsStartAtLoginWindowsStore" xml:space="preserve">
     <value>Windows inicia Valafind al iniciar sesión. Cámbialo en Configuración › Aplicaciones › Inicio.</value>
   </data>
+  <data name="IndexPhase1Intro" xml:space="preserve">
+    <value>Los archivos que más usas, tipo por tipo.</value>
+  </data>
+  <data name="IndexPhase2Intro" xml:space="preserve">
+    <value>Todo lo demás, en el mismo orden.</value>
+  </data>
+  <data name="IndexTabNow" xml:space="preserve">
+    <value>Ahora</value>
+  </data>
+  <data name="IndexStageOf" xml:space="preserve">
+    <value>Paso {0} de 4</value>
+  </data>
+  <data name="IndexStageDocuments" xml:space="preserve">
+    <value>Documentos</value>
+  </data>
+  <data name="IndexStagePictures" xml:space="preserve">
+    <value>Imágenes</value>
+  </data>
+  <data name="IndexStageAudio" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="IndexStageVideo" xml:space="preserve">
+    <value>Vídeo</value>
+  </data>
+  <data name="IndexStageDone" xml:space="preserve">
+    <value>Listo</value>
+  </data>
+  <data name="IndexStageNow" xml:space="preserve">
+    <value>Indexando ahora</value>
+  </data>
+  <data name="IndexStagePaused" xml:space="preserve">
+    <value>En pausa</value>
+  </data>
+  <data name="IndexStageNext" xml:space="preserve">
+    <value>A continuación</value>
+  </data>
+  <data name="IndexStageQueued" xml:space="preserve">
+    <value>En cola</value>
+  </data>
+  <data name="IndexStageCloud" xml:space="preserve">
+    <value>{0} de {1} desde la nube</value>
+  </data>
+  <data name="IndexCloudCount" xml:space="preserve">
+    <value>{0} de {1} archivos solo en línea indexados</value>
+  </data>
+  <data name="IndexCloudExplain" xml:space="preserve">
+    <value>Cada uno se descarga una vez, se lee y vuelve a quedar solo en línea.</value>
+  </data>
+  <data name="IndexCloudOnDevice" xml:space="preserve">
+    <value>{0} en este dispositivo por ahora</value>
+  </data>
 </root>

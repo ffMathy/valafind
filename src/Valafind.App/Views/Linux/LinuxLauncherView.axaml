@@ -88,6 +88,14 @@
           <SolidColorBrush x:Key="VfGoodBarBrush" Color="#2EC27E" />
           <SolidColorBrush x:Key="VfBusyBrush" Color="#8A4B00" />
           <SolidColorBrush x:Key="VfBusyBarBrush" Color="#C64600" />
+          <SolidColorBrush x:Key="VfIndexTabBrush" Color="#0A000000" />
+          <SolidColorBrush x:Key="VfIndexNowBrush" Color="#0F0067C0" />
+          <SolidColorBrush x:Key="VfIndexDonePillBrush" Color="#E6F4EA" />
+          <SolidColorBrush x:Key="VfIndexPausedPillBrush" Color="#FFF1E0" />
+          <SolidColorBrush x:Key="VfCloudBrush" Color="#0E6B80" />
+          <SolidColorBrush x:Key="VfCloudSoftBrush" Color="#0D0E7490" />
+          <SolidColorBrush x:Key="VfCloudTrackBrush" Color="#260E7490" />
+          <SolidColorBrush x:Key="VfCloudBorderBrush" Color="#400E7490" />
           <SolidColorBrush x:Key="VfErrorBrush" Color="#C01C28" />
         </ResourceDictionary>
         <ResourceDictionary x:Key="Dark">
@@ -158,6 +166,14 @@
           <SolidColorBrush x:Key="VfGoodBarBrush" Color="#26A269" />
           <SolidColorBrush x:Key="VfBusyBrush" Color="#FFBE6F" />
           <SolidColorBrush x:Key="VfBusyBarBrush" Color="#E66100" />
+          <SolidColorBrush x:Key="VfIndexTabBrush" Color="#08FFFFFF" />
+          <SolidColorBrush x:Key="VfIndexNowBrush" Color="#1A4CC2FF" />
+          <SolidColorBrush x:Key="VfIndexDonePillBrush" Color="#1E3526" />
+          <SolidColorBrush x:Key="VfIndexPausedPillBrush" Color="#3A2A14" />
+          <SolidColorBrush x:Key="VfCloudBrush" Color="#5CC8D8" />
+          <SolidColorBrush x:Key="VfCloudSoftBrush" Color="#145CC8D8" />
+          <SolidColorBrush x:Key="VfCloudTrackBrush" Color="#335CC8D8" />
+          <SolidColorBrush x:Key="VfCloudBorderBrush" Color="#4D5CC8D8" />
           <SolidColorBrush x:Key="VfErrorBrush" Color="#FF7B63" />
         </ResourceDictionary>
       </ResourceDictionary.ThemeDictionaries>

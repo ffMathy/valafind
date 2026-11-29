@@ -38,7 +38,7 @@ file names needed.
 
 ## Stays out of your way
 
-<img src="docs/screenshots/indexing-pace.png" width="680" alt="Index panel: Phase 1 done, Phase 2 at 41%, CPU and disk meters with a tick at the level indexing steers towards">
+<img src="docs/screenshots/indexing-pace.png" width="680" alt="Index panel: Phase 1 done and Phase 2 open as a tab at 86%, its four stages with documents done and pictures being indexed, online-only files read from the cloud, and CPU and disk meters with a tick at the level indexing steers towards">
 
 Indexing uses the CPU and disk your computer isn't using, up to the limits you set in Settings (30 % CPU and 25 % disk
 by default). It speeds up when the machine is quiet, works on several files at once on a multi-core machine, and slows
@@ -46,9 +46,10 @@ down as other programs get busy. Two feedback (PID) controllers watch total CPU 
 keep both just under their limits; the tick on each meter in the index panel marks that target. It never pauses for
 load: when the machine is busy it slows to a trickle instead. Only you (or unplugging, if you turned on *pause on
 battery*) pause it. Files you use often are indexed
-first (Phase 1), then the rest of your files (Phase 2). Within that, Valafind always goes **documents → pictures → audio →
-video**: everything you write and read is searchable before it starts on your photo library, and the slow video work
-comes last. The progress panel only appears while indexing is under way, and a yellow notice under the search box says that results
+first (Phase 1), so your recent documents, photos and recordings are searchable early, then the rest of your files
+(Phase 2). Within each phase, Valafind always goes **documents → pictures → audio → video**: everything you write and
+read is searchable before it starts on your photo library, and the slow video work comes last. The index panel shows the phase under way as a tab with its four stages, how many files of each are done,
+and how many online-only files it has read: each is downloaded once, read, then made online-only again. The panel only appears while indexing is under way, and a yellow notice under the search box says that results
 may be incomplete until then; once everything is indexed, the launcher just shows a small ✓ *Up to date*.
 
 While it runs, Valafind watches your folders and updates the index a few seconds after a file is added, changed, moved
