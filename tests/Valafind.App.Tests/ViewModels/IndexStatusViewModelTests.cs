@@ -167,4 +167,71 @@ public sealed class IndexStatusViewModelTests
         Assert.True(vm.IsToneError);
         Assert.False(vm.IsActive);
     }
+
+    private static StageProgress[] Stages(params (long Done, long Total, long CloudDone, long CloudTotal)[] stages) =>
+        stages.Select(s => new StageProgress(s.Done, s.Total, s.CloudDone, s.CloudTotal)).ToArray();
+
+    [Fact]
+    public void PhaseTwoShowsItsStagesAndTheCloudFiles()
+    {
+        var vm = new IndexStatusViewModel();
+        vm.Update(new IndexStatus(IndexingState.Running, IndexPhase.All, 4, 4, 29, 39, true, null, null)
+        {
+            AllStages = Stages((26, 26, 0, 0), (3, 10, 1, 4), (0, 2, 0, 0), (0, 1, 0, 0)),
+            Stage = 1,
+            CloudOnDevice = 2,
+        }, 30, 25);
+
+        Assert.False(vm.IsPhase1Open);
+        Assert.True(vm.IsPhase2Open);
+        Assert.Equal("4 of 4 · done", vm.FrequentCaptionText);
+        Assert.Equal("Everything else, in the same order.", vm.PhaseIntroText);
+        Assert.Equal(["Documents", "Pictures", "Audio", "Video"], vm.Stages.Select(s => s.Name));
+        Assert.Equal(["Stage 1 of 4", "Stage 2 of 4", "Stage 3 of 4", "Stage 4 of 4"], vm.Stages.Select(s => s.StepText));
+        Assert.Equal([StageStatus.Done, StageStatus.Now, StageStatus.Next, StageStatus.Queued], vm.Stages.Select(s => s.Status));
+        Assert.Equal(["Done", "Indexing now", "Up next", "Queued"], vm.Stages.Select(s => s.StatusText));
+        Assert.Equal(["26 of 26", "3 of 10", "0 of 2", "0 of 1"], vm.Stages.Select(s => s.CountsText));
+        Assert.Equal(["100%", "30%", "0%", "0%"], vm.Stages.Select(s => s.PercentText));
+        Assert.Equal(("", " of 10"), (vm.Stages[1].CountBeforeText, vm.Stages[1].CountAfterText));
+        Assert.Equal(["", "1 of 4 from the cloud", "", ""], vm.Stages.Select(s => s.CloudText));
+        Assert.True(vm.HasCloud);
+        Assert.Equal("1 of 4 online-only files indexed", vm.CloudCountText);
+        Assert.Equal(("", "1", " of 4 online-only files indexed"), (vm.CloudBeforeText, vm.CloudDoneText, vm.CloudAfterText));
+        Assert.Equal(0.25, vm.CloudFraction, 3);
+        Assert.Equal("2 on this device for now", vm.CloudOnDeviceText);
+    }
+
+    [Fact]
+    public void PhaseOneIsOpenUntilItIsDone()
+    {
+        var vm = new IndexStatusViewModel();
+        vm.Update(new IndexStatus(IndexingState.Running, IndexPhase.Frequent, 1, 6, 0, 0, false, null, null)
+        {
+            FrequentStages = Stages((1, 4, 0, 0), (0, 2, 0, 0), (0, 0, 0, 0), (0, 0, 0, 0)),
+            Stage = 0,
+        }, 30, 25);
+
+        Assert.True(vm.IsPhase1Open);
+        Assert.True(vm.IsPhase2Later);
+        Assert.Equal("1 of 6 · 16%", vm.FrequentCaptionText);
+        Assert.Equal("The files you use most, kind by kind.", vm.PhaseIntroText);
+        Assert.Equal([StageStatus.Now, StageStatus.Next, StageStatus.Queued, StageStatus.Queued], vm.Stages.Select(s => s.Status));
+        Assert.False(vm.HasCloud);
+        Assert.Equal(string.Empty, vm.CloudOnDeviceText);
+    }
+
+    [Fact]
+    public void ThePausedStageSaysPausedAndTheWalkStillCounts()
+    {
+        var vm = new IndexStatusViewModel();
+        vm.Update(new IndexStatus(IndexingState.PausedByUser, IndexPhase.All, 0, 0, 5, 9, false, null, null)
+        {
+            AllStages = Stages((5, 9, 0, 0), (0, 0, 0, 0), (0, 0, 0, 0), (0, 0, 0, 0)),
+            Stage = 0,
+        }, 30, 25);
+
+        Assert.Equal(StageStatus.Paused, vm.Stages[0].Status);
+        Assert.Equal("Paused", vm.Stages[0].StatusText);
+        Assert.Equal("5 of 9+", vm.Stages[0].CountsText);
+    }
 }

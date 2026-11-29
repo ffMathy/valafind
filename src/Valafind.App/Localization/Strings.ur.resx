@@ -660,4 +660,55 @@
   <data name="SettingsStartAtLoginWindowsStore" xml:space="preserve">
     <value>آپ کے لاگ ان کرنے پر Windows، Valafind شروع کرتا ہے۔ اسے سیٹنگز › ایپس › اسٹارٹ اپ میں تبدیل کریں۔</value>
   </data>
+  <data name="IndexPhase1Intro" xml:space="preserve">
+    <value>وہ فائلیں جو آپ سب سے زیادہ استعمال کرتے ہیں، قسم وار۔</value>
+  </data>
+  <data name="IndexPhase2Intro" xml:space="preserve">
+    <value>باقی سب کچھ، اسی ترتیب میں۔</value>
+  </data>
+  <data name="IndexTabNow" xml:space="preserve">
+    <value>ابھی</value>
+  </data>
+  <data name="IndexStageOf" xml:space="preserve">
+    <value>4 میں سے قدم {0}</value>
+  </data>
+  <data name="IndexStageDocuments" xml:space="preserve">
+    <value>دستاویزات</value>
+  </data>
+  <data name="IndexStagePictures" xml:space="preserve">
+    <value>تصاویر</value>
+  </data>
+  <data name="IndexStageAudio" xml:space="preserve">
+    <value>آڈیو</value>
+  </data>
+  <data name="IndexStageVideo" xml:space="preserve">
+    <value>ویڈیو</value>
+  </data>
+  <data name="IndexStageDone" xml:space="preserve">
+    <value>مکمل</value>
+  </data>
+  <data name="IndexStageNow" xml:space="preserve">
+    <value>ابھی انڈیکس ہو رہا ہے</value>
+  </data>
+  <data name="IndexStagePaused" xml:space="preserve">
+    <value>موقوف</value>
+  </data>
+  <data name="IndexStageNext" xml:space="preserve">
+    <value>اگلا</value>
+  </data>
+  <data name="IndexStageQueued" xml:space="preserve">
+    <value>قطار میں</value>
+  </data>
+  <data name="IndexStageCloud" xml:space="preserve">
+    <value>کلاؤڈ سے {1} میں سے {0}</value>
+  </data>
+  <data name="IndexCloudCount" xml:space="preserve">
+    <value>صرف آن لائن {1} میں سے {0} فائلیں انڈیکس ہو گئیں</value>
+  </data>
+  <data name="IndexCloudExplain" xml:space="preserve">
+    <value>ہر فائل ایک بار ڈاؤن لوڈ ہو کر پڑھی جاتی ہے، پھر دوبارہ صرف آن لائن کر دی جاتی ہے۔</value>
+  </data>
+  <data name="IndexCloudOnDevice" xml:space="preserve">
+    <value>{0} فی الحال اس آلے پر</value>
+  </data>
 </root>

@@ -79,6 +79,18 @@ public static class DesignData
         IndexingState.Running, IndexPhase.All, 6214, 6214, 182_930, 446_120, true,
         new PressureSample(Now, 26, 21, 92d * 1024 * 1024, false), null) { IndexedByKind = SampleKindCounts };
 
+    /// <summary>Phase 2 on its pictures, with online-only files read through the cloud: the README's index panel.</summary>
+    internal static IndexStatus PanelStatus { get; } = new(
+        IndexingState.Running, IndexPhase.All, 6214, 6214, 163_528, 189_144, true,
+        new PressureSample(Now, 26, 21, 92d * 1024 * 1024, false), null)
+    {
+        IndexedByKind = SampleKindCounts,
+        FrequentStages = [new(5_102, 5_102, 0, 0), new(1_064, 1_064, 0, 0), new(38, 38, 0, 0), new(10, 10, 0, 0)],
+        AllStages = [new(145_044, 145_044, 5_402, 5_402), new(18_484, 41_077, 784, 3_920), new(0, 1_912, 0, 310), new(0, 1_111, 0, 228)],
+        Stage = 1,
+        CloudOnDevice = 38,
+    };
+
     internal static IndexStatus IdleStatus { get; } = new(
         IndexingState.Running, IndexPhase.All, 6214, 6214, 182_930, 446_120, true,
         new PressureSample(Now, 14, 8, 4d * 1024 * 1024, false), null) { IndexedByKind = SampleKindCounts };

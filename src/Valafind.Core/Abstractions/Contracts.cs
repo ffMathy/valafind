@@ -271,6 +271,26 @@ public sealed record IndexStatus(
 
     /// <summary>Files currently in the index per <see cref="FileKind"/> (kinds without files may be left out).</summary>
     public IReadOnlyDictionary<FileKind, long> IndexedByKind { get; init; } = EmptyKindCounts.Instance;
+
+    /// <summary>Phase 1 per stage, in the index order (documents, pictures, audio, video).</summary>
+    public IReadOnlyList<StageProgress> FrequentStages { get; init; } = StageProgress.None;
+
+    /// <summary>Phase 2 per stage, in the index order (documents, pictures, audio, video).</summary>
+    public IReadOnlyList<StageProgress> AllStages { get; init; } = StageProgress.None;
+
+    /// <summary>The stage (an IndexOrder rank) the running pass is on; null when no pass is running.</summary>
+    public int? Stage { get; init; }
+
+    /// <summary>Online-only files downloaded to be read and not yet given back.</summary>
+    public long CloudOnDevice { get; init; }
+}
+
+/// <summary>Progress of one stage (one kind of file in the index order) of a phase. <see cref="CloudTotal"/> counts the
+/// online-only files the pass handed to the cloud lane, <see cref="CloudDone"/> those of them that are done.</summary>
+public sealed record StageProgress(long Done, long Total, long CloudDone, long CloudTotal)
+{
+    /// <summary>Four empty stages.</summary>
+    public static IReadOnlyList<StageProgress> None { get; } = [new(0, 0, 0, 0), new(0, 0, 0, 0), new(0, 0, 0, 0), new(0, 0, 0, 0)];
 }
 
 /// <summary>Shared empty per-kind count map.</summary>

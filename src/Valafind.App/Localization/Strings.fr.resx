@@ -660,4 +660,55 @@
   <data name="SettingsStartAtLoginWindowsStore" xml:space="preserve">
     <value>Windows lance Valafind à l’ouverture de session. Modifiez ce réglage dans Paramètres › Applications › Démarrage.</value>
   </data>
+  <data name="IndexPhase1Intro" xml:space="preserve">
+    <value>Les fichiers que vous utilisez le plus, type par type.</value>
+  </data>
+  <data name="IndexPhase2Intro" xml:space="preserve">
+    <value>Tout le reste, dans le même ordre.</value>
+  </data>
+  <data name="IndexTabNow" xml:space="preserve">
+    <value>En cours</value>
+  </data>
+  <data name="IndexStageOf" xml:space="preserve">
+    <value>Étape {0} sur 4</value>
+  </data>
+  <data name="IndexStageDocuments" xml:space="preserve">
+    <value>Documents</value>
+  </data>
+  <data name="IndexStagePictures" xml:space="preserve">
+    <value>Images</value>
+  </data>
+  <data name="IndexStageAudio" xml:space="preserve">
+    <value>Audio</value>
+  </data>
+  <data name="IndexStageVideo" xml:space="preserve">
+    <value>Vidéo</value>
+  </data>
+  <data name="IndexStageDone" xml:space="preserve">
+    <value>Terminé</value>
+  </data>
+  <data name="IndexStageNow" xml:space="preserve">
+    <value>Indexation en cours</value>
+  </data>
+  <data name="IndexStagePaused" xml:space="preserve">
+    <value>Suspendu</value>
+  </data>
+  <data name="IndexStageNext" xml:space="preserve">
+    <value>Ensuite</value>
+  </data>
+  <data name="IndexStageQueued" xml:space="preserve">
+    <value>En attente</value>
+  </data>
+  <data name="IndexStageCloud" xml:space="preserve">
+    <value>{0} sur {1} depuis le cloud</value>
+  </data>
+  <data name="IndexCloudCount" xml:space="preserve">
+    <value>{0} sur {1} fichiers en ligne uniquement indexés</value>
+  </data>
+  <data name="IndexCloudExplain" xml:space="preserve">
+    <value>Chacun est téléchargé une fois, lu, puis remis en ligne uniquement.</value>
+  </data>
+  <data name="IndexCloudOnDevice" xml:space="preserve">
+    <value>{0} sur cet appareil pour l’instant</value>
+  </data>
 </root>

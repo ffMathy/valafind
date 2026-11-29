@@ -660,4 +660,55 @@
   <data name="SettingsStartAtLoginWindowsStore" xml:space="preserve">
     <value>మీరు లాగిన్ అయినప్పుడు Windows Valafind‌ను ప్రారంభిస్తుంది. దీన్ని సెట్టింగ్‌లు › యాప్‌లు › స్టార్టప్‌లో మార్చండి.</value>
   </data>
+  <data name="IndexPhase1Intro" xml:space="preserve">
+    <value>మీరు ఎక్కువగా వాడే ఫైళ్లు, రకం వారీగా.</value>
+  </data>
+  <data name="IndexPhase2Intro" xml:space="preserve">
+    <value>మిగతా అన్నీ, అదే క్రమంలో.</value>
+  </data>
+  <data name="IndexTabNow" xml:space="preserve">
+    <value>ఇప్పుడు</value>
+  </data>
+  <data name="IndexStageOf" xml:space="preserve">
+    <value>అంచె {0} / 4</value>
+  </data>
+  <data name="IndexStageDocuments" xml:space="preserve">
+    <value>పత్రాలు</value>
+  </data>
+  <data name="IndexStagePictures" xml:space="preserve">
+    <value>చిత్రాలు</value>
+  </data>
+  <data name="IndexStageAudio" xml:space="preserve">
+    <value>ఆడియో</value>
+  </data>
+  <data name="IndexStageVideo" xml:space="preserve">
+    <value>వీడియో</value>
+  </data>
+  <data name="IndexStageDone" xml:space="preserve">
+    <value>పూర్తయింది</value>
+  </data>
+  <data name="IndexStageNow" xml:space="preserve">
+    <value>ఇప్పుడు ఇండెక్స్ అవుతోంది</value>
+  </data>
+  <data name="IndexStagePaused" xml:space="preserve">
+    <value>పాజ్ అయింది</value>
+  </data>
+  <data name="IndexStageNext" xml:space="preserve">
+    <value>తర్వాత</value>
+  </data>
+  <data name="IndexStageQueued" xml:space="preserve">
+    <value>క్యూలో ఉంది</value>
+  </data>
+  <data name="IndexStageCloud" xml:space="preserve">
+    <value>క్లౌడ్ నుండి {1} లో {0}</value>
+  </data>
+  <data name="IndexCloudCount" xml:space="preserve">
+    <value>ఆన్‌లైన్‌లో మాత్రమే ఉన్న {1} లో {0} ఫైళ్లు ఇండెక్స్ అయ్యాయి</value>
+  </data>
+  <data name="IndexCloudExplain" xml:space="preserve">
+    <value>ప్రతి ఫైల్ ఒకసారి డౌన్‌లోడ్ అయి చదవబడుతుంది, ఆపై మళ్లీ ఆన్‌లైన్‌కు మాత్రమే మార్చబడుతుంది.</value>
+  </data>
+  <data name="IndexCloudOnDevice" xml:space="preserve">
+    <value>ప్రస్తుతం ఈ పరికరంలో {0}</value>
+  </data>
 </root>

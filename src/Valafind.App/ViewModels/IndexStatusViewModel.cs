@@ -71,6 +71,118 @@ public sealed partial class KindCountViewModel : ObservableObject
     ];
 }
 
+/// <summary>Where a stage of the open phase stands.</summary>
+public enum StageStatus
+{
+    /// <summary>Every file of the stage is done.</summary>
+    Done,
+    /// <summary>The stage the running phase is on.</summary>
+    Now,
+    /// <summary>The stage the phase is on, while indexing is paused.</summary>
+    Paused,
+    /// <summary>The stage after the one the phase is on.</summary>
+    Next,
+    /// <summary>Later, or the phase has not started.</summary>
+    Queued,
+}
+
+/// <summary>One stage (documents, pictures, audio or video) of the open phase, shown as a card in the index panel.</summary>
+public sealed partial class StageViewModel : ObservableObject
+{
+    internal StageViewModel(int index, string name)
+    {
+        Name = name;
+        StepText = Loc.Format(Strings.IndexStageOf, (index + 1).ToString(CultureInfo.CurrentCulture));
+        IsFirst = index == 0;
+    }
+
+    /// <summary>"Documents".</summary>
+    public string Name { get; }
+
+    /// <summary>"Stage 1 of 4".</summary>
+    public string StepText { get; }
+
+    /// <summary>The first stage (no arrow before it).</summary>
+    public bool IsFirst { get; }
+
+    /// <summary>Where the stage stands.</summary>
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(IsDone), nameof(IsNow), nameof(IsPaused), nameof(IsLater), nameof(IsCurrent))]
+    public partial StageStatus Status { get; private set; } = StageStatus.Queued;
+
+    /// <summary>Status flags for style classes.</summary>
+    public bool IsDone => Status == StageStatus.Done;
+    /// <inheritdoc cref="IsDone"/>
+    public bool IsNow => Status == StageStatus.Now;
+    /// <inheritdoc cref="IsDone"/>
+    public bool IsPaused => Status == StageStatus.Paused;
+    /// <inheritdoc cref="IsDone"/>
+    public bool IsLater => Status is StageStatus.Next or StageStatus.Queued;
+    /// <summary>The stage the phase is on, running or paused.</summary>
+    public bool IsCurrent => Status is StageStatus.Now or StageStatus.Paused;
+
+    /// <summary>"Done", "Indexing now", "Paused", "Up next" or "Queued".</summary>
+    [ObservableProperty] public partial string StatusText { get; private set; } = Strings.IndexStageQueued;
+
+    /// <summary>The done count ("16").</summary>
+    [ObservableProperty] public partial string DoneText { get; private set; } = "0";
+
+    /// <summary>The count's words before the done number (empty in English).</summary>
+    [ObservableProperty] public partial string CountBeforeText { get; private set; } = string.Empty;
+
+    /// <summary>The count's words after the done number: " of 26" (" of 26+" while the walk is still counting).</summary>
+    [ObservableProperty] public partial string CountAfterText { get; private set; } = string.Empty;
+
+    /// <summary>"16 of 26".</summary>
+    [ObservableProperty] public partial string CountsText { get; private set; } = string.Empty;
+
+    /// <summary>"61%".</summary>
+    [ObservableProperty] public partial string PercentText { get; private set; } = string.Empty;
+
+    /// <summary>Progress 0..1.</summary>
+    [ObservableProperty] public partial double Fraction { get; private set; }
+
+    /// <summary>"3 of 12 from the cloud", or empty without online-only files.</summary>
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(HasCloud))]
+    public partial string CloudText { get; private set; } = string.Empty;
+
+    /// <summary>The stage handed online-only files to the cloud.</summary>
+    public bool HasCloud => CloudText.Length > 0;
+
+    /// <summary>Tooltip (the Documents stage counts the indexed files by type).</summary>
+    [ObservableProperty] public partial string? ToolTip { get; set; }
+
+    /// <summary>The words of a "{0} of {1}" text before and after its {0}, with {1} filled in, so {0} can be styled.</summary>
+    internal static (string Before, string After) AroundFirst(string format, string second)
+    {
+        var (before, after) = Loc.Split(format);
+        return (Loc.Format(before, string.Empty, second), Loc.Format(after, string.Empty, second));
+    }
+
+    internal void Update(StageProgress progress, StageStatus status, bool counting)
+    {
+        Status = status;
+        StatusText = status switch
+        {
+            StageStatus.Done => Strings.IndexStageDone,
+            StageStatus.Now => Strings.IndexStageNow,
+            StageStatus.Paused => Strings.IndexStagePaused,
+            StageStatus.Next => Strings.IndexStageNext,
+            _ => Strings.IndexStageQueued,
+        };
+        var total = DisplayFormat.Count(progress.Total) + (counting ? "+" : string.Empty);
+        DoneText = DisplayFormat.Count(progress.Done);
+        CountsText = Loc.Format(Strings.IndexCountOf, DoneText, total);
+        (CountBeforeText, CountAfterText) = AroundFirst(Strings.IndexCountOf, total);
+        Fraction = progress.Total > 0 ? Math.Clamp((double)progress.Done / progress.Total, 0, 1) : status == StageStatus.Done ? 1 : 0;
+        PercentText = DisplayFormat.Percent(Fraction);
+        CloudText = progress.CloudTotal > 0
+            ? Loc.Format(Strings.IndexStageCloud, DisplayFormat.Count(progress.CloudDone), DisplayFormat.Count(progress.CloudTotal))
+            : string.Empty;
+    }
+}
+
 /// <summary>UI projection of <see cref="IndexStatus"/>: texts, progress fractions and pressure meters.</summary>
 public sealed partial class IndexStatusViewModel : ObservableObject
 {
@@ -250,6 +362,101 @@ public sealed partial class IndexStatusViewModel : ObservableObject
     /// <summary>"Documents 1,204 · PDFs 312 · …" (tooltips).</summary>
     [ObservableProperty] public partial string KindCountsText { get; private set; } = string.Empty;
 
+    /// <summary>The open phase's stages, in the index order (updated in place).</summary>
+    public IReadOnlyList<StageViewModel> Stages { get; } =
+    [
+        new(0, Strings.IndexStageDocuments),
+        new(1, Strings.IndexStagePictures),
+        new(2, Strings.IndexStageAudio),
+        new(3, Strings.IndexStageVideo),
+    ];
+
+    /// <summary>Phase 1's tab is open (Phase 1 is not complete yet); otherwise Phase 2's.</summary>
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(IsPhase2Open), nameof(IsPhase2Later))]
+    public partial bool IsPhase1Open { get; private set; } = true;
+
+    /// <summary>Phase 2's tab is open.</summary>
+    public bool IsPhase2Open => !IsPhase1Open;
+
+    /// <summary>Phase 2 has not started (its tab shows a grey ring).</summary>
+    public bool IsPhase2Later => IsPhase1Open;
+
+    /// <summary>Phase 1's tab caption: "1,206 of 1,946 · 61%", or "· done" once complete.</summary>
+    [ObservableProperty] public partial string FrequentCaptionText { get; private set; } = string.Empty;
+
+    /// <summary>The open phase's line: "The files you use most, kind by kind."</summary>
+    [ObservableProperty] public partial string PhaseIntroText { get; private set; } = string.Empty;
+
+    /// <summary>The open phase handed online-only files to the cloud, so the cloud strip shows.</summary>
+    [ObservableProperty] public partial bool HasCloud { get; private set; }
+
+    /// <summary>"3 of 12 online-only files indexed".</summary>
+    [ObservableProperty] public partial string CloudCountText { get; private set; } = string.Empty;
+
+    /// <summary>The indexed number of <see cref="CloudCountText"/> ("3"), shown in bold.</summary>
+    [ObservableProperty] public partial string CloudDoneText { get; private set; } = string.Empty;
+
+    /// <summary>The words of <see cref="CloudCountText"/> before the indexed number (empty in English).</summary>
+    [ObservableProperty] public partial string CloudBeforeText { get; private set; } = string.Empty;
+
+    /// <summary>The words of <see cref="CloudCountText"/> after the indexed number (" of 12 online-only files indexed").</summary>
+    [ObservableProperty] public partial string CloudAfterText { get; private set; } = string.Empty;
+
+    /// <summary>Online-only files indexed, 0..1.</summary>
+    [ObservableProperty] public partial double CloudFraction { get; private set; }
+
+    /// <summary>"5 on this device for now", empty when none are on the disk.</summary>
+    [ObservableProperty]
+    [NotifyPropertyChangedFor(nameof(HasCloudOnDevice))]
+    public partial string CloudOnDeviceText { get; private set; } = string.Empty;
+
+    /// <summary>Some online-only files are on the disk right now.</summary>
+    public bool HasCloudOnDevice => CloudOnDeviceText.Length > 0;
+
+    /// <summary>Which phase's tab is open: Phase 1 until it is complete, then Phase 2.</summary>
+    internal static IndexPhase OpenPhase(IndexStatus status) =>
+        IsFrequentDone(status) ? IndexPhase.All : IndexPhase.Frequent;
+
+    private static bool IsFrequentDone(IndexStatus status) =>
+        status.FrequentTotal > 0 ? status.FrequentDone >= status.FrequentTotal : status.Phase > IndexPhase.Frequent;
+
+    /// <summary>The open phase's stage statuses, as the index panel shows them.</summary>
+    internal static StageStatus[] StageStatuses(IndexStatus status)
+    {
+        var open = OpenPhase(status);
+        var stages = open == IndexPhase.Frequent ? status.FrequentStages : status.AllStages;
+        // The stage the phase is on: the one the running pass reports, else the first that is not done.
+        int? on = status.Phase == open && status.Stage is { } reported ? reported : null;
+        if (on is null)
+        {
+            for (var i = 0; i < stages.Count; i++)
+            {
+                if (stages[i].Done < stages[i].Total)
+                {
+                    on = i;
+                    break;
+                }
+            }
+        }
+        var current = status.State switch
+        {
+            IndexingState.Running => StageStatus.Now,
+            IndexingState.PausedByUser or IndexingState.PausedSystemBusy or IndexingState.PausedOnBattery => StageStatus.Paused,
+            _ => StageStatus.Queued,
+        };
+        var statuses = new StageStatus[stages.Count];
+        for (var i = 0; i < statuses.Length; i++)
+        {
+            statuses[i] = on is not { } n ? StageStatus.Done
+                : i < n ? StageStatus.Done
+                : i == n ? current
+                : i == n + 1 ? StageStatus.Next
+                : StageStatus.Queued;
+        }
+        return statuses;
+    }
+
     /// <summary>Recomputes every projected value from <paramref name="status"/>.</summary>
     /// <param name="status">Raw status from the indexing service.</param>
     /// <param name="maxCpuPercent">User CPU threshold (for "high" colouring).</param>
@@ -286,6 +493,32 @@ public sealed partial class IndexStatusViewModel : ObservableObject
         }
         HasKindCounts = parts.Count > 0;
         KindCountsText = string.Join(" · ", parts);
+
+        // Tabs, stages and the cloud strip of the open phase.
+        var open = OpenPhase(status);
+        IsPhase1Open = open == IndexPhase.Frequent;
+        FrequentCaptionText = Loc.Format(Strings.IndexCountOf, DisplayFormat.Count(status.FrequentDone), DisplayFormat.Count(status.FrequentTotal))
+            + " · " + (IsFrequentComplete ? Strings.PhaseDone : DisplayFormat.Percent(FrequentFraction));
+        PhaseIntroText = IsPhase1Open ? Strings.IndexPhase1Intro : Strings.IndexPhase2Intro;
+        var stages = IsPhase1Open ? status.FrequentStages : status.AllStages;
+        var statuses = StageStatuses(status);
+        var counting = !IsPhase1Open && status.Phase == IndexPhase.All && !status.DiscoveryComplete;
+        long cloudDone = 0, cloudTotal = 0;
+        for (var i = 0; i < Stages.Count && i < stages.Count; i++)
+        {
+            Stages[i].Update(stages[i], statuses[i], counting);
+            cloudDone += stages[i].CloudDone;
+            cloudTotal += stages[i].CloudTotal;
+        }
+        Stages[0].ToolTip = HasKindCounts ? KindCountsText : null;
+        HasCloud = cloudTotal > 0;
+        CloudFraction = cloudTotal > 0 ? Math.Clamp((double)cloudDone / cloudTotal, 0, 1) : 0;
+        CloudDoneText = DisplayFormat.Count(cloudDone);
+        CloudCountText = Loc.Format(Strings.IndexCloudCount, CloudDoneText, DisplayFormat.Count(cloudTotal));
+        (CloudBeforeText, CloudAfterText) = StageViewModel.AroundFirst(Strings.IndexCloudCount, DisplayFormat.Count(cloudTotal));
+        CloudOnDeviceText = HasCloud && status.CloudOnDevice > 0
+            ? Loc.Format(Strings.IndexCloudOnDevice, DisplayFormat.Count(status.CloudOnDevice))
+            : string.Empty;
 
         var done = status.FrequentDone + status.AllDone;
         var total = status.FrequentTotal + status.AllTotal;

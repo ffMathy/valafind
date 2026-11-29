@@ -660,4 +660,55 @@
   <data name="SettingsStartAtLoginWindowsStore" xml:space="preserve">
     <value>Windows starter Valafind, når du logger ind. Skift det under Indstillinger › Apps › Start.</value>
   </data>
+  <data name="IndexPhase1Intro" xml:space="preserve">
+    <value>De filer, du bruger mest, én slags ad gangen.</value>
+  </data>
+  <data name="IndexPhase2Intro" xml:space="preserve">
+    <value>Alt det andet, i samme rækkefølge.</value>
+  </data>
+  <data name="IndexTabNow" xml:space="preserve">
+    <value>Nu</value>
+  </data>
+  <data name="IndexStageOf" xml:space="preserve">
+    <value>Trin {0} af 4</value>
+  </data>
+  <data name="IndexStageDocuments" xml:space="preserve">
+    <value>Dokumenter</value>
+  </data>
+  <data name="IndexStagePictures" xml:space="preserve">
+    <value>Billeder</value>
+  </data>
+  <data name="IndexStageAudio" xml:space="preserve">
+    <value>Lyd</value>
+  </data>
+  <data name="IndexStageVideo" xml:space="preserve">
+    <value>Video</value>
+  </data>
+  <data name="IndexStageDone" xml:space="preserve">
+    <value>Færdig</value>
+  </data>
+  <data name="IndexStageNow" xml:space="preserve">
+    <value>Indekserer nu</value>
+  </data>
+  <data name="IndexStagePaused" xml:space="preserve">
+    <value>På pause</value>
+  </data>
+  <data name="IndexStageNext" xml:space="preserve">
+    <value>Næste</value>
+  </data>
+  <data name="IndexStageQueued" xml:space="preserve">
+    <value>I kø</value>
+  </data>
+  <data name="IndexStageCloud" xml:space="preserve">
+    <value>{0} af {1} fra skyen</value>
+  </data>
+  <data name="IndexCloudCount" xml:space="preserve">
+    <value>{0} af {1} filer, der kun er online, er indekseret</value>
+  </data>
+  <data name="IndexCloudExplain" xml:space="preserve">
+    <value>Hver fil hentes én gang, læses og gøres så kun online igen.</value>
+  </data>
+  <data name="IndexCloudOnDevice" xml:space="preserve">
+    <value>{0} på denne enhed lige nu</value>
+  </data>
 </root>

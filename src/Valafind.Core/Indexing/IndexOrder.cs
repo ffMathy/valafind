@@ -56,28 +56,4 @@ internal sealed class DeferredFiles(IEqualityComparer<string> comparer)
         phase = default;
         return false;
     }
-
-    /// <summary>Moves the queued files of <paramref name="rank"/> that are in <paramref name="first"/> to the front,
-    /// keeping their relative order.</summary>
-    public void PromoteFirst(int rank, IReadOnlySet<string>? first)
-    {
-        if (first is null || first.Count == 0)
-            return;
-        var queue = _queues[rank];
-        var promoted = new List<(string, IndexPhase)>();
-        for (var node = queue.First; node is not null;)
-        {
-            var next = node.Next;
-            if (first.Contains(node.Value.Path))
-            {
-                promoted.Add(node.Value);
-                queue.Remove(node);
-            }
-
-            node = next;
-        }
-
-        for (var i = promoted.Count - 1; i >= 0; i--)
-            queue.AddFirst(promoted[i]);
-    }
 }

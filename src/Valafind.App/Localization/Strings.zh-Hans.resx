@@ -660,4 +660,55 @@
   <data name="SettingsStartAtLoginWindowsStore" xml:space="preserve">
     <value>Windows 会在你登录时启动 Valafind。可在“设置 › 应用 › 启动”中更改。</value>
   </data>
+  <data name="IndexPhase1Intro" xml:space="preserve">
+    <value>你最常用的文件，按类型逐一索引。</value>
+  </data>
+  <data name="IndexPhase2Intro" xml:space="preserve">
+    <value>其余所有文件，顺序相同。</value>
+  </data>
+  <data name="IndexTabNow" xml:space="preserve">
+    <value>当前</value>
+  </data>
+  <data name="IndexStageOf" xml:space="preserve">
+    <value>第 {0} 步，共 4 步</value>
+  </data>
+  <data name="IndexStageDocuments" xml:space="preserve">
+    <value>文稿</value>
+  </data>
+  <data name="IndexStagePictures" xml:space="preserve">
+    <value>图片</value>
+  </data>
+  <data name="IndexStageAudio" xml:space="preserve">
+    <value>音频</value>
+  </data>
+  <data name="IndexStageVideo" xml:space="preserve">
+    <value>视频</value>
+  </data>
+  <data name="IndexStageDone" xml:space="preserve">
+    <value>已完成</value>
+  </data>
+  <data name="IndexStageNow" xml:space="preserve">
+    <value>正在索引</value>
+  </data>
+  <data name="IndexStagePaused" xml:space="preserve">
+    <value>已暂停</value>
+  </data>
+  <data name="IndexStageNext" xml:space="preserve">
+    <value>下一步</value>
+  </data>
+  <data name="IndexStageQueued" xml:space="preserve">
+    <value>排队中</value>
+  </data>
+  <data name="IndexStageCloud" xml:space="preserve">
+    <value>来自云端：{0} / {1}</value>
+  </data>
+  <data name="IndexCloudCount" xml:space="preserve">
+    <value>已索引 {0} / {1} 个仅在线文件</value>
+  </data>
+  <data name="IndexCloudExplain" xml:space="preserve">
+    <value>每个文件只下载一次，读取后会再次设为仅在线。</value>
+  </data>
+  <data name="IndexCloudOnDevice" xml:space="preserve">
+    <value>{0} 个暂存在此设备上</value>
+  </data>
 </root>
