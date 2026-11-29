@@ -154,6 +154,9 @@ public sealed partial class IndexingCoordinator : IIndexingService
     // Kind order (IndexOrder): the rank the running pass has reached; files of a higher rank found meanwhile wait in
     // _deferred. NotOrdering when no pass is running (watcher changes are then handled as they come).
     private const int NotOrdering = int.MaxValue;
+    // How long after the last watcher change indexing still counts as busy (Environment.TickCount64 milliseconds).
+    private static readonly TimeSpan ChangeSettle = TimeSpan.FromSeconds(1);
+    private long _lastChangeTicks = long.MinValue / 4;
     private volatile int _stage = NotOrdering;
     private readonly DeferredFiles _deferred;
     private bool _sweepUnsupportedLogged;
@@ -932,6 +935,13 @@ public sealed partial class IndexingCoordinator : IIndexingService
 
             if (_pending.Count == 0 && !CloudLaneBusy)
             {
+                // Files saved one after another arrive a moment apart: up to date only once changes settle.
+                var settling = (long)ChangeSettle.TotalMilliseconds - (Environment.TickCount64 - Interlocked.Read(ref _lastChangeTicks));
+                if (settling > 0)
+                {
+                    WaitHandle.WaitAny(handles, TimeSpan.FromMilliseconds(settling));
+                    continue;
+                }
                 SetActivity(Activity.Idle);
                 _gate.SetIdle(true);
                 ReleaseMediaModel();
@@ -1091,7 +1101,9 @@ public sealed partial class IndexingCoordinator : IIndexingService
             }
         }
         _workers.WaitIdle(cancellationToken);
-        if (previous != Activity.Working)
+        Interlocked.Exchange(ref _lastChangeTicks, Environment.TickCount64);
+        // From idle, stay working: the loop goes idle once changes have settled (ChangeSettle).
+        if (previous is not (Activity.Working or Activity.Idle))
             SetActivity(previous);
     }
 

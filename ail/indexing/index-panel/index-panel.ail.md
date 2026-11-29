@@ -48,7 +48,9 @@ node IndexPanel : view   level: experience
       indexed" with a bar, explains "Each is downloaded once, read, then made online-only again.", and, while any are
       on the disk, "5 on this device for now". Without online-only files to read (always on Linux) the strip is hidden.
     After a restart the totals of the last finished walk are shown, per stage too; a quiet re-walk keeps them until it
-      ends.
+      ends. A new file saved while no walk runs joins Phase 2's totals and its stage's, and counts as done once indexed.
+    Files saved one after another keep the panel: indexing counts as up to date only once no change has come in for a
+      second.
     The CPU meter shows the whole computer's processor use with its percentage, the Disk meter the disk's busy time
       with the throughput ("0.7 MB/s"); each has a tick at its target, and a meter over its limit turns orange.
       A GPU meter appears where the system reports graphics card use. Before the first measurement the meters read "—".
@@ -127,6 +129,10 @@ node IndexPanel : view   level: experience
     decide the cloud strip shows only the online-only files the open phase hands to the cloud
       because the walk does not know which unchanged files are online-only, so a count of every cloud file would need
         a slower walk; and the strip is there to explain the downloads while they happen
+    decide indexing is up to date only a second after the last change came in
+      because files saved one after another arrive a moment apart; without the wait the panel vanished and came back
+        between them
+      rejected holding the panel in the view, because the tray and the footer would then disagree with it
   sources
     Redesign on the Design canvas, 2026-11-29: direction A (stages in a pipeline) refined as A1 (phases as tabs)
     GitHub PRs #4 (index progress on every launcher), #5 (panel only while indexing; quiet "up to date"), #12 (counts per type), #16 (target ticks), #27 (GPU meter)
