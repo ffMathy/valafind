@@ -98,7 +98,8 @@ export async function clickText(phrase: string, region: () => Box | null = () =>
 
 /** Whether OCR'd text shows `word`: case is ignored, and so is OCR's usual mix-up of "c" and "e". */
 export function listed(seen: string, word: string): boolean {
-  const norm = (s: string) => s.toLowerCase().replace(/e/g, "c");
+  // OCR may glue words ("Pausedby you"), as the search checks allow too: compare without the spaces.
+  const norm = (s: string) => s.toLowerCase().replace(/e/g, "c").replace(/\s+/g, "");
   return norm(seen).includes(norm(word));
 }
 
