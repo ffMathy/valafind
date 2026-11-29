@@ -1139,7 +1139,30 @@ public sealed partial class IndexingCoordinator : IIndexingService
         if (rank > _stage)
             _deferred.Add(rank, path, IndexPhase.Incremental);
         else
+            DispatchWatched(path, cancellationToken);
+    }
+
+    /// <summary>Indexes a file the watcher reported. While no pass runs, a file the index doesn't have yet joins
+    /// Phase 2's counts and its stage's, so the panel shows it being done.</summary>
+    private void DispatchWatched(string path, CancellationToken cancellationToken)
+    {
+        var known = false;
+        if (_stage == NotOrdering)
+            TryStore(() => known = _store.GetFingerprint(path) is not null, "lookup");
+        if (_stage != NotOrdering || known)
+        {
             Dispatch(path, IndexPhase.Incremental, cancellationToken);
+            return;
+        }
+        var rank = IndexOrder.Rank(path);
+        _allStages.Found(rank);
+        Interlocked.Increment(ref _allTotal);
+        var ticket = _allStages.For(rank);
+        Dispatch(path, IndexPhase.Incremental, cancellationToken, () =>
+        {
+            ticket.Done();
+            Interlocked.Increment(ref _allDone);
+        }, ticket.Cloud);
     }
 
     private void RemovePath(string path)
@@ -1169,7 +1192,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
             if (IndexOrder.Rank(file) > IndexOrder.Documents)
                 media.Add(file); // after the documents of this directory
             else
-                Dispatch(file, IndexPhase.Incremental, cancellationToken);
+                DispatchWatched(file, cancellationToken);
         }
         _workers.WaitIdle(cancellationToken);
 
