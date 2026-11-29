@@ -25,11 +25,15 @@ node IndexStatusText : fn   level: system
       ÷ (frequentTotal + allTotal), and 1 when up to date.
     Phase 1 counts as complete when frequentDone reaches frequentTotal, or, with no total, once the phase is past Phase 1.
     The stage the open phase is on is the one the running pass reports (stage), when that pass is the open phase;
-      else the first stage with fewer done than found; with none, every stage is "done". The stages before it are
+      else the first stage with fewer done than found; with none, every stage is "done" once the phase is complete
+      (Phase 2: up to date, or its walk has counted everything and all is done) and "queued" while it is not (Phase 1
+      before it has found anything). The stages before it are
       "done"; it is "now" while running, "paused" in the three paused states and "queued" while starting or without a
       model; the stage after it is "next" and the rest "queued". A stage's counts are "done of total", with a "+"
       after the total while Phase 2's walk is still counting; its percentage is rounded down (100% for a done stage
       with no files); its cloud text shows only when its cloudTotal is above 0.
+    Phase 2's caption word is "indexing" while running in Phase 2, or after it while new files are indexed (allDone
+      below allTotal); "queued" while starting or otherwise running; "paused", "stopped" (no model) or "done".
     The CPU text is the whole computer's use, rounded; the disk text is the throughput when known, else the busy
       percent; the disk meter fills by busy time when known, else by throughput against 150 MB/s, and its tick shows
       only with busy time. A meter is "high" over its limit.
@@ -57,6 +61,8 @@ node IndexStatusText : fn   level: system
       openPhase({ phase: "all", frequentDone: 10, frequentTotal: 10, … }) => "all"
       stageTexts({ state: "running", phase: "all", frequentDone: 4, frequentTotal: 4, allStages: [{ done: 26, total: 26, cloudDone: 0, cloudTotal: 0 }, { done: 3, total: 10, cloudDone: 1, cloudTotal: 4 }, { done: 0, total: 2, cloudDone: 0, cloudTotal: 0 }, { done: 0, total: 1, cloudDone: 0, cloudTotal: 0 }], stage: 1, discoveryComplete: true, … }) => [{ name: "Documents", step: "Stage 1 of 4", status: "done", statusText: "Done", counts: "26 of 26", percent: "100%", fraction: 1, cloud: nothing }, { name: "Pictures", step: "Stage 2 of 4", status: "now", statusText: "Indexing now", counts: "3 of 10", percent: "30%", fraction: 0.3, cloud: "1 of 4 from the cloud" }, { name: "Audio", step: "Stage 3 of 4", status: "next", statusText: "Up next", counts: "0 of 2", percent: "0%", fraction: 0, cloud: nothing }, { name: "Video", step: "Stage 4 of 4", status: "queued", statusText: "Queued", counts: "0 of 1", percent: "0%", fraction: 0, cloud: nothing }]
       stageTexts({ state: "pausedByUser", phase: "all", frequentDone: 0, frequentTotal: 0, allStages: [{ done: 5, total: 9, … }, …], stage: 0, discoveryComplete: false, … })[0] => { status: "paused", statusText: "Paused", counts: "5 of 9+", … }
+      statusTexts({ state: "running", phase: "incremental", allDone: 1, allTotal: 2, discoveryComplete: true, … }, 30, 25).allCaption => "1 of 2 · indexing"
+      stageTexts({ state: "pausedByUser", phase: "frequent", frequentDone: 0, frequentTotal: 0, frequentStages: [{ done: 0, total: 0, … }, { done: 0, total: 0, … }, { done: 0, total: 0, … }, { done: 0, total: 0, … }], stage: nothing, … })[0].status => "queued"
       stageTexts({ state: "running", phase: "frequent", frequentDone: 1, frequentTotal: 6, frequentStages: [{ done: 1, total: 4, … }, { done: 0, total: 2, … }, { done: 0, total: 0, … }, { done: 0, total: 0, … }], stage: 0, … })[1].status => "next"
       cloudTexts({ phase: "all", allStages: [{ cloudDone: 2, cloudTotal: 5, … }, { cloudDone: 1, cloudTotal: 7, … }, { cloudDone: 0, cloudTotal: 0, … }, { cloudDone: 0, cloudTotal: 0, … }], cloudOnDevice: 4, … }) => { count: "3 of 12 online-only files indexed", fraction: 0.25, onDevice: "4 on this device for now" }
       cloudTexts({ phase: "all", allStages: [{ cloudTotal: 0, … }, …], … }) => nothing

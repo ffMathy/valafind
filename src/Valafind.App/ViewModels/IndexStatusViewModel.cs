@@ -439,6 +439,9 @@ public sealed partial class IndexStatusViewModel : ObservableObject
                 }
             }
         }
+        // No stage left to do: done once the phase is complete; a phase that has found nothing yet is queued.
+        var phaseComplete = open == IndexPhase.All
+            && (status.State == IndexingState.UpToDate || (status.DiscoveryComplete && status.AllDone >= status.AllTotal));
         var current = status.State switch
         {
             IndexingState.Running => StageStatus.Now,
@@ -448,7 +451,7 @@ public sealed partial class IndexStatusViewModel : ObservableObject
         var statuses = new StageStatus[stages.Count];
         for (var i = 0; i < statuses.Length; i++)
         {
-            statuses[i] = on is not { } n ? StageStatus.Done
+            statuses[i] = on is not { } n ? (phaseComplete ? StageStatus.Done : StageStatus.Queued)
                 : i < n ? StageStatus.Done
                 : i == n ? current
                 : i == n + 1 ? StageStatus.Next
@@ -587,7 +590,10 @@ public sealed partial class IndexStatusViewModel : ObservableObject
         var phaseWord = status.State switch
         {
             IndexingState.UpToDate => Strings.PhaseDone,
-            IndexingState.Running => status.Phase == IndexPhase.All ? Strings.PhaseIndexing : Strings.PhaseQueued,
+            // After Phase 2, new files the watcher found are indexed as part of it.
+            IndexingState.Running => status.Phase == IndexPhase.All
+                || (status.Phase == IndexPhase.Incremental && status.AllDone < status.AllTotal)
+                ? Strings.PhaseIndexing : Strings.PhaseQueued,
             IndexingState.Starting => Strings.PhaseQueued,
             IndexingState.ModelUnavailable => Strings.PhaseStopped,
             _ => Strings.PhasePaused,
