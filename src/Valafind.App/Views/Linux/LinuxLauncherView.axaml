@@ -355,7 +355,7 @@
             <TextBlock><Run Text="Tab" FontWeight="Bold" /><Run Text=" " /><Run Text="{x:Static l:Strings.KeyHintPreviewLower}" /></TextBlock>
           </StackPanel>
           <StackPanel Orientation="Horizontal" Spacing="6" VerticalAlignment="Center" Background="Transparent"
-                      IsVisible="{Binding Status.IsUpToDate}" ToolTip.Tip="{Binding Status.UpToDateDetail}">
+                      IsVisible="{Binding Status.IsUpToDate}" ToolTip.Tip="{Binding Status.UpToDateDetail}" ToolTip.Placement="TopEdgeAlignedLeft" ToolTip.VerticalOffset="-6">
             <c:StrokeIcon Data="{StaticResource VfIconCheck}" Width="13" Height="13" StrokeThickness="2.4"
                           Foreground="{DynamicResource VfGoodBrush}" VerticalAlignment="Center" />
             <TextBlock Text="{x:Static l:Strings.UpToDate}" VerticalAlignment="Center" />
