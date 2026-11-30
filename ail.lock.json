@@ -608,47 +608,47 @@
   "hand": {
     "Audio": {
       "shots": "a36f769b51c4a86d",
-      "look": "de80d10906ad2121e0862a74878f728b24c0bec7b3a517f0e269217087bfdd20"
+      "look": "997aa391eba250c529dd87ce8bb869f3658584774991ff42621dabcad8aae0b8"
     },
     "DetailsPane": {
       "shots": "d76b137f340a14a3",
-      "look": "85d11858bb98b57aeffff951e052839a1833dc1fa01d6e3b8b54375020dab0af"
+      "look": "b291c570154f82f03eeb0618be91c3c7b8f52e4e9b5e967dac32bcac8cd6b879"
     },
     "IndexPanel": {
       "shots": "a9126606200941ae",
-      "look": "8c21b1bc5e1e4b77a4e3f961a04d67541ffc4f1c1e2b8b25c9c5396a169fffda"
+      "look": "8ddd6257958e767d7a05ca1c1e75879714023542398b5cfc478155c1868c18de"
     },
     "Languages": {
       "shots": "2e9621cd94ac9311",
-      "look": "399748fa303ca16ab372698338a83532e92d86f9648cf7b533c4d21ecdc90ce3"
+      "look": "e2ed6728bb09686c3338ea5634b3cf66e6ea60b86886422e8701d7295661a222"
     },
     "LauncherLayout": {
       "shots": "bf066247093bdbcc",
-      "look": "f6fe4da35915612222ca72622fe6f1de07167d552237533dc5b1e6f2aab724c9"
+      "look": "ec42e4d2a7775d3d41ca716b347f7d0202955370d59b51ec531374e5b9c281a8"
     },
     "LauncherMessages": {
       "shots": "a8e280d5d3ce5002",
-      "look": "b237d96125a561c7ff1b2ccfd8e146f6f21aa5c5863dff9cff5c17cb289cb9c8"
+      "look": "e98a7949f363e4d6dbdf7303146a730c777b624948d0440effb8bf17fca43d44"
     },
     "ModelSetup": {
       "shots": "0a39980cee3a6a8b",
-      "look": "dc851ac417e5ffe296c580c2e6b68f8933fae783535c4bc059d9d5d5c9109f78"
+      "look": "2ad0c2b61db7374be7bba520df5903a543dd134bdb1c8ecfa622fd8a7d36f5bd"
     },
     "NameOnly": {
       "shots": "2c6aad5ae09adfbb",
-      "look": "e4b66e2ee8d2447d36bdec64d9be9ef39768089bc6ffa5f6b8f94e0ed9f4163f"
+      "look": "87d42a20901d700184cd755a8d844c9b6535d67c371c17478af6f3b430fc96ce"
     },
     "NarrowResults": {
       "shots": "3e03f81817a9d529",
-      "look": "39dffa25d0c4b2eb60bffcfac55fc08a9a4c2553786ded2333f48b4a31570557"
+      "look": "18277f397dcc3450dc93390cd12292f9e040398e298aa828df3add6f23c2a02f"
     },
     "Pictures": {
       "shots": "47a3987c5577b814",
-      "look": "25c7ee24242fadfd1db65c52bf1b40e3cbe566043a641e930a115508b235ff7c"
+      "look": "abbbadc1d49ba2f858a54e40c4e54121c4cd13877b202f88533c6f18de24103b"
     },
     "ResultRow": {
       "shots": "41d01da04459338d",
-      "look": "a23627b5fafb13a84d2c5047e34ac145eb7fe8e33de3c212f515ed8a7102dc5e"
+      "look": "c0108e013a4b8789fcaad9239d8697e21c78098e6ce6f5c37fc86db37359d1f2"
     },
     "SettingsWindow": {
       "shots": "f3c4a441129a85ca",
@@ -656,15 +656,15 @@
     },
     "TextSniffing": {
       "shots": "9e6c9f9936d358b8",
-      "look": "fe7ec2e893a27b75a71b3f18d372743e5ba051b12112e93883a740f0205b5e16"
+      "look": "e1a0fd4534faac39083204791dec2ead722651fe5606ca28dae3221c87ded0ca"
     },
     "UiFlavours": {
       "shots": "7f4ee6082d774ca1",
-      "look": "b0333e51c4b6e5ad7c458d2fc774c20b7d0a106260faaeb4d94fb2ecc81f0236"
+      "look": "0fc91c56dfb4485f620debc1ce4bcfb4289f93c9175f10dfc29429d40f6a8ba4"
     },
     "Video": {
       "shots": "d38351e57209fb68",
-      "look": "b6b267e3b66ceaf7dc5ad8f73e5d70822634d08e3a759b9531f8fc41032fc9a1"
+      "look": "21a4d036903f45c271e9a82754308c85e28215da1250aaa6134d8b2ec0bc92cc"
     }
   },
   "checked": {
