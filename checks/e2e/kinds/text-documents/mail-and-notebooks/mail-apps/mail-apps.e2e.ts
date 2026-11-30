@@ -1,3 +1,4 @@
+// ail-derived-from: MailApps@d611f5462e415baf
 // End-to-end check for MailApps: the mail that mail apps keep in the home folder is found by what it says. On Linux it
 // drives Thunderbird's and Evolution's stores, made the way those apps write them; Apple Mail and Outlook for Mac are
 // covered by the unit tests of MailStores, since their stores only exist on a Mac.
