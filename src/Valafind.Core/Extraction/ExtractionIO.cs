@@ -91,6 +91,9 @@ internal sealed class TextAccumulator
 
     internal int Length => _builder.Length;
 
+    /// <summary>How many more characters fit.</summary>
+    internal int Remaining => _maxChars - _builder.Length;
+
     internal void Append(string? text)
     {
         if (text is not null)

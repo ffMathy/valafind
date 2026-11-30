@@ -90,6 +90,7 @@ internal sealed class ExclusionRules
     private readonly List<string> _systemPrefixes = [];
     private readonly HashSet<string> _excludedNames;
     private readonly string[] _allowedPrefixes;
+    private readonly (string Prefix, MailStore Store)[] _mailStores;
 
     public ExclusionRules(PathFlavor flavor, string home, IEnumerable<string> roots, string? dataDirectory,
         IEnumerable<string> userExcludes, IExclusionProbe? probe)
@@ -125,6 +126,14 @@ internal sealed class ExclusionRules
                 break;
         }
 
+        // Mail apps keep their messages in folders that are otherwise skipped (dot folders, AppData, Library). Those
+        // folders are let in when they lie inside an indexed folder, and inside them only messages and mailboxes.
+        _mailStores = MailStores.For(flavor)
+            .Select(store => (Prefix: Normalize(Combine(_home, store.RelativePath.Replace('/', Separator))), Store: store))
+            .Where(s => FindRoot(s.Prefix) is not null)
+            .ToArray();
+        _allowedPrefixes = [.. _allowedPrefixes, .. _mailStores.Select(s => s.Prefix)];
+
         foreach (var raw in userExcludes)
         {
             var value = raw?.Trim();
@@ -150,8 +159,77 @@ internal sealed class ExclusionRules
     public IReadOnlyList<string> Roots => _roots;
 
     /// <summary>Directories inside excluded ones that must still be walked (macOS ~/Library/Mobile Documents and
-    /// ~/Library/CloudStorage).</summary>
+    /// ~/Library/CloudStorage, and the mail stores of <see cref="MailStores"/>).</summary>
     public IReadOnlyList<string> AllowedPrefixes => _allowedPrefixes;
+
+    /// <summary>True when <paramref name="path"/> is a folder on the way to one of <see cref="AllowedPrefixes"/> (one of
+    /// its parents, not the folder itself): ~/.local and ~/.local/share on the way to Evolution's mail.</summary>
+    public bool LeadsToAllowed(string path)
+    {
+        path = Normalize(path);
+        foreach (var allowed in _allowedPrefixes)
+        {
+            if (allowed.Length != path.Length && IsUnder(allowed, path))
+                return true;
+        }
+        return false;
+    }
+
+    /// <summary>
+    /// The watchers' check of one folder whose parent is watched. Like <see cref="IsExcludedDirectory"/>, except that
+    /// the folders on the way to an allowed folder are watched too, and nothing else inside a skipped one of them, so
+    /// a mail store that appears inside a skipped folder (Evolution's, after it is first started) is seen at once.
+    /// </summary>
+    public bool IsExcludedFromWatch(string directory, string parent)
+    {
+        directory = Normalize(directory);
+        if (LeadsToAllowed(directory))
+            return false;
+        if (!IsAllowed(directory) && LeadsToAllowed(parent) && IsExcluded(parent, isDirectory: true))
+            return true;
+        return IsExcludedDirectory(directory, parent);
+    }
+
+    /// <summary>The mail store <paramref name="path"/> lies in (the store's folder itself included), or null.</summary>
+    private (string Prefix, MailStore Store)? MailStoreOf(string path)
+    {
+        foreach (var store in _mailStores)
+        {
+            if (IsUnder(path, store.Prefix))
+                return store;
+        }
+        return null;
+    }
+
+    /// <summary>
+    /// The verdict for a path inside a mail store, or null when it is not in one. Every folder of a store is walked;
+    /// a file is kept only when it is a message or mailbox of the store's app (a Thunderbird mailbox only next to its
+    /// summary file, which needs <paramref name="useDisk"/>). The user's own excludes still apply.
+    /// </summary>
+    private bool? MailStoreVerdict(string path, bool isDirectory, bool useDisk)
+    {
+        if (MailStoreOf(path) is not { } found)
+            return null;
+        foreach (var prefix in _excludedPrefixes)
+        {
+            if (IsUnder(path, prefix))
+                return true;
+        }
+        var relative = path.Length == found.Prefix.Length ? string.Empty : path[(found.Prefix.Length + 1)..];
+        var parts = relative.Split(Separators, StringSplitOptions.RemoveEmptyEntries);
+        foreach (var part in parts)
+        {
+            if (_excludedNames.Contains(part))
+                return true;
+        }
+        if (isDirectory)
+            return false;
+        if (MailStores.KindInside(found.Store.Format, parts) is not { } kind)
+            return true;
+        if (kind == MailFileKind.Mailbox && useDisk && _probe is not null)
+            return !_probe.FileExists(MailStores.ThunderbirdSummaryOf(path));
+        return false;
+    }
 
     public string Normalize(string path)
     {
@@ -213,6 +291,8 @@ internal sealed class ExclusionRules
     /// already accepted). <paramref name="parent"/> is the containing directory.</summary>
     public bool IsExcludedDirectory(string directory, string parent)
     {
+        if (MailStoreVerdict(Normalize(directory), isDirectory: true, useDisk: true) is { } inStore)
+            return inStore;
         var name = LastComponent(directory);
         return IsExcludedDirectoryName(name) || IsExcludedByPrefix(directory, directory) || IsExcludedByContext(directory, name, parent);
     }
@@ -229,6 +309,15 @@ internal sealed class ExclusionRules
         return false;
     }
 
+    /// <summary>File check used by the walker: the name rules, except inside a mail store, where only its messages and
+    /// mailboxes are kept.</summary>
+    public bool IsExcludedFile(string directory, string name)
+    {
+        if (MailStoreVerdict(Normalize(Combine(directory, name)), isDirectory: false, useDisk: true) is { } inStore)
+            return inStore;
+        return IsExcludedFileName(name);
+    }
+
     /// <summary>Full check of an arbitrary path (every component below its root).</summary>
     public bool IsExcluded(string path, bool isDirectory)
     {
@@ -236,6 +325,8 @@ internal sealed class ExclusionRules
         var root = FindRoot(path);
         if (root is null)
             return true;
+        if (MailStoreVerdict(path, isDirectory, useDisk: true) is { } inStore)
+            return inStore;
         if (IsExcludedByPrefix(path, path))
             return true;
         if (path.Length == root.Length)
@@ -272,6 +363,12 @@ internal sealed class ExclusionRules
         var root = FindRoot(path);
         if (root is null)
             return true;
+        if (LeadsToAllowed(path))
+            return false;
+        // Inside a mail store the last part may be a folder or a file, and only the disk can tell: let it through, the
+        // full check decides when the change is handled.
+        if (MailStoreVerdict(path, isDirectory: true, useDisk: false) is { } inStore)
+            return inStore;
         if (IsExcludedByPrefix(path, path))
             return true;
         if (path.Length == root.Length)

@@ -1825,7 +1825,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
     private InotifyTreeWatcher? StartInotify(string root)
     {
         Func<string, string, bool> isExcludedDirectory = _discovery is UserFileDiscovery user
-            ? (directory, parent) => user.Rules.IsExcludedDirectory(directory, parent)
+            ? (directory, parent) => user.Rules.IsExcludedFromWatch(directory, parent)
             : (directory, _) => _discovery.IsExcluded(directory);
         InotifyTreeWatcher watcher;
         try
