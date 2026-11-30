@@ -612,11 +612,11 @@
     },
     "DetailsPane": {
       "shots": "d76b137f340a14a3",
-      "look": "b291c570154f82f03eeb0618be91c3c7b8f52e4e9b5e967dac32bcac8cd6b879"
+      "look": "98e4340f585e87453b78e90b75d78d3d1aa6e3388bdc616a51dcb35924d4a066"
     },
     "IndexPanel": {
       "shots": "a9126606200941ae",
-      "look": "8ddd6257958e767d7a05ca1c1e75879714023542398b5cfc478155c1868c18de"
+      "look": "a36f1aba3a0c4a03fe12f5d56fdf22e828a8a794532fca76e557c25f8ca53b40"
     },
     "Languages": {
       "shots": "2e9621cd94ac9311",
@@ -624,11 +624,11 @@
     },
     "LauncherLayout": {
       "shots": "bf066247093bdbcc",
-      "look": "ec42e4d2a7775d3d41ca716b347f7d0202955370d59b51ec531374e5b9c281a8"
+      "look": "9b166cd4693ebc9e3b4dbb4ee5250676501fa121efafcfe6a3a123a8e4a13dca"
     },
     "LauncherMessages": {
       "shots": "a8e280d5d3ce5002",
-      "look": "e98a7949f363e4d6dbdf7303146a730c777b624948d0440effb8bf17fca43d44"
+      "look": "1e0cf1068b11a9071b87d945456f177f4af35e850af680667c2792cf2dd5a61c"
     },
     "ModelSetup": {
       "shots": "0a39980cee3a6a8b",
@@ -640,7 +640,7 @@
     },
     "NarrowResults": {
       "shots": "3e03f81817a9d529",
-      "look": "18277f397dcc3450dc93390cd12292f9e040398e298aa828df3add6f23c2a02f"
+      "look": "88ef421791bbb5f61d60d8acc4190df69968df201fd44b689d50976a65c34f57"
     },
     "Pictures": {
       "shots": "47a3987c5577b814",
@@ -648,7 +648,7 @@
     },
     "ResultRow": {
       "shots": "41d01da04459338d",
-      "look": "c0108e013a4b8789fcaad9239d8697e21c78098e6ce6f5c37fc86db37359d1f2"
+      "look": "200fa9bf927cd0a1b2a0aeda21237bc7257bb064191885d6725b96e55176b216"
     },
     "SettingsWindow": {
       "shots": "f3c4a441129a85ca",
