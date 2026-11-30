@@ -38,7 +38,7 @@ file names needed.
 
 ## Stays out of your way
 
-<img src="docs/screenshots/indexing-pace.png" width="680" alt="Index panel: Phase 1 done and Phase 2 open as a tab at 86%, its four stages with documents done and pictures being indexed, online-only files read from the cloud, and CPU and disk meters with a tick at the level indexing steers towards">
+<img src="docs/screenshots/indexing-pace.png" width="680" alt="Index panel: Phase 1 done and Phase 2 open as a tab at 86%, its four stages with documents done and pictures being indexed, how many files in cloud folders are indexed, and CPU and disk meters with a tick at the level indexing steers towards">
 
 Indexing uses the CPU and disk your computer isn't using, up to the limits you set in Settings (30 % CPU and 25 % disk
 by default). It speeds up when the machine is quiet, works on several files at once on a multi-core machine, and slows
@@ -172,7 +172,8 @@ The desktop recognizes the app through the desktop entry the installer writes.
   10 % of the free disk space, and indexes each one as it arrives. Cloud files have a queue of their own: the files
   already on your computer are indexed meanwhile and never wait for a download. The
   requests are kept in the index database: after a restart, files that arrived meanwhile are indexed and every request
-  is undone. Files you keep on the device yourself stay downloaded.
+  is undone. Files you keep on the device yourself stay downloaded. The index panel counts every file in a cloud folder
+  (OneDrive, iCloud Drive, Dropbox and the folders other sync clients register), whether or not it is on the device.
 
   Valafind never deletes, moves or writes your files. It frees a file's space again only when the sync client reports
   it fully uploaded and no one has written to it since Valafind fetched it; a file you edited, pinned (or whose folder
