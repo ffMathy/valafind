@@ -1,4 +1,4 @@
-// ail-derived-from: NameOnly@ec098ee66742baa3
+// ail-derived-from: NameOnly@2c6aad5ae09adfbb
 using System;
 using System.IO;
 using System.IO.Compression;
@@ -20,14 +20,16 @@ public sealed class NameOnlyTests(HeadlessFixture fixture)
         var otherCode = AppHarness.Unique();
         var name = $"holiday-photos-from-crete-{code}.zip";
 
-        app.SaveBytes(name, ZipHolding("whale.txt", $"The submarine sonar heard a whale song {otherCode}."));
+        app.SaveBytes(name, ZipHolding("notes.txt", $"The submarine sonar heard a whale song {otherCode}."));
 
         await app.StartAsync();
         await app.WaitUntilIndexedAsync();
         await app.SearchUntilAsync("holiday photos from Crete", () => app.ResultNames.Contains(name));
 
         Assert.Contains(name, app.ResultNames);
-        AssertNotShownAnywhere(app, otherCode);
+
+        SelectResult(app, name);
+        AssertNotShown(app, otherCode);
 
         AppHarness.SaveScreen(app.LauncherWindow, "an-archive-is-found-by-its-name-not-by-what-is-in-it.png");
     });
@@ -46,7 +48,9 @@ public sealed class NameOnlyTests(HeadlessFixture fixture)
         await app.SearchUntilAsync("board meeting minutes", () => app.ResultNames.Contains(name));
 
         Assert.Contains(name, app.ResultNames);
-        AssertNotShownAnywhere(app, otherCode);
+
+        SelectResult(app, name);
+        AssertNotShown(app, otherCode);
 
         AppHarness.SaveScreen(app.LauncherWindow, "an-old-word-file-is-found-by-its-name-only.png");
     });
@@ -57,7 +61,7 @@ public sealed class NameOnlyTests(HeadlessFixture fixture)
         var code = AppHarness.Unique();
         var name = $"sailing-trip-to-norway-{code}.mp4";
 
-        app.SaveRandomBytes(name, 4096);
+        app.SaveRandomBytes(name, 64 * 1024);
 
         await app.StartAsync();
         await app.WaitUntilIndexedAsync();
@@ -70,20 +74,27 @@ public sealed class NameOnlyTests(HeadlessFixture fixture)
 
     private static byte[] ZipHolding(string entryName, string text)
     {
-        using var buffer = new MemoryStream();
-        using (var zip = new ZipArchive(buffer, ZipArchiveMode.Create, leaveOpen: true))
+        using var stream = new MemoryStream();
+        using (var archive = new ZipArchive(stream, ZipArchiveMode.Create, leaveOpen: true))
         {
-            var entry = zip.CreateEntry(entryName);
-            using var stream = entry.Open();
-            var bytes = Encoding.UTF8.GetBytes(text);
-            stream.Write(bytes, 0, bytes.Length);
+            var entry = archive.CreateEntry(entryName);
+            using var writer = new StreamWriter(entry.Open(), new UTF8Encoding(false));
+            writer.Write(text);
         }
-        return buffer.ToArray();
+        return stream.ToArray();
     }
 
-    private static void AssertNotShownAnywhere(dynamic app, string code)
+    private static void SelectResult(dynamic app, string name)
     {
-        var texts = ((System.Collections.Generic.IEnumerable<string>)AppHarness.Texts(app.LauncherWindow)).ToList();
-        Assert.DoesNotContain(texts, t => t.Contains(code, StringComparison.Ordinal));
+        var names = ((System.Collections.Generic.IEnumerable<string>)app.ResultNames).ToList();
+        var index = names.IndexOf(name);
+        Assert.True(index >= 0, $"{name} is not listed");
+        app.Launcher.SelectedIndex = index;
+    }
+
+    private static void AssertNotShown(dynamic app, string otherCode)
+    {
+        var shown = string.Join("\n", (System.Collections.Generic.IEnumerable<string>)AppHarness.Texts(app.LauncherWindow));
+        Assert.DoesNotContain(otherCode, shown, StringComparison.OrdinalIgnoreCase);
     }
 }
