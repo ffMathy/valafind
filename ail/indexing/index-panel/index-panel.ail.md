@@ -40,7 +40,7 @@ node IndexPanel : view   level: experience
       name, a status, "done of total" with its percentage, and a bar. The status is "Done" once every file of the
       stage is, "Indexing now" for the stage the phase is on, "Paused" for that stage while indexing is paused, "Up
       next" for the one after it and "Queued" for the rest; in a phase that has not started, every stage is "Queued".
-      A stage with files in cloud folders (OneDrive, iCloud Drive, Dropbox, …) says how many of them are done: "3 of 12
+      A stage with files in cloud folders (OneDrive, Dropbox and the like) says how many of them are done: "3 of 12
       from the cloud".
     The Documents stage's tooltip counts the indexed files by type, in the filter chips' groups, without overlap:
       Documents (with plain text), PDFs, Spreadsheets, Slides, Mail, Code (with notebooks), Images, Media (audio and
