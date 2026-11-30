@@ -666,6 +666,15 @@
   <data name="IndexPhase2Intro" xml:space="preserve">
     <value>Geri kalan her şey, aynı sırayla.</value>
   </data>
+  <data name="PhaseChecking" xml:space="preserve">
+    <value>değişiklikler denetleniyor</value>
+  </data>
+  <data name="PhaseUpdating" xml:space="preserve">
+    <value>değişen dosyalar güncelleniyor</value>
+  </data>
+  <data name="IndexPhase2Checking" xml:space="preserve">
+    <value>Son seferden beri değişiklikler denetleniyor · {0} / {1} dosyaya bakıldı</value>
+  </data>
   <data name="IndexTabNow" xml:space="preserve">
     <value>Şimdi</value>
   </data>
@@ -703,10 +712,10 @@
     <value>Buluttan {0} / {1}</value>
   </data>
   <data name="IndexCloudCount" xml:space="preserve">
-    <value>Yalnızca çevrimiçi {0} / {1} dosya dizinlendi</value>
+    <value>Buluttaki {0} / {1} dosya dizinlendi</value>
   </data>
   <data name="IndexCloudExplain" xml:space="preserve">
-    <value>Her biri bir kez indirilir, okunur ve yeniden yalnızca çevrimiçi yapılır.</value>
+    <value>Yalnızca çevrimiçi dosyalar bir kez indirilir, okunur ve yeniden yalnızca çevrimiçi yapılır.</value>
   </data>
   <data name="IndexCloudOnDevice" xml:space="preserve">
     <value>Şu anda bu cihazda {0}</value>

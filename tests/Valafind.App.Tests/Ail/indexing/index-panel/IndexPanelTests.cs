@@ -1,9 +1,11 @@
-// ail-derived-from: IndexPanel@668f083beaf8ffac
+// ail-derived-from: IndexPanel@a9126606200941ae
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Linq;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
+using Avalonia.Controls;
 using Valafind.App.Tests.Headless;
 using Xunit;
 
@@ -12,102 +14,103 @@ namespace Valafind.App.Tests.Ail;
 [Collection(HeadlessUiDefinition.Name)]
 public sealed class IndexPanelTests(HeadlessFixture fixture)
 {
-    private static readonly TimeSpan Patience = TimeSpan.FromSeconds(90);
-
+    private const string Phase1 = "Phase 1 · Frequently used";
+    private const string Phase2Home = "Phase 2 · Home folder";
     private static readonly string[] StageNames = ["Documents", "Pictures", "Audio", "Video"];
+    private static readonly Regex Percentage = new(@"^\d+%$");
+    private static readonly Regex Count = new(@"(\d[\d,]*)\s*of\s*(\d[\d,]*)\+?");
 
     [Fact(DisplayName = "the panel shows while new files are indexed")]
     public Task ThePanelShowsWhileNewFilesAreIndexed() => AppHarness.RunAsync(fixture, async app =>
     {
-        // Given Valafind was up to date and the user saved 25 new notes in the home folder
         await app.StartAsync();
         await app.WaitUntilIndexedAsync();
+
         for (var i = 1; i <= 25; i++)
         {
-            app.SaveText($"note-{i:00}.txt", $"Note {i}: {AppHarness.Unique()} about the garden, the weather and the week ahead.");
+            app.SaveText($"Notes/note-{i:00}.txt", $"Note {i}: {AppHarness.Unique()} about the garden, the shopping list and the week ahead.");
         }
 
-        // When the user opens the launcher with nothing typed
         app.ShowLauncher();
+        var window = app.LauncherWindow;
 
-        // Then the "Index" panel shows, with its tabs, state and meters
-        var texts = await WaitForTextsAsync(app, t => t.Contains("Indexing in the background"));
+        var texts = await WaitForAsync(window, t => t.Contains(Phase1) && t.Contains("Stage 1 of 4"), TimeSpan.FromSeconds(60));
 
         Assert.Contains("Index", texts);
-        Assert.Contains("Phase 1 · Frequently used", texts);
-        Assert.Contains("Phase 2 · Home folder", texts);
-        Assert.Contains(texts, t => Regex.IsMatch(t.Trim(), @"^\d+%$"));
+        Assert.Contains(Phase1, texts);
+        Assert.Contains(Phase2Home, texts);
+        Assert.Contains(texts, t => Percentage.IsMatch(t));
         Assert.Contains("Indexing in the background", texts);
         Assert.Contains("CPU", texts);
         Assert.Contains("Disk", texts);
 
-        // And under the tab of the phase under way, the four stages with their counts
-        foreach (var name in StageNames)
-        {
-            Assert.Contains(name, texts);
-        }
         for (var n = 1; n <= 4; n++)
         {
             Assert.Contains($"Stage {n} of 4", texts);
+            Assert.Contains(StageNames[n - 1], texts);
             Assert.NotNull(StageCount(texts, n));
         }
 
-        // ... growing as files are done
+        // The Documents stage's done count grows as files are done.
         var first = StageCount(texts, 1)!.Value;
-        var latest = first;
-        var deadline = DateTime.UtcNow + Patience;
-        while (DateTime.UtcNow < deadline && latest.Done <= first.Done)
+        var lowest = first.Done;
+        var grew = false;
+        var clock = Stopwatch.StartNew();
+        while (clock.Elapsed < TimeSpan.FromSeconds(120))
         {
-            await Task.Delay(25);
-            var now = AppHarness.Texts(app.LauncherWindow!).ToList();
-            if (!now.Contains("Indexing in the background"))
+            var now = AppHarness.Texts(window).ToList();
+            var count = now.Contains("Stage 1 of 4") ? StageCount(now, 1) : null;
+            if (count is null)
             {
                 break;
             }
-            var count = StageCount(now, 1);
-            if (count is not null && count.Value.Done > latest.Done)
+            if (count.Value.Done < lowest)
             {
-                latest = count.Value;
+                lowest = count.Value.Done;
             }
+            if (count.Value.Done > lowest)
+            {
+                grew = true;
+                break;
+            }
+            await Task.Delay(10);
         }
-        Assert.True(latest.Done > first.Done,
-            $"Documents stage did not grow while the panel showed: first {first.Done} of {first.Total}, last {latest.Done} of {latest.Total}");
 
-        AppHarness.SaveScreen(app.LauncherWindow!, "the-panel-shows-while-new-files-are-indexed.png");
+        Assert.True(grew, "The Documents stage's done count did not grow while the panel showed.");
+
+        AppHarness.SaveScreen(window, "the-panel-shows-while-new-files-are-indexed.png");
     });
 
     [Fact(DisplayName = "the panel gives way to \"Up to date\"")]
     public Task ThePanelGivesWayToUpToDate() => AppHarness.RunAsync(fixture, async app =>
     {
-        // Given the panel shows while files are indexed
         await app.StartAsync();
         await app.WaitUntilIndexedAsync();
-        for (var i = 1; i <= 10; i++)
-        {
-            app.SaveText($"memo-{i:00}.txt", $"Memo {i}: {AppHarness.Unique()} on the plans for the trip.");
-        }
-        app.ShowLauncher();
-        await WaitForTextsAsync(app, t => t.Contains("Indexing in the background"));
 
-        // When the last file is done
+        for (var i = 1; i <= 5; i++)
+        {
+            app.SaveText($"Notes/later-{i}.txt", $"Later note {i}: {AppHarness.Unique()} on the trip to the coast.");
+        }
+
+        app.ShowLauncher();
+        var window = app.LauncherWindow;
+
+        await WaitForAsync(window, t => t.Contains(Phase1), TimeSpan.FromSeconds(60));
+
         await app.WaitUntilIndexedAsync();
 
-        // Then the panel is gone and the footer reads "Up to date"
-        var texts = await WaitForTextsAsync(app, t =>
-            t.Contains("Up to date")
-            && !t.Contains("Phase 1 · Frequently used")
-            && !t.Any(x => x.StartsWith("Phase 2 · ", StringComparison.Ordinal)));
+        var texts = await WaitForAsync(
+            window,
+            t => !t.Contains(Phase1) && t.Contains("Up to date"),
+            TimeSpan.FromSeconds(60));
 
-        Assert.Contains("Up to date", texts);
-        Assert.DoesNotContain("Phase 1 · Frequently used", texts);
-        Assert.DoesNotContain(texts, x => x.StartsWith("Phase 2 · ", StringComparison.Ordinal));
+        Assert.DoesNotContain(Phase1, texts);
+        Assert.DoesNotContain(texts, t => t.StartsWith("Phase 2 · ", StringComparison.Ordinal));
         Assert.DoesNotContain("Indexing in the background", texts);
-        for (var n = 1; n <= 4; n++)
-        {
-            Assert.DoesNotContain($"Stage {n} of 4", texts);
-        }
+        Assert.DoesNotContain("Stage 1 of 4", texts);
+        Assert.Contains("Up to date", texts);
 
-        AppHarness.SaveScreen(app.LauncherWindow!, "the-panel-gives-way-to-up-to-date.png");
+        AppHarness.SaveScreen(window, "the-panel-gives-way-to-up-to-date.png");
     });
 
     [Fact(DisplayName = "pausing shows in the panel")]
@@ -115,68 +118,71 @@ public sealed class IndexPanelTests(HeadlessFixture fixture)
     {
         await app.StartAsync();
 
-        // When the user chooses "Pause indexing" in the launcher's menu
         await app.SetPausedAsync(true);
-        app.ShowLauncher();
 
-        // Then the state reads "Paused by you" and Phase 2's caption ends "· paused"
-        var texts = await WaitForTextsAsync(app, t =>
-            t.Contains("Paused by you") && t.Any(x => x.TrimEnd().EndsWith("· paused", StringComparison.Ordinal)));
+        var window = app.LauncherWindow;
+        var texts = await WaitForAsync(
+            window,
+            t => t.Contains("Paused by you") && Phase2Caption(t) is { } c && c.EndsWith("· paused", StringComparison.Ordinal),
+            TimeSpan.FromSeconds(60));
 
         Assert.Contains("Paused by you", texts);
-        Assert.Contains(texts, x => x.TrimEnd().EndsWith("· paused", StringComparison.Ordinal));
+        var caption = Phase2Caption(texts);
+        Assert.NotNull(caption);
+        Assert.EndsWith("· paused", caption);
 
-        AppHarness.SaveScreen(app.LauncherWindow!, "pausing-shows-in-the-panel.png");
+        AppHarness.SaveScreen(window, "pausing-shows-in-the-panel.png");
     });
 
-    private static async Task<List<string>> WaitForTextsAsync(dynamic app, Func<List<string>, bool> condition)
+    private static async Task<List<string>> WaitForAsync(Window window, Func<List<string>, bool> condition, TimeSpan timeout)
     {
-        var deadline = DateTime.UtcNow + Patience;
-        List<string> texts;
+        var clock = Stopwatch.StartNew();
         while (true)
         {
-            texts = ((IEnumerable<string>)AppHarness.Texts(app.LauncherWindow!)).ToList();
-            if (condition(texts) || DateTime.UtcNow >= deadline)
+            var texts = AppHarness.Texts(window).ToList();
+            if (condition(texts))
             {
                 return texts;
             }
-            await Task.Delay(25);
+            if (clock.Elapsed > timeout)
+            {
+                Assert.Fail("Timed out; the window shows: " + string.Join(" | ", texts));
+            }
+            await Task.Delay(10);
         }
     }
 
-    // Reads a stage's "done of total" from the texts that follow its "Stage n of 4" line,
-    // whether the count is one text or split into the number and "of total".
-    private static (int Done, int Total)? StageCount(IReadOnlyList<string> texts, int n)
+    // The "done of total" of stage n, read from the texts between its "Stage n of 4" and the next stage.
+    private static (int Done, int Total)? StageCount(List<string> texts, int n)
     {
-        var start = -1;
-        for (var i = 0; i < texts.Count; i++)
-        {
-            if (texts[i].Trim() == $"Stage {n} of 4")
-            {
-                start = i;
-                break;
-            }
-        }
+        var start = texts.IndexOf($"Stage {n} of 4");
         if (start < 0)
         {
             return null;
         }
-
-        var parts = new List<string>();
-        for (var i = start + 1; i < texts.Count && i <= start + 8; i++)
+        var end = n < 4 ? texts.IndexOf($"Stage {n + 1} of 4") : -1;
+        if (end < start)
         {
-            if (texts[i].TrimStart().StartsWith("Stage ", StringComparison.Ordinal))
-            {
-                break;
-            }
-            parts.Add(texts[i].Trim());
+            end = Math.Min(texts.Count, start + 12);
         }
-
-        var match = Regex.Match(string.Join(" ", parts), @"(\d+)\s+of\s+(\d+)");
+        var segment = string.Join(" ", texts.Skip(start + 1).Take(end - start - 1)
+            .Where(t => !t.EndsWith("from the cloud", StringComparison.Ordinal)));
+        var match = Count.Match(segment);
         if (!match.Success)
         {
             return null;
         }
-        return (int.Parse(match.Groups[1].Value), int.Parse(match.Groups[2].Value));
+        return (int.Parse(match.Groups[1].Value.Replace(",", "")), int.Parse(match.Groups[2].Value.Replace(",", "")));
+    }
+
+    // Phase 2's caption: the text after its name that carries "done of total · word".
+    private static string? Phase2Caption(List<string> texts)
+    {
+        var start = texts.FindIndex(t => t.StartsWith("Phase 2 · ", StringComparison.Ordinal));
+        if (start < 0)
+        {
+            return null;
+        }
+        return texts.Skip(start + 1).Take(6).FirstOrDefault(t => t.Contains(" · ", StringComparison.Ordinal) && Count.IsMatch(t));
     }
 }

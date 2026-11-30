@@ -666,6 +666,15 @@
   <data name="IndexPhase2Intro" xml:space="preserve">
     <value>Duk sauran, a jeri ɗaya.</value>
   </data>
+  <data name="PhaseChecking" xml:space="preserve">
+    <value>ana duba canje-canje</value>
+  </data>
+  <data name="PhaseUpdating" xml:space="preserve">
+    <value>ana sabunta fayilolin da suka canza</value>
+  </data>
+  <data name="IndexPhase2Checking" xml:space="preserve">
+    <value>Ana duba canje-canje tun lokacin ƙarshe · an duba fayiloli {0} cikin {1}</value>
+  </data>
   <data name="IndexTabNow" xml:space="preserve">
     <value>Yanzu</value>
   </data>
@@ -703,10 +712,10 @@
     <value>{0} cikin {1} daga gajimare</value>
   </data>
   <data name="IndexCloudCount" xml:space="preserve">
-    <value>An yi fihirisar fayiloli {0} cikin {1} da ke kan layi kawai</value>
+    <value>An yi fihirisar fayilolin gajimare {0} cikin {1}</value>
   </data>
   <data name="IndexCloudExplain" xml:space="preserve">
-    <value>Ana sauke kowanne sau ɗaya, a karanta, sannan a mayar da shi kan layi kawai.</value>
+    <value>Ana sauke fayilolin da ke kan layi kawai sau ɗaya, a karanta, sannan a mayar da su kan layi kawai.</value>
   </data>
   <data name="IndexCloudOnDevice" xml:space="preserve">
     <value>{0} a kan wannan na'ura a yanzu</value>

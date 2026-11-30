@@ -666,6 +666,15 @@
   <data name="IndexPhase2Intro" xml:space="preserve">
     <value>其余所有文件，顺序相同。</value>
   </data>
+  <data name="PhaseChecking" xml:space="preserve">
+    <value>正在检查更改</value>
+  </data>
+  <data name="PhaseUpdating" xml:space="preserve">
+    <value>正在更新已更改的文件</value>
+  </data>
+  <data name="IndexPhase2Checking" xml:space="preserve">
+    <value>正在检查上次以来的更改 · 已查看 {0} / {1} 个文件</value>
+  </data>
   <data name="IndexTabNow" xml:space="preserve">
     <value>当前</value>
   </data>
@@ -703,10 +712,10 @@
     <value>来自云端：{0} / {1}</value>
   </data>
   <data name="IndexCloudCount" xml:space="preserve">
-    <value>已索引 {0} / {1} 个仅在线文件</value>
+    <value>已索引 {0} / {1} 个云端文件</value>
   </data>
   <data name="IndexCloudExplain" xml:space="preserve">
-    <value>每个文件只下载一次，读取后会再次设为仅在线。</value>
+    <value>仅在线文件只下载一次，读取后会再次设为仅在线。</value>
   </data>
   <data name="IndexCloudOnDevice" xml:space="preserve">
     <value>{0} 个暂存在此设备上</value>

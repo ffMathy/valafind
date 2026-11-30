@@ -1,7 +1,7 @@
 # The index panel
 
 The launcher's view of indexing: the two phases as tabs, the four stages of the phase under way with how many files
-of each are done, the online-only files read from the cloud, and the state with the processor and disk meters. It
+of each are done, how many of the files in cloud folders are indexed, and the state with the processor and disk meters. It
 shows only while indexing is under way, paused or waiting for the model.
 
 ```ail
@@ -31,8 +31,8 @@ node IndexPanel : view   level: experience
       example "0 of 0 · done" when no file was used recently.
     Phase 2 is named after what is indexed: "Home folder", the folder's name when one folder is listed, or "3 folders";
       a tooltip names them ("Everything in your home folder (~)"). Its caption is "done of total · word", with a "+"
-      after the total while the walk is still counting, and the word "indexing", "queued" (waiting for its turn or
-      starting), "paused", "stopped" (no model) or "done"; its percentage is at the tab's right. Percentages are
+      after the total while the walk is still counting, and the word "indexing", "checking for changes", "updating changed
+      files", "queued" (waiting for its turn or starting), "paused", "stopped" (no model) or "done"; its percentage is at the tab's right. Percentages are
       rounded down.
     Above the stages, one line says what the open phase does: Phase 1 "The files you use most, kind by kind." and
       Phase 2 "Everything else, in the same order."
@@ -40,15 +40,20 @@ node IndexPanel : view   level: experience
       name, a status, "done of total" with its percentage, and a bar. The status is "Done" once every file of the
       stage is, "Indexing now" for the stage the phase is on, "Paused" for that stage while indexing is paused, "Up
       next" for the one after it and "Queued" for the rest; in a phase that has not started, every stage is "Queued".
-      A stage whose online-only files are read through the cloud says how many: "3 of 12 from the cloud".
+      A stage with files in cloud folders (OneDrive, Dropbox and the like) says how many of them are done: "3 of 12
+      from the cloud".
     The Documents stage's tooltip counts the indexed files by type, in the filter chips' groups, without overlap:
       Documents (with plain text), PDFs, Spreadsheets, Slides, Mail, Code (with notebooks), Images, Media (audio and
       video) and Other (with archives); empty groups are left out.
-    When the open phase has online-only files to read, a strip under the stages says "3 of 12 online-only files
-      indexed" with a bar, explains "Each is downloaded once, read, then made online-only again.", and, while any are
-      on the disk, "5 on this device for now". Without online-only files to read (always on Linux) the strip is hidden.
-    After a restart the totals of the last finished walk are shown, per stage too; a quiet re-walk keeps them until it
-      ends. A new file saved while no walk runs joins Phase 2's totals and its stage's, and counts as done once indexed.
+    When the open phase has files in cloud folders, a strip under the stages says "3 of 12 cloud files indexed" with a
+      bar, explains "Online-only files are downloaded once, read, then made online-only again.", and, while any are on
+      the disk, "5 on this device for now". Without files in cloud folders the strip is hidden.
+    After a restart the totals of the last finished walk are shown, per stage and for cloud files too; a quiet re-walk
+      keeps them until it ends. A new file saved while no walk runs joins Phase 2's totals, its stage's and, in a cloud
+      folder, the cloud count, and counts as done once indexed.
+    While a quiet re-walk runs (the check for changes made while Valafind was not running, or the daily re-walk), Phase
+      2's caption word is "checking for changes" and the line above its stages reads "Checking for changes since last
+      time · 1,204 of 83,333 files looked at", the second number being the last walk's total.
     Files saved one after another keep the panel: indexing counts as up to date only once no change has come in for a
       second.
     The CPU meter shows the whole computer's processor use with its percentage, the Disk meter the disk's busy time
@@ -90,6 +95,9 @@ node IndexPanel : view   level: experience
     count                "{0} of {1}"
     phase.indexing       "indexing"
     phase.queued         "queued"
+    phase.checking       "checking for changes"
+    phase.updating       "updating changed files"
+    phase2.checking      "Checking for changes since last time · {0} of {1} files looked at"
     phase.paused         "paused"
     phase.stopped        "stopped"
     phase.done           "done"
@@ -105,8 +113,8 @@ node IndexPanel : view   level: experience
     stage.next           "Up next"
     stage.queued         "Queued"
     stage.cloud          "{0} of {1} from the cloud"
-    cloud.count          "{0} of {1} online-only files indexed"
-    cloud.explain        "Each is downloaded once, read, then made online-only again."
+    cloud.count          "{0} of {1} cloud files indexed"
+    cloud.explain        "Online-only files are downloaded once, read, then made online-only again."
     cloud.onDevice       "{0} on this device for now"
     state.running        "Indexing in the background"
     state.starting       "Starting"
@@ -126,9 +134,15 @@ node IndexPanel : view   level: experience
         not say which phase they counted (owner, 2026-11-29, choosing design A1 of the redesign)
       rejected an outline around Phase 2's stages, and both phases as one track of eight stages, because the owner
         chose the tabs
-    decide the cloud strip shows only the online-only files the open phase hands to the cloud
-      because the walk does not know which unchanged files are online-only, so a count of every cloud file would need
-        a slower walk; and the strip is there to explain the downloads while they happen
+    decide the cloud strip counts every file in a cloud folder, kept with the walk's totals
+      because the user wants to see how much of their OneDrive is searchable; counting only the online-only files a
+        pass downloaded showed nothing after a restart, nothing for files indexed before, and nothing for files kept
+        on the device (owner, 2026-11-30)
+      rejected counting only online-only files, because that number changes whenever the sync client frees space
+    decide a quiet re-walk says it is checking for changes, with how far it got
+      because the panel showed Phase 2 complete, every stage done and "queued", while the processor was busy with the
+        check, so nothing said what was being worked on (owner, 2026-11-30)
+      rejected showing the re-walk as Phase 2 starting over, because the index is not being rebuilt
     decide indexing is up to date only a second after the last change came in
       because files saved one after another arrive a moment apart; without the wait the panel vanished and came back
         between them

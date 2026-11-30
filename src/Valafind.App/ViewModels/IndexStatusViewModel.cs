@@ -502,7 +502,10 @@ public sealed partial class IndexStatusViewModel : ObservableObject
         IsPhase1Open = open == IndexPhase.Frequent;
         FrequentCaptionText = Loc.Format(Strings.IndexCountOf, DisplayFormat.Count(status.FrequentDone), DisplayFormat.Count(status.FrequentTotal))
             + " · " + (IsFrequentComplete ? Strings.PhaseDone : DisplayFormat.Percent(FrequentFraction));
-        PhaseIntroText = IsPhase1Open ? Strings.IndexPhase1Intro : Strings.IndexPhase2Intro;
+        PhaseIntroText = IsPhase1Open ? Strings.IndexPhase1Intro
+            : status.RecheckWalked is { } looked
+                ? Loc.Format(Strings.IndexPhase2Checking, DisplayFormat.Count(looked), DisplayFormat.Count(status.AllTotal))
+                : Strings.IndexPhase2Intro;
         var stages = IsPhase1Open ? status.FrequentStages : status.AllStages;
         var statuses = StageStatuses(status);
         var counting = !IsPhase1Open && status.Phase == IndexPhase.All && !status.DiscoveryComplete;
@@ -590,10 +593,15 @@ public sealed partial class IndexStatusViewModel : ObservableObject
         var phaseWord = status.State switch
         {
             IndexingState.UpToDate => Strings.PhaseDone,
-            // After Phase 2, new files the watcher found are indexed as part of it.
-            IndexingState.Running => status.Phase == IndexPhase.All
-                || (status.Phase == IndexPhase.Incremental && status.AllDone < status.AllTotal)
-                ? Strings.PhaseIndexing : Strings.PhaseQueued,
+            // After Phase 2, new files the watcher found are indexed as part of it; a quiet re-walk checks for changes.
+            IndexingState.Running => status.Phase switch
+            {
+                IndexPhase.All => Strings.PhaseIndexing,
+                IndexPhase.Incremental when status.AllDone < status.AllTotal => Strings.PhaseIndexing,
+                IndexPhase.Incremental when status.RecheckWalked is not null => Strings.PhaseChecking,
+                IndexPhase.Incremental => Strings.PhaseUpdating,
+                _ => Strings.PhaseQueued,
+            },
             IndexingState.Starting => Strings.PhaseQueued,
             IndexingState.ModelUnavailable => Strings.PhaseStopped,
             _ => Strings.PhasePaused,

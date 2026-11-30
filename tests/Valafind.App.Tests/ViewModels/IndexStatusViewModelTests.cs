@@ -195,10 +195,38 @@ public sealed class IndexStatusViewModelTests
         Assert.Equal(("", " of 10"), (vm.Stages[1].CountBeforeText, vm.Stages[1].CountAfterText));
         Assert.Equal(["", "1 of 4 from the cloud", "", ""], vm.Stages.Select(s => s.CloudText));
         Assert.True(vm.HasCloud);
-        Assert.Equal("1 of 4 online-only files indexed", vm.CloudCountText);
-        Assert.Equal(("", "1", " of 4 online-only files indexed"), (vm.CloudBeforeText, vm.CloudDoneText, vm.CloudAfterText));
+        Assert.Equal("1 of 4 cloud files indexed", vm.CloudCountText);
+        Assert.Equal(("", "1", " of 4 cloud files indexed"), (vm.CloudBeforeText, vm.CloudDoneText, vm.CloudAfterText));
         Assert.Equal(0.25, vm.CloudFraction, 3);
         Assert.Equal("2 on this device for now", vm.CloudOnDeviceText);
+    }
+
+    [Fact]
+    public void AQuietReWalkSaysItIsCheckingForChanges()
+    {
+        var vm = new IndexStatusViewModel();
+        vm.Update(new IndexStatus(IndexingState.Running, IndexPhase.Incremental, 395, 395, 83333, 83333, true, null, null)
+        {
+            AllStages = Stages((21637, 21637, 900, 900), (27339, 27339, 0, 0), (120, 120, 0, 0), (590, 590, 0, 0)),
+            RecheckWalked = 1204,
+        }, 30, 25);
+
+        Assert.Equal("83,333 of 83,333 · checking for changes", vm.AllCaptionText);
+        Assert.Equal("Checking for changes since last time · 1,204 of 83,333 files looked at", vm.PhaseIntroText);
+        Assert.True(vm.HasCloud);
+        Assert.Equal("900 of 900 cloud files indexed", vm.CloudCountText);
+    }
+
+    [Fact]
+    public void ChangedFilesAfterPhaseTwoAreUpdatingNotQueued()
+    {
+        var vm = new IndexStatusViewModel();
+        vm.Update(new IndexStatus(IndexingState.Running, IndexPhase.Incremental, 0, 0, 0, 0, true, null, null), 30, 25);
+        Assert.Equal("0 of 0 · updating changed files", vm.AllCaptionText);
+        Assert.Equal("Everything else, in the same order.", vm.PhaseIntroText);
+
+        vm.Update(new IndexStatus(IndexingState.Starting, IndexPhase.Frequent, 0, 0, 0, 0, false, null, null), 30, 25);
+        Assert.Equal("0 of 0+ · queued", vm.AllCaptionText);
     }
 
     [Fact]

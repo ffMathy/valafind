@@ -37,4 +37,30 @@ public sealed class StageCounterTests
         Assert.Null(StageCounter.Parse("1,2,3"));
         Assert.Null(StageCounter.Parse("1,2,x,4"));
     }
+
+    [Fact]
+    public void Files_in_cloud_folders_count_as_cloud_files_from_the_start()
+    {
+        var counter = new StageCounter();
+        counter.Found(IndexOrder.Documents, cloud: true);
+        counter.Found(IndexOrder.Documents);
+        var inCloud = counter.For(IndexOrder.Documents, cloud: true);
+        inCloud.Cloud(); // online-only too: counted once
+        inCloud.Done();
+
+        var stage = counter.Snapshot()[0];
+        Assert.Equal((1L, 2L, 1L, 1L), (stage.Done, stage.Total, stage.CloudDone, stage.CloudTotal));
+    }
+
+    [Fact]
+    public void A_finished_pass_keeps_its_cloud_totals()
+    {
+        var stored = StageCounter.Format([12, 3, 0, 1], [4, 0, 0, 1]);
+        Assert.Equal("12,3,0,1;4,0,0,1", stored);
+        var counter = new StageCounter();
+        counter.SetComplete(StageCounter.Parse(stored)!, StageCounter.ParseCloud(stored));
+        Assert.Equal([(4L, 4L), (0L, 0L), (0L, 0L), (1L, 1L)], counter.Snapshot().Select(s => (s.CloudDone, s.CloudTotal)));
+        Assert.Null(StageCounter.ParseCloud("12,3,0,1"));
+        Assert.Equal([12L, 3, 0, 1], StageCounter.Parse("12,3,0,1"));
+    }
 }
