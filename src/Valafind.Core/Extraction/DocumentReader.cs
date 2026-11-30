@@ -99,7 +99,7 @@ public sealed partial class DocumentReader : IDocumentReader
                 return null;
             }
 
-            if (info.Length > Limits.MaxFileBytes)
+            if (info.Length > Limits.MaxFileBytes && !MailExtractor.ReadsTailOnly(path))
             {
                 return new ExtractedText(string.Empty, MetadataOnlyExtractor.KindOf(path));
             }

@@ -9,6 +9,8 @@ kinds.ail.md                                                   KindsOfFiles (thi
 text-documents/text-documents.ail.md                           TextDocuments: text, Markdown, code, web pages; the limit
 text-documents/office-documents/office-documents.ail.md        OfficeDocuments: Word, Excel, PowerPoint, OpenDocument, EPUB, RTF, PDF
 text-documents/mail-and-notebooks/mail-and-notebooks.ail.md    MailAndNotebooks: .eml, .mbox, Jupyter notebooks
+text-documents/mail-and-notebooks/mail-apps/mail-apps.ail.md   MailApps: the mail of Apple Mail, Outlook for Mac, Thunderbird, Evolution, KMail
+text-documents/mail-and-notebooks/mail-apps/mail-stores/mail-stores.ail.md   MailStores: where each app keeps its mail, and how it is read
 text-documents/document-reading/document-reading.ail.md        DocumentReading: which reader, limits, failures
 text-documents/document-reading/format-rules/format-rules.ail.md   FormatRules: the text each format gives
 pictures/pictures.ail.md                                       Pictures: found by what they show

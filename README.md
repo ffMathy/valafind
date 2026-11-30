@@ -161,6 +161,13 @@ The desktop recognizes the app through the desktop entry the installer writes.
 - **Text:** text, Markdown, code, HTML/JSON/XML/YAML, PDF, Word/Excel/PowerPoint, OpenDocument, EPUB, RTF, e-mail
   (`.eml`, `.mbox`) and Jupyter notebooks, embedded by their text. Each document contributes up to its first ~32,000
   characters.
+- **Your mail apps:** the mail that **Apple Mail** and **Outlook for Mac** (the classic one) keep on a Mac,
+  **Thunderbird** keeps on Windows, macOS and Linux, and **Evolution** and **KMail** keep on Linux is found by what it
+  says, without exporting anything. Each Apple Mail, Outlook for Mac, Evolution and KMail message is a result of its
+  own; a Thunderbird folder (Inbox, Sent, …) is one result, read from its newest messages. On a Mac, give Valafind
+  *Full Disk Access* in System Settings → Privacy & Security for this. Not yet: classic Outlook's `.pst`/`.ost`
+  files on Windows. Not planned: the new Outlook (Windows and Mac) keeps no readable copy of your mail on the computer,
+  and Valafind won't sign in to Microsoft to fetch it.
 - **Pictures** (PNG, JPEG, GIF, BMP, WebP; HEIC/HEIF and TIFF on macOS): what they show, including text in them.
 - **Audio** (WAV everywhere; MP3, AAC/M4A, FLAC, … through the system's codecs): what is said or heard, as up to four
   30-second clips, spread over the file when it is longer than two minutes.
@@ -181,7 +188,8 @@ The desktop recognizes the app through the desktop entry the installer writes.
   Uninstalling Valafind gives back the files it still has requested. Documents over 64 MB, media over 1 GB, and any
   file that would leave less than 2 GB free are indexed by name until they are on your device. On macOS, a provider
   that refuses to take a file back is not downloaded from again; its files are indexed by name.
-- **Skipped:** hidden and app-data folders, `node_modules`, `.git`, build output, caches and the Trash.
+- **Skipped:** hidden and app-data folders (except the mail apps' mail above), `node_modules`, `.git`, build output,
+  caches and the Trash.
 
 Pictures, audio and video are also findable by their names. Audio and video use Media Foundation on Windows and
 AVFoundation on macOS. On Linux they need `ffmpeg` (`sudo apt install ffmpeg`, `sudo dnf install ffmpeg`, …); without

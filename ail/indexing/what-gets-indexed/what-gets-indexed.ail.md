@@ -37,6 +37,8 @@ node WhatGetsIndexed : flow   level: experience
       the cloud drive folders inside it), Valafind's own data folder, a folder that holds
       "CACHEDIR.TAG" or "pyvenv.cfg", "bin" and "obj" next to a .NET project, "dist" and "build" next to
       "package.json", "target" next to "Cargo.toml", and packages on a Mac (apps, libraries, bundles).
+    The folders where mail apps keep their mail are the one exception: inside the skipped folders, Valafind still
+      reads the mail of Apple Mail, Outlook for Mac, Thunderbird, Evolution and KMail, and only their mail (see mail apps).
     These files are skipped: names starting with a dot or "~$" (Office lock files), empty files, links, and on a Mac the
       ".icloud" placeholders. A link to a folder is never followed.
     Further folder names or paths can be skipped through "Excludes" in the settings file; Settings has no control for it.
@@ -51,7 +53,7 @@ node WhatGetsIndexed : flow   level: experience
       because "unknown, confirm with the owner"
     decide changes to the folders restart indexing and walk the new folders straight away
       because files newly in scope must not wait for the daily check (PR #1, "Changing roots or excludes triggers a rescan")
-  uses      ExclusionRules
+  uses      ExclusionRules, MailApps
   children  ExclusionRules, FileDiscovery
   sources
     README.md, "What gets indexed" ("Skipped: hidden and app-data folders, node_modules, .git, build output, caches and the Trash")
