@@ -264,4 +264,75 @@ public class StartupCheckTests
         await WaitFor(() => store.Get(a).Entry.Size == new FileInfo(a).Length, "root rescanned");
         Assert.False(store.Contains(Path.Combine(tree.Root, "elsewhere.txt")));
     }
+
+    [Fact]
+    public async Task EveryFileInACloudFolderCountsAsACloudFileAndTheCountSurvivesARestart()
+    {
+        using var tree = new TempTree();
+        var synced = tree.File("OneDrive/budget.txt", "the budget");
+        var pinned = tree.File("OneDrive/Work/plan.md", "the plan");
+        var local = tree.File("notes.txt", "local notes");
+        var discovery = new FakeDiscovery([tree.Root], [], [synced, pinned, local]);
+        var cloud = new FakeCloud { CloudFolder = Path.Combine(tree.Root, "OneDrive") };
+        var tuning = Tuning with { Cloud = cloud, StartupCheckDelay = TimeSpan.FromHours(1) };
+        var store = new FakeStore();
+
+        await using (var first = Create(discovery, store, tuning))
+        {
+            await RunUntilUpToDate(first, "first run");
+            Assert.Equal((2L, 2L), (first.Status.AllStages[0].CloudDone, first.Status.AllStages[0].CloudTotal));
+            Assert.Null(first.Status.RecheckWalked);
+        }
+
+        // After a restart the stored totals come back, the cloud files too, though nothing is walked yet.
+        await using var second = Create(discovery, store, tuning);
+        await second.StartAsync(TestContext.Current.CancellationToken);
+        await WaitFor(() => second.Status.DiscoveryComplete, "the stored totals");
+        Assert.Equal((3L, 3L), (second.Status.AllDone, second.Status.AllTotal));
+        Assert.Equal((2L, 2L), (second.Status.AllStages[0].CloudDone, second.Status.AllStages[0].CloudTotal));
+    }
+
+    /// <summary>A walk that, from the second walk on, stops after its first file until <see cref="Gate"/> opens.</summary>
+    private sealed class GatedDiscovery(IReadOnlyList<string> roots, IReadOnlyList<string> all) : IFileDiscovery
+    {
+        private int _walks;
+        public ManualResetEventSlim Gate { get; } = new(false);
+        public IReadOnlyList<string> Roots { get; } = roots;
+        public bool IsExcluded(string path) => false;
+        public IEnumerable<string> EnumerateFrequentFiles(CancellationToken cancellationToken) => [];
+
+        public IEnumerable<string> EnumerateAllFiles(CancellationToken cancellationToken)
+        {
+            var walk = Interlocked.Increment(ref _walks);
+            for (var i = 0; i < all.Count; i++)
+            {
+                if (walk > 1 && i == 1)
+                    Gate.Wait(cancellationToken);
+                yield return all[i];
+            }
+        }
+    }
+
+    [Fact]
+    public async Task TheCheckForChangesSaysHowFarItGotAndKeepsTheTotals()
+    {
+        using var tree = new TempTree();
+        var synced = tree.File("OneDrive/budget.txt", "the budget");
+        var local = tree.File("notes.txt", "local notes");
+        var discovery = new GatedDiscovery([tree.Root], [synced, local]);
+        var cloud = new FakeCloud { CloudFolder = Path.Combine(tree.Root, "OneDrive") };
+        var store = new FakeStore();
+        await FirstRun(discovery, store, Tuning with { Cloud = cloud });
+
+        await using var coordinator = Create(discovery, store, Tuning with { Cloud = cloud });
+        await coordinator.StartAsync(TestContext.Current.CancellationToken);
+        await WaitFor(() => coordinator.Status.RecheckWalked == 1, "the check to look at its first file");
+        Assert.Equal(IndexingState.Running, coordinator.Status.State);
+        Assert.Equal((2L, 2L), (coordinator.Status.AllDone, coordinator.Status.AllTotal)); // the last walk's totals
+
+        discovery.Gate.Set();
+        await WaitFor(() => coordinator.Status is { RecheckWalked: null, State: IndexingState.UpToDate }, "the check to end");
+        Assert.Equal((2L, 2L), (coordinator.Status.AllDone, coordinator.Status.AllTotal));
+        Assert.Equal((1L, 1L), (coordinator.Status.AllStages[0].CloudDone, coordinator.Status.AllStages[0].CloudTotal));
+    }
 }

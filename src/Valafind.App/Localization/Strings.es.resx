@@ -666,6 +666,15 @@
   <data name="IndexPhase2Intro" xml:space="preserve">
     <value>Todo lo demás, en el mismo orden.</value>
   </data>
+  <data name="PhaseChecking" xml:space="preserve">
+    <value>buscando cambios</value>
+  </data>
+  <data name="PhaseUpdating" xml:space="preserve">
+    <value>actualizando archivos modificados</value>
+  </data>
+  <data name="IndexPhase2Checking" xml:space="preserve">
+    <value>Buscando cambios desde la última vez · {0} de {1} archivos revisados</value>
+  </data>
   <data name="IndexTabNow" xml:space="preserve">
     <value>Ahora</value>
   </data>
@@ -703,10 +712,10 @@
     <value>{0} de {1} desde la nube</value>
   </data>
   <data name="IndexCloudCount" xml:space="preserve">
-    <value>{0} de {1} archivos solo en línea indexados</value>
+    <value>{0} de {1} archivos en la nube indexados</value>
   </data>
   <data name="IndexCloudExplain" xml:space="preserve">
-    <value>Cada uno se descarga una vez, se lee y vuelve a quedar solo en línea.</value>
+    <value>Los archivos solo en línea se descargan una vez, se leen y vuelven a quedar solo en línea.</value>
   </data>
   <data name="IndexCloudOnDevice" xml:space="preserve">
     <value>{0} en este dispositivo por ahora</value>

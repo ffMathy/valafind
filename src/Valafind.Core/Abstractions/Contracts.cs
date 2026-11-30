@@ -283,10 +283,15 @@ public sealed record IndexStatus(
 
     /// <summary>Online-only files downloaded to be read and not yet given back.</summary>
     public long CloudOnDevice { get; init; }
+
+    /// <summary>Files a quiet re-walk (the check for changes made while Valafind was not running, or the daily
+    /// re-walk) has looked at so far; null while none runs. The totals stay those of the last finished walk.</summary>
+    public long? RecheckWalked { get; init; }
 }
 
 /// <summary>Progress of one stage (one kind of file in the index order) of a phase. <see cref="CloudTotal"/> counts the
-/// online-only files the pass handed to the cloud lane, <see cref="CloudDone"/> those of them that are done.</summary>
+/// files in cloud folders (and any other online-only file the pass handed to the cloud lane), <see cref="CloudDone"/>
+/// those of them that are done.</summary>
 public sealed record StageProgress(long Done, long Total, long CloudDone, long CloudTotal)
 {
     /// <summary>Four empty stages.</summary>

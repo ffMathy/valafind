@@ -666,6 +666,15 @@
   <data name="IndexPhase2Intro" xml:space="preserve">
     <value>Всё остальное, в том же порядке.</value>
   </data>
+  <data name="PhaseChecking" xml:space="preserve">
+    <value>проверка изменений</value>
+  </data>
+  <data name="PhaseUpdating" xml:space="preserve">
+    <value>обновление изменённых файлов</value>
+  </data>
+  <data name="IndexPhase2Checking" xml:space="preserve">
+    <value>Проверка изменений с прошлого раза · просмотрено {0} из {1} файлов</value>
+  </data>
   <data name="IndexTabNow" xml:space="preserve">
     <value>Сейчас</value>
   </data>
@@ -703,10 +712,10 @@
     <value>{0} из {1} из облака</value>
   </data>
   <data name="IndexCloudCount" xml:space="preserve">
-    <value>Проиндексировано {0} из {1} файлов, доступных только в сети</value>
+    <value>Проиндексировано {0} из {1} файлов в облаке</value>
   </data>
   <data name="IndexCloudExplain" xml:space="preserve">
-    <value>Каждый файл скачивается один раз, читается и снова становится доступным только в сети.</value>
+    <value>Файлы, доступные только в сети, скачиваются один раз, читаются и снова становятся доступными только в сети.</value>
   </data>
   <data name="IndexCloudOnDevice" xml:space="preserve">
     <value>{0} на этом устройстве сейчас</value>

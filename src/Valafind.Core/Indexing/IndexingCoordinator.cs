@@ -141,6 +141,8 @@ public sealed partial class IndexingCoordinator : IIndexingService
     private long _frequentDone, _frequentTotal, _allDone, _allTotal;
     private readonly StageCounter _frequentStages = new(), _allStages = new();
     private volatile bool _discoveryComplete;
+    // Files a quiet re-walk has looked at so far; -1 while none runs.
+    private long _recheckWalked = -1;
     private volatile string? _currentFile;
     private int _consecutiveModelFailures;
     private volatile bool _mediaReleased = true;
@@ -430,7 +432,8 @@ public sealed partial class IndexingCoordinator : IIndexingService
             Interlocked.Exchange(ref _frequentTotal, count);
             Interlocked.Exchange(ref _frequentDone, count);
             // Without stored stages, the pass was finished by a version whose Phase 1 held documents only.
-            _frequentStages.SetComplete(StageCounter.Parse(TryGetMeta(MetaPhase1Stages)) ?? [count, 0, 0, 0]);
+            var stored = TryGetMeta(MetaPhase1Stages);
+            _frequentStages.SetComplete(StageCounter.Parse(stored) ?? [count, 0, 0, 0], StageCounter.ParseCloud(stored));
             return;
         }
 
@@ -460,11 +463,15 @@ public sealed partial class IndexingCoordinator : IIndexingService
         Interlocked.Exchange(ref _frequentDone, 0);
         _frequentStages.Reset();
         var frequentByStage = new long[IndexOrder.Videos + 1];
+        var frequentCloudByStage = new long[IndexOrder.Videos + 1];
         foreach (var path in frequent)
         {
             var rank = IndexOrder.Rank(path);
+            var inCloud = _cloud.IsInCloudFolder(path);
             frequentByStage[rank]++;
-            _frequentStages.Found(rank);
+            if (inCloud)
+                frequentCloudByStage[rank]++;
+            _frequentStages.Found(rank, inCloud);
         }
         IndexingLog.Phase1Started(_logger, frequent.Count);
         Publish();
@@ -482,7 +489,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
                     _stage = rank;
                 }
                 DrainPending(cancellationToken);
-                var ticket = _frequentStages.For(rank);
+                var ticket = _frequentStages.For(rank, _cloud.IsInCloudFolder(path));
                 Dispatch(path, IndexPhase.Frequent, cancellationToken, () =>
                 {
                     ticket.Done();
@@ -498,7 +505,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
         }
 
         TrySetMeta(MetaPhase1Count, frequent.Count.ToString(CultureInfo.InvariantCulture));
-        TrySetMeta(MetaPhase1Stages, StageCounter.Format(frequentByStage));
+        TrySetMeta(MetaPhase1Stages, StageCounter.Format(frequentByStage, frequentCloudByStage));
         TrySetMeta(MetaPhase1Complete, "1");
     }
 
@@ -511,13 +518,28 @@ public sealed partial class IndexingCoordinator : IIndexingService
             var count = ParseLong(TryGetMeta(MetaPhase2Count));
             Interlocked.Exchange(ref _allTotal, count);
             Interlocked.Exchange(ref _allDone, count);
-            _allStages.SetComplete(StageCounter.Parse(TryGetMeta(MetaPhase2Stages)) ?? StagesInIndex());
+            var stored = TryGetMeta(MetaPhase2Stages);
+            _allStages.SetComplete(StageCounter.Parse(stored) ?? StagesInIndex(), StageCounter.ParseCloud(stored));
             _discoveryComplete = true;
             // Changes since the last run (and a due daily re-walk) are picked up by the start-up check, which waits
             // StartupCheckDelay so it does not compete with everything else starting at login.
             return;
         }
         RunFullScan(IndexPhase.All, cancellationToken);
+    }
+
+    /// <summary>A re-walk that keeps the last totals until it ends (<see cref="RunFullScan"/>), and reports how far it
+    /// got meanwhile.</summary>
+    private void RunQuietWalk(CancellationToken cancellationToken)
+    {
+        try
+        {
+            RunFullScan(IndexPhase.Incremental, cancellationToken);
+        }
+        finally
+        {
+            Interlocked.Exchange(ref _recheckWalked, -1);
+        }
     }
 
     private bool IsFullScanDue()
@@ -536,6 +558,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
         var visible = entryPhase != IndexPhase.Incremental;
         long walked = 0, done = 0;
         var walkedByStage = new long[IndexOrder.Videos + 1];
+        var walkedCloudByStage = new long[IndexOrder.Videos + 1];
         if (visible)
         {
             _phase = IndexPhase.All;
@@ -547,6 +570,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
         else
         {
             _phase = IndexPhase.Incremental;
+            Interlocked.Exchange(ref _recheckWalked, 0);
         }
         _gate.SetIdle(false);
         SetActivity(Activity.Working);
@@ -593,11 +617,19 @@ public sealed partial class IndexingCoordinator : IIndexingService
                         Flush();
                     Interlocked.Increment(ref walked);
                     var stage = IndexOrder.Rank(file.Path);
+                    var inCloud = _cloud.IsInCloudFolder(file.Path);
                     Interlocked.Increment(ref walkedByStage[stage]);
+                    if (inCloud)
+                        Interlocked.Increment(ref walkedCloudByStage[stage]);
                     if (visible)
                     {
                         Interlocked.Increment(ref _allTotal);
-                        _allStages.Found(stage);
+                        _allStages.Found(stage, inCloud);
+                        Publish();
+                    }
+                    else
+                    {
+                        Interlocked.Exchange(ref _recheckWalked, Interlocked.Read(ref walked));
                         Publish();
                     }
                 }
@@ -623,7 +655,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
         }, cancellationToken, TaskCreationOptions.LongRunning, TaskScheduler.Default);
 
         // Per stage only while the pass shows (a quiet re-walk keeps the last totals until it ends).
-        StageCounter.Ticket? Ticket(int rank) => visible ? _allStages.For(rank) : null;
+        StageCounter.Ticket? Ticket(int rank, string path) => visible ? _allStages.For(rank, _cloud.IsInCloudFolder(path)) : null;
         void CountDone(StageCounter.Ticket? ticket)
         {
             Interlocked.Increment(ref done);
@@ -657,7 +689,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
                             var rank = IndexOrder.Rank(path);
                             if (unchanged[i])
                             {
-                                CountDone(Ticket(rank));
+                                CountDone(Ticket(rank, path));
                                 continue;
                             }
                             if (rank > IndexOrder.Documents)
@@ -666,7 +698,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
                                 continue;
                             }
 
-                            var ticket = Ticket(rank);
+                            var ticket = Ticket(rank, path);
                             Dispatch(path, entryPhase, cancellationToken, () => CountDone(ticket), ticket is null ? null : ticket.Cloud);
                         }
                     }
@@ -696,7 +728,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
                     // A watcher change is not part of the walk's count.
                     if (phase == entryPhase)
                     {
-                        var ticket = Ticket(rank);
+                        var ticket = Ticket(rank, path);
                         Dispatch(path, phase, cancellationToken, () => CountDone(ticket), ticket is null ? null : ticket.Cloud);
                     }
                     else
@@ -722,15 +754,16 @@ public sealed partial class IndexingCoordinator : IIndexingService
         {
             Interlocked.Exchange(ref _allTotal, total);
             Interlocked.Exchange(ref _allDone, Interlocked.Read(ref done));
-            _allStages.SetComplete(walkedByStage);
+            _allStages.SetComplete(walkedByStage, walkedCloudByStage);
             _discoveryComplete = true;
+            Interlocked.Exchange(ref _recheckWalked, -1);
             Publish();
         }
         if (walkSucceeded)
         {
             _fullScanThisSession = true;
             TrySetMeta(MetaPhase2Count, total.ToString(CultureInfo.InvariantCulture));
-            TrySetMeta(MetaPhase2Stages, StageCounter.Format(walkedByStage));
+            TrySetMeta(MetaPhase2Stages, StageCounter.Format(walkedByStage, walkedCloudByStage));
             TrySetMeta(MetaPhase2Complete, "1");
             TrySetMeta(MetaLastFullScan, _time.GetUtcNow().ToString("O", CultureInfo.InvariantCulture));
             SweepStale(null, cancellationToken);
@@ -964,7 +997,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
 
             if (_startupCheckAt is null && IsFullScanDue())
             {
-                RunFullScan(IndexPhase.Incremental, cancellationToken);
+                RunQuietWalk(cancellationToken);
                 _phase = IndexPhase.Incremental;
             }
         }
@@ -1006,7 +1039,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
             }
             IndexingLog.HistoryUnavailable(_logger);
         }
-        RunFullScan(IndexPhase.Incremental, cancellationToken);
+        RunQuietWalk(cancellationToken);
         _checkpointsAllowed = true;
     }
 
@@ -1167,9 +1200,10 @@ public sealed partial class IndexingCoordinator : IIndexingService
             return;
         }
         var rank = IndexOrder.Rank(path);
-        _allStages.Found(rank);
+        var inCloud = _cloud.IsInCloudFolder(path);
+        _allStages.Found(rank, inCloud);
         Interlocked.Increment(ref _allTotal);
-        var ticket = _allStages.For(rank);
+        var ticket = _allStages.For(rank, inCloud);
         Dispatch(path, IndexPhase.Incremental, cancellationToken, () =>
         {
             ticket.Done();
@@ -1965,6 +1999,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
             AllStages = _allStages.Snapshot(),
             Stage = _stage is var stage && stage != NotOrdering ? stage : null,
             CloudOnDevice = _prefetch is { } prefetch ? Math.Max(0, prefetch.Count - prefetch.Waiting) : 0,
+            RecheckWalked = Interlocked.Read(ref _recheckWalked) is var walked and >= 0 ? walked : null,
         };
     }
 

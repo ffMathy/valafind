@@ -666,6 +666,15 @@
   <data name="IndexPhase2Intro" xml:space="preserve">
     <value>その他すべてを同じ順番で。</value>
   </data>
+  <data name="PhaseChecking" xml:space="preserve">
+    <value>変更を確認中</value>
+  </data>
+  <data name="PhaseUpdating" xml:space="preserve">
+    <value>変更されたファイルを更新中</value>
+  </data>
+  <data name="IndexPhase2Checking" xml:space="preserve">
+    <value>前回からの変更を確認中 · {1} 件中 {0} 件を確認済み</value>
+  </data>
   <data name="IndexTabNow" xml:space="preserve">
     <value>実行中</value>
   </data>
@@ -703,10 +712,10 @@
     <value>クラウドから {0}/{1}</value>
   </data>
   <data name="IndexCloudCount" xml:space="preserve">
-    <value>オンライン専用ファイル {0}/{1} 件をインデックス作成済み</value>
+    <value>クラウドのファイル {0}/{1} 件をインデックス作成済み</value>
   </data>
   <data name="IndexCloudExplain" xml:space="preserve">
-    <value>各ファイルは一度だけダウンロードして読み取り、その後オンライン専用に戻します。</value>
+    <value>オンライン専用ファイルは一度だけダウンロードして読み取り、その後オンライン専用に戻します。</value>
   </data>
   <data name="IndexCloudOnDevice" xml:space="preserve">
     <value>{0} 件をこのデバイスに一時保存中</value>

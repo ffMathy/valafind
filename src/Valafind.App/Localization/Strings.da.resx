@@ -666,6 +666,15 @@
   <data name="IndexPhase2Intro" xml:space="preserve">
     <value>Alt det andet, i samme rækkefølge.</value>
   </data>
+  <data name="PhaseChecking" xml:space="preserve">
+    <value>tjekker for ændringer</value>
+  </data>
+  <data name="PhaseUpdating" xml:space="preserve">
+    <value>opdaterer ændrede filer</value>
+  </data>
+  <data name="IndexPhase2Checking" xml:space="preserve">
+    <value>Tjekker for ændringer siden sidst · {0} af {1} filer gennemgået</value>
+  </data>
   <data name="IndexTabNow" xml:space="preserve">
     <value>Nu</value>
   </data>
@@ -703,10 +712,10 @@
     <value>{0} af {1} fra skyen</value>
   </data>
   <data name="IndexCloudCount" xml:space="preserve">
-    <value>{0} af {1} filer, der kun er online, er indekseret</value>
+    <value>{0} af {1} filer i skyen er indekseret</value>
   </data>
   <data name="IndexCloudExplain" xml:space="preserve">
-    <value>Hver fil hentes én gang, læses og gøres så kun online igen.</value>
+    <value>Filer, der kun er online, hentes én gang, læses og gøres så kun online igen.</value>
   </data>
   <data name="IndexCloudOnDevice" xml:space="preserve">
     <value>{0} på denne enhed lige nu</value>

@@ -11,6 +11,10 @@ namespace Valafind.Core.Platform;
 /// </summary>
 internal interface ICloudFiles
 {
+    /// <summary>True when a cloud folder (OneDrive, iCloud Drive, Dropbox, …) holds <paramref name="path"/>, whether or
+    /// not its content is on this device. Decided by where the file is, without touching it.</summary>
+    bool IsInCloudFolder(string path) => CloudFolders.Default.Contains(path);
+
     /// <summary>True when the content of the file at <paramref name="path"/> is not on this device.</summary>
     /// <param name="attributes">The file's attributes from the stat the caller already made.</param>
     bool IsOnlineOnly(string path, FileAttributes attributes);

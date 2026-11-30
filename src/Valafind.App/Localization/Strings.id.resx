@@ -666,6 +666,15 @@
   <data name="IndexPhase2Intro" xml:space="preserve">
     <value>Semua yang lain, dengan urutan yang sama.</value>
   </data>
+  <data name="PhaseChecking" xml:space="preserve">
+    <value>memeriksa perubahan</value>
+  </data>
+  <data name="PhaseUpdating" xml:space="preserve">
+    <value>memperbarui file yang berubah</value>
+  </data>
+  <data name="IndexPhase2Checking" xml:space="preserve">
+    <value>Memeriksa perubahan sejak terakhir kali · {0} dari {1} file diperiksa</value>
+  </data>
   <data name="IndexTabNow" xml:space="preserve">
     <value>Sekarang</value>
   </data>
@@ -703,10 +712,10 @@
     <value>{0} dari {1} dari cloud</value>
   </data>
   <data name="IndexCloudCount" xml:space="preserve">
-    <value>{0} dari {1} file khusus online terindeks</value>
+    <value>{0} dari {1} file cloud terindeks</value>
   </data>
   <data name="IndexCloudExplain" xml:space="preserve">
-    <value>Setiap file diunduh sekali, dibaca, lalu dijadikan khusus online lagi.</value>
+    <value>File khusus online diunduh sekali, dibaca, lalu dijadikan khusus online lagi.</value>
   </data>
   <data name="IndexCloudOnDevice" xml:space="preserve">
     <value>{0} di perangkat ini untuk sementara</value>

@@ -666,6 +666,15 @@
   <data name="IndexPhase2Intro" xml:space="preserve">
     <value>மற்ற அனைத்தும், அதே வரிசையில்.</value>
   </data>
+  <data name="PhaseChecking" xml:space="preserve">
+    <value>மாற்றங்கள் சரிபார்க்கப்படுகின்றன</value>
+  </data>
+  <data name="PhaseUpdating" xml:space="preserve">
+    <value>மாற்றப்பட்ட கோப்புகள் புதுப்பிக்கப்படுகின்றன</value>
+  </data>
+  <data name="IndexPhase2Checking" xml:space="preserve">
+    <value>கடந்த முறைக்குப் பின் உள்ள மாற்றங்கள் சரிபார்க்கப்படுகின்றன · {1} இல் {0} கோப்புகள் பார்க்கப்பட்டன</value>
+  </data>
   <data name="IndexTabNow" xml:space="preserve">
     <value>இப்போது</value>
   </data>
@@ -703,10 +712,10 @@
     <value>மேகக்கணியிலிருந்து {1} இல் {0}</value>
   </data>
   <data name="IndexCloudCount" xml:space="preserve">
-    <value>ஆன்லைனில் மட்டும் உள்ள {1} இல் {0} கோப்புகள் அட்டவணையிடப்பட்டன</value>
+    <value>மேகக்கணியில் உள்ள {1} இல் {0} கோப்புகள் அட்டவணையிடப்பட்டன</value>
   </data>
   <data name="IndexCloudExplain" xml:space="preserve">
-    <value>ஒவ்வொன்றும் ஒருமுறை பதிவிறக்கிப் படிக்கப்படும், பின் மீண்டும் ஆன்லைனில் மட்டும் ஆக்கப்படும்.</value>
+    <value>ஆன்லைனில் மட்டும் உள்ள கோப்புகள் ஒருமுறை பதிவிறக்கிப் படிக்கப்படும், பின் மீண்டும் ஆன்லைனில் மட்டும் ஆக்கப்படும்.</value>
   </data>
   <data name="IndexCloudOnDevice" xml:space="preserve">
     <value>இப்போதைக்கு இந்தச் சாதனத்தில் {0}</value>

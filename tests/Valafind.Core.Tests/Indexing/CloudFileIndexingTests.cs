@@ -26,6 +26,12 @@ internal sealed class FakeCloud : ICloudFiles
 
     public bool CanDownload(string path, long size, bool isMedia) => Allowed;
 
+    /// <summary>The folder a sync client keeps in step with the cloud; null for none.</summary>
+    public string? CloudFolder { get; set; }
+
+    public bool IsInCloudFolder(string path) =>
+        CloudFolder is { } folder && path.StartsWith(folder + Path.DirectorySeparatorChar, StringComparison.Ordinal);
+
     /// <summary>When set, one-at-a-time downloads wait for it (a slow connection).</summary>
     public ManualResetEventSlim? DownloadGate { get; set; }
 

@@ -8,8 +8,8 @@ node IndexStatusText : fn   level: system
         status, in every language.   <- IndexPanel
   what
     type IndexState = "starting" | "running" | "pausedSystemBusy" | "pausedOnBattery" | "pausedByUser" | "upToDate" | "modelUnavailable"
-    type IndexStatus = { state: IndexState, phase: Phase, frequentDone: integer, frequentTotal: integer, allDone: integer, allTotal: integer, discoveryComplete: boolean, sample: PressureSample?, indexedByKind: map of FileKind to integer, frequentStages: list of StageProgress, allStages: list of StageProgress, stage: integer?, cloudOnDevice: integer }
-    type StageProgress = { done: integer, total: integer, cloudDone: integer, cloudTotal: integer } — one per kind, in IndexOrder's order (documents, pictures, audio, video); cloudTotal counts the online-only files the pass handed to the cloud
+    type IndexStatus = { state: IndexState, phase: Phase, frequentDone: integer, frequentTotal: integer, allDone: integer, allTotal: integer, discoveryComplete: boolean, sample: PressureSample?, indexedByKind: map of FileKind to integer, frequentStages: list of StageProgress, allStages: list of StageProgress, stage: integer?, cloudOnDevice: integer, recheckWalked: integer? } — recheckWalked counts the files a quiet re-walk has looked at, nothing when none runs
+    type StageProgress = { done: integer, total: integer, cloudDone: integer, cloudTotal: integer } — one per kind, in IndexOrder's order (documents, pictures, audio, video); cloudTotal counts the files in cloud folders the pass found (and any other online-only file it handed to the cloud), cloudDone those of them that are done
     type StageStatus = "done" | "now" | "paused" | "next" | "queued"
     type StageTexts = { name: text, step: text, status: StageStatus, statusText: text, counts: text, percent: text, fraction: number, cloud: text? }
     type PressureSample = { cpuPercent: number, diskBusyPercent: number?, diskBytesPerSecond: number?, gpuPercent: number? }
@@ -17,7 +17,8 @@ node IndexStatusText : fn   level: system
     statusTexts(status: IndexStatus, maxCpu: number, maxDisk: number, maxGpu: number = 100) -> StatusTexts
     openPhase(status: IndexStatus) -> "frequent" | "all" — "frequent" while Phase 1 is not complete, else "all"
     stageTexts(status: IndexStatus) -> list of StageTexts — the open phase's four stages
-    cloudTexts(status: IndexStatus) -> { count: text, fraction: number, onDevice: text? }? — nothing when the open phase handed no file to the cloud
+    cloudTexts(status: IndexStatus) -> { count: text, fraction: number, onDevice: text? }? — nothing when the open phase has no file in a cloud folder
+    phaseIntro(status: IndexStatus) -> text — the line above the open phase's stages
     percent(fraction: number) -> text — whole percent, rounded toward zero
     throughput(bytesPerSecond: number) -> text — MB/s with one decimal under 10, whole from 10
     The panel shows unless the state is "upToDate"; the paused banner shows for the three paused states.
@@ -33,7 +34,11 @@ node IndexStatusText : fn   level: system
       after the total while Phase 2's walk is still counting; its percentage is rounded down (100% for a done stage
       with no files); its cloud text shows only when its cloudTotal is above 0.
     Phase 2's caption word is "indexing" while running in Phase 2, or after it while new files are indexed (allDone
-      below allTotal); "queued" while starting or otherwise running; "paused", "stopped" (no model) or "done".
+      below allTotal); "checking for changes" while running after it with a quiet re-walk under way (recheckWalked);
+      "updating changed files" while otherwise running after it; "queued" while starting, or running before Phase 2;
+      "paused", "stopped" (no model) or "done".
+    The line above the stages is Phase 1's intro for Phase 1; for Phase 2 it is the re-walk's line while one runs, in
+      any state, and Phase 2's intro otherwise.
     The CPU text is the whole computer's use, rounded; the disk text is the throughput when known, else the busy
       percent; the disk meter fills by busy time when known, else by throughput against 150 MB/s, and its tick shows
       only with busy time. A meter is "high" over its limit.
@@ -46,7 +51,11 @@ node IndexStatusText : fn   level: system
       throughput(0) => "0 MB/s"
       statusTexts({ state: "running", phase: "all", frequentDone: 0, frequentTotal: 0, allDone: 26, allTotal: 27, discoveryComplete: true, … }, 30, 25).allCaption => "26 of 27 · indexing"
       statusTexts({ state: "running", phase: "all", allDone: 0, allTotal: 0, discoveryComplete: false, … }, 30, 25).allCaption => "0 of 0+ · indexing"
-      statusTexts({ state: "running", phase: "incremental", allDone: 0, allTotal: 0, discoveryComplete: true, … }, 30, 25).allCaption => "0 of 0 · queued"
+      statusTexts({ state: "running", phase: "incremental", allDone: 0, allTotal: 0, discoveryComplete: true, … }, 30, 25).allCaption => "0 of 0 · updating changed files"
+      statusTexts({ state: "starting", phase: "frequent", allDone: 0, allTotal: 0, discoveryComplete: false, … }, 30, 25).allCaption => "0 of 0+ · queued"
+      statusTexts({ state: "running", phase: "incremental", frequentDone: 395, frequentTotal: 395, allDone: 83333, allTotal: 83333, discoveryComplete: true, recheckWalked: 1204, … }, 30, 25).allCaption => "83,333 of 83,333 · checking for changes"
+      phaseIntro({ state: "running", phase: "incremental", frequentDone: 395, frequentTotal: 395, allDone: 83333, allTotal: 83333, recheckWalked: 1204, … }) => "Checking for changes since last time · 1,204 of 83,333 files looked at"
+      phaseIntro({ state: "running", phase: "all", frequentDone: 4, frequentTotal: 4, allDone: 3, allTotal: 9, recheckWalked: nothing, … }) => "Everything else, in the same order."
       statusTexts({ state: "pausedByUser", allDone: 26, allTotal: 27, … }, 30, 25).shortState => "Paused by you"
       statusTexts({ state: "pausedByUser", allDone: 26, allTotal: 27, … }, 30, 25).banner => "Indexing paused — 96% of your files are searchable"
       statusTexts({ state: "running", frequentDone: 0, frequentTotal: 0, phase: "all", … }, 30, 25).frequentFiles => "0 / 0 files"
@@ -64,7 +73,7 @@ node IndexStatusText : fn   level: system
       statusTexts({ state: "running", phase: "incremental", allDone: 1, allTotal: 2, discoveryComplete: true, … }, 30, 25).allCaption => "1 of 2 · indexing"
       stageTexts({ state: "pausedByUser", phase: "frequent", frequentDone: 0, frequentTotal: 0, frequentStages: [{ done: 0, total: 0, … }, { done: 0, total: 0, … }, { done: 0, total: 0, … }, { done: 0, total: 0, … }], stage: nothing, … })[0].status => "queued"
       stageTexts({ state: "running", phase: "frequent", frequentDone: 1, frequentTotal: 6, frequentStages: [{ done: 1, total: 4, … }, { done: 0, total: 2, … }, { done: 0, total: 0, … }, { done: 0, total: 0, … }], stage: 0, … })[1].status => "next"
-      cloudTexts({ phase: "all", allStages: [{ cloudDone: 2, cloudTotal: 5, … }, { cloudDone: 1, cloudTotal: 7, … }, { cloudDone: 0, cloudTotal: 0, … }, { cloudDone: 0, cloudTotal: 0, … }], cloudOnDevice: 4, … }) => { count: "3 of 12 online-only files indexed", fraction: 0.25, onDevice: "4 on this device for now" }
+      cloudTexts({ phase: "all", allStages: [{ cloudDone: 2, cloudTotal: 5, … }, { cloudDone: 1, cloudTotal: 7, … }, { cloudDone: 0, cloudTotal: 0, … }, { cloudDone: 0, cloudTotal: 0, … }], cloudOnDevice: 4, … }) => { count: "3 of 12 cloud files indexed", fraction: 0.25, onDevice: "4 on this device for now" }
       cloudTexts({ phase: "all", allStages: [{ cloudTotal: 0, … }, …], … }) => nothing
   how
     decide percentages round toward zero

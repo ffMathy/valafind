@@ -666,6 +666,15 @@
   <data name="IndexPhase2Intro" xml:space="preserve">
     <value>বাকি সব, একই ক্রমে।</value>
   </data>
+  <data name="PhaseChecking" xml:space="preserve">
+    <value>পরিবর্তন খোঁজা হচ্ছে</value>
+  </data>
+  <data name="PhaseUpdating" xml:space="preserve">
+    <value>পরিবর্তিত ফাইল হালনাগাদ হচ্ছে</value>
+  </data>
+  <data name="IndexPhase2Checking" xml:space="preserve">
+    <value>গতবারের পর থেকে পরিবর্তন খোঁজা হচ্ছে · {1}টির মধ্যে {0}টি ফাইল দেখা হয়েছে</value>
+  </data>
   <data name="IndexTabNow" xml:space="preserve">
     <value>এখন</value>
   </data>
@@ -703,10 +712,10 @@
     <value>ক্লাউড থেকে {1}টির মধ্যে {0}টি</value>
   </data>
   <data name="IndexCloudCount" xml:space="preserve">
-    <value>শুধু-অনলাইন {1}টির মধ্যে {0}টি ফাইল ইনডেক্স হয়েছে</value>
+    <value>ক্লাউডের {1}টির মধ্যে {0}টি ফাইল ইনডেক্স হয়েছে</value>
   </data>
   <data name="IndexCloudExplain" xml:space="preserve">
-    <value>প্রতিটি একবার ডাউনলোড করে পড়া হয়, তারপর আবার শুধু-অনলাইন করা হয়।</value>
+    <value>শুধু-অনলাইন ফাইল একবার ডাউনলোড করে পড়া হয়, তারপর আবার শুধু-অনলাইন করা হয়।</value>
   </data>
   <data name="IndexCloudOnDevice" xml:space="preserve">
     <value>এখন এই ডিভাইসে {0}টি</value>

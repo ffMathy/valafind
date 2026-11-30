@@ -8,7 +8,7 @@ node CloudFiles : fn   level: system
   why   OneDrive Files On-Demand leaves most of a OneDrive folder online-only, so skipping those files left most of it
         out of the index; but indexing must never fill the disk, wait on the cloud, or change the user's files.   <- Indexing
   what
-    type CloudFilesSupport = { isOnlineOnly(path: text, attributes: integer) -> boolean, canDownload(path: text, size: integer, isMedia: boolean) -> boolean, requestDownload(path: text) -> CloudMark?, release(path: text, mark: CloudMark, requestedAt: time) -> boolean }
+    type CloudFilesSupport = { isInCloudFolder(path: text) -> boolean, isOnlineOnly(path: text, attributes: integer) -> boolean, canDownload(path: text, size: integer, isMedia: boolean) -> boolean, requestDownload(path: text) -> CloudMark?, release(path: text, mark: CloudMark, requestedAt: time) -> boolean }
     MAX_REQUESTED_FILES: integer = 1000
     BUDGET_FRACTION: number = 0.10 — of the drive's free space, counting what requested files already take
     STALL_TIMEOUT: duration = 3 min
@@ -25,6 +25,11 @@ node CloudFiles : fn   level: system
       withinSizeLimit(1073741824, true) => true
       withinSizeLimit(0, false) => false
     Online-only: on Windows the "offline" or "recall on data access" attribute; on macOS a dataless file.
+    Cloud folders, looked up once at start: the OneDrive folders (the OneDrive, OneDriveConsumer and OneDriveCommercial
+      variables and the home folder's folders named "OneDrive…"), every sync root Windows has registered for the
+      signed-in user, iCloud Drive ("iCloudDrive" in the home folder on Windows, ~/Library/Mobile Documents on macOS),
+      the folders in ~/Library/CloudStorage on macOS, and "Dropbox" in the home folder everywhere. A file is in a cloud
+      folder when one of them holds it, at any depth.
     A pass hands every online-only file to its own lane and goes on; the files on the device never wait for a download.
       The lane requests files ahead (Windows: "Always keep on this device"; macOS: start downloading), within the limits,
       gives each arrived file to a worker, which indexes it, and then gives it back on a release thread. Cloud work takes
@@ -43,6 +48,8 @@ node CloudFiles : fn   level: system
     A walk counts as complete only when the lane is empty, and the panel says indexing, not "Up to date", until then.
     Uninstalling gives back every recorded request once the running copy has quit.
   how
+    decide cloud folders are known by where they are, not by asking each file
+      because the panel counts every cloud file on each walk, and a walk must not stat unchanged files
     decide download, index, and make online-only again
       because the files must be searchable without staying on the disk (PR #18)
     decide a separate lane with at most half the free workers
