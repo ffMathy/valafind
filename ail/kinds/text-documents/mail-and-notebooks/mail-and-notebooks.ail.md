@@ -1,7 +1,7 @@
 # E-mail and notebooks
 
 Saved e-mail (.eml), mailboxes (.mbox) and Jupyter notebooks (.ipynb) are found by what they say: a message by its
-headers and body, a notebook by its cells.
+headers and body, a notebook by its cells. The mail that mail apps keep on the computer is in Mail apps.
 
 ```ail
 node MailAndNotebooks : flow   level: experience
@@ -12,6 +12,8 @@ node MailAndNotebooks : flow   level: experience
       body: the plain text when it has one, otherwise its web-page body as text. Attachments are not read.
     A mailbox gives its messages one after another, up to 500 messages or the 32,000 characters.
     Outlook's .msg files are found by their name only.
+    The mail that Apple Mail, Outlook for Mac, Thunderbird, Evolution and KMail keep on the computer is found the same
+      way, without saving it as a file first (see mail apps).
     A notebook gives the text of its Markdown, code and raw cells in order, a blank line apart; what the cells
       printed or drew is left out.
     Scenario: an e-mail is found by its subject and body
@@ -39,6 +41,7 @@ node MailAndNotebooks : flow   level: experience
     decide notebook outputs are left out
       because they are often large, binary or noisy (NotebookExtractor)
   uses      FormatRules
+  children  MailApps
   sources
     README.md, "What gets indexed" (e-mail .eml, .mbox and Jupyter notebooks)
     driven on Linux (Xvfb, openbox) 2026-11-25: an .eml, an .mbox and an .ipynb made with checks/e2e/kinds/make-file.py, saved and searched

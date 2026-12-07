@@ -96,7 +96,8 @@ public sealed class UserFileDiscovery : IFileDiscovery, IFileStatDiscovery
         {
             isDirectory = false;
         }
-        return _rules.IsExcluded(full, isDirectory);
+        // A folder on the way to a mail store or cloud folder inside a skipped one is in scope only for what leads there.
+        return !(isDirectory && _rules.LeadsToAllowed(full)) && _rules.IsExcluded(full, isDirectory);
     }
 
     /// <summary>Filesystem-free pre-filter for watcher events (see <see cref="ExclusionRules.IsExcludedByNameOnly"/>).</summary>
@@ -128,7 +129,11 @@ public sealed class UserFileDiscovery : IFileDiscovery, IFileStatDiscovery
     {
         var full = Path.GetFullPath(directory);
         if (_rules.IsExcluded(full, isDirectory: true))
-            return [];
+        {
+            // A skipped folder on the way to a mail store or cloud folder: walk only those inside it.
+            var inside = _rules.AllowedPrefixes.Where(a => _rules.IsUnder(a, _rules.Normalize(full)) && DirectoryExists(a)).ToArray();
+            return inside.Length == 0 ? [] : Walk(inside, int.MaxValue, cancellationToken).Select(e => e.Path);
+        }
         return Walk([full], int.MaxValue, cancellationToken).Select(e => e.Path);
     }
 
@@ -186,7 +191,7 @@ public sealed class UserFileDiscovery : IFileDiscovery, IFileStatDiscovery
                 {
                     directories.Add(entry.Path);
                 }
-                else if (entry.Length > 0 && !_rules.IsExcludedFileName(entry.Name))
+                else if (entry.Length > 0 && !_rules.IsExcludedFile(directory, entry.Name))
                 {
                     files.Add(new WalkEntry(entry.Path, entry.Length, entry.Write, entry.Access));
                 }

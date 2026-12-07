@@ -112,7 +112,9 @@ public class InotifyTreeWatcherTests
             });
         await coordinator.StartAsync(TestContext.Current.CancellationToken);
         await WaitFor(() => coordinator.Status.State == IndexingState.UpToDate, "up to date");
-        Assert.Equal(2, await coordinator.WaitForWatchersAsync()); // home and home/docs
+        // home and home/docs, plus home/.local and home/.local/share on the way to Evolution's mail store (see
+        // MailStores), so the store is seen once Evolution creates it; none of the 30 folders beside it.
+        Assert.Equal(4, await coordinator.WaitForWatchersAsync());
     }
 
     [Fact]

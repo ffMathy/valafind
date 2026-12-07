@@ -45,6 +45,11 @@ public sealed class MetadataOnlyExtractor : ITextExtractor
             return kind;
         }
 
+        if (Indexing.MailStores.KindOf(path) is not null)
+        {
+            return FileKind.Mail;
+        }
+
         if (ExtractionIO.HasExtension(path, ".dot", ".docm", ".dotx", ".ott"))
         {
             return FileKind.Document;
