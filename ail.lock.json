@@ -184,7 +184,8 @@
       "spec": "6d001b1580477784576267f805b21b699b3c0f2325f7512cdc323376b9580c01",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "shots": "555193b5dbdaded349a57701485a5e35208e612007d13109240159f30b4d7daa"
     },
     "IndexStatusText": {
       "hash": "c0c397a577ffb73a1c3edd974cba57e3e94692d5060f87df07f28b1b7a04b9b6",
@@ -464,7 +465,8 @@
       "spec": "5291cf55cdf0a097d659b7427bfa8967d176c26ed90f2258f579c8425d0f7f5d",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "shots": "3d3a64f0cade75bc7993492a322c2e2f3bc20369fd916b422698aa237132d897"
     },
     "ShortcutRules": {
       "hash": "31b50e83be5ef49c7902784546d1d96157d968e574a4d86bd3d4ef29e4d60962",
@@ -620,11 +622,11 @@
   "hand": {
     "Audio": {
       "shots": "a36f769b51c4a86d",
-      "look": "6309d85a4b6b692818a98e06839f4454455aaf5234af475454dab2d037d7db17"
+      "look": "4d9584e57453b4f4a83dc405aead663d989f7ee373819bb1d7657cfbcee0415d"
     },
     "DetailsPane": {
       "shots": "d76b137f340a14a3",
-      "look": "98e4340f585e87453b78e90b75d78d3d1aa6e3388bdc616a51dcb35924d4a066"
+      "look": "90c79049cc1748a7a8368a7d1777ea9212dfeafc78ee95a980cb929fda74ad44"
     },
     "IndexPanel": {
       "shots": "a9126606200941ae",
@@ -632,35 +634,35 @@
     },
     "Languages": {
       "shots": "2e9621cd94ac9311",
-      "look": "e960a8683802176bfc2adaa3c821a22c789f77fc6d379805a94f60261b508099"
+      "look": "88d886aa21a3e8acdd06b5726517acd694bddf101fc07c6aabebb037da5005e9"
     },
     "LauncherLayout": {
       "shots": "bf066247093bdbcc",
-      "look": "9b166cd4693ebc9e3b4dbb4ee5250676501fa121efafcfe6a3a123a8e4a13dca"
+      "look": "970d02e0310419d2280dc87083bcc3bb471926c44c0ff0d2859aaba1cc9dd0cc"
     },
     "LauncherMessages": {
       "shots": "a8e280d5d3ce5002",
-      "look": "1e0cf1068b11a9071b87d945456f177f4af35e850af680667c2792cf2dd5a61c"
+      "look": "3ec631c0011f7865240d3fc64fa03f29bde0c49639edbff9c36cd6bf79e13f19"
     },
     "ModelSetup": {
       "shots": "0a39980cee3a6a8b",
-      "look": "42226d50d9f184221b5ead000db3bb9fc562ba75c0114d6d53d45712e1c51eca"
+      "look": "45a59ab6829341959ee612fe921c36b69fd9eb94e515ef3a6e4d4e6d511d5648"
     },
     "NameOnly": {
       "shots": "2c6aad5ae09adfbb",
-      "look": "a75a74e9076caaee637c1ac00ee244bc72f8b634e4ca24c4c0fa6da9d0a64c21"
+      "look": "e321163c08b5bc33a111f97f1e13c3349d259772ab6c20205f1073e86b741e10"
     },
     "NarrowResults": {
       "shots": "3e03f81817a9d529",
-      "look": "88ef421791bbb5f61d60d8acc4190df69968df201fd44b689d50976a65c34f57"
+      "look": "d0022bac2261a4dadbd5002ba5f0998375903bf547b0157ec73a4c617eb2bb73"
     },
     "Pictures": {
       "shots": "47a3987c5577b814",
-      "look": "b93dbd57ad237ed751e4dd553e574854d2c8b80ec361be7aad5628626cf1451f"
+      "look": "d80e2b1d1303b43df00e350fb94523e2b2ca41fa6c69c64e67ea508938041e35"
     },
     "ResultRow": {
       "shots": "41d01da04459338d",
-      "look": "200fa9bf927cd0a1b2a0aeda21237bc7257bb064191885d6725b96e55176b216"
+      "look": "cf09553e7f2db3d4c0e7588e773c5c6733f52dab4fa70d50ae6c2dd51ef230c9"
     },
     "SettingsWindow": {
       "shots": "f3c4a441129a85ca",
@@ -668,15 +670,15 @@
     },
     "TextSniffing": {
       "shots": "9e6c9f9936d358b8",
-      "look": "c40e341aab1dcd66c2ab6ea46d02a75efc28b77532c2e99785c6508572f8fe9c"
+      "look": "027f359db25ba536e2b3167a3081b6dec9a0a1165d8b6d56aa6c981231deb74e"
     },
     "UiFlavours": {
       "shots": "7f4ee6082d774ca1",
-      "look": "75a3b4ffaf587174fb309648aef1bf7b7ca222f16de9bc0ed4fd814b94033899"
+      "look": "37e1636e14d769faa9dba958ed843adc1ec04d596362c32ac9da6fade22813a0"
     },
     "Video": {
       "shots": "d38351e57209fb68",
-      "look": "22544278c2609fca745068c95588e6864853e664a7c484e8035fce091aa32fe9"
+      "look": "56287bd42a28c374205c9c489d75d03c9f5e8ab269fed5f939e34a73ecdd43a7"
     }
   },
   "checked": {
