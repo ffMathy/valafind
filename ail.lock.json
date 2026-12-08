@@ -683,7 +683,7 @@
   },
   "checked": {
     "ActOnResult": {
-      "key": "ba617b7ecaa43482ee7814e9622831519bb03a9fbd73cd7247347cf2d92db38b",
+      "key": "fff2ebdc5121ed8c691d6210a7f23213c2c87c1fce81d2b48874f0f78da31587",
       "e2e": [
         "Enter opens the chosen file and closes the launcher",
         "Ctrl+Enter shows the file in the file manager",
@@ -701,7 +701,7 @@
       "key": "fd3f5009e0dc95cc392011f725176b6fb90866f16601040a61fe398f74b21cd0"
     },
     "Audio": {
-      "key": "754329364f329eb3f0b9a1ba3381e9a3b8535ac821c906943f35404bf0fcd6da",
+      "key": "390ee3e9906a62b2d6ffdc8d0b98b02114d5ae904493f2c9e3451ec4c0edad11",
       "e2e": [
         "a recording is found by what is said in it",
         "MP3 and FLAC recordings are read too",
@@ -760,7 +760,7 @@
       "key": "6dd9d9da75aa16585418d9fc8b970b4d7ebfd4170f5bb7508c5259442168bbee"
     },
     "DetailsPane": {
-      "key": "f289e306da1c2841cb9f97f1526b821902eb8ca7ab81e179bbaffb1c75481b9b"
+      "key": "f08e36f15bf72ac34754c49a6974fb4a578f04d34b60ec1f4402ada49d0d9ea1"
     },
     "DocumentReading": {
       "key": "8fffa12fe5bdc44841319d405af563a839162a2c6963efd28be1c9c4575fc6de"
@@ -811,7 +811,7 @@
       "key": "f34f61310e6db6f9e2d9d287ce3995de2f46420749911259e57fc8257c13418b"
     },
     "Languages": {
-      "key": "afbe141ed99803bd5a7dd3aa6b2ae4c63dc51294bf8de4b9f8957d6beec56f07"
+      "key": "4c6c7082a9d9f88697dd897f1ab6f21a1bf950a8b1f1e8392b99bc8ce296e07b"
     },
     "LauncherKeys": {
       "key": "3acebc50d0fa7e2d1332c8616dda1667f0d1013856cd1e7f14f6b7adb8e3fcf9",
@@ -824,10 +824,10 @@
       ]
     },
     "LauncherLayout": {
-      "key": "3129ffcb6da1e9e990e24556b8f6115c554a54e354fb3b1779eb55e65fb4110a"
+      "key": "0c5bf46aaa09f09954e14bfd417e290031f060dcf9940950d1f3a6f663957291"
     },
     "LauncherMessages": {
-      "key": "86720d1ea93d3890cfdd2f99d11ec935e9ed3df795159073a769471804935731"
+      "key": "b1b82db61db7546e403563ed103bb1699f8b1d7a09d572f5f67e985e6047e62e"
     },
     "LauncherPlacement": {
       "key": "f37915b0dd76fb65b95c6ab3d7a4b39ebe9116a5bb9526ce474bbb3cc2456f45"
@@ -870,14 +870,14 @@
       "key": "69fd8a0d309bb678d3bac24d96f59e2d2bdcfa4a3d0543cd73cde6482a6338f0"
     },
     "ModelSetup": {
-      "key": "6d2cf43c20fd06861deb39c504d0735204e2fb9a051c545a4255de01d7693e1e",
+      "key": "9e84f04399292fb85bd14b9d1de12ec91c88730bf1d60921fcd9bf926bace151",
       "e2e": [
         "without the model the launcher shows the command that installs it",
         "the model is noticed without a restart"
       ]
     },
     "NameOnly": {
-      "key": "b5e65d9a429148f56d3141a3cf065c67f45b3201f225efa326499791fca81d64",
+      "key": "e1374e1b98d0cef8cc6725e02e4c581b7fabefaceb04da4f9aba7ae07bcd6a20",
       "e2e": [
         "an archive is found by its name, not by what is in it",
         "an old Word file is found by its name only",
@@ -923,7 +923,7 @@
       "key": "c914f4dff7c0f01379d159c3c0ad350b78f59c6442e919f2c4aacfe08ace4de7"
     },
     "Pacing": {
-      "key": "1ca69ac68605b77a5a3f51f18409359cad8fa6bff18306f82eb20b2d969fe35e",
+      "key": "ae076ee7285bd15c3de45a18c7200784c4877687b919608d617a0038147e4068",
       "e2e": [
         "the meters mark the targets of the default limits",
         "a higher processor limit moves the CPU target",
@@ -937,7 +937,7 @@
       "key": "89008e1e3b8dab79e24ee4bfe2824c46c4d2752b65f68db8a5a0ace643f82cec"
     },
     "Pictures": {
-      "key": "70569a1a2c7076d70d184ebc066191ac2efbe8e8aa95679ba75f2c111eebc0c0",
+      "key": "241d7e154ec117b5e25bdc54fa9f54df91808da6a90be45db6e42cbf00a0a0a8",
       "e2e": [
         "a picture is found by what it shows",
         "a picture is found by the words written in it",
@@ -958,7 +958,7 @@
       "key": "59002fb8e979acadafde8b15ecfdd9201a27fc79e6d01f7857fffbc40b97b6ba"
     },
     "ResultRow": {
-      "key": "50f30495724d2741b3ffe929a9593fb80370efd9291475a24daf8bc5c0636cc8"
+      "key": "89c216c92d87559f6bfca9174c40b1820139fa1e93f153dab5455cecb4eeb713"
     },
     "RunScheduler": {
       "key": "926712435a5c63726470ade0b3d4b99d0e69efd2d32ddc3b112f7aed54cef0c1"
@@ -1022,7 +1022,7 @@
       ]
     },
     "TextSniffing": {
-      "key": "5ffd5ff9a8272897c3a88ca4c4fb6acabe0f39c7a87414918e0b15d868a08647",
+      "key": "3752ccd52bbff39573e99138c7aea1cd736201b07ace219d8451c7f98a6371f6",
       "e2e": [
         "a text file without an extension is read",
         "a UTF-16 text file without a byte order mark is read",
@@ -1046,7 +1046,7 @@
       ]
     },
     "UiFlavours": {
-      "key": "a7e3dd73ca40ca3a2126e1a69cf266d1417338de82a25b6f737364b6921058cf"
+      "key": "1b4773ef39c52faab5543aba715b1d2d30748c77376709b35ed4c45b3d021002"
     },
     "Valafind": {
       "key": "c8778947a5f6005b41811480ce1a64711e6e2b5a77c84fe7cbfcc7e10ebc1371"
@@ -1055,7 +1055,7 @@
       "key": "a93939dc1f01933f400adb08636ab86706da7a34f338df1a2d287fc4f4bf055c"
     },
     "Video": {
-      "key": "df806e2bba65883db571485725c43d0000f88ffc09b6cc3db2cc69d9fc86ed1b",
+      "key": "5591147d88f12f1fec1d693bf3887e1d3c71fcd7c8cd4145f973880d5044efbd",
       "e2e": [
         "a video is found by what its pictures show",
         "a video is found by what is said in it"
