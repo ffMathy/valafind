@@ -517,7 +517,7 @@
     <value>Đặt lại</value>
   </data>
   <data name="SettingsRootsHint" xml:space="preserve">
-    <value>Chỉ các thư mục được liệt kê ở đây mới được lập chỉ mục — mặc định là thư mục nhà của bạn. Thêm ổ đĩa khác, ổ đĩa ngoài hoặc thư mục mạng bằng “Thêm thư mục…”. Việc thêm thư mục sẽ thay thế mặc định, vì vậy hãy thêm cả thư mục nhà nếu bạn vẫn muốn lập chỉ mục nó.</value>
+    <value>Chỉ các thư mục được liệt kê ở đây mới được lập chỉ mục — mặc định là thư mục nhà của bạn. Thêm ổ đĩa khác, ổ đĩa ngoài hoặc thư mục mạng bằng “Thêm thư mục…”.</value>
   </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>Khởi động Valafind khi tôi đăng nhập</value>

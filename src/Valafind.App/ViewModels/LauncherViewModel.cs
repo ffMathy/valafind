@@ -266,7 +266,8 @@ public sealed partial class LauncherViewModel : ObservableObject, IDisposable
             Phase2Text = Loc.Format(Strings.IndexPhase2, IndexScopeText);
             return;
         }
-        if (roots.Count == 0)
+        // The home folder listed on its own (as the first start lists it) reads the same as the default.
+        if (roots.Count == 0 || (roots.Count == 1 && SettingsViewModel.IsSameFolder(roots[0], _home)))
         {
             IndexScopeText = Strings.ScopeHomeFolder;
             IndexScopeShortText = Strings.ScopeHome;

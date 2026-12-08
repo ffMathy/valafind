@@ -137,6 +137,28 @@ public sealed partial class SettingsViewModel : ObservableObject
     /// <summary>Empty-state row: "Your home folder (/home/me)", or in the macOS App Sandbox, a prompt to add folders.</summary>
     public string RootsEmptyText => _foldersNeedGrant ? Strings.SettingsNoFoldersRow : Loc.Format(Strings.SettingsHomeFolderRow, _home);
 
+    /// <summary>The home folder, to name it in the list of folders.</summary>
+    public string HomeFolder => _home;
+
+    /// <summary>A listed folder's title: the home folder reads "Your home folder ({path})", like the empty state;
+    /// any other folder is its path. Values: the folder, then <see cref="HomeFolder"/>.</summary>
+    public static Avalonia.Data.Converters.FuncMultiValueConverter<string?, string> RootTitle { get; } =
+        new(values =>
+        {
+            var list = values.ToList();
+            var root = list.Count > 0 ? list[0] ?? string.Empty : string.Empty;
+            var home = list.Count > 1 ? list[1] : null;
+            return IsSameFolder(root, home) ? Loc.Format(Strings.SettingsHomeFolderRow, root) : root;
+        });
+
+    internal static bool IsSameFolder(string? a, string? b)
+    {
+        if (string.IsNullOrWhiteSpace(a) || string.IsNullOrWhiteSpace(b))
+            return false;
+        var comparison = OperatingSystem.IsLinux() ? StringComparison.Ordinal : StringComparison.OrdinalIgnoreCase;
+        return string.Equals(Path.TrimEndingDirectorySeparator(a.Trim()), Path.TrimEndingDirectorySeparator(b.Trim()), comparison);
+    }
+
     /// <summary>Explains what is (not) covered and how to add more.</summary>
     public string RootsHint => _foldersNeedGrant ? Strings.SettingsRootsHintSandbox : Strings.SettingsRootsHint;
 

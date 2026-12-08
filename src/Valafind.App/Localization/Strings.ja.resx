@@ -517,7 +517,7 @@
     <value>リセット</value>
   </data>
   <data name="SettingsRootsHint" xml:space="preserve">
-    <value>ここに表示されているフォルダのみがインデックス対象です（デフォルトはホームフォルダ）。ほかのドライブ、外部ディスク、ネットワークフォルダは「フォルダを追加…」で追加できます。フォルダを追加するとデフォルトが置き換えられるため、ホームフォルダも引き続き対象にしたい場合は併せて追加してください。</value>
+    <value>ここに表示されているフォルダのみがインデックス対象です（デフォルトはホームフォルダ）。ほかのドライブ、外部ディスク、ネットワークフォルダは「フォルダを追加…」で追加できます。</value>
   </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>ログイン時に Valafind を起動</value>

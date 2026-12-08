@@ -493,6 +493,11 @@ public sealed class LauncherViewModelTests
         Assert.Equal("Home", vm.IndexScopeShortText);
         Assert.Equal("Everything in your home folder (~)", vm.IndexScopeDetail);
 
+        settings.Roots = ["/home/u"]; // listed, as a fresh install lists it
+        vm.RefreshIndexScope();
+        Assert.Equal("Home folder", vm.IndexScopeText);
+        Assert.Equal("Everything in your home folder (~)", vm.IndexScopeDetail);
+
         settings.Roots = ["/home/u/Documents"];
         vm.RefreshIndexScope();
         Assert.Equal("Documents", vm.IndexScopeText);

@@ -572,6 +572,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
             _phase = IndexPhase.Incremental;
             Interlocked.Exchange(ref _recheckWalked, 0);
         }
+        _deferred.UncountAll();
         _gate.SetIdle(false);
         SetActivity(Activity.Working);
         IndexingLog.Phase2Started(_logger, _discovery.Roots.Count);
@@ -694,7 +695,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
                             }
                             if (rank > IndexOrder.Documents)
                             {
-                                _deferred.Add(rank, path, entryPhase);
+                                _deferred.Add(rank, path, entryPhase, countedByWalk: true);
                                 continue;
                             }
 
@@ -721,12 +722,13 @@ public sealed partial class IndexingCoordinator : IIndexingService
             for (var rank = IndexOrder.Images; rank <= IndexOrder.Videos; rank++)
             {
                 _stage = rank;
-                while (_deferred.TryTake(rank, out var path, out var phase))
+                while (_deferred.TryTake(rank, out var path, out var phase, out var countedByWalk))
                 {
                     cancellationToken.ThrowIfCancellationRequested();
                     DrainPending(cancellationToken);
-                    // A watcher change is not part of the walk's count.
-                    if (phase == entryPhase)
+                    // A watcher change is not part of the walk's count (during a quiet re-walk both are Incremental,
+                    // so the phase alone cannot tell them apart).
+                    if (countedByWalk)
                     {
                         var ticket = Ticket(rank, path);
                         Dispatch(path, phase, cancellationToken, () => CountDone(ticket), ticket is null ? null : ticket.Cloud);
@@ -753,7 +755,7 @@ public sealed partial class IndexingCoordinator : IIndexingService
         if (!visible)
         {
             Interlocked.Exchange(ref _allTotal, total);
-            Interlocked.Exchange(ref _allDone, Interlocked.Read(ref done));
+            Interlocked.Exchange(ref _allDone, Math.Min(Interlocked.Read(ref done), total));
             _allStages.SetComplete(walkedByStage, walkedCloudByStage);
             _discoveryComplete = true;
             Interlocked.Exchange(ref _recheckWalked, -1);
@@ -1989,9 +1991,13 @@ public sealed partial class IndexingCoordinator : IIndexingService
                 _ => _gate.State,
             };
         }
+        // Done never reads above total: the walk hands a batch over before counting its last file, and a watcher's
+        // file can finish just after a new pass reset the counts.
+        var frequentTotal = Interlocked.Read(ref _frequentTotal);
+        var allTotal = Interlocked.Read(ref _allTotal);
         return new IndexStatus(state, _phase,
-            Interlocked.Read(ref _frequentDone), Interlocked.Read(ref _frequentTotal),
-            Interlocked.Read(ref _allDone), Interlocked.Read(ref _allTotal),
+            Math.Min(Interlocked.Read(ref _frequentDone), frequentTotal), frequentTotal,
+            Math.Min(Interlocked.Read(ref _allDone), allTotal), allTotal,
             _discoveryComplete, _gate.LastSample, _activity == Activity.Working ? _currentFile : null)
         {
             IndexedByKind = FileCountsByKind(),

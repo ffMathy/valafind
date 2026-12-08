@@ -517,7 +517,7 @@
     <value>Nulstil</value>
   </data>
   <data name="SettingsRootsHint" xml:space="preserve">
-    <value>Kun de mapper, der står her, indekseres — som standard din hjemmemappe. Tilføj andre drev, eksterne diske eller netværksmapper med “Tilføj mappe…”. Når du tilføjer en mappe, erstatter den standarden, så tilføj også din hjemmemappe, hvis du stadig vil have den med.</value>
+    <value>Kun de mapper, der står her, indekseres — som standard din hjemmemappe. Tilføj andre drev, eksterne diske eller netværksmapper med “Tilføj mappe…”.</value>
   </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>Start Valafind, når jeg logger ind</value>

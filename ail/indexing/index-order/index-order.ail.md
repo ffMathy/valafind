@@ -31,7 +31,11 @@ node IndexOrder : fn   level: system
       2 s when one side has whole seconds) are counted done after one lookup for the whole batch. Documents are indexed
       as they are found; pictures, audio and video are kept and indexed afterwards, in that order. The next kind starts
       only when every file of the previous kind is done. Files Phase 1 indexed are unchanged, so they count as done.
-    A change reported by the watchers during a pass waits until the pass reaches its kind.
+    A change reported by the watchers during a pass waits until the pass reaches its kind. It is not one of the walk's
+      files: it never counts towards the walk's done (also during a quiet re-walk); a file the walk finds while a
+      watcher's report of it waits is the walk's, and counts once.
+    examples
+      a quiet re-walk of notes.txt and plan.txt, and a new.jpg reported while it is on documents => afterwards 2 of 2
     Up to as many files as the pace allows are indexed at once (at most the number of processors, at most 8); audio
       and video are decoded one file at a time.
     A pass is recorded complete, with its file count and the time, only when its walk finished and the online-only files
@@ -50,6 +54,9 @@ node IndexOrder : fn   level: system
       because a new photo must not jump ahead of the documents (code comment)
     decide entries on an unavailable root are kept
       because the files are most likely still there and would all be embedded again when the drive comes back (code comment)
+    decide a waiting file remembers whether the walk found it, not the phase it came in
+      because a quiet re-walk and a watcher change are both "incremental", so the phase counted watcher files as the
+        walk's and the panel read more done than found ("293,420 of 281,309", owner, 2026-12-08)
     decide a restart before the walk is recorded complete walks again
       because no file found by the walk may be forgotten (PR #26)
   sources

@@ -164,6 +164,35 @@ public sealed class SettingsViewModelTests : IDisposable
     }
 
     [Fact]
+    public void AListedHomeFolderIsNamedLikeTheDefault()
+    {
+        var vm = new SettingsViewModel(new ValafindSettings { Roots = ["/home/u"] }, new FakeHost(), macOS: false, home: "/home/u");
+        Assert.False(vm.HasNoRoots);
+        Assert.Equal("/home/u", vm.HomeFolder);
+        var title = SettingsViewModel.RootTitle;
+        string? Title(string root) => (string?)title.Convert([root, vm.HomeFolder], typeof(string), null, System.Globalization.CultureInfo.InvariantCulture);
+        Assert.Equal("Your home folder (/home/u)", Title("/home/u"));
+        Assert.Equal("Your home folder (/home/u/)", Title("/home/u/"));
+        Assert.Equal("/media/u/Photos", Title("/media/u/Photos"));
+    }
+
+    [Fact]
+    public void AFreshInstallListsTheHomeFolder()
+    {
+        var fresh = new ValafindSettings();
+        Assert.True(Valafind.App.Services.AppHost.ListHomeFolder(fresh, foldersNeedGrant: false, "/home/u"));
+        Assert.Equal(["/home/u"], fresh.Roots);
+
+        var chosen = new ValafindSettings { Roots = ["/data"] };
+        Assert.False(Valafind.App.Services.AppHost.ListHomeFolder(chosen, foldersNeedGrant: false, "/home/u"));
+        Assert.Equal(["/data"], chosen.Roots);
+
+        var sandboxed = new ValafindSettings();
+        Assert.False(Valafind.App.Services.AppHost.ListHomeFolder(sandboxed, foldersNeedGrant: true, "/Users/u"));
+        Assert.Empty(sandboxed.Roots);
+    }
+
+    [Fact]
     public void FoldersShowTheHomeFolderWhenNoneAreListed()
     {
         var vm = new SettingsViewModel(new ValafindSettings(), new FakeHost(), macOS: false, home: "/home/u");

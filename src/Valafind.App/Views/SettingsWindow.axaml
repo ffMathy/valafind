@@ -207,8 +207,15 @@
                         <Border Classes="chip">
                           <c:StrokeIcon Data="{StaticResource VfIconFolder}" />
                         </Border>
-                        <TextBlock Grid.Column="1" Classes="title" Text="{Binding}" VerticalAlignment="Center"
-                                   TextWrapping="NoWrap" TextTrimming="PathSegmentEllipsis" />
+                        <TextBlock Grid.Column="1" Classes="title" VerticalAlignment="Center"
+                                   TextWrapping="NoWrap" TextTrimming="PathSegmentEllipsis">
+                          <TextBlock.Text>
+                            <MultiBinding Converter="{x:Static vm:SettingsViewModel.RootTitle}">
+                              <Binding />
+                              <Binding Path="$parent[ItemsControl].((vm:SettingsViewModel)DataContext).HomeFolder" />
+                            </MultiBinding>
+                          </TextBlock.Text>
+                        </TextBlock>
                         <Button Grid.Column="2" Content="{x:Static l:Strings.SettingsRemove}" VerticalAlignment="Center"
                                 Command="{Binding $parent[ItemsControl].((vm:SettingsViewModel)DataContext).RemoveRootCommand}"
                                 CommandParameter="{Binding}" />

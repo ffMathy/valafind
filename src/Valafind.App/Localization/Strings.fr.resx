@@ -517,7 +517,7 @@
     <value>Réinitialiser</value>
   </data>
   <data name="SettingsRootsHint" xml:space="preserve">
-    <value>Seuls les dossiers listés ici sont indexés — par défaut, votre dossier personnel. Ajoutez d’autres lecteurs, disques externes ou dossiers réseau avec « Ajouter un dossier… ». Ajouter un dossier remplace le choix par défaut : ajoutez donc aussi votre dossier personnel si vous le souhaitez toujours.</value>
+    <value>Seuls les dossiers listés ici sont indexés — par défaut, votre dossier personnel. Ajoutez d’autres lecteurs, disques externes ou dossiers réseau avec « Ajouter un dossier… ».</value>
   </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>Lancer Valafind à l’ouverture de session</value>

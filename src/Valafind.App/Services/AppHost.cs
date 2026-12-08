@@ -102,6 +102,21 @@ public sealed class AppHost : IAsyncDisposable
             }
         }
 
+        // A fresh install lists the home folder in the indexed folders, so the default is visible (and kept when the
+        // user adds a folder). Mac App Store copies index only folders the user picks.
+        var firstInstall = Installation.Startup is { IsInstalledCopy: true, FirstInstall: true };
+        if ((firstRun || firstInstall) && ListHomeFolder(settings, FolderAccess.IsRequired, AppPaths.UserHome) && !firstRun)
+        {
+            try
+            {
+                settings.Save();
+            }
+            catch (Exception e) when (e is IOException or UnauthorizedAccessException)
+            {
+                Log.PlatformCallFailed(loggerFactory.CreateLogger<AppHost>(), "save the home folder as an indexed folder", e);
+            }
+        }
+
         var flavor = UiFlavors.Detect();
         var services = new ServiceCollection()
             .AddSingleton(loggerFactory)
@@ -115,6 +130,16 @@ public sealed class AppHost : IAsyncDisposable
             })
             .BuildServiceProvider();
         return new AppHost(services, instance, startupCommand, firstRun);
+    }
+
+    /// <summary>Lists <paramref name="home"/> as the one indexed folder when none is listed (not where folders need the
+    /// user's grant). True when it changed the settings.</summary>
+    internal static bool ListHomeFolder(ValafindSettings settings, bool foldersNeedGrant, string home)
+    {
+        if (foldersNeedGrant || string.IsNullOrWhiteSpace(home) || settings.Roots.Any(r => !string.IsNullOrWhiteSpace(r)))
+            return false;
+        settings.Roots = [home];
+        return true;
     }
 
     /// <summary>The launcher view model (for tests and diagnostics).</summary>

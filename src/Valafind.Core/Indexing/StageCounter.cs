@@ -57,8 +57,11 @@ internal sealed class StageCounter
         var stages = new StageProgress[Stages];
         for (var i = 0; i < Stages; i++)
         {
-            stages[i] = new StageProgress(Interlocked.Read(ref _done[i]), Interlocked.Read(ref _total[i]),
-                Interlocked.Read(ref _cloudDone[i]), Interlocked.Read(ref _cloudTotal[i]));
+            // Done never reads above total (a file can be done a moment before its finding is counted).
+            var total = Interlocked.Read(ref _total[i]);
+            var cloudTotal = Interlocked.Read(ref _cloudTotal[i]);
+            stages[i] = new StageProgress(Math.Min(Interlocked.Read(ref _done[i]), total), total,
+                Math.Min(Interlocked.Read(ref _cloudDone[i]), cloudTotal), cloudTotal);
         }
         return stages;
     }
