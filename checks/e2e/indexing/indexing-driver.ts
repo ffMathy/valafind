@@ -176,7 +176,8 @@ export async function meterTooltip(label: "CPU" | "Disk"): Promise<string> {
   const x = Math.round(at.x + 48), y = Math.round(at.y);
   xdotool("mousemove", String(x), String(y));
   await sleep(1800);
-  const text = readRegion({ id: "root", x: x - 120, y: y + 4, width: 300, height: 40 });
+  // Wide enough that the tooltip's first letter is never cut off at the edge (it was read as "arget 22%").
+  const text = readRegion({ id: "root", x: x - 180, y: y + 4, width: 380, height: 40 });
   keepScreen();
   xdotool("mousemove", "5", "5");
   await sleep(300);

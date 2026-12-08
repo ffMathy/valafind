@@ -69,11 +69,12 @@ test("a folder added in Settings is indexed along with the home folder", async (
     const after = await searchUntilGone("old stone lighthouse keeper", `shelf-${id}`);
     expect(listed(after, `shelf-${id}`)).toBe(false);
   } finally {
-    // Leave Settings as they start: no folders listed, so the home folder is indexed.
+    // Leave Settings as they start: the home folder listed on its own, as a fresh install lists it.
     try {
       await closeLauncher();
       await openSettings();
       await removeAllFolders();
+      await addFolder(home());
       await saveSettings();
     } catch {
       // Already as they start.

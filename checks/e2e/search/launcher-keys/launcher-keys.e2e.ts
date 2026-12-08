@@ -64,7 +64,7 @@ test("the footer shows the keys", async () => {
   const footer = readPart(0, 746, 1220, 40);
   expect(footer).toMatch(/navigate/);
   expect(footer).toMatch(/open/);
-  expect(footer).toMatch(/Ctrl.{0,4}show ?in Files/);
+  expect(footer).toMatch(/Ctr[il1]{1,2}.{0,4}show ?in Files/); // OCR may read "Ctrl" as "Ctril"
   expect(footer).toMatch(/Tab preview/);
   keepScreen();
 }, 180_000);
