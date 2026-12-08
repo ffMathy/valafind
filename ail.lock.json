@@ -65,11 +65,12 @@
       "spec": "dab30beebb8cc5b900926ab738cf551b1e6d168e457150dc6b5d7be1fa947b9d"
     },
     "ChangeSettings": {
-      "hash": "1dfa5f397822e44a4ce94c56800a2a2cce48ddfa20a6a51e934ebb9b89a3351b",
+      "hash": "977f5440cde2e22149fac6139d63deec8dc50750d1e288ab2d320b062d7c87ce",
+      "spec": "1d3c666e3723dd297258ad6e2d1900a9022b8b2a0e9bd28d5f689884042181a2",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "15dd57a68ace3e55bcad0e6da39e23177e3db9f1fda24a8b4371330f2fdf659f"
+      "intent": "3014a1cd617517e5c4ad65b236bf423fa8c386e0d8b6b137c43cd5a2999fd446"
     },
     "CloudFiles": {
       "hash": "904f8a196d8a45a3b0c038f85ad9129471486fbe963e873e38f665637e971964",
@@ -173,40 +174,44 @@
       "spec": "1b254728ec545649dafc391e319edd8fde4064c1aef3f1e37597c07692a51454"
     },
     "IndexOrder": {
-      "hash": "ccc84920b66a56cb371738ff3f966f45690c962b7a3cb4427d67793215f21b32",
-      "spec": "73a4738c001ec71df6d9d19ea1d707583f535f7a9ae5063724878dfc5bcf3e84",
-      "files": {},
-      "by": "adopted",
-      "adopted": true
-    },
-    "IndexPanel": {
-      "hash": "555193b5dbdaded349a57701485a5e35208e612007d13109240159f30b4d7daa",
-      "spec": "6d001b1580477784576267f805b21b699b3c0f2325f7512cdc323376b9580c01",
+      "hash": "4cf0f7baf33959bfb3908811d59c0de510812f9f687e5dc820aac4ee2559f2f0",
+      "spec": "4cfb558a3cb0159124ecdd655e07e7509f472f165b8d3ec4a5aee6162a3763d4",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "shots": "555193b5dbdaded349a57701485a5e35208e612007d13109240159f30b4d7daa"
+      "intent": "d2b28acb728bb87870c08b7d55502b9aab706d2c4f6e057e1d8eb3cae8946d91"
+    },
+    "IndexPanel": {
+      "hash": "796042c7e6fa6a6ef827fff4e7a93cabe4e20052a1c5379aceb83ef2d6bd1734",
+      "spec": "38f64d512b7c887822c891a03e830b77a7c7080dd44e6dffa8a57eef5b42b144",
+      "files": {},
+      "by": "adopted",
+      "adopted": true,
+      "intent": "19742892fbdb78a0c3df2cbdf38903035951fad82fc6d59fcdc84f59e023c59b"
     },
     "IndexStatusText": {
-      "hash": "c0c397a577ffb73a1c3edd974cba57e3e94692d5060f87df07f28b1b7a04b9b6",
-      "spec": "40de730c54fa48802d208e87e4de663b1ab4f412afec4df348e1550ecb6ff078",
+      "hash": "06c243043c2175f0dba71bb9f3f2bf7db92a77d870c5b7aa4cd459625a948473",
+      "spec": "7ead3c0f72863006446ef4daba2bf3f76b28de17ed1fa8afef563bf7b343aa4a",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "a421f5d826d803270a5eaaabb3ca12abf78a05ba6a34a3cd1a1d6cfa80e177a2"
     },
     "KindsOfFiles": {
-      "hash": "82fbd0c3f48dd63b8f56a7bae7d32b796e7c76906e8bb3147c6b34d16b48a782",
-      "spec": "2f9419f3d9c7caf663449e38fb07b1b5a68fdb8c2d0544c0f061ccc64180477f",
+      "hash": "a3f01f026cbe3cffe4f43d45cea3b59886c9cad46b181d3f3f0d612a270550fc",
+      "spec": "49241e97e9ffd2d688f0b9c2a9038418c33e7aa7c7bd2c556d2caa4b22fbccb0",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "4b2826ee18a2b10046af3c04a2906d392b2dec017ae7699dcb5af610d7f153ad"
     },
     "KindTable": {
-      "hash": "f1ed573f39a7571783d8f4719a07b1649254431137dc6b75993fc00a97afd6f2",
-      "spec": "f4052247f4a31058b0ff457c75ee2656a5d1d57d5b7fddfc2303ebfe74b3e072",
+      "hash": "b5eeaf9cc35b49faa74c90656eff4de9e4705223202f0bdea1f877b93861253d",
+      "spec": "9b0de96238c9f7b93af17d05ba6373b7f691ea657bf7ccd519a0b354275e1989",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "626ab6603412012535ca05a40ffe47646b014202a7551f6c4790c74652b01134"
     },
     "LanguageRules": {
       "hash": "7294927762af6f4b4d33721169475144ce9c05653e42e5bcab926f8dc24816f2",
@@ -454,19 +459,20 @@
       "spec": "31d07c444c53412b256c2dcad2bbdd6138bb2a520dafeb41e2c95d5e90ffc691"
     },
     "SettingsFile": {
-      "hash": "450b3a477bb3b685f5c753afd93c2088a93ba044baed7862555be955ed44a1ee",
+      "hash": "a83f56a757b8f6cf4034098bc375abc9d36d2a3687279e5cf91a3dcb823a34d7",
+      "spec": "6dc7c470fe7b01c6d18861ff207a292971008d8d73ca90f85ea870b6cbaeda27",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "7ecba1d0e7b65df9422f99487a43efbf6127942e8b5ce49cef6833e08ce112e8"
+      "intent": "c62061650180007a03a687fd9374ce4023018058babf897973f76a71dfaaacd3"
     },
     "SettingsWindow": {
-      "hash": "3d3a64f0cade75bc7993492a322c2e2f3bc20369fd916b422698aa237132d897",
-      "spec": "5291cf55cdf0a097d659b7427bfa8967d176c26ed90f2258f579c8425d0f7f5d",
+      "hash": "6fae8723e2b4a9a06399b7c89b2568723a21b8999de47ad280d150b489a86106",
+      "spec": "8cf99f215f62ad77f7973140a377b578299114031837816c5dee8d8198237275",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "shots": "3d3a64f0cade75bc7993492a322c2e2f3bc20369fd916b422698aa237132d897"
+      "intent": "55f476ad79f21b20acda5a71cedfac35a742aa14c0decb507c56c061413c7ea1"
     },
     "ShortcutRules": {
       "hash": "31b50e83be5ef49c7902784546d1d96157d968e574a4d86bd3d4ef29e4d60962",
@@ -553,11 +559,12 @@
       "spec": "c05677afdfbd737e7c460a46bfc2665b79f79eaabafdc59b6c3634fa83bbba30"
     },
     "TrayMenu": {
-      "hash": "c4ad74ec649fc17ddd2bf883a8ff1ab665e3e451bc05de6852294e00a12e5ff5",
-      "spec": "57e0b0bf85f9fc69fc502eaca6387420df0121bb51fdb898c22d95bef88dfbf9",
+      "hash": "a21caeb0dcc964a43ccd3d35102cd53e396ebd50a872c605011a708968da02fd",
+      "spec": "f51c87c146283e43d8a3c93ff89ebc25fa55ce1175041022db5463acb72b966b",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "c1c3678668b68fdb2a100b6f92fb384aa89cc7134616bc6b9e646e590f354150"
     },
     "UiFlavours": {
       "hash": "b3197bd9f06e30e330c420776b12ef69b32fa8b8508deecd848d21fc8df9fd7e",
@@ -683,7 +690,7 @@
   },
   "checked": {
     "ActOnResult": {
-      "key": "fff2ebdc5121ed8c691d6210a7f23213c2c87c1fce81d2b48874f0f78da31587",
+      "key": "4e2714bc2c47b58b26b5edb5eba603eb9de82fe2c0e712eee59b89e1a45e61d1",
       "e2e": [
         "Enter opens the chosen file and closes the launcher",
         "Ctrl+Enter shows the file in the file manager",
@@ -695,10 +702,10 @@
       ]
     },
     "AppLog": {
-      "key": "7bcedf3c29adfebd9b64b616cd0e2bd8f44d5b51fbbabaad1bc16238c07494e0"
+      "key": "15644aa1985191bfb2e68c9f5fcf3ab01c33ef4b260c8513493432adbe775c25"
     },
     "AppShell": {
-      "key": "fd3f5009e0dc95cc392011f725176b6fb90866f16601040a61fe398f74b21cd0"
+      "key": "f559dcb3fdc005254685efa8ed8bfb090b7b95ce9602b2c875f8dde0ad592e75"
     },
     "Audio": {
       "key": "390ee3e9906a62b2d6ffdc8d0b98b02114d5ae904493f2c9e3451ec4c0edad11",
@@ -709,29 +716,29 @@
       ]
     },
     "AudioClips": {
-      "key": "c03396846f811af248dc46003688e38a086d3cf6fe3a6cb34f05768487591434"
+      "key": "9463c47b88e7069740646d8c4a49a9ee3b457af6377eb16de816a3bb2a5f07b5"
     },
     "AudioFeatures": {
-      "key": "cccb46bc483bd0d7f738091fdf95ffe5a32378ac2dea5a3d3f2e5064145ef236"
+      "key": "a641a7d5e8958ca7f819a6da4c4f726f555a793856caac1d92b3be78c6e1b685"
     },
     "AutoUpdate": {
-      "key": "85a7480e9c7c0c2627987923d0e693b88b057258a48f27c8e021e1eb9cb591a5"
+      "key": "68bb850e3cae30c1151f2e7cd54a9eb2ace582df3e6e86c2532235abe6ebe393"
     },
     "BundledModel": {
-      "key": "9409866f8f51334042d95f7434f4907db2915fe9a2e01fab2fe55ab2dc3ec68d"
+      "key": "70af1b1fa2af99e3982f5a6b191bc662f5ff3e9efa554c7831d9600819ce1ab5"
     },
     "ChangeRules": {
-      "key": "cf58566c3d22604ab066968672c1d04de60ee7b1ce41406b4f935b08c0fb2f0c"
+      "key": "de46e23ce983a64469507f91e5cee2dd069600e5bb7ef4099bef3cdd1a333413"
     },
     "ChangeSettings": {
-      "key": "c5cde36114b227c1ea31548e830e66497a4f382dd95f208c033899144ad671e1",
+      "key": "e33d2cb3bbbc6f3d9100ae318a95de6f9af6a2c48cc9452ce31f215f7df49118",
       "e2e": [
         "Save with a new shortcut moves the launcher to the new keys",
         "a shortcut that cannot be used keeps the window open with the reason",
         "Reset puts the default shortcut back",
         "Esc forgets a changed limit",
         "Save keeps a changed limit",
-        "adding a folder replaces the home folder in the list",
+        "adding a folder keeps the home folder in the list",
         "choosing another language says it applies at the next start",
         "choosing other dimensions warns that every file is indexed again",
         "Start Valafind when I log in adds an entry that starts it at sign-in",
@@ -740,10 +747,10 @@
       ]
     },
     "CloudFiles": {
-      "key": "4b2dbbf3bfa11c510798d739919848bac02d8ae9ba6e36f93733562b0cf6456f"
+      "key": "2042058a00ebb52cefc12bf4e35319a1f5a6fa7cd1a7bcf69580fa06638c8b55"
     },
     "CommandLine": {
-      "key": "7d3b11fe8a3c2e9b0d59243570e53d108659f4ef47107c4dc1285d65b73e0d91",
+      "key": "16b332093d7afc0cc14220b215f4ed372b7bda4da5cb638f76ce2e37e73f4875",
       "e2e": [
         "--toggle opens the launcher and closes it again",
         "--show opens the launcher",
@@ -754,67 +761,67 @@
       ]
     },
     "ComputeDevice": {
-      "key": "b3c3411844b7ae6692263249771003c7f6353c7e52b38aa2dfa51bb6a560751d"
+      "key": "c60bf2b55a984fe83a16077a9d6f1aef4fe8253446749a71b4dad0f9f5a3ced5"
     },
     "DataLocations": {
-      "key": "6dd9d9da75aa16585418d9fc8b970b4d7ebfd4170f5bb7508c5259442168bbee"
+      "key": "07a6bcd5f04abea29bc3152d307dc1d6cd8c4acfa029cfdb553e5a48872a8695"
     },
     "DetailsPane": {
       "key": "f08e36f15bf72ac34754c49a6974fb4a578f04d34b60ec1f4402ada49d0d9ea1"
     },
     "DocumentReading": {
-      "key": "8fffa12fe5bdc44841319d405af563a839162a2c6963efd28be1c9c4575fc6de"
+      "key": "7ddcb2bc594346e307036721cf067e4f48143a6591f0222be47893794a6729ff"
     },
     "EmbeddingInputs": {
-      "key": "24adfbd47e66dc1c5d09a0e36b20e59842640e210254dd2f7875a7e854d9d278"
+      "key": "88b1fd2eb0b2a7e9a37a1220237b07b30697bfa74c82c205a864013007254080"
     },
     "EmbeddingModel": {
-      "key": "60ce78d2f434c0a36c380532956cb758de01424d64d3dbfa2240bfc686a59de9"
+      "key": "1a3c20ee2679579e8e575e52d24f17f71c449a96bc97e0e68eca75578c7ac0d2"
     },
     "ExclusionRules": {
-      "key": "0a33584d1592d94cf05bcdb9fc0d814f8a3abbad56e8dc9305a77ed3d2301e97"
+      "key": "30e23c56a1af97f6b31646a1284d789d14b2115807e13985d8c42cbca7049984"
     },
     "FileDiscovery": {
-      "key": "75fa2efdecd2075d13e0685c93a2018ae3228d3e7de83b3357d0402d6e3c8a0d"
+      "key": "d67f2df753d9b415ada533e6f66d5cb0924f8b6fbb4ac8a6660f0f9156224c5c"
     },
     "FormatRules": {
-      "key": "04ee2b1e6a1bdf2e2a091d8171c1cd3025a361d88d48a788a37dbfc928f74253"
+      "key": "3ac018f585ea0f11babcf63e652f62fd44e5f945f77443adbfe1c5bec3ee32f2"
     },
     "FsEventsHistory": {
-      "key": "0aa9eb595112336a85e19d4a820f18ce4ea183ae0fce2f740755ad32441ba9d0"
+      "key": "42cc8c553eaddacb6c065e4cd9561ab647df9109d951c18958b4c0198ae61287"
     },
     "IndexDatabase": {
-      "key": "e75315327583743ded430d53663e661824864cc3ff533f9dfdd4b95e707c2b07"
+      "key": "b38b356cfa43b52b196007ccfee81c47d6329345f3fc7a48b3f76e499cc6dcc4"
     },
     "Indexing": {
-      "key": "27cc2cc10b9d8f692ebdec047584cac46712545161fae34543e15ede283005b3"
+      "key": "67090bbabc92349ae91480fd7db3e3f306e55354c036ed24538f87379afd9be9"
     },
     "IndexOrder": {
-      "key": "1a3a2d1d9adb8678dd58f4f95f8708add63f542a14557c9f89449d95c3b67329"
+      "key": "d22cdcd66ee9f9a90c10f9ac59e3db87374a97166095d50151e69feeaadb4253"
     },
     "IndexPanel": {
       "key": "947333c277c3db00422f0593ffd03711a0cce8fdc4cd72c1a36378f578e7c947"
     },
     "IndexStatusText": {
-      "key": "25e4bc9f5f17141631d9a8e09627153de3d9022e901d86e960d3de36399ef4e9"
+      "key": "12a486b5fee67d6dd2785de8c5cfb208a487149722adb384d8f06f2101116ca6"
     },
     "KindsOfFiles": {
-      "key": "aca57881874d69a577574209251d0ff997e337ee1adab7878a9b8ac14b494eba",
+      "key": "b3a21ba7018d86aeb0d55df87b81d5a945b80524740673d5233d6539541e8fd0",
       "e2e": [
         "a question finds files of every kind by what they hold"
       ]
     },
     "KindTable": {
-      "key": "8e21f9bff68909eb85a494fb8cb7173f5e4db70b341dfd27d32a5ef8dc2a163e"
+      "key": "56cca4c28c99ae0bfdf4549710c49adc9187134c0f212f002d800659886883bd"
     },
     "LanguageRules": {
-      "key": "f34f61310e6db6f9e2d9d287ce3995de2f46420749911259e57fc8257c13418b"
+      "key": "93d2752e9ccdcd0e210aa01d532247a8ade71c5b963f0aa54a5c01cedc946ef9"
     },
     "Languages": {
       "key": "4c6c7082a9d9f88697dd897f1ab6f21a1bf950a8b1f1e8392b99bc8ce296e07b"
     },
     "LauncherKeys": {
-      "key": "3acebc50d0fa7e2d1332c8616dda1667f0d1013856cd1e7f14f6b7adb8e3fcf9",
+      "key": "1bc1eec2f8211833eb1f62fddf58a7b24d617f34841202d1dbeda4d5e07487b2",
       "e2e": [
         "the first result is chosen as the results come",
         "Down and Up move through the results, stopping at both ends",
@@ -830,13 +837,13 @@
       "key": "b1b82db61db7546e403563ed103bb1699f8b1d7a09d572f5f67e985e6047e62e"
     },
     "LauncherPlacement": {
-      "key": "f37915b0dd76fb65b95c6ab3d7a4b39ebe9116a5bb9526ce474bbb3cc2456f45"
+      "key": "99f896e53cf3c35d3598bc302f0263d7a5cf1427c1ca7a945986c59a330f8a98"
     },
     "LauncherState": {
-      "key": "d532979f3fba031b8673ee38b1957bc96b8109875528673c3e59c11c31c42b08"
+      "key": "2635855a8c0f51d298fda0ae333db4fd6d1126e99b055c027531cc141a37a107"
     },
     "MailAndNotebooks": {
-      "key": "86badcebb07aceb707dbfdeccd73f62235ee1e06e8b8d2c082af5fca42e8aa1c",
+      "key": "91fc8cfe2b6765e99152e11f20fc9147acf116093b91aa9ce85c0e5b4b4070a8",
       "e2e": [
         "an e-mail is found by its subject and body",
         "every message in a mailbox file is searched",
@@ -844,7 +851,7 @@
       ]
     },
     "MailApps": {
-      "key": "17086a24317857f71f1959ea68b7f4ef4e999bc356e5b474207e6a16c81ad28f",
+      "key": "9966d99bf5cbace68079c0676777a0f2a844bdeedf64cf62314949255550b4d2",
       "e2e": [
         "a message in Thunderbird is found",
         "Thunderbird's newest message comes first",
@@ -852,22 +859,22 @@
       ]
     },
     "MailStores": {
-      "key": "e02a4ff9cf428cc8344dafa0557b129565fe8d47b05f3c09cefb921dd4cb56c3"
+      "key": "3d082c1ab75c4339e24dae40e0a74670d61d3532b286956b760c831803c44833"
     },
     "MediaDecoders": {
-      "key": "ef54915d052594bad150eb11cadb93bdc421e98f2662c1f66ce83b9d180f4111"
+      "key": "c5274e392b636480f673892cf6fed6f0f156564b1b63f1435a3a853c514667de"
     },
     "MediaInputs": {
-      "key": "99a421267329ad95c89e252948630b1139b1abce7ee60e9eb8e9e9de9c94c0d9"
+      "key": "d70d273ce6621b11514262501e4e6d0b32df51a252eb342cf060dcaedea31c9f"
     },
     "ModelAndIndex": {
-      "key": "84448b206b745dff68ccd319221edb8ecdfd45dae5d92cc9a044ebf560296ef4"
+      "key": "bf5ce601c5901066d568b80a67cad4c3cd72a0379e86c83690d4471cf5c38612"
     },
     "ModelFolder": {
-      "key": "bb3e2046ce8567fd35efd463c30512652295aae5c6c798ff23d6015aa8bcf5df"
+      "key": "f52673a155e4deed89b20dc7b9f79c2524b90a9c3f23401bebeb59104e8a32f5"
     },
     "ModelInstallHelp": {
-      "key": "69fd8a0d309bb678d3bac24d96f59e2d2bdcfa4a3d0543cd73cde6482a6338f0"
+      "key": "7812249226da24995bb1ee922a2d6d14670f80e67ec0235992a160f6317fe99e"
     },
     "ModelSetup": {
       "key": "9e84f04399292fb85bd14b9d1de12ec91c88730bf1d60921fcd9bf926bace151",
@@ -885,7 +892,7 @@
       ]
     },
     "NameOnlyRules": {
-      "key": "0562f8df65a763fb59ad45e73b243443e14b9fea60ea1b06c61939934a30dfd0"
+      "key": "d48ab1e1bff2d8c9d15894ca7d22e9b4630c6fc630dda50f842d975ac255047e"
     },
     "NarrowResults": {
       "key": "727cac60054e6f68b3141e088bbddac4e2b8bbb033fbb121379f2fb58e11477d",
@@ -897,7 +904,7 @@
       ]
     },
     "OfficeDocuments": {
-      "key": "ff88d5c6d6abc345b1a8e6db7c2d34587bf7c5cba8f8de1c3e143e2b6c29bf79",
+      "key": "fbdaf093491ba994131f04a72cdc2486e019e45f622ced241c6877a2db79ed43",
       "e2e": [
         "a Word document is found by its text",
         "an Excel workbook is found by its sheet names and cells",
@@ -909,7 +916,7 @@
       ]
     },
     "OpenLauncher": {
-      "key": "1b9c1045cb43b0f90d01e2f706e3fd6fe2f343036a3a12919f6e1bbd77ba5c5e",
+      "key": "3e844ed1b855c73f7c16434f7215dc2141d74f5cdb4b997f68bcab17e874ba7d",
       "e2e": [
         "Ctrl+Alt+Space opens the launcher, ready to type into",
         "Ctrl+Alt+Space closes it again",
@@ -920,10 +927,10 @@
       ]
     },
     "PaceControl": {
-      "key": "c914f4dff7c0f01379d159c3c0ad350b78f59c6442e919f2c4aacfe08ace4de7"
+      "key": "7c4b12d10edffb38f94502c4f5deb3c2e9778113343e44f1aa9b6a75cb2b4440"
     },
     "Pacing": {
-      "key": "ae076ee7285bd15c3de45a18c7200784c4877687b919608d617a0038147e4068",
+      "key": "ce8a42b4c5404ec962948ba5a0275584c62f9b22b956e10a9e096d2bd87fb895",
       "e2e": [
         "the meters mark the targets of the default limits",
         "a higher processor limit moves the CPU target",
@@ -931,10 +938,10 @@
       ]
     },
     "PathKeys": {
-      "key": "021d1926f398e6dc558322f455256bf2a6ac79beadb1560ff90f6f6a8cd23737"
+      "key": "3311e9435ec3b9576b1e44653c093b553d0b54e2e9fb91091ce99c01e21a74f9"
     },
     "PictureDecoding": {
-      "key": "89008e1e3b8dab79e24ee4bfe2824c46c4d2752b65f68db8a5a0ace643f82cec"
+      "key": "71b5e9fe80f8ed26afcba482fe3af29e89c438d11f3e98eff934b5ea59ab7ca8"
     },
     "Pictures": {
       "key": "241d7e154ec117b5e25bdc54fa9f54df91808da6a90be45db6e42cbf00a0a0a8",
@@ -946,25 +953,25 @@
       ]
     },
     "PlatformLaunchers": {
-      "key": "6bb647b7e4ad14c87641d801e0bb11dc92511f45ceaed672f81f8cb1d52e2ed0"
+      "key": "c7b73094cd991b5606ddfcad9a8313832820ee0fe8cb42a49f17e810b262c12b"
     },
     "RebuildIndex": {
-      "key": "9fcc6ca5ceae03c9487f68ca997271f88b93b9f58269dc5c4e2f6e2ae86ad117"
+      "key": "310523b040ef7f4f6932f9c0b73bc365abac5f0732f19c34d574320f33f3da91"
     },
     "ReferenceParity": {
-      "key": "9d918d2472520791bb3fe15d3959a8a2fd25e8a7e2f8bbd0f9797f305f302a55"
+      "key": "3ab6a456f26c9e43ee51305d3bc8fd96f61da1cdf1b402059f84f51567d03e39"
     },
     "ResultFormat": {
-      "key": "59002fb8e979acadafde8b15ecfdd9201a27fc79e6d01f7857fffbc40b97b6ba"
+      "key": "d659ddf4b61444a67eb8ec26c9d8ae938c558b009975fddc6ae1406cfb3ca07c"
     },
     "ResultRow": {
       "key": "89c216c92d87559f6bfca9174c40b1820139fa1e93f153dab5455cecb4eeb713"
     },
     "RunScheduler": {
-      "key": "926712435a5c63726470ade0b3d4b99d0e69efd2d32ddc3b112f7aed54cef0c1"
+      "key": "d143d3fd798584e255c4a3335e75f2d69d4a413c8875c723d7809198c8d4dbdf"
     },
     "SearchFiles": {
-      "key": "8240b533c66459711ad3d334a28c172948afe4a4be71235ef0546f1a86618d07",
+      "key": "c0edde33f6a4a1cd1976f09fa43a4fcaf122d0c5908e03adfdb4e40617c5b654",
       "e2e": [
         "an English question finds a Danish document",
         "the results come best first, with their count and the time the search took",
@@ -977,43 +984,43 @@
       ]
     },
     "SearchRules": {
-      "key": "535773aec8e667a099a37c061e568b39995ee8d9f43f5026730f3b8bd95ade66"
+      "key": "8f9e00603f548d423685b8d681e5304f61888ef407e4f468b34e108437ef3279"
     },
     "SelfInstall": {
-      "key": "b9fe81ef7ce189a0771163c652ef08791c22a1f008801c4cb554e245e7656e7d"
+      "key": "c48579e63ac3a571e710d7a06b2f9ab071e99b4de7a2279efe09b3c5efd8551a"
     },
     "SettingsFile": {
-      "key": "39a96948701fa3ceb57ed001ed4de77b6e7b5c850fcc90fde26be4e0f9d773c2"
+      "key": "73330b773db70c445e50dc906ff1e97f54acf7a9a32557feabc00f97d906666c"
     },
     "SettingsWindow": {
       "key": "4f21b7a23e5583f0f1fa64fe765ca4cf1f9545fcee527e48ecf0f0d9e3e0a683"
     },
     "ShortcutRules": {
-      "key": "3a5ad0e25e3c926a06d1925608491f23d090327ec53004ed85c3f1b3038cc4ee"
+      "key": "5e2ec8049c67186342ad4dd67b3c7bd7a780918da7889cc72c7c9ca5fbbeaa29"
     },
     "SingleInstance": {
-      "key": "083e03d9ef8c7e9f7c55da9dd66e25028e215fe81c652065267ae48b2fe16004"
+      "key": "c210d1f44ee00fc2187e4b53487347ed906cd1df64ef9a06ae124ab5586c0c48"
     },
     "SniffRules": {
-      "key": "31d176bead109ec23b4cd5ce28a257051de99f349f27be9ac62d1cd6158f5e8c"
+      "key": "73256a7d66678b57dd5bec3d6cf8b055b181fbe4420779319db6f7265ce53d76"
     },
     "SnippetRules": {
-      "key": "f00807923d68ccad08d14ab6fda31975728ee5a4dbfbacfcbf83315a84bbeba1"
+      "key": "8650bfff6eb134cc51d836305d8322de5394efcc8d3f39c94e3f8643d0e05fdd"
     },
     "StartAtLogin": {
-      "key": "06a3bdeb6a5b0f6d8cb84f4394b6e8524b1cf2b5026302c594b60116c5de2051"
+      "key": "decaf01d63d944ca9035a66e7cdf0da616b159e2a5f615e315743836722f4d32"
     },
     "StartupCheck": {
-      "key": "d32d7d0f206c422251dd33205919ae4e6e8c30d3d6aba9cc05d88177b5a739a1"
+      "key": "8f63868627dcce0c80ab0345531dcbed64a22af4cb89f80f347fdc26dd9d8a84"
     },
     "TermMatching": {
-      "key": "88f0361782bcf8774349a3d8ccbf7811492af221e7d4c28e622d338e13be170c"
+      "key": "904c159bb0a85ae918fc5d9c84f55c58e0e51d886ddd696aa53ce99e8999f0ee"
     },
     "TextChunking": {
-      "key": "0d3727c7b5b709eb2560554ae9e03b4349142dc54546f7c61d84f71335924dfb"
+      "key": "1246b23be70748b8edd5443c37014969ca94bce0f789b019d6f0a623ae94d27c"
     },
     "TextDocuments": {
-      "key": "7c61ce903bae2824fd3b4c4b682af3808782032159be6b93205ca1d5e525d1fb",
+      "key": "a1588d7861d1fdbdc07e8ae9c6be940097b9fe012e1097058c9d3089c5441ecc",
       "e2e": [
         "a text file is found by what it says, with the passage that matched",
         "Markdown and code are read as text",
@@ -1030,13 +1037,13 @@
       ]
     },
     "ThrottleGate": {
-      "key": "8f0551cfb9a0a876664b6654c8b97a58bd20f14f8a4f922054d5e912807092c1"
+      "key": "a1614ffba057e3c950ac344d1d7a439cd0e36e7b5ecceeb95010f73a80674dec"
     },
     "Tokenizer": {
-      "key": "d8ab4907f2142b8076e826cbac0440d719b965f99c3ef5276f9717199afed189"
+      "key": "135df1c9e03b3a2215b9af0f6cda3be15b04ac6802072b9d7296abbf7ab1fe71"
     },
     "TrayMenu": {
-      "key": "c00dac2e5d85ccc290d8563293432788ead878f147fa95028d7afb8ea123227b",
+      "key": "4f40cfec611b7f355408ab18610b598821da8e8e1cfd96caa0b06e6f62c48618",
       "e2e": [
         "clicking the tray icon opens the launcher",
         "Open Valafind opens the launcher",
@@ -1049,10 +1056,10 @@
       "key": "1b4773ef39c52faab5543aba715b1d2d30748c77376709b35ed4c45b3d021002"
     },
     "Valafind": {
-      "key": "c8778947a5f6005b41811480ce1a64711e6e2b5a77c84fe7cbfcc7e10ebc1371"
+      "key": "aa0409aa0e7d1e5502e4460bad744af810870df54461edaad90884641cb93259"
     },
     "VectorSearch": {
-      "key": "a93939dc1f01933f400adb08636ab86706da7a34f338df1a2d287fc4f4bf055c"
+      "key": "7a5b6a8c4559102668f3a0e6251f96dead013fe374f8999a8b6d7bebb57ec1bc"
     },
     "Video": {
       "key": "5591147d88f12f1fec1d693bf3887e1d3c71fcd7c8cd4145f973880d5044efbd",
@@ -1062,13 +1069,13 @@
       ]
     },
     "VideoFrames": {
-      "key": "eac866f9089eb23bb692f9d729ce7c3fb123cf75f3e340253454d26dbfbbcace"
+      "key": "0239dfbe9c09d02554d92299c4e2e9de6e8d3f37753b4d858a1fac88165fc30e"
     },
     "VisionPreprocessing": {
-      "key": "ad3fd643912f7529e5a68445e399c050deaef76bdb81f8ff97413a6882b37a6d"
+      "key": "443f4daa6ced2455498b6eb9b3f96e1849ae6df0b3a262dab3646ff79cceeacd"
     },
     "WatchChanges": {
-      "key": "e9006434e7e5c4ffae041a7eb927452eab00d10bfa5d84c76e856ed4e7e90dd2",
+      "key": "903c4bae328102cc719e5db7bcf946d220f095d12a5d08d89051b7574bb25434",
       "e2e": [
         "a new file is found within seconds",
         "an edited file is found by its new text",
@@ -1079,7 +1086,7 @@
       ]
     },
     "WhatGetsIndexed": {
-      "key": "54e3051b71e2993e9081b98d7e055f600528085b84ec952a3c9801b637a20554",
+      "key": "42aa0d3829e2cf3b261597b40c3b7502c270fb2d9a83bb94fb6bf4d481872c4c",
       "e2e": [
         "a file saved anywhere in the home folder is found",
         "hidden folders, installed packages and version control are skipped",

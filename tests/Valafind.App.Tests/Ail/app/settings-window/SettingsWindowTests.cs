@@ -1,4 +1,4 @@
-// ail-derived-from: SettingsWindow@f3c4a441129a85ca
+// ail-derived-from: SettingsWindow@febaec82405e4b04
 using System.Linq;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
@@ -27,8 +27,9 @@ public sealed class SettingsWindowTests(HeadlessFixture fixture)
         Assert.Contains(boxes, box => box.Text == "Ctrl+Alt+Space");
         Assert.Contains("Default: Ctrl+Alt+Space", texts);
 
-        // The folders card shows "Your home folder" and the home folder's path.
+        // The folders card lists "Your home folder" and the home folder's path, with "Remove".
         Assert.Contains($"Your home folder ({app.Home})", joined);
+        Assert.Contains("Remove", texts);
 
         // Maximum CPU reads 30%, Maximum disk busy 25% and Maximum GPU 30%.
         Assert.Contains("Maximum CPU", texts);
