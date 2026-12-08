@@ -40,7 +40,7 @@ test("a kind with no files shows No matching files", async () => {
   const seen = readScreen();
   expect(seen).toContain("No matching files");
   expect(seen).toContain("Try describing it differently, pick another filter, or wait for indexing to cover more of your files.");
-  expect(seen).toMatch(/0 results . \d+ ?ms/);
+  expect(seen).toMatch(/[0O] results . \d+ ?ms/); // OCR may read the "0" as an "O"
   keepScreen();
 }, 180_000);
 
@@ -62,7 +62,7 @@ test("the time menu keeps only recent files", async () => {
   list = readList();
   expect(list).toMatch(new RegExp(`old-notes-${id}\\.txt.{0,40}3 Mar 2020`));
   seen = readScreen();
-  expect(seen).toContain("Any time");
+  expect(seen).toMatch(/Any ?time/); // OCR may read "Any time" as "Anytime"
 }, 180_000);
 
 test("the filters are kept until the user changes them", async () => {
