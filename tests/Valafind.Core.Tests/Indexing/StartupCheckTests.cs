@@ -335,4 +335,30 @@ public class StartupCheckTests
         Assert.Equal((2L, 2L), (coordinator.Status.AllDone, coordinator.Status.AllTotal));
         Assert.Equal((1L, 1L), (coordinator.Status.AllStages[0].CloudDone, coordinator.Status.AllStages[0].CloudTotal));
     }
+
+    [Fact]
+    public async Task AWatcherChangeDuringTheCheckForChangesIsNotCountedAsOneOfItsFiles()
+    {
+        using var tree = new TempTree();
+        var notes = tree.File("notes.txt", "local notes");
+        var plan = tree.File("plan.txt", "the plan");
+        var discovery = new GatedDiscovery([tree.Root], [notes, plan]);
+        var store = new FakeStore();
+        await FirstRun(discovery, store);
+
+        await using var coordinator = Create(discovery, store, Tuning);
+        await coordinator.StartAsync(TestContext.Current.CancellationToken);
+        await WaitFor(() => coordinator.Status.RecheckWalked == 1, "the check to look at its first file");
+
+        // A new picture while the check is still on documents: it waits for the pictures, but is not the walk's.
+        var photo = tree.File("new.jpg", "not really a picture");
+        coordinator.OnWatcherEvent(photo, ChangeKind.Upsert);
+        await Task.Delay(Tuning.Debounce * 3, TestContext.Current.CancellationToken);
+        discovery.Gate.Set();
+
+        await WaitFor(() => coordinator.Status is { RecheckWalked: null, State: IndexingState.UpToDate } && store.Contains(photo),
+            "the check to end and the picture to be indexed");
+        Assert.Equal((2L, 2L), (coordinator.Status.AllDone, coordinator.Status.AllTotal));
+        Assert.All(coordinator.Status.AllStages, s => Assert.True(s.Done <= s.Total));
+    }
 }

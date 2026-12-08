@@ -517,7 +517,7 @@
     <value>Reset</value>
   </data>
   <data name="SettingsRootsHint" xml:space="preserve">
-    <value>Only the folders listed here are indexed — by default your home folder. Add other drives, external disks or network folders with “Add folder…”. Adding a folder replaces the default, so add your home folder too if you still want it.</value>
+    <value>Only the folders listed here are indexed — by default your home folder. Add other drives, external disks or network folders with “Add folder…”.</value>
   </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>Start Valafind when I log in</value>

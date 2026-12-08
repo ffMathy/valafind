@@ -28,12 +28,12 @@ node ChangeSettings : flow   level: experience
     Scenario: Save keeps a changed limit
       When the user moves Maximum disk busy two steps up, to 35%, and clicks "Save"
       Then when the settings open again, Maximum disk busy reads 35%
-    Scenario: adding a folder replaces the home folder in the list
-      Given the folders card shows "Your home folder"
+    Scenario: adding a folder keeps the home folder in the list
+      Given a fresh install, whose folders card lists "Your home folder" with "Remove"
       When the user clicks "Add folder…" and chooses a folder in the home folder
-      Then the card lists that folder with "Remove", and "Your home folder" is gone
-      When the user clicks "Remove"
-      Then the card shows "Your home folder" again
+      Then the card lists "Your home folder" and that folder, each with "Remove"
+      When the user clicks the first "Remove", then the "Remove" left
+      Then the card shows "Your home folder" again, as the default with no "Remove"
     Scenario: choosing another language says it applies at the next start
       When the user chooses "Deutsch" as the language
       Then "Takes effect the next time Valafind starts." appears under "Language", still in English

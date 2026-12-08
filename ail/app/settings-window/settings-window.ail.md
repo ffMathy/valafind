@@ -15,7 +15,7 @@ node SettingsWindow : view   level: experience
       Given the settings were never changed, on Linux, with the model in place and Valafind started from a build folder
       When the settings window opens
       Then the shortcut reads "Ctrl+Alt+Space" with "Default: Ctrl+Alt+Space" under it
-      And the folders card shows "Your home folder" and the home folder's path
+      And the folders card lists "Your home folder" and the home folder's path, with "Remove"
       And Maximum CPU reads 30%, Maximum disk busy 25% and Maximum GPU 30%, and pause on battery is on
       And Dimensions reads 768, and the model row says "Detected:" and the model's folder
       And Language reads "System default", start at login is off and automatic updates are on
@@ -28,8 +28,9 @@ node SettingsWindow : view   level: experience
                 grey hint under it, and its control on the trailing side; rows split by hairlines
     shortcut    a box that records the keys pressed into it, a Reset button beside it, the default under it, and a
                 message in dark amber under that when the shortcut cannot be used
-    folders     one row per folder with a folder tile, the path cut in its middle when too long, and Remove; with no
-                folder, one row naming the home folder; then the hint and "Add folder…" with a plus
+    folders     one row per folder with a folder tile, the path cut in its middle when too long, and Remove; the home
+                folder's row is titled "Your home folder ({path})"; with no folder, one row naming the home folder,
+                without Remove; then the hint and "Add folder…" with a plus
     limits      three sliders the full width of the card, 5 to 100 in steps of 5, the value in accent on the title line;
                 the GPU row has its hint; then the pause on battery switch
     model       Dimensions as a drop-down of 768, 512, 256 and 128; a pale yellow warning with a warning icon when the
@@ -46,7 +47,7 @@ node SettingsWindow : view   level: experience
     title        "Valafind Settings"
     shortcut     "Global shortcut"              with "Default: {chord}", "Reset", and the box's placeholder "Press a key combination"
     folders      "Indexed folders"              rows "Your home folder ({path})", "Remove", "Add folder…"; the picker is titled "Choose a folder to index"
-    foldersHint  "Only the folders listed here are indexed — by default your home folder. Add other drives, external disks or network folders with “Add folder…”. Adding a folder replaces the default, so add your home folder too if you still want it."
+    foldersHint  "Only the folders listed here are indexed — by default your home folder. Add other drives, external disks or network folders with “Add folder…”."
     limits       "Indexing only while the computer is idle"   rows "Maximum CPU", "Maximum disk busy", "Maximum GPU" with "Applies while the model runs on the GPU", "Pause indexing on battery power"
     model        "Embedding model"              "Dimensions" with "Smaller vectors use less memory and search faster; 768 is most accurate."
     reindex      "Changing the dimensions re-indexes all files."
@@ -57,6 +58,9 @@ node SettingsWindow : view   level: experience
     footer       "Cancel", "Save"
     errors       "Could not save settings: {reason}", "Settings saved, but start at login could not be changed: {reason}", "Could not open the releases page: {reason}"
   how
+    decide the home folder's row reads "Your home folder ({path})" whether it is listed or the default
+      because a fresh install lists the home folder (SettingsFile), and it should read the same as the default it
+        replaces (owner, 2026-12-08)
     decide a Save button, not changes that apply at once
       because "unknown, confirm with the owner: folders and dimensions restart indexing, but every setting waits for Save"
     decide the folders, the limits, the model and the rest each get a card with a heading

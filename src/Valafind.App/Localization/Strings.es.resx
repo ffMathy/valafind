@@ -517,7 +517,7 @@
     <value>Restablecer</value>
   </data>
   <data name="SettingsRootsHint" xml:space="preserve">
-    <value>Solo se indexan las carpetas de esta lista; de forma predeterminada, tu carpeta personal. Añade otras unidades, discos externos o carpetas de red con “Añadir carpeta…”. Añadir una carpeta sustituye la predeterminada, así que añade también tu carpeta personal si aún la quieres.</value>
+    <value>Solo se indexan las carpetas de esta lista; de forma predeterminada, tu carpeta personal. Añade otras unidades, discos externos o carpetas de red con “Añadir carpeta…”.</value>
   </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>Iniciar Valafind al iniciar sesión</value>

@@ -29,7 +29,8 @@ node IndexPanel : view   level: experience
       its tab shows a check, and Phase 2's tab a "Now" badge while Phase 2 runs.
     Phase 1's caption is "done of total · word"; it has its percentage while it runs and "done" once complete, for
       example "0 of 0 · done" when no file was used recently.
-    Phase 2 is named after what is indexed: "Home folder", the folder's name when one folder is listed, or "3 folders";
+    Phase 2 is named after what is indexed: "Home folder" (no folder listed, or only the home
+      folder), the folder's name when one other folder is listed, or "3 folders";
       a tooltip names them ("Everything in your home folder (~)"). Its caption is "done of total · word", with a "+"
       after the total while the walk is still counting, and the word "indexing", "checking for changes", "updating changed
       files", "queued" (waiting for its turn or starting), "paused", "stopped" (no model) or "done"; its percentage is at the tab's right. Percentages are

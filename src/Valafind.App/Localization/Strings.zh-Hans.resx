@@ -517,7 +517,7 @@
     <value>重置</value>
   </data>
   <data name="SettingsRootsHint" xml:space="preserve">
-    <value>只有此处列出的文件夹会被索引——默认是你的个人文件夹。可通过“添加文件夹…”添加其他驱动器、外置磁盘或网络文件夹。添加文件夹会替换默认设置，如果仍需要个人文件夹，请一并添加。</value>
+    <value>只有此处列出的文件夹会被索引——默认是你的个人文件夹。可通过“添加文件夹…”添加其他驱动器、外置磁盘或网络文件夹。</value>
   </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>登录时启动 Valafind</value>

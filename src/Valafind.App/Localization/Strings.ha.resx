@@ -517,7 +517,7 @@
     <value>Sake saitawa</value>
   </data>
   <data name="SettingsRootsHint" xml:space="preserve">
-    <value>Fayilolin ajiya da aka lissafa a nan kawai ake yi wa fihirisa — ta tsoho fayil ɗin ajiya na gidanka. Ƙara wasu faifai, faifan waje ko fayilolin ajiya na hanyar sadarwa da “Ƙara fayil ɗin ajiya…”. Ƙara fayil ɗin ajiya yana maye gurbin tsoho, don haka ƙara fayil ɗin ajiya na gidanka ma idan har yanzu kana son sa.</value>
+    <value>Fayilolin ajiya da aka lissafa a nan kawai ake yi wa fihirisa — ta tsoho fayil ɗin ajiya na gidanka. Ƙara wasu faifai, faifan waje ko fayilolin ajiya na hanyar sadarwa da “Ƙara fayil ɗin ajiya…”.</value>
   </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>Fara Valafind lokacin da na shiga</value>

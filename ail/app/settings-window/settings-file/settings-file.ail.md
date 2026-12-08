@@ -33,15 +33,27 @@ node SettingsFile : data   level: system
       start at login is switched when it differs from the entry (StartAtLogin)
       automatic updates turned on start a check now, when the copy can update itself and is idle
       then the change is applied: new Roots, Excludes or EmbeddingDimensions restart indexing; a new Hotkey is registered
+    The first start, when settings.json does not exist, and the first start after Valafind installed itself both list
+      the home folder in Roots when Roots is empty, so the indexed folders show it explicitly (not in the Mac App Store
+      sandbox, which indexes only folders the user picks); an empty Roots still means the home folder.
+    listHomeFolder(settings: Settings, foldersNeedGrant: boolean, home: text) -> boolean — true when it changed settings
     The first start, when settings.json does not exist, saves the defaults right after the window system is up.
     examples
       effectiveHotkey(loadSettings("<missing file>")) => "Ctrl+Alt+Space"
       loadSettings("<file holding { not json>").MaxCpuPercent => 30
       loadSettings("<file holding {\"MaxCpuPercent\": 50}>").MaxDiskBusyPercent => 25
       Save with the CPU slider at 3 => MaxCpuPercent 5;  Save with the shortcut "ctrl+alt+space" => Hotkey nothing
+      listHomeFolder({ Roots: [], … }, false, "/home/u") => true, Roots ["/home/u"]
+      listHomeFolder({ Roots: ["/data"], … }, false, "/home/u") => false, Roots ["/data"]
+      listHomeFolder({ Roots: [], … }, true, "/Users/u") => false, Roots []
     settings.json as the first start writes it, driven on Linux: every field above, in that order, named as above,
-      indented by two spaces; Hotkey and Language as JSON's empty value, the rest at their starting values
+      indented by two spaces; Hotkey and Language as JSON's empty value, Roots holding the home folder, the rest at
+      their starting values
   how
+    decide a fresh install lists the home folder instead of leaving Roots empty
+      because the owner wants the default visible in the settings, so adding a drive keeps the home folder rather than
+        silently replacing it (owner, 2026-12-08)
+      rejected filling every empty Roots at each start, because a user who removed every folder chose the default
     decide a broken settings file falls back to the defaults and is overwritten by the next save
       because a hand-edited or damaged file must never stop the app (ValafindSettings.Load)
     decide write a temporary file and move it over the old one
@@ -53,7 +65,7 @@ node SettingsFile : data   level: system
   uses      DataLocations, ShortcutRules, StartAtLogin, ComputeDevice
   sources
     src/Valafind.Core/Configuration/ValafindSettings.cs; src/Valafind.App/ViewModels/SettingsViewModel.cs, Save, Capture, Restore
-    src/Valafind.App/Services/AppHost.cs, Create (first run) and SettingsHost.ApplyAsync
+    src/Valafind.App/Services/AppHost.cs, Create (first run, first install, ListHomeFolder) and SettingsHost.ApplyAsync
     README.md ("UseGpu": false in settings.json); PR #21 (768 by default); PR #25 (GPU limit)
     driven on Linux 2026-11-25: settings.json in .ail/app/data after the first start (only while driving; checks never read it)
 ```

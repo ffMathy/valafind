@@ -1,4 +1,4 @@
-// ail-derived-from: ChangeSettings@319a1d95e7796c33
+// ail-derived-from: ChangeSettings@99c1138685e1b865
 // End-to-end check for ChangeSettings: its scenarios, played in the settings window of the running Valafind. It sees
 // only what a user sees: windows on screen and their words (OCR), the keys that open the launcher, the autostart entry
 // in the home folder, and what would have opened (see app-driver.ts). Every scenario that saves puts things back.
@@ -107,22 +107,28 @@ test("Save keeps a changed limit", async () => {
   }
 }, 60_000);
 
-test("adding a folder replaces the home folder in the list", async () => {
+test("adding a folder keeps the home folder in the list", async () => {
   const name = `AAApick${unique()}`; // sorts first among the home folder's folders, with capitals first or not
   mkdirSync(join(home(), name), { recursive: true });
   try {
     await openSettings();
-    expect(settingsText()).toContain("Your home folder");
+    const fresh = settingsText();
+    expect(fresh).toContain("Your home folder");
+    expect(fresh).toContain("Remove"); // a fresh install lists it
     await clickInSettings("addFolder");
     await chooseFirstFolderInHome();
     await waitForSettings(true);
     const listed = settingsText();
+    expect(listed).toContain("Your home folder");
     expect(listed).toContain(name);
-    expect(listed).toContain("Remove");
-    expect(listed).not.toContain("Your home folder");
+    expect(listed.match(/Remove/g)?.length).toBe(2);
     keepScreen();
     await clickInSettings("removeFirstFolder");
-    expect(settingsText()).toContain("Your home folder");
+    await clickInSettings("removeFirstFolder");
+    const left = settingsText();
+    expect(left).toContain("Your home folder");
+    expect(left).not.toContain(name);
+    expect(left).not.toContain("Remove");
   } finally {
     await closeSettings();
     rmSync(join(home(), name), { recursive: true, force: true });

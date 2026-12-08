@@ -517,7 +517,7 @@
     <value>Redefinir</value>
   </data>
   <data name="SettingsRootsHint" xml:space="preserve">
-    <value>Somente as pastas listadas aqui são indexadas — por padrão, sua pasta pessoal. Adicione outras unidades, discos externos ou pastas de rede com “Adicionar pasta…”. Adicionar uma pasta substitui o padrão; portanto, adicione também sua pasta pessoal se ainda quiser incluí-la.</value>
+    <value>Somente as pastas listadas aqui são indexadas — por padrão, sua pasta pessoal. Adicione outras unidades, discos externos ou pastas de rede com “Adicionar pasta…”.</value>
   </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>Iniciar o Valafind ao fazer login</value>

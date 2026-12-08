@@ -21,6 +21,7 @@ node IndexStatusText : fn   level: system
     phaseIntro(status: IndexStatus) -> text — the line above the open phase's stages
     percent(fraction: number) -> text — whole percent, rounded toward zero
     throughput(bytesPerSecond: number) -> text — MB/s with one decimal under 10, whole from 10
+    Done never reads above total, for a phase, a stage or its cloud files: the indexer reports at most the total.
     The panel shows unless the state is "upToDate"; the paused banner shows for the three paused states.
     allFraction is allDone ÷ allTotal (0 without a total), and 1 when up to date; searchable is (frequentDone + allDone)
       ÷ (frequentTotal + allTotal), and 1 when up to date.

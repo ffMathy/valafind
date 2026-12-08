@@ -517,7 +517,7 @@
     <value>재설정</value>
   </data>
   <data name="SettingsRootsHint" xml:space="preserve">
-    <value>여기에 나열된 폴더만 색인됩니다. 기본값은 홈 폴더입니다. 다른 드라이브, 외장 디스크 또는 네트워크 폴더는 “폴더 추가…”로 추가하세요. 폴더를 추가하면 기본값이 대체되므로, 홈 폴더도 계속 색인하려면 함께 추가하세요.</value>
+    <value>여기에 나열된 폴더만 색인됩니다. 기본값은 홈 폴더입니다. 다른 드라이브, 외장 디스크 또는 네트워크 폴더는 “폴더 추가…”로 추가하세요.</value>
   </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>로그인할 때 Valafind 시작</value>

@@ -517,7 +517,7 @@
     <value>Atur ulang</value>
   </data>
   <data name="SettingsRootsHint" xml:space="preserve">
-    <value>Hanya folder yang tercantum di sini yang diindeks — secara default folder rumah Anda. Tambahkan drive lain, disk eksternal, atau folder jaringan dengan “Tambah folder…”. Menambahkan folder akan menggantikan default, jadi tambahkan juga folder rumah Anda jika masih menginginkannya.</value>
+    <value>Hanya folder yang tercantum di sini yang diindeks — secara default folder rumah Anda. Tambahkan drive lain, disk eksternal, atau folder jaringan dengan “Tambah folder…”.</value>
   </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>Jalankan Valafind saat saya masuk</value>

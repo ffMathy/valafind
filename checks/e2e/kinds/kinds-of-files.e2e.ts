@@ -1,4 +1,4 @@
-// ail-derived-from: KindsOfFiles@65bf7c09e2daf424
+// ail-derived-from: KindsOfFiles@f4f773b3c4a9bec6
 // End-to-end check for KindsOfFiles: one question in words finds a recording, a picture and a document by what
 // each of them holds, whatever its kind.
 import { afterEach, expect } from "bun:test";

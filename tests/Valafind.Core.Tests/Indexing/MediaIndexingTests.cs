@@ -188,6 +188,27 @@ public class MediaIndexingTests
         Assert.Equal("p", image);
         Assert.Equal(0, deferred.Count);
     }
+
+    [Fact]
+    public void Deferred_files_remember_which_ones_the_walk_counts()
+    {
+        var deferred = new DeferredFiles(StringComparer.Ordinal);
+        deferred.Add(IndexOrder.Images, "watched", IndexPhase.Incremental);
+        deferred.Add(IndexOrder.Images, "walked", IndexPhase.Incremental, countedByWalk: true);
+        deferred.Add(IndexOrder.Images, "both", IndexPhase.Incremental);
+        deferred.Add(IndexOrder.Images, "both", IndexPhase.Incremental, countedByWalk: true); // the walk finds it too
+        deferred.Add(IndexOrder.Images, "walked", IndexPhase.Incremental); // a watcher reports it again
+
+        var taken = new List<(string, bool)>();
+        while (deferred.TryTake(IndexOrder.Images, out var path, out _, out var counted))
+            taken.Add((path, counted));
+        Assert.Equal([("watched", false), ("walked", true), ("both", true)], taken);
+
+        deferred.Add(IndexOrder.Audio, "left", IndexPhase.All, countedByWalk: true);
+        deferred.UncountAll(); // a new walk starts
+        Assert.True(deferred.TryTake(IndexOrder.Audio, out _, out _, out var leftCounted));
+        Assert.False(leftCounted);
+    }
 }
 
 /// <summary>A media-capable fake model: content vectors are fixed per kind; calls are recorded in order.</summary>
