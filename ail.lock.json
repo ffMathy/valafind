@@ -641,7 +641,7 @@
   "hand": {
     "Audio": {
       "shots": "a36f769b51c4a86d",
-      "look": "e3ed689eeb9c1b1ae485e4068898e94cb7c8f4246508172f4055fa63b6abfad1"
+      "look": "2ad521fb688645c264d6bd62aaabf975c80f808593bcb6d87f307a02468e13ac"
     },
     "DetailsPane": {
       "shots": "d76b137f340a14a3",
@@ -649,11 +649,11 @@
     },
     "IndexPanel": {
       "shots": "3b0edab56c87d9be",
-      "look": "7ca45690faba0103b3d2114415b39d4ef1f119257f26fce06cee0e41825d0dfe"
+      "look": "968cfc4d34b4adefafb260268b64302db9aeee4fdae43809d3aa765623c66573"
     },
     "Languages": {
       "shots": "2e9621cd94ac9311",
-      "look": "52645fb8096433d0c03b0f26cda4aa64f9711595e28a710a8c3e4370c12e740a"
+      "look": "52c9bb08fbcc8479b8462bd302bec2ea7e01c7c190da54cd464a3f7def135df3"
     },
     "LauncherLayout": {
       "shots": "bf066247093bdbcc",
@@ -665,11 +665,11 @@
     },
     "ModelSetup": {
       "shots": "0a39980cee3a6a8b",
-      "look": "8d2e9147ebf021c5b18f6dc444b5adf12a5b570214e70e1bb94778bbefc4d196"
+      "look": "ec3daebc12dded27e6a90f6c633401444b54b28f53aa49cd643cd08d9a057bc3"
     },
     "NameOnly": {
       "shots": "2c6aad5ae09adfbb",
-      "look": "8b5a9c3b3bac031328b3b27ab7cb8f2c0591fe7ea2fb0fe2cb698c4decb6409f"
+      "look": "494cec47ea48362278785f80c0c0e4a8c82326b052a7a836677aa5a265d321f4"
     },
     "NarrowResults": {
       "shots": "3e03f81817a9d529",
@@ -677,7 +677,7 @@
     },
     "Pictures": {
       "shots": "47a3987c5577b814",
-      "look": "14a0a15ecc287300877789183418a285eefbe4253d3c664d3438ccc267a79ee2"
+      "look": "d84008cb7ca910bb017581f08df21a55809fa9308e3281572b7b75bb01b6b962"
     },
     "ResultRow": {
       "shots": "41d01da04459338d",
@@ -689,15 +689,15 @@
     },
     "TextSniffing": {
       "shots": "9e6c9f9936d358b8",
-      "look": "021557381409b855e5b087ff80a7051453c76f98d575f46d175fe38de2e9beab"
+      "look": "0cc14721b3aaa2650f78759b94fb9b6f4687d532a73461db735341cf96a7253f"
     },
     "UiFlavours": {
       "shots": "7f4ee6082d774ca1",
-      "look": "79cc2478c171a0ea81da9a7fee250058b348a7182111eb682e237b530d12ece9"
+      "look": "db5d6835ae2cab92d510068b17420cf1ac1519ea83ccc0f15c1b26f2c4d8cec4"
     },
     "Video": {
       "shots": "d38351e57209fb68",
-      "look": "eadc0194e04cdd1256e25968541d3a8b7878fadd5e5fa8ec00208a767ebccf02"
+      "look": "79af6a380b9ec5c6900eece7ade6953c5d2e7df9e89349cc7d0cbf5d58bcd1da"
     }
   },
   "checked": {
