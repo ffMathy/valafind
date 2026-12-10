@@ -1,8 +1,8 @@
-# AIL: generated code and the lock file stay committed, but are collapsed in pull request diffs.
-# Code AIL compiles from the spec.
+# AIL: the spec is what gets reviewed. The C# is its build (the adopted nodes' sources and the checks
+# derived from the spec), so it stays committed but is collapsed in pull request diffs.
+src/**/*.cs linguist-generated=true
+tests/**/*.cs linguist-generated=true
+# Code AIL compiles from the spec, when a node is built rather than adopted.
 src/Valafind.Core/Ail/** linguist-generated=true
 src/Valafind.App/Ail/** linguist-generated=true
-# Checks AIL derives from the spec (C# tests marked "// ail-derived-from:").
-tests/Valafind.Core.Tests/Ail/** linguist-generated=true
-tests/Valafind.App.Tests/Ail/** linguist-generated=true
 ail.lock.json linguist-generated=true
