@@ -164,7 +164,8 @@
       "spec": "2dcfd5fdad4924e54ca89a61400f32121cfe8e0dcee589d697cb039083c6352b",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "989962bd73de7f6157f287e0b1d44c7d5815d1d2cf582db64122d19bfaa36c15"
     },
     "Indexing": {
       "hash": "afcb082871fadbeb2cb90d01f6cd7ca5e6ed12218ce8bb65dba8d704224898a4",
@@ -414,7 +415,8 @@
       "spec": "2eeb3990bc6bbcfe8803bfa829ce5c7aaaac366416e2002fc098978a6a3d0242",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "5f89f704bf7f25d271b838b0312eb45aa5bd00e2d42f7a76be5b939fa2930b5c"
     },
     "ReferenceParity": {
       "hash": "3ae080c674dcdcddaa213573be08f107edc4bf312442e345b6caa5c67469eba2",
