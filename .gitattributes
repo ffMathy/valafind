@@ -2,7 +2,9 @@
 # derived from the spec), so it stays committed but is collapsed in pull request diffs.
 src/**/*.cs linguist-generated=true
 tests/**/*.cs linguist-generated=true
-# Code AIL compiles from the spec, when a node is built rather than adopted.
+# What AIL writes itself: the target's `generated` setting in ail/valafind.ail.md (compiled nodes, derived checks).
 src/Valafind.Core/Ail/** linguist-generated=true
 src/Valafind.App/Ail/** linguist-generated=true
+tests/Valafind.Core.Tests/Ail/** linguist-generated=true
+tests/Valafind.App.Tests/Ail/** linguist-generated=true
 ail.lock.json linguist-generated=true

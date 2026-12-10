@@ -29,7 +29,7 @@ target
   path.flow    src/Valafind.App/Ail/{dir}/{name}.cs
   path.view    src/Valafind.App/Ail/{dir}/{name}.axaml
   path.system  src/Valafind.App/Ail/Program.cs
-  generated    src/Valafind.Core/Ail/**, src/Valafind.App/Ail/**
+  generated    src/Valafind.Core/Ail/**, src/Valafind.App/Ail/**, tests/Valafind.Core.Tests/Ail/**, tests/Valafind.App.Tests/Ail/**
   tests        xUnit v3 on Microsoft.Testing.Platform; end-to-end checks are bun tests that drive the desktop with xdotool and read it with tesseract
   checks.path  tests/Valafind.Core.Tests/Ail/{dir}/{name}Tests.cs
   checks.run   dotnet test --project tests/Valafind.Core.Tests -- --filter-class "Valafind.Core.Tests.Ail.{name}Tests"
