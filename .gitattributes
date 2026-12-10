@@ -1,4 +1,8 @@
 # AIL: generated code and the lock file stay committed, but are collapsed in pull request diffs.
+# Code AIL compiles from the spec.
 src/Valafind.Core/Ail/** linguist-generated=true
 src/Valafind.App/Ail/** linguist-generated=true
+# Checks AIL derives from the spec (C# tests marked "// ail-derived-from:").
+tests/Valafind.Core.Tests/Ail/** linguist-generated=true
+tests/Valafind.App.Tests/Ail/** linguist-generated=true
 ail.lock.json linguist-generated=true
