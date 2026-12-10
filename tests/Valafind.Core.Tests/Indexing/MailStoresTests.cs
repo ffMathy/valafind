@@ -128,7 +128,11 @@ public class MailStoresTests
     [Theory]
     [InlineData(@"C:\Users\U\AppData\Roaming\Thunderbird\Profiles\p\ImapMail\host\INBOX", true)] // no summary on this disk
     [InlineData(@"C:\Users\U\AppData\Roaming\Thunderbird\Profiles\p\ImapMail\host\INBOX.msf", true)]
-    [InlineData(@"C:\Users\U\AppData\Local\Microsoft\Outlook\me@example.com.ost", true)] // classic Outlook is not read
+    [InlineData(@"C:\Users\U\AppData\Local\Microsoft\Outlook\me@example.com.ost", false)] // classic Outlook's data files
+    [InlineData(@"C:\Users\U\AppData\Local\Microsoft\Outlook\archive.pst", false)]
+    [InlineData(@"C:\Users\U\AppData\Local\Microsoft\Outlook\Offline Address Books\a\udetails.oab", true)]
+    [InlineData(@"C:\Users\U\AppData\Local\Microsoft\Outlook\RoamCache\Stream_Autocomplete_0.dat", true)]
+    [InlineData(@"C:\Users\U\AppData\Local\Microsoft\Outlook\sub\other.ost", true)]
     public void WindowsMailStores(string path, bool excluded) =>
         Assert.Equal(excluded, Windows().IsExcluded(path, isDirectory: false));
 
@@ -145,6 +149,7 @@ public class MailStoresTests
     [InlineData("/home/u/.local/share/evolution/mail/local/cur/1", MailFileKind.Message)]
     [InlineData("/Users/u/Library/Mail/V10/a/INBOX.mbox/b/Data/Messages/1.emlx", MailFileKind.Emlx)]
     [InlineData(@"C:\Users\U\AppData\Roaming\Thunderbird\Profiles\p\Mail\Local Folders\Inbox", MailFileKind.Mailbox)]
+    [InlineData(@"C:\Users\U\AppData\Local\Microsoft\Outlook\me@example.com.ost", MailFileKind.DataFile)]
     [InlineData("/home/u/Documents/new/notes.txt", null)]
     [InlineData("/home/u/Documents/Mail/Inbox", null)]
     public void KindOfAFileFromItsPathAlone(string path, MailFileKind? kind) =>

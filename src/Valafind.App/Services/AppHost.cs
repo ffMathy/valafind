@@ -13,6 +13,7 @@ using Valafind.App.ViewModels;
 using Valafind.App.Views;
 using Valafind.Core.Abstractions;
 using Valafind.Core.Configuration;
+using Valafind.Core.Indexing;
 using Valafind.App.Localization;
 
 namespace Valafind.App.Services;
@@ -819,13 +820,22 @@ public sealed class AppHost : IAsyncDisposable
 
     private sealed class LauncherActions(AppHost host) : ILauncherActions
     {
-        public void Open(string path) => host.Shell(ShellIntegration.Open, path, "open");
+        public void Open(string path)
+        {
+            if (MailItemPath.IsItem(path))
+            {
+                // Reading the message out of its data file can take a moment: off the UI thread.
+                _ = Task.Run(() => host.Shell(OutlookMessageOpener.Open, path, "open a message"));
+                return;
+            }
+            host.Shell(ShellIntegration.Open, path, "open");
+        }
 
-        public void Reveal(string path) => host.Shell(ShellIntegration.Reveal, path, "reveal");
+        public void Reveal(string path) => host.Shell(ShellIntegration.Reveal, MailItemPath.DataFileOf(path) ?? path, "reveal");
 
         public void QuickLook(string path)
         {
-            if (!OperatingSystem.IsMacOS())
+            if (!OperatingSystem.IsMacOS() || MailItemPath.IsItem(path))
                 return;
             try
             {

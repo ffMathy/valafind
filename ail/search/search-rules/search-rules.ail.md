@@ -13,9 +13,10 @@ node SearchRules : fn   level: system
     SearchService.search(query: text, filter: { kinds: set of FileKind or nothing, modifiedAfter: time or nothing }, topK: integer) -> later list of SearchResult
       1. the query is trimmed; blank, or topK ≤ 0 => [], without embedding anything
       2. embed the query (the last query's vector is reused for the same text); ask the index for topK + min(topK, 32) hits, each a file with its best chunk
-      3. add FILE_NAME_BOOST to the score of every hit whose file name matches the query (TermMatching.nameMatches), at most up to 1
+      3. add FILE_NAME_BOOST to the score of every hit whose file name (its title, for an entry that has one) matches the query (TermMatching.nameMatches), at most up to 1
       4. order by score, highest first, then by path (ordinal); keep topK
-      5. each result's excerpt is cut around the chunk's sentence with the most query-term matches (the first on ties, the first sentence if none match); its highlights are every matching word in the excerpt
+      5. a result's fileName is the entry's title when it has one (a message inside an Outlook data file), else the file name
+      6. each result's excerpt is cut around the chunk's sentence with the most query-term matches (the first on ties, the first sentence if none match); its highlights are every matching word in the excerpt
     SearchService.explain(query: text, results: list of SearchResult) -> later list of SearchResult
       for each of the first EXPLAIN_COUNT results with a score of at least MIN_EXPLAIN_RESULT_SCORE and an excerpt of two or more sentences: embed up to EXPLAIN_SENTENCES_PER_RESULT of its sentences in one batch, as documents titled "none"; the sentence with the highest similarity, if at least MIN_EXPLAIN_SENTENCE_SCORE, becomes the result's only highlight
       every other result is returned as it was; a model failure returns the results unchanged; cancellation is passed on

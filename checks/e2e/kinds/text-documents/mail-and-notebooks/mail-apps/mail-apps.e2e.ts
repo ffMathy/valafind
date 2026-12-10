@@ -1,9 +1,12 @@
 // ail-derived-from: MailApps@d611f5462e415baf
 // End-to-end check for MailApps: the mail that mail apps keep in the home folder is found by what it says. On Linux it
-// drives Thunderbird's and Evolution's stores, made the way those apps write them; Apple Mail and Outlook for Mac are
-// covered by the unit tests of MailStores, since their stores only exist on a Mac.
+// drives Thunderbird's and Evolution's stores, made the way those apps write them, and an Outlook data file (an .ost
+// written by Outlook 2013, from java-libpst's tests); Apple Mail and Outlook for Mac are covered by the unit tests of
+// MailStores, since their stores only exist on a Mac.
 import { afterEach, expect } from "bun:test";
-import { closeLauncher, deleteFile, releaseAll, saveFile, test, unique } from "../../../../desktop.ts";
+import { readFileSync } from "node:fs";
+import { join, resolve } from "node:path";
+import { closeLauncher, deleteFile, opened, releaseAll, saveFile, tap, test, unique, waitFor } from "../../../../desktop.ts";
 import { searchUntilFound } from "../../../kinds-driver.ts";
 
 const made: string[] = [];
@@ -49,4 +52,21 @@ test("a message in Evolution is found, and the rest of its folders are not read"
   const seen = await searchUntilFound("who repairs the kitchen sink", [t]);
   expect(seen).toContain(t);
   expect(seen).not.toContain(other);
+}, 420_000);
+
+/** The Outlook 2013 .ost of the unit tests: its Inbox holds two "Microsoft Outlook Test Message"s, Sent Items "Test 2". */
+const outlookFixture = () => Bun.gunzipSync(readFileSync(join(resolve(import.meta.dir, "../../../../../.."),
+  "tests/Valafind.Core.Tests/Fixtures/Outlook/example-2013.ost.gz")));
+
+test("a message in an Outlook data file is a result of its own and opens as an e-mail", async () => {
+  const name = `Outlook Files ${unique()}`;
+  made.push(`Documents/${name}`);
+  saveFile(`Documents/${name}/archive.pst`, outlookFixture());
+  const seen = await searchUntilFound("message sent automatically by Outlook while testing",
+    ["Microsoft Outlook Test Message", "Inbox"]);
+  expect(seen).toContain("Microsoft Outlook Test Message");
+  const before = opened().length;
+  await tap("Return");
+  const file = await waitFor(() => opened()[before], 20_000);
+  expect(file).toMatch(/opened-mail\/Microsoft Outlook Test Message \([0-9a-f-]+\)\.eml$/);
 }, 420_000);

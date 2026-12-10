@@ -8,17 +8,19 @@ node IndexDatabase : data   level: system
   why   The index must survive restarts, so a file is only read and embedded again when it changes; it holds copies of
         the user's text, so only the user may read it.   <- ModelAndIndex
   what
-    SCHEMA_VERSION: integer = 2
+    SCHEMA_VERSION: integer = 3
     tables, as created:
       meta(key text primary key, value text)
       files(id integer primary key, path text, path_key text unique, size integer, mtime_utc integer, kind integer,
-        phase integer, indexed_utc integer, content_pending integer default 0)
+        phase integer, indexed_utc integer, content_pending integer default 0, title text)
       chunks(file_id integer, idx integer, start integer, length integer, text text, vector blob), unique on (file_id, idx)
       cloud_downloads(path_key text primary key, path text, size integer, phase integer, state integer,
         requested_utc integer, file_id integer default 0)
     path is the full path; path_key is its key (PathKeys); mtime_utc and indexed_utc are UTC ticks (100 ns since
       0001-01-01); kind: 0 other, 1 document, 2 PDF, 3 spreadsheet, 4 presentation, 5 text, 6 code, 7 mail,
-      8 notebook, 9 image, 10 audio, 11 video, 12 archive; phase: 1 frequent, 2 all, 3 incremental
+      8 notebook, 9 image, 10 audio, 11 video, 12 archive; phase: 1 frequent, 2 all, 3 incremental; title is what
+      results show instead of the file name, for an entry that is not a file of its own (a message inside an Outlook
+      data file, OutlookDataFiles), and null for files
     a chunk row: its index in the file, its start and length in the extracted text (for a clip of sound, in whole
       seconds), its collapsed text (empty for a picture, video or clip), and its vector: dimensions float32 values,
       little-endian, normalised to length 1 when written
@@ -58,7 +60,7 @@ node IndexDatabase : data   level: system
       because vectors from another model or size are meaningless for the new one (README, PR #9)
     decide create the files private before SQLite opens them
       because SQLite gives -wal and -shm the mode of the database file, and the index holds the user's text
-    decide add columns in place (schema 1 to 2: content_pending, cloud_downloads.file_id) without a rebuild
+    decide add columns in place (schema 1 to 2: content_pending, cloud_downloads.file_id; 2 to 3: title) without a rebuild
       because the files already indexed stay valid
   children  PathKeys
   sources

@@ -131,7 +131,7 @@ node Valafind : system   level: product
     15. A downloaded release installs itself for the user without administrator rights, starts at login and updates itself.   refined-by: SelfInstall, AutoUpdate
     16. A build without the model shows the command that installs it, and notices the model without a restart.   refined-by: ModelSetup
     17. It speaks 21 languages, and has a launcher design for Windows, Mac and Linux.   refined-by: Languages, UiFlavours
-    18. E-mail in Apple Mail, Outlook for Mac, Thunderbird, Evolution and KMail is found by what it says, without saving it first.   refined-by: MailApps
+    18. E-mail in classic Outlook (Windows), Apple Mail, Outlook for Mac, Thunderbird, Evolution and KMail is found by what it says, without saving it first.   refined-by: MailApps
   entry     SearchFiles
   children  SearchFiles, Indexing, KindsOfFiles, ModelAndIndex, AppShell
   sources

@@ -90,7 +90,7 @@ public sealed class SearchService : ISearchService
 
         // File-name boost, then re-sort and cut to topK.
         var ranked = hits
-            .Select(hit => (hit, score: NameMatches(hit.Path, nameTerms) ? Math.Min(1f, hit.Score + FileNameBoost) : hit.Score))
+            .Select(hit => (hit, score: (hit.Title is { Length: > 0 } title ? NameTextMatches(title, nameTerms) : NameMatches(hit.Path, nameTerms)) ? Math.Min(1f, hit.Score + FileNameBoost) : hit.Score))
             .OrderByDescending(x => x.score)
             .ThenBy(x => x.hit.Path, StringComparer.Ordinal)
             .Take(topK)
@@ -102,7 +102,7 @@ public sealed class SearchService : ISearchService
             var (snippet, highlights) = BuildLexicalSnippet(hit.ChunkText, stems, lastPrefix);
             results.Add(new SearchResult(
                 Path: hit.Path,
-                FileName: SafeFileName(hit.Path),
+                FileName: string.IsNullOrWhiteSpace(hit.Title) ? SafeFileName(hit.Path) : hit.Title,
                 Directory: SafeDirectory(hit.Path),
                 Kind: hit.Kind,
                 ModifiedUtc: hit.ModifiedUtc,
@@ -268,11 +268,14 @@ public sealed class SearchService : ISearchService
     /// terms in scripts written without spaces also match anywhere in the extension-less name, which covers glued and
     /// compound names ("budgetplan", "taxreturn2024", "Mietvertragsentwurf") without letting short terms match inside
     /// unrelated words ("tax" in "Taxonomy", "port" in "report").</summary>
-    internal static bool NameMatches(string path, HashSet<string> nameTerms)
+    internal static bool NameMatches(string path, HashSet<string> nameTerms) =>
+        NameTextMatches(SafeFileNameWithoutExtension(path), nameTerms);
+
+    /// <summary>True when a name (a file name without its extension, or an entry's title) matches the name terms.</summary>
+    private static bool NameTextMatches(string name, HashSet<string> nameTerms)
     {
         if (nameTerms.Count == 0)
             return false;
-        var name = SafeFileNameWithoutExtension(path);
         if (name.Length == 0)
             return false;
         foreach (var token in TextAnalysis.NameTokens(name))
