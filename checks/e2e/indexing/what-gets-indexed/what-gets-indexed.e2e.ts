@@ -1,4 +1,4 @@
-// ail-derived-from: WhatGetsIndexed@5a8f93569e78f2f1
+// ail-derived-from: WhatGetsIndexed@f4cb0cd89bc58edb
 // End-to-end check for WhatGetsIndexed: which files in the home folder (and in folders added in Settings) are found,
 // and which are skipped. It only saves files as a user would, uses Settings with the mouse and keys, and reads the
 // launcher from the screen.

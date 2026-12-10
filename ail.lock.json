@@ -131,8 +131,8 @@
       "spec": "fb5611858756468a3274dbfb756536085a0f8bb1a6aba7a1a0dcc9e4b70911e0"
     },
     "ExclusionRules": {
-      "hash": "7b00627b0546d5174946f7fc70d864848900087778e88f4acd648dd7f7d89744",
-      "spec": "1048b51af512d94b067e8a833ce28c7eef9a44cf46d634635861f2eb9389bdbc",
+      "hash": "e3c22492c9cd32196f2acf3d8dab9800e1073eb8c58d9ef032f5302214c62a4c",
+      "spec": "b943e4ab20a09b981a653e7aa12cc0512636f93ea3907ef670be4f2e50ea4a0d",
       "files": {},
       "by": "adopted",
       "adopted": true,
@@ -160,11 +160,11 @@
       "spec": "d4c360307d44ad1be689d89363e21cd5283b5ae3d52250d8586627e6abc140d2"
     },
     "IndexDatabase": {
-      "hash": "aa92dd356025bbdb9be140a208f28c3a59b4d476fe4f64850b658813d280fd6b",
+      "hash": "b93bbc708a55fea6432ccf78ab832e3d4edc52b853a178d75bfa1121ec73c53a",
+      "spec": "152ae8a142adb2162d74ea9f20093c53992ea38aac66f7e6c1ad5ee2a6560a4c",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "spec": "72cace04bba59f73ed8dd0b4efa840962ba3ae2104146eccad89cd8469493a7a"
+      "adopted": true
     },
     "Indexing": {
       "hash": "afcb082871fadbeb2cb90d01f6cd7ca5e6ed12218ce8bb65dba8d704224898a4",
@@ -265,24 +265,24 @@
       "spec": "245c7402860418f7f25f3d9cfd6a3296caea80ad91fef1ebc4925dabf9fec2da"
     },
     "MailAndNotebooks": {
-      "hash": "5065d3ecd541018b3d8b4ae3034401b43265cf0bbf3617a819a33eda874103ff",
-      "spec": "44aa743a716da2d87c63923032f9ab188b7bbc9bbb9f248e0d43788c0209b042",
+      "hash": "e3e3df61f1ce7ee57e67e68c65b28cd8837a49ac327f4cb8fae093cc32d74b39",
+      "spec": "44c1e9ab96b6b4f84c5497e5b6ec22674e222a4e830457066990966bb66ff3f5",
       "files": {},
       "by": "adopted",
       "adopted": true,
       "intent": "8edb92ef0b448709d1211aae6cd5c8756644164d0390d659063bf7f418fe4598"
     },
     "MailApps": {
-      "hash": "f6e87fa4fba5525eb194e6a4a6db90dbae8a3122d32e3d743c110d275db9ba7a",
-      "spec": "a5d59b6f7b97936c7152eb713a2daa9601bfbf4022f61255f29f0e1bab47c3ae",
+      "hash": "c2c72c790b54d14c78890e424b31b2ef96948107701de126e81e5f41a997ce6f",
+      "spec": "4ed50107413dd30e93c6a4d009f6444779ed4129e8c520d014999497023c95e6",
       "files": {},
       "by": "adopted",
       "adopted": true,
       "intent": "31e71b548d90c8a513da90023341a939fbf47951bc0c978d1ccfdf5c1aa09169"
     },
     "MailStores": {
-      "hash": "9182a5ee3bcfcbf587e9650e7eb64ae72721ff711e5364f81f2ec2f9e70d329c",
-      "spec": "30eb66a8c6dc6f02ff30429df1099bd8e86f296d52803a09692bc60c8077c2d3",
+      "hash": "efd3abdb75d8354cfb54418f75dedcf0e2d76c7cce8d6f12c6bdc4f5511ae845",
+      "spec": "7eb3bbc280582fa771137f3f36c342a4d02c2ad928d963eb48a9ffe3df4c428f",
       "files": {},
       "by": "adopted",
       "adopted": true,
@@ -359,6 +359,14 @@
       "adopted": true,
       "spec": "8c152a8dd77f8d13284fb9820acebd4c30aa58a2b247e41933feae30db93ecf8"
     },
+    "OutlookDataFiles": {
+      "hash": "7a2c646cf735f1ceb6cccb620900a4b096bfeb5f0d078e642a4e89ca1b3d6d5e",
+      "spec": "60054db6979793e17b7f1ac72cde1316b4a65031150b5133eafad14158e7fa0e",
+      "files": {},
+      "by": "adopted",
+      "adopted": true,
+      "intent": "eb1791235ae553e6a505520f6a0eac5f71502c716309676cd2a4f64a7e859313"
+    },
     "PaceControl": {
       "hash": "b0b20af75c4c3fd44106d6262013f9f5ef907fb86c4e006d97c051d1926b3ff6",
       "files": {},
@@ -402,11 +410,11 @@
       "adopted": true
     },
     "RebuildIndex": {
-      "hash": "a862eca35cc4946afac2a429098e0b8ce6b4f44ea1a12b3c492ae5964848ceb9",
+      "hash": "3b13a0fc2f10d84274e96b3b3eab26e7a419ba270663df2954bd0baaebd61ba1",
+      "spec": "4f1e1ef7a95f7f4e41a092b379b267534965e132a2decf63ab5c7a48fcfd8c6f",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "spec": "c90565e72f02c855fd9f02d0cccf0f31d3ecfe55335f3c6be2adab208470907f"
+      "adopted": true
     },
     "ReferenceParity": {
       "hash": "3ae080c674dcdcddaa213573be08f107edc4bf312442e345b6caa5c67469eba2",
@@ -438,18 +446,20 @@
       "spec": "a4243eaab904d0a8f8c688b0ad6335ee7d1da75ae17259caf05c30700b649fec"
     },
     "SearchFiles": {
-      "hash": "c1def756e98762d71221856665cd12d8b154b8b24ad8fa5122c22eaad3496f37",
+      "hash": "f8201375d7a7d186cc523a20c9e8c6f620c75d52d6d84c4258c2e3bd382d94cb",
+      "spec": "737b557efdaa91c993b7f53b5669f5f530000c571246fab5fed32904c939153b",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "b2b301bfd6210d9b860bd6937399e326272e5afa604ad3f5a8d26087ca359edc"
+      "intent": "f066331aed676ee34e827993e764dd9239586f5663e97a9341dc9ece1f9e1729"
     },
     "SearchRules": {
-      "hash": "ff3b5d0651239616ee5cbf83cfafed94f90e439b9c6b5b9be5673228c0083d62",
+      "hash": "8e4e6f795f22780e4ce1d72efefc85007224751e481a5f2d1e55c1859ed3c0ad",
+      "spec": "c479e503037e40975f1b2cf3f6ebd099b39966e22d68ed27ee4303b36339c6e4",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "456c086dd3f32550c33b9171e2afe7b1b931749fc5e6b3475f93fc45d7db3c0f"
+      "intent": "4df3d866e1cb6be26ea34dacb0986c3e762c81a9b2c34e3af602c42e62199e5e"
     },
     "SelfInstall": {
       "hash": "8b13931d07864dcbde10765ff5e8d1ae9fdb82a804bc68bcbef31468ef0cd8c9",
@@ -574,8 +584,8 @@
       "spec": "5a9ab2c382f82ab10dece2c2627455136a410784f1d6d211944fcb8464addab4"
     },
     "Valafind": {
-      "hash": "2662d81678f237515250cca4a360f27700d6cde2cb5528a063ef277164dc82a7",
-      "spec": "66cb819a0aeb1fc0c0f576f9f5d40b02910b2aaa373cc837b142b4b643f4fa03",
+      "hash": "22bf3210c2d5ad6138aba15485dd8bf3f96222eddefd841d44e26852680c698a",
+      "spec": "6e92c61779316cbec6ac46676858e30aeba5a289d8a642beee2cb02ddfe350d3",
       "files": {},
       "by": "adopted",
       "adopted": true,
@@ -617,8 +627,8 @@
       "spec": "8eb31b3a549828e5b943c6ddea3b023e3a001e8bd5378216584e322f1f15f7e6"
     },
     "WhatGetsIndexed": {
-      "hash": "9c7184ab6d8c49516ebcfc4e7a872de78482b2879cbd21f109c89ed8c04c852e",
-      "spec": "71c8cf9f02c2c0c2f8bb52311ccbe6df11a588904933bbefb4f2d9b55cfccbb0",
+      "hash": "541ec4c2655448aa4491e186a6e978ee2d369945212d270d35a5148e9a703b7a",
+      "spec": "15e8aba528db582cdd00e97dc68baea6e846ad104e591aa41838d4faab826af1",
       "files": {},
       "by": "adopted",
       "adopted": true,

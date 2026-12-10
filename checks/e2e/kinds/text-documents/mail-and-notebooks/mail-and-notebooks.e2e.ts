@@ -1,4 +1,4 @@
-// ail-derived-from: MailAndNotebooks@691a3d35b47f8249
+// ail-derived-from: MailAndNotebooks@a0a0a265fb0e7ca8
 // End-to-end check for MailAndNotebooks: e-mail and mailboxes are found by their headers and bodies, and Jupyter
 // notebooks by their cells, without the cells' output.
 import { afterEach, expect } from "bun:test";

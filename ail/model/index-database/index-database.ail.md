@@ -20,7 +20,7 @@ node IndexDatabase : data   level: system
       0001-01-01); kind: 0 other, 1 document, 2 PDF, 3 spreadsheet, 4 presentation, 5 text, 6 code, 7 mail,
       8 notebook, 9 image, 10 audio, 11 video, 12 archive; phase: 1 frequent, 2 all, 3 incremental; title is what
       results show instead of the file name, for an entry that is not a file of its own (a message inside an Outlook
-      data file, OutlookDataFiles), and null for files
+      data file, OutlookDataFiles), and nothing for files
     a chunk row: its index in the file, its start and length in the extracted text (for a clip of sound, in whole
       seconds), its collapsed text (empty for a picture, video or clip), and its vector: dimensions float32 values,
       little-endian, normalised to length 1 when written
