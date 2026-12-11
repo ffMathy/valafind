@@ -1,6 +1,6 @@
 # DetailsPane · a picture in the pane
 
-✅ **Holds.** sunset_beach.png (PNG · 7.3 KB · Modified Today 06:31) is the chosen result. The pane shows the picture (a large red circle) filling the space between the Match row and the Open / Show in Files / Copy Path buttons. Neither "Why it matched" nor "Preview" appears anywhere in the pane.
+✅ **Holds.** sunset_beach.png is the chosen result (highlighted in the list). The pane shows its header ('sunset_beach.png', '~/Pictures', 'PNG · 7.3 KB · Modified Today 08:05') and the Match row with 0.74. Below that, the picture (a red circle) fills the space between the Match row and the Open / Show in Files / Copy Path buttons. There is no 'Why it matched' heading and no 'Preview' heading or panel.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,8 @@ Then the pane shows the picture as large as fits, in place of "Why it matched" a
 - typed “a red circle” into “What it shows: a red circle, a blue squ…”
 - typed “a red circle” into “Search files by meaning”
 - typed “red circle” into “Search files by meaning”
-- a picture ~/Pictures/sunset_beach.png showing a red circle, saved with the desktop tool and indexed, found by searching "red circle"
+- typed “sunset beach” into “Search files by meaning”
+- a picture ~/Pictures/sunset_beach.png showing a red circle, saved with the desktop tool and indexed (footer 'Up to date') before the search
 
 **Steps** (8)
 
@@ -46,8 +47,8 @@ _Each screen is the app just before the agent's action, or what it showed while 
 7. before: wait 5 s<br>
    <img src="step-07.png" width="320" alt="step 7: before: wait 5 s">
 
-8. before: click “Images”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: click “Images”">
+8. before: type “sunset beach” into “Search files by meaning”<br>
+   <img src="step-08.png" width="320" alt="step 8: before: type “sunset beach” into “Search files by meaning”">
 
 **The screen it ended on**
 

@@ -1,11 +1,11 @@
 # DetailsPane · a document in the pane
 
-✅ **Holds.** With scan_0042.txt chosen (the only result) and the footer reading "Up to date", the pane shows:
-- the TXT glyph icon, "scan_0042.txt" in bold, "~/Documents/Bolig" and "TXT · 230 B · Modified Today 20:30";
-- "Match" with a blue bar filled about 81 % beside "0.81";
-- "Why it matched" over four lines of excerpt, with "The lease where we negotiated the deposit down to three months of rent." highlighted in light blue;
-- "Preview" over the file's text as written, on a grey rounded panel filling the rest of the height;
-- the buttons "Open" (dark blue), "Show in Files" and "Copy Path" in one row at the bottom.
+✅ **Holds.** With scan_0042.txt chosen (match 0.78, footer "Up to date"), the pane shows:
+- the TXT icon, "scan_0042.txt" in bold, "~/Documents/Bolig" and "TXT · 176 B · Modified Today 20:30".
+- "Match" with a bar filled about 78 % beside "0.78".
+- "Why it matched" over a three-line excerpt, with "We negotiated the deposit down to two months of rent." highlighted.
+- "Preview" over the file's text as written, on a grey panel filling the rest of the height.
+- "Open", "Show in Files" and "Copy Path" in a row at the bottom.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -27,22 +27,22 @@ And at the bottom the buttons "Open", "Show in Files" and "Copy Path"
 **Test data**
 
 - typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”
-- typed “Lejekontrakt for lejligheden på Nørrebr…” into “Contents”
+- typed “Lease agreement for the flat in Bolig. …” into “Contents”
 - chose “Change a file's date” in “Tool to run”
 - typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder”
 - typed “today 20:30” into “Date and time, such as 2020-03-03 10:00…”
-- typed “the lease where we negotiated the depos…” into “Search files by meaning”
-- a text file ~/Documents/Bolig/scan_0042.txt (230 B) about a lease on Nørrebrogade 12, its date set to today 20:30, indexed before the search
+- typed “lease deposit for the flat” into “Search files by meaning”
+- a text file ~/Documents/Bolig/scan_0042.txt (176 B) with a lease agreement text, its date set to today 20:30, found by searching "lease deposit for the flat"
 
-**Steps** (10)
+**Steps** (9)
 
 _Each screen is the app just before the agent's action, or what it showed while the agent watched._
 
 1. before: type “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-01.png" width="320" alt="step 1: before: type “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”">
 
-2. before: type “Lejekontrakt for lejligheden på Nørrebr…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Lejekontrakt for lejligheden på Nørrebr…” into “Contents”">
+2. before: type “Lease agreement for the flat in Bolig. …” into “Contents”<br>
+   <img src="step-02.png" width="320" alt="step 2: before: type “Lease agreement for the flat in Bolig. …” into “Contents”">
 
 3. before: click “Run tool”<br>
    <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
@@ -59,14 +59,11 @@ _Each screen is the app just before the agent's action, or what it showed while 
 7. before: click “Run tool”<br>
    <img src="step-07.png" width="320" alt="step 7: before: click “Run tool”">
 
-8. before: wait 1.5 s<br>
-   <img src="step-08.png" width="320" alt="step 8: before: wait 1.5 s">
+8. before: type “lease deposit for the flat” into “Search files by meaning”<br>
+   <img src="step-08.png" width="320" alt="step 8: before: type “lease deposit for the flat” into “Search files by meaning”">
 
 9. before: wait 3 s<br>
    <img src="step-09.png" width="320" alt="step 9: before: wait 3 s">
-
-10. before: wait 2 s<br>
-   <img src="step-10.png" width="320" alt="step 10: before: wait 2 s">
 
 **The screen it ended on**
 
