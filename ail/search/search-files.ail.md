@@ -58,7 +58,8 @@ node SearchFiles : flow   level: 2-experience
     Scenario: a one-letter question still searches
       Given a few text files, saved and indexed (the footer reads "Up to date") before anything is typed
       When the user types "a"
-      Then the launcher lists results with their scores, and nothing is highlighted
+      Then the launcher lists results with their scores, and no word is highlighted (a highlight is light blue behind
+        semibold text; the coloured edges of smoothed text are not one)
     Scenario: a blank question shows the hint again
       Given results are shown
       When the user deletes the question, or types only spaces
