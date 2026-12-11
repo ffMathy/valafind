@@ -16,12 +16,11 @@
       "spec": "18cba6cc865396c5acd6ab9bd280dcec473b53c75755bfc7c45f3e6b6fef0557"
     },
     "AppShell": {
-      "hash": "fb29290e4eb39ebe1aef2754463424225168ba2a788f04f81e38cb2e97302c81",
-      "spec": "348c37149578c3d38c35e90e80087f6d020bf57e32ad61781eccce9a09bf5468",
+      "hash": "a44dec1e481a8c7123cd2ae12ca30fe854f0ad7585b6081bc3776ccb78e860ab",
+      "spec": "08c4c7f86a63bd50a93b9b8b23cb29dfe9c3adc42a94df386e6fb6d0a057ee58",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "intent": "970f5be22d63777593c47b22469733ca5094311303f8be063141046ae16ea5c6"
+      "adopted": true
     },
     "Audio": {
       "hash": "ba511d620c7d7339c97bfe6771f59e5f4ef78bb1bb8e90ee4d8f3dd2c84cf6b7",

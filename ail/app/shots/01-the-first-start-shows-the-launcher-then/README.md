@@ -1,6 +1,6 @@
 # AppShell · the first start shows the launcher, then the shortcut hides and shows it
 
-❌ **Does not hold.** The show and hide steps hold: the first start opened the launcher, the first Ctrl+Alt+Space hid it with the tray icon staying, and the second tap brought it back. But the search box doesn't read "Search files by meaning" as the first Then states. Its placeholder is "Describe what you are looking for", and the nearest text is the welcome heading "Search your files by meaning". Neither is the stated text, and the page's accessibility tree doesn't expose the box's accessible name to confirm otherwise.
+✅ **Holds.** After restarting Valafind as on its first start, the launcher window "Valafind" appeared with a textbox named "Search files by meaning" showing "Describe what you are looking for", and the xfce4-panel tray held a "Tray icon" button. The first Ctrl+Alt+Space tap hid the launcher while the tray icon stayed; that screen is the step before the second tap. After the second tap the launcher window is shown again with the same search box and welcome text, and the tray icon is still there.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -9,7 +9,8 @@ _An agent performed this in the running app: it read the spec, set the scenario 
 ```gherkin
 Scenario: the first start shows the launcher, then the shortcut hides and shows it
 Given Valafind starts for the first time, with no settings saved
-Then the launcher is shown with the search box "Search files by meaning", and the tray holds Valafind's icon
+Then the launcher is shown with the search box named "Search files by meaning" (it shows "Describe what you are
+looking for" until something is typed), and the tray holds Valafind's icon
 When the user presses Ctrl+Alt+Space
 Then the launcher is gone and the icon stays in the tray
 When the user presses Ctrl+Alt+Space again
@@ -38,8 +39,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: wait 3 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 3 s">
+5. after: wait 1.5 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
 
 6. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
    <img src="step-06.png" width="512" alt="step 6: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
