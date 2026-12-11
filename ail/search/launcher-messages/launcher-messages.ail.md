@@ -17,7 +17,8 @@ node LauncherMessages : view   level: 2-experience
       Then the list shows "No matching files" and "Try describing it differently, pick another filter, or wait for indexing to cover more of your files."
       And the heading row still reads "0 results · 1 ms" or so
     Scenario: a search on the way from the hint
-      Given the hint is shown
+      Given a few files are indexed, so a search reads the question with the model and takes a moment
+      And the hint is shown
       When the user types and the first search has not answered yet
       Then the hint's title reads "Searching…" until the results come
   how
@@ -44,7 +45,7 @@ node LauncherMessages : view   level: 2-experience
     noresults.body      "Try describing it differently, pick another filter, or wait for indexing to cover more of your files."
     error.title         "Search failed"
   binds
-    props   isHintVisible: boolean, isNoResultsVisible: boolean, isErrorVisible: boolean, isSearching: boolean, hotkeyLabel: text, hasHotkeyError: boolean, errorText: text
+    shows   from the launcher's state: isHintVisible: boolean, isNoResultsVisible: boolean, isErrorVisible: boolean, isSearching: boolean, hotkeyLabel: text, hasHotkeyError: boolean, errorText: text
   sources
     PR #1 (the launcher's states); PR #10 (translations)
     driven on Linux (Xvfb, openbox) 2026-11-25, state .ail/search: the hint, "No matching files" with the Spreadsheets

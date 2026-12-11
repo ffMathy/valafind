@@ -3,15 +3,134 @@
   "shots": [
     {
       "test": "Arabic reads from right to left",
-      "file": "01-arabic-reads-from-right-to-left.png"
+      "dir": "01-arabic-reads-from-right-to-left",
+      "file": "01-arabic-reads-from-right-to-left/final.png",
+      "doc": "01-arabic-reads-from-right-to-left/README.md",
+      "ok": true,
+      "why": "After restarting with LANG=ar_SA, the launcher's texts were in Arabic and mirrored. The close (\"إغلاق\") and menu (\"القائمة الرئيسية\") buttons sat on the left and the settings button (\"حالة الفهرس والتفضيلات\") on the right. The filters ran from the right starting with \"الكل\". The settings window it opened is titled \"إعدادات Valafind\". Its labels (\"اختصار عام\", \"المجلدات المفهرسة\", \"الحد الأقصى للمعالج\" …) are on the right, and its controls (\"إعادة تعيين\", \"إزالة\", \"إضافة مجلد…\", the slider values) are on the left.",
+      "data": [
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
+        "typed “with the system language Arabic” into “How it starts: as normal, without the m…”"
+      ],
+      "steps": [
+        {
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
+          "file": "01-arabic-reads-from-right-to-left/step-01.png"
+        },
+        {
+          "action": "type “with the system language Arabic” into “How it starts: as normal, without the m…”",
+          "file": "01-arabic-reads-from-right-to-left/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-arabic-reads-from-right-to-left/step-03.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "01-arabic-reads-from-right-to-left/step-04.png"
+        },
+        {
+          "action": "click “حالة الفهرس والتفضيلات”",
+          "file": "01-arabic-reads-from-right-to-left/step-05.png"
+        }
+      ]
     },
     {
       "test": "a language picked in the settings waits for the next start",
-      "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start.png"
+      "dir": "02-a-language-picked-in-the-settings-waits",
+      "file": "02-a-language-picked-in-the-settings-waits/final.png",
+      "doc": "02-a-language-picked-in-the-settings-waits/README.md",
+      "ok": true,
+      "why": "I picked \"Deutsch\" and saved. The open windows stayed in English: the launcher and the reopened settings still say \"General\", \"Language\", \"Save\" and \"Cancel\". The hint by Language reads \"Takes effect the next time Valafind starts.\" One thing I couldn't fully confirm: when I re-picked Deutsch (the saved value) the hint didn't show, and it shows now that the picker holds an unsaved English. So I think the hint appears when the pick differs from the saved value, and I didn't see it at the moment I first picked Deutsch. The last pick of English is unsaved; Deutsch is still the saved language.",
+      "data": [
+        "chose “Deutsch” in “Language”",
+        "the Language setting saved as \"Deutsch\" (a later pick of English was not saved)"
+      ],
+      "steps": [
+        {
+          "action": "click “Index status and preferences”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-01.png"
+        },
+        {
+          "action": "click “Page down”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-02.png"
+        },
+        {
+          "action": "click “Language”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-03.png"
+        },
+        {
+          "action": "click “Deutsch”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-04.png"
+        },
+        {
+          "action": "click “Save”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-05.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-06.png"
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-07.png"
+        },
+        {
+          "action": "click “Page down”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-08.png"
+        },
+        {
+          "action": "click “Language”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-09.png"
+        },
+        {
+          "action": "click “Deutsch”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-10.png"
+        },
+        {
+          "action": "click “Language”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-11.png"
+        },
+        {
+          "action": "click “English”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-12.png"
+        }
+      ]
     },
     {
       "test": "a parent language stands in for the system's own",
-      "file": "03-a-parent-language-stands-in-for-the-system-s-own.png"
+      "dir": "03-a-parent-language-stands-in-for-the-syst",
+      "file": "03-a-parent-language-stands-in-for-the-syst/final.png",
+      "doc": "03-a-parent-language-stands-in-for-the-syst/README.md",
+      "ok": true,
+      "why": "After restarting with system language de-AT (status: \"restarting Valafind LANG=de_AT.UTF-8 LANGUAGE=de LC_ALL=de_AT.UTF-8\"), the launcher's texts are German: placeholder \"Beschreibe, wonach du suchst\", \"Beste Treffer nach Bedeutung\", \"Dateien nach Bedeutung durchsuchen\", filters \"Alle, Dokumente, PDFs, Tabellen…\", footer \"↑↓ navigieren\", \"↵ öffnen\". The layout is left to right: the settings button is at the far left, the menu and close buttons are at the right, and the filters start from the left with \"Alle\".",
+      "data": [
+        "chose “Run Valafind from a terminal” in “Tool to run”",
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
+        "typed “with the system language de-AT” into “How it starts: as normal, without the m…”"
+      ],
+      "steps": [
+        {
+          "action": "choose “Run Valafind from a terminal” in “Tool to run”",
+          "file": "03-a-parent-language-stands-in-for-the-syst/step-01.png"
+        },
+        {
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
+          "file": "03-a-parent-language-stands-in-for-the-syst/step-02.png"
+        },
+        {
+          "action": "type “with the system language de-AT” into “How it starts: as normal, without the m…”",
+          "file": "03-a-parent-language-stands-in-for-the-syst/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-a-parent-language-stands-in-for-the-syst/step-04.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "03-a-parent-language-stands-in-for-the-syst/step-05.png"
+        }
+      ]
     }
   ]
 }

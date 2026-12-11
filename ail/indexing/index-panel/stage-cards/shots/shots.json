@@ -1,0 +1,81 @@
+{
+  "node": "StageCards",
+  "shots": [
+    {
+      "test": "the stages count the files of the phase under way",
+      "dir": "01-the-stages-count-the-files-of-the-phase",
+      "file": "01-the-stages-count-the-files-of-the-phase/final.png",
+      "doc": "01-the-stages-count-the-files-of-the-phase/README.md",
+      "ok": true,
+      "why": "Under the open 'Phase 2 · Home folder' tab (marked 'Now') are the stages 'Stage 1 of 4' Documents, 'Stage 2 of 4' Pictures, 'Stage 3 of 4' Audio and 'Stage 4 of 4' Video. Each shows a done-of-total count. The Documents count grew from '3 of 5' to '4 of 6' to '6 of 8' while I watched the 300 notes being indexed.",
+      "data": [
+        "chose “Save many text files” in “Tool to run”",
+        "typed “Notes” into “Folder in the home folder, such as Notes”",
+        "typed “300” into “How many, such as 200”",
+        "300 new text notes saved in ~/Notes with the 'Save many text files' desktop tool"
+      ],
+      "steps": [
+        {
+          "action": "choose “Save many text files” in “Tool to run”",
+          "file": "01-the-stages-count-the-files-of-the-phase/step-01.png"
+        },
+        {
+          "action": "type “Notes” into “Folder in the home folder, such as Notes”",
+          "file": "01-the-stages-count-the-files-of-the-phase/step-02.png"
+        },
+        {
+          "action": "type “300” into “How many, such as 200”",
+          "file": "01-the-stages-count-the-files-of-the-phase/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-stages-count-the-files-of-the-phase/step-04.png"
+        },
+        {
+          "action": "wait 0.5 s",
+          "file": "01-the-stages-count-the-files-of-the-phase/step-05.png"
+        },
+        {
+          "action": "0.5 s after wait 0.5 s",
+          "file": "01-the-stages-count-the-files-of-the-phase/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after wait 0.5 s",
+          "file": "01-the-stages-count-the-files-of-the-phase/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after wait 0.5 s",
+          "file": "01-the-stages-count-the-files-of-the-phase/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after wait 0.5 s",
+          "file": "01-the-stages-count-the-files-of-the-phase/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after wait 0.5 s",
+          "file": "01-the-stages-count-the-files-of-the-phase/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after wait 0.5 s",
+          "file": "01-the-stages-count-the-files-of-the-phase/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "3.6 s after wait 0.5 s",
+          "file": "01-the-stages-count-the-files-of-the-phase/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after wait 0.5 s",
+          "file": "01-the-stages-count-the-files-of-the-phase/step-13.png",
+          "watched": true
+        }
+      ]
+    }
+  ]
+}

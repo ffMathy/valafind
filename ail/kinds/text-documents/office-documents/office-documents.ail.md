@@ -59,7 +59,7 @@ node OfficeDocuments : flow   level: 2-experience
   uses      FormatRules
   sources
     README.md, "What gets indexed"; PR #1, Extraction & chunking
-    driven on Linux (Xvfb, openbox) 2026-11-25: one file of each format, made with checks/e2e/kinds/make-file.py, saved and searched
+    driven on Linux (Xvfb, openbox) 2026-11-25: one file of each format, made with scripts/ail/make-file.py, saved and searched
     src/Valafind.Core/Extraction/OpenXmlExtractor.cs, OpenDocumentExtractor.cs, EpubExtractor.cs, RtfExtractor.cs, PdfExtractor.cs
     tests/Valafind.Core.Tests/Extraction/DocumentReaderTests.cs, Docx_…, Pptx_…, Xlsx_…, Pdf_…, Odt_…, Epub_…, Rtf_…
 ```

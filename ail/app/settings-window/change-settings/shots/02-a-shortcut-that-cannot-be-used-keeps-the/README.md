@@ -1,0 +1,44 @@
+# ChangeSettings · a shortcut that cannot be used keeps the window open with the reason
+
+✅ **Holds.** After pressing Ctrl+Escape in the shortcut box and clicking "Save", the Settings window stayed open. Its box reads "Ctrl+Escape" and under it the window says "Escape cannot be used as a global shortcut key." Tapping Ctrl+Alt+Space then opened the launcher, which shows the search box with the hint "Ctrl+Alt+Space" in front of the still-open settings window.
+
+_An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
+
+**The scenario**
+
+```gherkin
+Scenario: a shortcut that cannot be used keeps the window open with the reason
+When the user presses Ctrl+Escape in the shortcut box and clicks "Save"
+Then the window stays open and says "Escape cannot be used as a global shortcut key."
+And Ctrl+Alt+Space still opens the launcher
+```
+
+**Test data**
+
+- typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
+
+**Steps** (6)
+
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
+
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
+
+2. after: click “Index status and preferences”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click “Index status and preferences”">
+
+3. after: click “Global shortcut”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Global shortcut”">
+
+4. after: press Control+Escape on “Global shortcut”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: press Control+Escape on “Global shortcut”">
+
+5. after: click “Save”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Save”">
+
+6. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+
+**The screen it ended on**, after: click “Tap”
+
+<img src="final.png" width="512" alt="a shortcut that cannot be used keeps the window open with the reason: the final screen">

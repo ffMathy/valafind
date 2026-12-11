@@ -8,6 +8,8 @@ node WhatGetsIndexed : flow   level: 2-experience
   why   The index should hold the user's own files and nothing else: installed packages, version control, build
         output and caches would bury real results and cost hours of indexing.   <- Indexing
   what
+    Whether a file is found is read from the launcher's list; opening a result hides the launcher, and Ctrl+Alt+Space
+      (or a click on the tray icon) shows it again.
     Scenario: a file saved anywhere in the home folder is found
       Given a file "Recipes/<id>/pancakes-<id>.txt" in the home folder that says "a recipe for blueberry pancakes"
       When the user searches for "blueberry pancakes recipe"
@@ -24,9 +26,14 @@ node WhatGetsIndexed : flow   level: 2-experience
       Then "built-<id>.txt" is not listed
     Scenario: a folder added in Settings is indexed along with the home folder
       Given a folder "Shelf-<id>" next to the home folder (outside it) holding "shelf-<id>.txt" about a lighthouse
-      When the user opens Settings, adds the home folder and "Shelf-<id>" with "Add folder…", and presses Save
-      Then searching for the lighthouse lists "shelf-<id>.txt"
-      When the user removes both folders again and presses Save
+      When the user opens Settings, adds "Shelf-<id>" with "Add folder…" (in the folder chooser: Home, then Ctrl+L, the
+        path "~/../Shelf-<id>/" and Enter), so the home folder and "Shelf-<id>" are listed, and presses Save
+      Then once the footer reads "Up to date", searching for the lighthouse lists "shelf-<id>.txt"
+    Scenario: a folder removed in Settings leaves the results
+      Given a folder "Shelf-<id>" next to the home folder (outside it) holding "shelf-<id>.txt" about a lighthouse,
+        listed with the home folder in Valafind's settings (by the desktop tool "List folders in Valafind's settings",
+        not through Settings), and searching for the lighthouse lists "shelf-<id>.txt"
+      When the user opens Settings, removes both folders and presses Save
       Then "shelf-<id>.txt" is no longer listed
     With no folders listed in Settings the home folder is indexed; adding a folder replaces the home folder, so the
       user adds it too to keep it. A folder listed inside another listed folder counts once.

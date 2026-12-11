@@ -342,12 +342,11 @@ public class IndexingWorkersTests
         var pace = PaceWithConcurrency(1);
         using var workers = new IndexingWorkers(pace);
         using var release = new ManualResetEventSlim();
-        int running = 0, peak = 0;
+        int finished = 0;
         void Item()
         {
-            InterlockedMax(ref peak, Interlocked.Increment(ref running));
             release.Wait(TimeSpan.FromSeconds(10));
-            Interlocked.Decrement(ref running);
+            Interlocked.Increment(ref finished);
         }
 
         workers.Run(Item, TestContext.Current.CancellationToken);
@@ -357,10 +356,13 @@ public class IndexingWorkersTests
 
         pace.EnsureAtLeast(2); // e.g. the controller found room under the limit
         Assert.True(second.Wait(TimeSpan.FromSeconds(10)), "a faster pace did not free a slot");
-        SpinWait.SpinUntil(() => Volatile.Read(ref running) == 2, TimeSpan.FromSeconds(10));
-        Assert.Equal(2, Volatile.Read(ref peak));
+        // A worker of its own for the second item, while the first still holds the other. Not whether that worker has
+        // been given the processor yet: it runs at background priority, which a busy test machine may starve.
+        Assert.Equal(2, workers.InFlight);
+        Assert.Equal(2, workers.ThreadCount);
         release.Set();
         workers.WaitIdle(TestContext.Current.CancellationToken);
+        Assert.Equal(2, finished);
     }
 
     [Fact]

@@ -6,5 +6,6 @@ tests/**/*.cs linguist-generated=true
 src/Valafind.Core/Ail/** linguist-generated=true
 src/Valafind.App/Ail/** linguist-generated=true
 tests/Valafind.Core.Tests/Ail/** linguist-generated=true
-tests/Valafind.App.Tests/Ail/** linguist-generated=true
 ail.lock.json linguist-generated=true
+ail/**/shots/** linguist-generated=true
+ail/**/shots/**/README.md -linguist-generated

@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<!-- The page of the AIL desktop bridge (scripts/ail/desktop-bridge.ts): the desktop's screen, an invisible element over
+     everything its accessibility tree shows, and the desktop tools. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Desktop</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #111; font: 12px/1.3 system-ui, sans-serif; overflow: hidden; }
+  /* The desktop at its own size in #stage, scaled to fit the page's width (__SCALE__): clicks are mapped back. */
+  #desktop { position: relative; width: calc(__WIDTH__px * __SCALE__); height: calc(__HEIGHT__px * __SCALE__); overflow: clip; background: #222; cursor: default; }
+  #stage { position: absolute; left: 0; top: 0; width: __WIDTH__px; height: __HEIGHT__px; overflow: clip; transform: scale(__SCALE__); transform-origin: 0 0; }
+  #screen { position: absolute; left: 0; top: 0; width: __WIDTH__px; height: __HEIGHT__px; user-select: none; pointer-events: none; }
+  #overlay { position: absolute; inset: 0; }
+  #overlay * { position: absolute; box-sizing: border-box; color: transparent; background: transparent; border: 0; margin: 0;
+    padding: 0; font: inherit; overflow: hidden; white-space: pre; outline: none; resize: none; appearance: none; }
+  #overlay input[type=range] { opacity: 0; }
+  /* A text box's placeholder or caret is drawn over it, but can't be inside an input: the box stays on top. */
+  #overlay input, #overlay textarea { z-index: 2; }
+  /* A window's box never takes the pointer itself, only what is in it: a window that overlaps another (the
+     launcher reaching over the panel) does not hide its elements. The panel lies under the apps' windows. */
+  #overlay section { pointer-events: none; z-index: 1; }
+  #overlay section :not(section) { pointer-events: auto; }
+  #overlay section.panel { z-index: 0; }
+  #wait { position: absolute; inset: 0; display: none; place-items: center; color: #ddd; font-size: 16px; background: #222; }
+  #tools { width: 1024px; height: 64px; box-sizing: border-box; padding: 4px 8px; background: #e8e8e8; color: #222;
+    border-top: 1px solid #999; display: grid; grid-template-rows: 28px 28px; gap: 2px; }
+  #tools .row { display: flex; gap: 6px; align-items: center; white-space: nowrap; overflow: hidden; }
+  #tools input, #tools select, #tools button, #tools textarea { font: inherit; height: 24px; box-sizing: border-box; }
+  #tools input { width: 150px; }
+  /* A tool input is a textarea, so text with line breaks (a file's contents) keeps them. */
+  #tools textarea { width: 150px; resize: none; overflow: hidden; white-space: pre; vertical-align: middle; padding: 2px 4px; }
+  #tools .note { color: #555; overflow: hidden; text-overflow: ellipsis; }
+  #tools b { font-weight: 600; }
+</style>
+</head>
+<body>
+<main id="desktop" aria-label="The desktop">
+  <div id="stage">
+    <img id="screen" alt="">
+    <div id="overlay"></div>
+    <div id="wait" role="status">Starting the app…</div>
+  </div>
+</main>
+<section id="tools" aria-label="Desktop tools, outside the app">
+  <div class="row">
+    <b>Desktop tools:</b>
+    <select id="tool" aria-label="Tool to run"></select>
+    <span id="toolInputs" style="display:contents"></span>
+    <button id="runTool">Run tool</button>
+    <span id="status" class="note" role="status"></span>
+  </div>
+  <div class="row">
+    <b>Keys:</b>
+    <input id="keys" aria-label="Keys to hold, such as ctrl+v" placeholder="such as ctrl+v">
+    <button id="holdDown">Hold down</button>
+    <button id="letGo">Let go</button>
+    <button id="tap">Tap</button>
+    <label><input type="checkbox" id="rightNext" style="width:auto;height:auto"> Right-click the next click</label>
+    <label><input type="checkbox" id="doubleNext" style="width:auto;height:auto"> Double-click the next click</label>
+    <span id="held" class="note"></span>
+    <span id="opened" class="note"></span>
+  </div>
+</section>
+<script>
+const TOOLS = __TOOLS__;
+const overlay = document.getElementById("overlay"), screenImg = document.getElementById("screen");
+const post = (path, body) => fetch(path, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }).then((r) => r.json()).catch(() => ({}));
+let queue = Promise.resolve();
+// Everything sent to the desktop goes in order: a key's down before its up, a click before the keys after it.
+const send = (path, body) => (queue = queue.then(() => post(path, body)).then((r) => { soon(); return r; }));
+
+// The tools.
+const toolSel = document.getElementById("tool"), toolInputs = document.getElementById("toolInputs");
+for (const t of TOOLS) { const o = document.createElement("option"); o.value = o.textContent = t.name; o.title = t.help; toolSel.append(o); }
+function showInputs() {
+  toolInputs.textContent = "";
+  const t = TOOLS.find((x) => x.name === toolSel.value);
+  for (const label of t?.inputs ?? []) { const i = document.createElement("textarea"); i.rows = 1; i.setAttribute("aria-label", label); i.placeholder = label; toolInputs.append(i); }
+  if (t?.help) toolSel.title = t.help;
+}
+toolSel.addEventListener("change", showInputs);
+showInputs();
+document.getElementById("runTool").addEventListener("click", () => send("/api/tool", { name: toolSel.value, inputs: [...toolInputs.querySelectorAll("textarea")].map((i) => i.value) }));
+const keysInput = document.getElementById("keys");
+document.getElementById("holdDown").addEventListener("click", () => send("/api/hold", { keys: keysInput.value, action: "down" }));
+document.getElementById("letGo").addEventListener("click", () => send("/api/hold", { keys: keysInput.value, action: "up" }));
+document.getElementById("tap").addEventListener("click", () => send("/api/hold", { keys: keysInput.value, action: "tap" }));
+
+// The accessibility tree, as elements over the screen.
+const ROLES = {
+  "push button": "button", "toggle button": "button", "button": "button", "check box": "checkbox", "radio button": "radio",
+  "menu item": "menuitem", "check menu item": "menuitemcheckbox", "radio menu item": "menuitemradio", "menu": "menu",
+  "menu bar": "menubar", "popup menu": "menu", "page tab": "tab", "page tab list": "tablist", "list": "list", "list box": "listbox",
+  "list item": "listitem", "table": "table", "table cell": "cell", "tree": "tree", "tree item": "treeitem", "link": "link",
+  "combo box": "combobox", "slider": "slider", "spin button": "spinbutton", "progress bar": "progressbar", "scroll bar": "scrollbar",
+  "image": "img", "icon": "img", "tool tip": "tooltip", "heading": "heading", "separator": "separator", "dialog": "dialog",
+  "alert": "alert", "notification": "alert", "status bar": "status", "tool bar": "toolbar", "group": "group", "form": "form",
+};
+const TEXTS = new Set(["label", "static", "text", "paragraph", "caption", "description term", "description value"]);
+const WINDOWS = new Set(["frame", "window", "dialog", "alert", "file chooser"]);
+let lastTree = "", lastShape = "", built = [];
+// What an element looks like on the screen, cut to it; null when it shows nothing there.
+function clip(e0) {
+  const x0 = Math.max(0, e0.x), y0 = Math.max(0, e0.y), x1 = Math.min(__WIDTH__, e0.x + e0.w), y1 = Math.min(__HEIGHT__, e0.y + e0.h);
+  return x1 - x0 < 2 || y1 - y0 < 2 ? null : { ...e0, x: x0, y: y0, w: x1 - x0, h: y1 - y0 };
+}
+// What the page made of an element, beyond its place: its text, name, value and states.
+// Where a slider's thumb is on the desktop, from its value.
+function thumb(e) {
+  const f = (e.value.now - e.value.min) / ((e.value.max - e.value.min) || 1);
+  return { x: Math.round(e.x + 10 + f * (e.w - 20)), y: Math.round(e.y + e.h / 2) };
+}
+function dress(el, e) {
+  if (el.tagName === "INPUT" && el.type === "range") { el.ail = e; el.value = e.value.now; }
+  else if (el.tagName === "INPUT" || el.tagName === "TEXTAREA") { if (document.activeElement !== el) el.value = e.text ?? ""; }
+  else if (el.tagName === "P") el.textContent = e.name || e.text;
+  if (el.tagName !== "P" && el.tagName !== "SECTION") { if (e.name) el.setAttribute("aria-label", e.name); else el.removeAttribute("aria-label"); }
+  if (e.value && e.role === "progress bar") el.setAttribute("aria-valuenow", e.value.now);
+  const st = e.states, role = el.getAttribute("role");
+  if (["checkbox", "radio", "menuitemcheckbox", "menuitemradio"].includes(role)) el.setAttribute("aria-checked", st.includes("checked"));
+  else if (e.role === "toggle button") el.setAttribute("aria-pressed", st.includes("checked") || st.includes("pressed"));
+  if (["tab", "listitem", "option", "treeitem", "cell"].includes(role)) { if (st.includes("selected")) el.setAttribute("aria-selected", "true"); else el.removeAttribute("aria-selected"); }
+  if (st.includes("expanded")) el.setAttribute("aria-expanded", "true"); else el.removeAttribute("aria-expanded");
+  if (!st.includes("sensitive") && !WINDOWS.has(e.role) && !TEXTS.has(e.role)) el.setAttribute("aria-disabled", "true"); else el.removeAttribute("aria-disabled");
+}
+function render(elements) {
+  const key = JSON.stringify(elements);
+  if (key === lastTree) return;
+  lastTree = key;
+  // While only texts, values, states and sizes change (a counter, a meter), the elements stay the same ones, so an
+  // action aimed at one of them is not lost to a redraw.
+  const shape = JSON.stringify(elements.map((e) => [e.role, e.win, e.app, e.depth, !!(e.name || e.text), TEXTS.has(e.role) ? "" : e.name, !!clip(e)]));
+  if (shape === lastShape && built.length === elements.length && updateInPlace(elements)) return;
+  lastShape = shape;
+  built = elements.map(() => null);
+  overlay.textContent = "";
+  // Each element goes inside the smallest one of its window that holds it, so a row holds its texts, as on a web page:
+  // its name comes from them, and a click on a text in it is a click on it.
+  const ordered = [...elements].sort((a, b) => (WINDOWS.has(b.role) - WINDOWS.has(a.role)) || b.w * b.h - a.w * a.h || a.depth - b.depth);
+  const placed = [];
+  const holds = (o, e) => o.e.win === e.win && e.x >= o.e.x - 2 && e.y >= o.e.y - 2 && e.x + e.w <= o.e.x + o.e.w + 2 && e.y + e.h <= o.e.y + o.e.h + 2;
+  for (const e0 of ordered) {
+    // Only what is on the screen: a window larger than it shows only its part on it.
+    const e = clip(e0);
+    if (!e) continue;
+    const editable = e.states.includes("editable") || e.role === "entry" || e.role === "password text";
+    let el;
+    if (editable) {
+      el = document.createElement(e.states.includes("multiline") ? "textarea" : "input");
+      if (e.role === "password text") el.type = "password";
+      el.value = e.text ?? "";
+      // A field named by punctuation alone (GTK's folder chooser names its location field ".") would match, by part
+      // of its name, the first field whose name holds that punctuation, such as a desktop tool's.
+      if (e.name && /[\p{L}\p{N}]/u.test(e.name)) el.setAttribute("aria-label", e.name);
+      else el.setAttribute("aria-label", `Text field of ${e.app || "the window"}`);
+      el.addEventListener("input", () => send("/api/fill", { x: e.x + Math.min(e.w / 2, 40), y: e.y + e.h / 2, value: el.value }));
+    } else if (e.role === "slider" && e.value) {
+      el = document.createElement("input");
+      el.type = "range"; el.min = e.value.min; el.max = e.value.max; el.step = "any"; el.value = e.value.now; el.ail = e;
+      if (e.name) el.setAttribute("aria-label", e.name);
+      // A slider is set by dragging its thumb to the value, and takes keys once a click on its thumb focuses it:
+      // a click on its track would only move it a step.
+      el.addEventListener("input", () => {
+        const f = (Number(el.value) - el.ail.value.min) / ((el.ail.value.max - el.ail.value.min) || 1);
+        const from = thumb(el.ail);
+        send("/api/mouse", { action: "drag", ...from, toX: Math.round(el.ail.x + 10 + f * (el.ail.w - 20)), toY: from.y });
+        keyed = el; // the drag gave it the keyboard
+      });
+
+    } else if (WINDOWS.has(e.role)) {
+      el = document.createElement("section");
+      el.setAttribute("role", e.role === "dialog" || e.role === "alert" ? e.role : "region");
+      el.setAttribute("aria-label", `Window: ${e.name || e.app || "untitled"}`);
+      if (e.app === "xfce4-panel") el.className = "panel";
+    } else if (TEXTS.has(e.role) || (!ROLES[e.role] && !e.name)) {
+      if (!e.name && !e.text) continue;
+      el = document.createElement("p");
+      el.textContent = e.name || e.text;
+    } else {
+      if ((ROLES[e.role] === "img" || !ROLES[e.role]) && !e.name) continue;
+      el = document.createElement("div");
+      el.setAttribute("role", ROLES[e.role] ?? "group");
+      // The panel's notification area names no icon: on these desktops the only one is the app's.
+      if (!e.name && e.app === "xfce4-panel" && ROLES[e.role] === "button") e.name = "Tray icon";
+      // Only what is on the screen is listed: a scroll bar says what its window has out of view, to scroll to.
+      if (!e.name && e.role === "scroll bar" && e.value && e.value.max > e.value.min) {
+        const more = [e.value.now > e.value.min && "more above", e.value.now < e.value.max && "more below"].filter(Boolean);
+        if (more.length) e.name = `Scroll bar: ${more.join(" and ")} (scroll with the wheel over the window to see it)`;
+      }
+      if (e.name) el.setAttribute("aria-label", e.name);
+      if (e.value && e.role === "progress bar") el.setAttribute("aria-valuenow", e.value.now);
+    }
+    const st = e.states;
+    if (["checkbox", "radio", "menuitemcheckbox", "menuitemradio"].includes(el.getAttribute("role"))) el.setAttribute("aria-checked", st.includes("checked"));
+    else if (e.role === "toggle button") el.setAttribute("aria-pressed", st.includes("checked") || st.includes("pressed"));
+    if (st.includes("selected") && ["tab", "listitem", "option", "treeitem", "cell"].includes(el.getAttribute("role"))) el.setAttribute("aria-selected", "true");
+    if (st.includes("expanded")) el.setAttribute("aria-expanded", "true");
+    if (!st.includes("sensitive") && !WINDOWS.has(e.role) && !TEXTS.has(e.role)) el.setAttribute("aria-disabled", "true");
+    el.tabIndex = -1;
+    let parent = null;
+    for (let i = placed.length - 1; i >= 0; i--) if (placed[i].box && holds(placed[i], e)) { parent = placed[i]; break; }
+    const px = parent ? parent.e.x : 0, py = parent ? parent.e.y : 0;
+    el.style.left = e.x - px + "px"; el.style.top = e.y - py + "px"; el.style.width = e.w + "px"; el.style.height = e.h + "px";
+    (parent ? parent.el : overlay).append(el);
+    // Smaller ones come later: the innermost that holds an element is the last one placed that holds it.
+    const item = { e, el, parent, box: el.tagName === "DIV" || el.tagName === "SECTION" };
+    placed.push(item);
+    built[elements.indexOf(e0)] = item;
+  }
+  // Reading order: in each element, what it holds from top to bottom, then left to right.
+  const pos = (el) => [parseFloat(el.style.top), parseFloat(el.style.left)];
+  for (const box of [overlay, ...placed.filter((p) => p.box).map((p) => p.el)]) {
+    const kids = [...box.children];
+    kids.sort((a, b) => { const [ay, ax] = pos(a), [by, bx] = pos(b); return Math.abs(ay - by) > 4 ? ay - by : ax - bx; });
+    for (const k of kids) box.append(k);
+  }
+  // A named element with nothing in it shows its name as its text, so it is found by its text too.
+  for (const { e, el } of placed) if (el.tagName === "DIV" && e.name && !el.children.length && el.getAttribute("role") !== "img") el.textContent = e.name;
+}
+// Moves and re-dresses the elements already on the page; false when one no longer fits where it was put.
+function updateInPlace(elements) {
+  const next = elements.map((e0, i) => (built[i] ? clip(e0) : null));
+  const of = new Map(built.map((b, i) => [b, next[i]]));
+  for (const [b, e] of of) {
+    if (!b) continue;
+    const pe = b.parent ? of.get(b.parent) : null;
+    if (b.parent && !(pe && pe.win === e.win && e.x >= pe.x - 2 && e.y >= pe.y - 2 && e.x + e.w <= pe.x + pe.w + 2 && e.y + e.h <= pe.y + pe.h + 2)) return false;
+  }
+  for (const [b, e] of of) {
+    if (!b) continue;
+    const pe = b.parent ? of.get(b.parent) : null;
+    b.el.style.left = e.x - (pe ? pe.x : 0) + "px"; b.el.style.top = e.y - (pe ? pe.y : 0) + "px";
+    b.el.style.width = e.w + "px"; b.el.style.height = e.h + "px";
+    dress(b.el, e);
+    if (b.el.tagName === "DIV" && e.name && !b.el.children.length && b.el.getAttribute("role") !== "img") b.el.textContent = e.name;
+    b.e = e;
+  }
+  return true;
+}
+
+// What the page does with the pointer and the keys goes to the desktop, at the same place.
+const SCALE = __SCALE__;
+const at = (ev) => { const r = overlay.getBoundingClientRect(); return { x: Math.round((ev.clientX - r.left) / SCALE), y: Math.round((ev.clientY - r.top) / SCALE) }; };
+const desktop = document.getElementById("desktop");
+const rightNext = document.getElementById("rightNext"), doubleNext = document.getElementById("doubleNext");
+let keyed = null; // the slider the last key went to; a click anywhere else takes the keyboard from it
+desktop.addEventListener("click", (ev) => {
+  keyed = null;
+  if (ev.detail > 1) return;
+  ev.preventDefault();
+  const right = rightNext.checked, double = doubleNext.checked;
+  rightNext.checked = doubleNext.checked = false;
+  send("/api/mouse", { action: right ? "right" : double ? "dblclick" : "click", ...at(ev) });
+});
+desktop.addEventListener("dblclick", (ev) => { ev.preventDefault(); send("/api/mouse", { action: "dblclick", ...at(ev) }); });
+desktop.addEventListener("contextmenu", (ev) => { ev.preventDefault(); send("/api/mouse", { action: "right", ...at(ev) }); });
+desktop.addEventListener("wheel", (ev) => { ev.preventDefault(); send("/api/mouse", { action: "wheel", dy: ev.deltaY, ...at(ev) }); }, { passive: false });
+let lastMove = 0;
+desktop.addEventListener("mousemove", (ev) => { const now = Date.now(); if (now - lastMove < 60) return; lastMove = now; send("/api/mouse", { action: "move", ...at(ev) }); });
+desktop.addEventListener("mousedown", (ev) => { if (ev.target instanceof HTMLInputElement || ev.target instanceof HTMLTextAreaElement) return; ev.preventDefault(); });
+// Keys typed into the tools' own boxes stay there; every other key goes to the desktop, as to the window in front.
+// Enter or Space on one of the tools' own buttons presses it (any other key still goes to the desktop): sent on, it
+// reached the app instead, and the tool did not run again while its status still told of the last run.
+const local = (t, key) => t instanceof Element && !!t.closest("#tools") && (/^(INPUT|SELECT|TEXTAREA)$/.test(t.tagName) && t.type !== "checkbox" || (t.tagName === "BUTTON" || t.type === "checkbox") && (key === "Enter" || key === " "));
+for (const type of ["keydown", "keyup"]) document.addEventListener(type, (ev) => {
+  if (local(ev.target, ev.key)) return;
+  ev.preventDefault();
+  if (type === "keydown" && ev.repeat) return;
+  // A key on a slider goes to it: a click on its thumb gives it the keyboard first, unless it has the keyboard
+  // already (a click on where the thumb was a step ago would move it back).
+  const sl = ev.target instanceof HTMLInputElement && ev.target.type === "range" && ev.target.ail ? ev.target : null;
+  if (type === "keydown" && sl && keyed !== sl && !sl.ail.states.includes("focused")) send("/api/mouse", { action: "click", ...thumb(sl.ail) });
+  if (type === "keydown") keyed = sl;
+  send("/api/key", { type: type === "keydown" ? "down" : "up", code: ev.code, key: ev.key, ctrl: ev.ctrlKey, alt: ev.altKey, meta: ev.metaKey });
+}, true);
+
+// The screen, as it is now: asked for about every second, and more often just after an action.
+let version = -1, timer = null, polling = false;
+let inFlight = null;
+function poll() { return inFlight ??= ask().finally(() => { inFlight = null; }); }
+async function ask() {
+  polling = true;
+  try {
+    // The screen is shown as soon as it comes, not after the tree: a tree read can take the app seconds, and a screen
+    // held back that long showed a menu already gone, or a click not yet taken, to the one looking at it.
+    const state = fetch("/api/state", { cache: "no-store" }).then((r) => r.json());
+    await new Promise((res) => { screenImg.onload = screenImg.onerror = res; screenImg.src = "/api/screen.png?v=" + Date.now(); });
+    const s = await state;
+    document.getElementById("wait").style.display = s.state === "ready" ? "none" : "grid";
+    document.getElementById("wait").textContent = s.state === "failed" ? `The app failed to start: ${s.detail}` : "Starting the app…";
+    // The screen again if the read took long: it shows what the tree now says.
+    if (s.state === "ready") await new Promise((res) => { screenImg.onload = screenImg.onerror = res; screenImg.src = "/api/screen.png?v=" + Date.now(); });
+    if (s.state === "ready") render(s.elements); else render([]);
+    document.getElementById("status").textContent = s.status || "";
+    document.getElementById("held").textContent = s.held.length ? `Held: ${s.held.join("+")}` : "No keys held";
+    document.getElementById("opened").textContent = s.opened.length ? `Opened by the app: ${s.opened.join(" · ")}` : "";
+    version = s.version;
+  } catch { /* the bridge restarts a desktop: ask again */ }
+  polling = false;
+}
+// After an action the page keeps asking until the screen has stayed the same a moment (at least 1.2 s, at most 3 s):
+// a menu or a window can take a second to open, and the page must not look settled before it shows.
+let settling = false, settleMin = 0, settleMax = 0;
+async function soon() {
+  settleMin = Date.now() + 1200; settleMax = Date.now() + 3000;
+  if (settling) return;
+  settling = true;
+  let prev = null, same = 0;
+  while (Date.now() < settleMax) {
+    await new Promise((res) => setTimeout(res, 200));
+    await poll();
+    same = lastTree === prev ? same + 1 : 0;
+    prev = lastTree;
+    if (same >= 2 && Date.now() >= settleMin) break;
+  }
+  settling = false;
+}
+poll();
+setInterval(poll, 1000);
+// The screen also on its own, every 300 ms, while a tree read keeps the next answer waiting.
+let loading = false;
+setInterval(() => {
+  if (loading) return;
+  loading = true;
+  const img = new Image(), src = "/api/screen.png?v=" + Date.now();
+  img.onload = () => { if (src > screenImg.src.slice(screenImg.src.indexOf("/api/"))) screenImg.src = src; loading = false; };
+  img.onerror = () => { loading = false; };
+  img.src = src;
+}, 300);
+</script>
+</body>
+</html>

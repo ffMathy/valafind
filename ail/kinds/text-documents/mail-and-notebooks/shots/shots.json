@@ -1,0 +1,113 @@
+{
+  "node": "MailAndNotebooks",
+  "shots": [
+    {
+      "test": "an e-mail is found by its subject and body",
+      "dir": "01-an-e-mail-is-found-by-its-subject-and-bo",
+      "file": "01-an-e-mail-is-found-by-its-subject-and-bo/final.png",
+      "doc": "01-an-e-mail-is-found-by-its-subject-and-bo/README.md",
+      "ok": true,
+      "why": "Searching \"when do I see the dentist\" lists dentist.eml (match 0.77). Its passage in the list and under \"Why it matched\" reads \"Subject: Dentist appointment From: clinic@example.com To: me@example.com Date: 2026-12-07 10:00 +00:00 Your teeth cleaning QZ-7741 is booked for Tuesday at nine.\" So it starts with the subject and holds the code QZ-7741.",
+      "data": [
+        "typed “Documents/dentist.eml” into “Path in the home folder, such as Docume…”",
+        "typed “Subject: Dentist appointment\nFrom: clin…” into “Contents”",
+        "typed “when do I see the dentist” into “Search files by meaning”",
+        "~/Documents/dentist.eml: a plain-text e-mail \"Dentist appointment\" from clinic@example.com whose body says \"Your teeth cleaning QZ-7741 is booked for Tuesday at nine.\""
+      ],
+      "steps": [
+        {
+          "action": "type “Documents/dentist.eml” into “Path in the home folder, such as Docume…”",
+          "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-01.png"
+        },
+        {
+          "action": "type “Subject: Dentist appointment\nFrom: clin…” into “Contents”",
+          "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-03.png"
+        },
+        {
+          "action": "type “when do I see the dentist” into “Search files by meaning”",
+          "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-04.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-05.png"
+        }
+      ]
+    },
+    {
+      "test": "every message in a mailbox file is searched",
+      "dir": "02-every-message-in-a-mailbox-file-is-searc",
+      "file": "02-every-message-in-a-mailbox-file-is-searc/final.png",
+      "doc": "02-every-message-in-a-mailbox-file-is-searc/README.md",
+      "ok": true,
+      "why": "Searching \"chess competition\" lists club.mbox (~/Documents, match 0.61) as the only result. Its passage in the list and in \"Why it matched\" holds the second message: \"Subject: Club news From: Bob … The chess tournament QX-4471 starts at noon.\" (\"chess\" is highlighted). So the second message of the mailbox was searched and shown.",
+      "data": [
+        "typed “Documents/club.mbox” into “Path in the home folder, such as Docume…”",
+        "typed “From alice@example.com Sat Mar  2 09:00…” into “Contents”",
+        "typed “chess competition” into “Search files by meaning”",
+        "~/Documents/club.mbox, a mailbox of two messages: \"Weekend chores\" from Alice saying \"We should paint the fence green this weekend.\", then \"Club news\" from Bob saying \"The chess tournament QX-4471 starts at noon.\""
+      ],
+      "steps": [
+        {
+          "action": "type “Documents/club.mbox” into “Path in the home folder, such as Docume…”",
+          "file": "02-every-message-in-a-mailbox-file-is-searc/step-01.png"
+        },
+        {
+          "action": "type “From alice@example.com Sat Mar  2 09:00…” into “Contents”",
+          "file": "02-every-message-in-a-mailbox-file-is-searc/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-every-message-in-a-mailbox-file-is-searc/step-03.png"
+        },
+        {
+          "action": "type “chess competition” into “Search files by meaning”",
+          "file": "02-every-message-in-a-mailbox-file-is-searc/step-04.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "02-every-message-in-a-mailbox-file-is-searc/step-05.png"
+        }
+      ]
+    },
+    {
+      "test": "a notebook is searched by its cells, not their output",
+      "dir": "03-a-notebook-is-searched-by-its-cells-not",
+      "file": "03-a-notebook-is-searched-by-its-cells-not/final.png",
+      "doc": "03-a-notebook-is-searched-by-its-cells-not/README.md",
+      "ok": true,
+      "why": "Searching \"teaching a computer to recognise cats\" lists cat-training.ipynb (0.81) with the passage \"# Training ZK47: a neural network that recognises cats model.fit(images, labels)\". The same text is under \"Why it matched\" and in the Preview. The output's code \"QX93\" appears nowhere in the launcher's list, \"Why it matched\" or Preview. It is only in the desktop tool's Contents box, outside the app.",
+      "data": [
+        "typed “Documents/cat-training.ipynb” into “Path in the home folder, such as Docume…”",
+        "typed “{\"cells\": [{\"cell_type\": \"markdown\", \"m…” into “Contents”",
+        "typed “teaching a computer to recognise cats” into “Search files by meaning”",
+        "a notebook ~/Documents/cat-training.ipynb with a Markdown cell \"# Training ZK47: a neural network that recognises cats\", a code cell \"model.fit(images, labels)\" and its stdout output \"accuracy report QX93\""
+      ],
+      "steps": [
+        {
+          "action": "type “Documents/cat-training.ipynb” into “Path in the home folder, such as Docume…”",
+          "file": "03-a-notebook-is-searched-by-its-cells-not/step-01.png"
+        },
+        {
+          "action": "type “{\"cells\": [{\"cell_type\": \"markdown\", \"m…” into “Contents”",
+          "file": "03-a-notebook-is-searched-by-its-cells-not/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-a-notebook-is-searched-by-its-cells-not/step-03.png"
+        },
+        {
+          "action": "type “teaching a computer to recognise cats” into “Search files by meaning”",
+          "file": "03-a-notebook-is-searched-by-its-cells-not/step-04.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-a-notebook-is-searched-by-its-cells-not/step-05.png"
+        }
+      ]
+    }
+  ]
+}

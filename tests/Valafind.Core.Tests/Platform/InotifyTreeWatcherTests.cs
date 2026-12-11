@@ -66,6 +66,9 @@ public class InotifyTreeWatcherTests
         // A new directory is reported and watched, so files created inside it later are seen too.
         var fresh = tree.Dir("home/docs/fresh/inner");
         await WaitFor(() => events.Contains((tree.P("home/docs/fresh"), TreeEventKind.Created)), "directory created");
+        // "fresh" can be reported while "inner" is still being made; a file written before "inner" is watched is
+        // found by the walk the event starts, not by an event, so wait for the watch.
+        await WaitFor(() => watcher.WatchCount == 6, "inner directory watched");
         var deep = tree.File("home/docs/fresh/inner/deep.txt", "deep");
         await WaitFor(() => events.Contains((deep, TreeEventKind.Created)), "file in new directory");
         Assert.Equal(6, watcher.WatchCount);

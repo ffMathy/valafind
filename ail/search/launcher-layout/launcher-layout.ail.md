@@ -18,13 +18,15 @@ node LauncherLayout : view   level: 2-experience
       Given files are being indexed
       Then the index panel shows between the list and the chips, and the footer has no "Up to date"
     Scenario: while indexing, a yellow notice under the search box says the results may be incomplete
-      Given indexing is running and 41% of the files are searchable
+      Given indexing is running and some of the files are searchable, such as 41%
       When the user searches for anything
-      Then right under the header a yellow notice reads "Indexing isn’t finished yet, so results may be incomplete · 41% of your files are searchable"
-      And it shows above "No matching files" too, but not with the hint before anything is asked
+      Then right under the header a yellow notice reads "Indexing isn’t finished yet, so results may be incomplete · 41% of your files are searchable", with the share searchable at that moment
+      And it shows above "No matching files" too (a kind chip that none of the files has gives it), but not with the hint before anything is asked
     Scenario: the notice goes once every file is searchable
-      Given the notice is shown
-      When indexing finishes
+      Given a handful of new files (such as 10 notes) are being indexed, and the notice is shown over the results of a
+        question
+      When the user clears the question, indexing finishes (while a question stands in the box it holds back), and
+        the user asks again
       Then the notice is gone, and the footer reads "✓ Up to date"
     Scenario: while paused, the paused banner takes the notice's place
       Given the user paused indexing before every file was searchable
@@ -67,7 +69,7 @@ node LauncherLayout : view   level: 2-experience
     notice.incomplete      "Indexing isn’t finished yet, so results may be incomplete"
     notice.searchable      "{percent} of your files are searchable"   after " · "
   binds
-    props   query: text, hotkeyLabel: text, resultSummary: text, isUpToDate: boolean, upToDateDetail: text, showIncompleteNotice: boolean, searchableDetail: text
+    shows   from the launcher's state: query: text, hotkeyLabel: text, resultSummary: text, isUpToDate: boolean, upToDateDetail: text, showIncompleteNotice: boolean, searchableDetail: text
     events  the close button hides the launcher; the sliders button opens Settings; the menu button opens "Preferences", "Pause indexing" or "Resume indexing", "Index Now" and "Quit Valafind"
   uses      LauncherMessages, ResultRow, DetailsPane, NarrowResults, LauncherKeys
   sources

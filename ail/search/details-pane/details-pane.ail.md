@@ -8,8 +8,10 @@ node DetailsPane : view   level: 2-experience
   why   Before opening a file the user wants to be sure it is the right one, without leaving the launcher.   <- SearchFiles
   what
     Scenario: a document in the pane
-      Given "scan_0042.txt", 266 bytes, in "~/Documents/Bolig", changed today at 20:30, is the chosen result, with a match such as 0.77
-      Then the pane shows its icon, "scan_0042.txt" in bold, "~/Documents/Bolig", and "TXT · 266 B · Modified Today 20:30"
+      Given a text file "scan_0042.txt" in "~/Documents/Bolig", changed today at 20:30, saved once and indexed (the
+        footer reads "Up to date") before the search, is the chosen result, with a match such as 0.77
+      Then the pane shows its icon, "scan_0042.txt" in bold, "~/Documents/Bolig", and "TXT · <its size> · Modified
+        Today 20:30" (a file of 266 bytes reads "266 B")
       And "Match" with a bar filled as far as its match, beside the match with two decimals (for 0.77, 77 % and "0.77";
         the match itself is the model's, so it differs a little from run to run)
       And "Why it matched" over up to four lines of its excerpt, the explaining words highlighted
@@ -22,6 +24,8 @@ node DetailsPane : view   level: 2-experience
       Given a picture is the chosen result
       Then the pane shows the picture as large as fits, in place of "Why it matched" and "Preview"
     Scenario: the pane follows the choice
+      Given two or more results, their files indexed before the search (saved while the search box was empty, then the
+        footer read "Up to date")
       When the user chooses another result
       Then the pane shows that file, its preview scrolled to the top
     Scenario: no pane without results
@@ -59,7 +63,7 @@ node DetailsPane : view   level: 2-experience
     pane.reveal        "Show in Files"
     pane.copy          "Copy Path"
   binds
-    props   selectedResult: ResultItem or nothing, previewText: text or nothing, previewImage: a picture or nothing, isPreviewMonospace: boolean, isPreviewVisible: boolean
+    shows   from the launcher's state: selectedResult: ResultItem or nothing, previewText: text or nothing, previewImage: a picture or nothing, isPreviewMonospace: boolean, isPreviewVisible: boolean
     events  "Open" opens the file and hides the launcher; "Show in Files" shows it in the file manager and hides the launcher; "Copy Path" copies its full path and keeps the launcher open
   uses      ResultFormat, ActOnResult
   sources

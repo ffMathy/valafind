@@ -49,5 +49,5 @@ node BundledModel : fn   level: 3-system
     src/Valafind.Core/Embedding/BundledModel.cs; src/Valafind.Model/Valafind.Model.csproj; src/Valafind.Model/ModelResources.cs
     src/Valafind.App/Services/CoreServicesFactory.cs, InstallBundledModel and RemoveLegacyModel; AppHost.cs (ModelUnpackFailed)
     tests/Valafind.Core.Tests/Embedding/BundledModelTests.cs
-    not driven: the checkout's build has no model embedded; run-legacy.sh links the model folder into the data folder
+    not driven: the checkout's build has no model embedded; scripts/ail/start-app.sh links the model folder into the data folder
 ```

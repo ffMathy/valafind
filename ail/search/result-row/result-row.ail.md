@@ -48,7 +48,7 @@ node ResultRow : view   level: 2-experience
     date.yesterday    "Yesterday"
     date.other        "{d MMM yyyy}"
   binds
-    props   fileName: text, caption: text, snippet: text, highlights: list of TextSpan, scoreText: text, scoreFraction: number, kind: FileKind, thumbnail: a picture or nothing, isSelected: boolean
+    shows   from the launcher's state: fileName: text, caption: text, snippet: text, highlights: list of TextSpan, scoreText: text, scoreFraction: number, kind: FileKind, thumbnail: a picture or nothing, isSelected: boolean
     events  a click on the row chooses it; a double click opens it
   uses      ResultFormat
   children  ResultFormat

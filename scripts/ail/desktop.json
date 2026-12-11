@@ -1,0 +1,202 @@
+{
+  "port": 4791,
+  "slots": 4,
+  "firstDisplay": 120,
+  "screen": {
+    "width": 1600,
+    "height": 1000
+  },
+  "ocrWindows": [
+    "wrapper-2.0"
+  ],
+  "build": "export PATH=\"$HOME/.dotnet:$PATH\"; dotnet build src/Valafind.App -c Release -v quiet -nologo",
+  "app": {
+    "start": "scripts/ail/start-app.sh",
+    "ready": "grep -qE 'Core services ready|Model not installed' \"$AIL_STATE/valafind.log\"",
+    "timeout": 300
+  },
+  "tools": [
+    {
+      "name": "Save a text file",
+      "inputs": [
+        "Path in the home folder, such as Documents/notes.txt",
+        "Contents"
+      ],
+      "run": "f=\"$AIL_STATE/home/$INPUT1\" && mkdir -p \"$(dirname \"$f\")\" && { [ -n \"$INPUT2\" ] && printf '%s\\n' \"$INPUT2\" || :; } >\"$f\" && msf=\"\" && case \"$INPUT1\" in *thunderbird*/Mail/*|*thunderbird*/ImapMail/*) case \"${INPUT1##*/}\" in *.*) ;; *) [ -e \"$f.msf\" ] || printf '// <!-- <mdb:mork:z v=\"1.4\"/> -->\\n' >\"$f.msf\"; msf=\", with the .msf summary Thunderbird keeps next to a mail folder\";; esac;; esac; echo \"saved ~/$INPUT1$msf\"",
+      "help": "Saves a text file in the home folder, as an editor does (empty Contents leaves it empty). A mail folder of a Thunderbird profile (a name without an extension below Mail or ImapMail) gets the .msf summary Thunderbird keeps next to it. Valafind takes the change in within about a minute, but only while the launcher's search box is empty: while a question stands there, indexing holds back (up to two minutes), and the footer can still read \"Up to date\"."
+    },
+    {
+      "name": "Save a long text file",
+      "inputs": [
+        "Path in the home folder, such as Documents/long.txt",
+        "Characters of filler before the ending, such as 40000",
+        "The ending, a sentence"
+      ],
+      "run": "f=\"$AIL_STATE/home/$INPUT1\" && mkdir -p \"$(dirname \"$f\")\" && n=${INPUT2:-40000} && { yes 'Plain filler words follow here, carrying nothing in particular.' | head -c \"$n\"; printf ' %s\\n' \"$INPUT3\"; } >\"$f\" && echo \"saved ~/$INPUT1 ($(wc -c <\"$f\") characters)\"",
+      "help": "Saves a text file of plain filler of the length asked for, ending with the sentence given. Valafind takes the change in within about a minute, but only while the launcher's search box is empty: while a question stands there, indexing holds back (up to two minutes), and the footer can still read \"Up to date\"."
+    },
+    {
+      "name": "Save an encoded or binary file",
+      "inputs": [
+        "Path in the home folder, such as Logs/run.log",
+        "Encoding: utf-16le, utf-16be, utf-16 with BOM, latin-1, utf-8 with BOM, or random bytes",
+        "Text (for random bytes: how many, such as 4096)"
+      ],
+      "run": "python3 -I scripts/ail/save-encoded.py \"$AIL_STATE/home\" \"$INPUT1\" \"$INPUT2\" \"$INPUT3\"",
+      "help": "Saves a file of text in the encoding named (utf-16le and utf-16be have no byte order mark unless asked), or of random bytes. Valafind takes the change in within about a minute, but only while the launcher's search box is empty: while a question stands there, indexing holds back (up to two minutes), and the footer can still read \"Up to date\"."
+    },
+    {
+      "name": "Save many text files",
+      "inputs": [
+        "Folder in the home folder, such as Notes",
+        "How many, such as 200"
+      ],
+      "run": "d=\"$AIL_STATE/home/$INPUT1\" && mkdir -p \"$d\" && n=${INPUT2:-200} && i=1 && while [ $i -le $n ]; do printf 'Note %s about the garden, the weather and the week ahead.\\n' $i >\"$d/note-$i.txt\"; i=$((i+1)); done && echo \"saved $n notes in ~/$INPUT1\"",
+      "help": "Saves many short notes at once, so indexing has work for a while. Valafind takes the change in within about a minute, but only while the launcher's search box is empty: while a question stands there, indexing holds back (up to two minutes), and the footer can still read \"Up to date\"."
+    },
+    {
+      "name": "Make a document or a zip archive",
+      "inputs": [
+        "Format: docx, xlsx, pptx, odt, epub, rtf, pdf, eml, mbox, ipynb or zip",
+        "Path in the home folder",
+        "Paragraphs, separated by |"
+      ],
+      "run": "f=\"$AIL_STATE/home/$INPUT2\" && mkdir -p \"$(dirname \"$f\")\" && python3 -I scripts/ail/make-file.py \"$INPUT1\" \"$f\" \"$(printf '%s' \"$INPUT3\" | python3 -I -c 'import json,sys; print(json.dumps([p.strip() for p in sys.stdin.read().split(\"|\")]))')\" && echo \"saved ~/$INPUT2\"",
+      "help": "Saves a document in the format named, the way the app that makes it would. The paragraphs make: docx, odt, rtf, pdf: one paragraph each; xlsx: the sheet's name, then one row per paragraph; pptx: one slide per paragraph, and the last is the first slide's speaker notes; epub: one chapter each; eml: the subject, then the body; mbox: one message each, oldest first, \"Subject :: body\" naming its subject (a path without an extension, such as ~/.thunderbird/p.default/Mail/Local Folders/Inbox, is saved as Thunderbird's mailbox, with its .msf); ipynb: a markdown cell, a code cell, and its output; zip: an archive holding note.txt with the paragraphs as its lines. Valafind takes the change in within about a minute, but only while the launcher's search box is empty: while a question stands there, indexing holds back (up to two minutes), and the footer can still read \"Up to date\"."
+    },
+    {
+      "name": "Save a picture",
+      "inputs": [
+        "Path in the home folder, such as Pictures/beach.jpg",
+        "What it shows: a red circle, a blue square, or a word to write"
+      ],
+      "run": "f=\"$AIL_STATE/home/$INPUT1\" && mkdir -p \"$(dirname \"$f\")\" && case \"$INPUT2\" in *red*circle*) convert -size 400x300 xc:white -fill red -draw 'circle 200,150 200,60' \"$f\";; *blue*square*) convert -size 400x300 xc:white -fill blue -draw 'rectangle 110,60 290,240' \"$f\";; *) convert -size 600x200 xc:white -fill black -pointsize 64 -gravity center -annotate 0 \"$INPUT2\" \"$f\";; esac && echo \"saved ~/$INPUT1\"",
+      "help": "Saves a picture in the format its extension names. Valafind takes the change in within about a minute, but only while the launcher's search box is empty: while a question stands there, indexing holds back (up to two minutes), and the footer can still read \"Up to date\"."
+    },
+    {
+      "name": "Copy a sample file",
+      "inputs": [
+        "Sample: speech.wav or speech.mp3 (a weather forecast), clip.mp4, invoice.png, red-circle.png or rotated.jpg",
+        "Path in the home folder"
+      ],
+      "run": "f=\"$AIL_STATE/home/$INPUT2\" && mkdir -p \"$(dirname \"$f\")\" && cp \"tests/Valafind.Core.Tests/Fixtures/Media/$INPUT1\" \"$f\" && echo \"saved ~/$INPUT2\"",
+      "help": "Copies one of the sample files into the home folder. Valafind takes the change in within about a minute, but only while the launcher's search box is empty: while a question stands there, indexing holds back (up to two minutes), and the footer can still read \"Up to date\"."
+    },
+    {
+      "name": "Make a video",
+      "inputs": [
+        "Path in the home folder, such as Videos/clip.mp4",
+        "What it holds: a red circle, a blue square, black with the forecast read out, or black with a steady tone"
+      ],
+      "run": "scripts/ail/make-video.sh",
+      "help": "Makes a short video: a silent shape on white, or black with a sound. Valafind takes the change in within about a minute, but only while the launcher's search box is empty: while a question stands there, indexing holds back (up to two minutes), and the footer can still read \"Up to date\"."
+    },
+    {
+      "name": "Make a recording",
+      "inputs": [
+        "Path in the home folder, such as Music/a.wav (.wav, .mp3, .flac or .ogg)",
+        "What it holds: a steady tone, the forecast, or 150 seconds of silence, then the forecast"
+      ],
+      "run": "scripts/ail/make-recording.sh",
+      "help": "Saves a sound file: a steady tone, the weather forecast read out, or silence before the forecast. Valafind takes the change in within about a minute, but only while the launcher's search box is empty: while a question stands there, indexing holds back (up to two minutes), and the footer can still read \"Up to date\"."
+    },
+    {
+      "name": "Change a file's date",
+      "inputs": [
+        "Path in the home folder",
+        "Date and time, such as 2020-03-03 10:00 or yesterday 14:00"
+      ],
+      "run": "touch -d \"$INPUT2\" \"$AIL_STATE/home/$INPUT1\" && echo \"~/$INPUT1 now changed $(date -r \"$AIL_STATE/home/$INPUT1\" '+%Y-%m-%d %H:%M')\"",
+      "help": "Sets when a file was last changed. Valafind takes the change in within about a minute, but only while the launcher's search box is empty: while a question stands there, indexing holds back (up to two minutes), and the footer can still read \"Up to date\"."
+    },
+    {
+      "name": "Delete a file",
+      "inputs": [
+        "Path in the home folder"
+      ],
+      "run": "rm -rf \"$AIL_STATE/home/$INPUT1\" && echo \"deleted ~/$INPUT1\"",
+      "help": "Deletes a file or folder of the home folder. Valafind takes the change in within about a minute, but only while the launcher's search box is empty: while a question stands there, indexing holds back (up to two minutes), and the footer can still read \"Up to date\"."
+    },
+    {
+      "name": "Rename a file",
+      "inputs": [
+        "Path in the home folder",
+        "New path in the home folder"
+      ],
+      "run": "mkdir -p \"$(dirname \"$AIL_STATE/home/$INPUT2\")\" && mv \"$AIL_STATE/home/$INPUT1\" \"$AIL_STATE/home/$INPUT2\" && echo \"moved to ~/$INPUT2\"",
+      "help": "Renames or moves a file of the home folder. Valafind takes the change in within about a minute, but only while the launcher's search box is empty: while a question stands there, indexing holds back (up to two minutes), and the footer can still read \"Up to date\"."
+    },
+    {
+      "name": "List the home folder",
+      "inputs": [],
+      "run": "cd \"$AIL_STATE/home\" && find . -type f -not -path './.*' | sed 's#^\\./#~/#' | head -40 | tr '\\n' ' '",
+      "help": "Lists the files in the home folder, not the hidden ones (to see a hidden folder such as .config/autostart, use \"Show a file of the home folder\")"
+    },
+    {
+      "name": "Show a file of the home folder",
+      "inputs": [
+        "Path in the home folder, such as .config/autostart (a folder lists what it holds)"
+      ],
+      "run": "f=\"$AIL_STATE/home/$INPUT1\"; if [ -d \"$f\" ]; then echo \"~/$INPUT1 holds:\"; ls -A \"$f\"; elif [ -f \"$f\" ]; then echo \"~/$INPUT1 says:\"; head -c 1500 \"$f\"; else echo \"there is no ~/$INPUT1\"; fi",
+      "help": "Shows what a file of the home folder says, or what a folder holds, hidden ones too"
+    },
+    {
+      "name": "Read the clipboard",
+      "inputs": [],
+      "run": "xclip -selection clipboard -o 2>/dev/null | head -c 200",
+      "help": "Shows the clipboard's text"
+    },
+    {
+      "name": "Open another app's window",
+      "inputs": [
+        "What it says, such as Shopping list"
+      ],
+      "run": "setsid xmessage -xrm '*message.scrollVertical: never' -xrm '*message.scrollHorizontal: never' -geometry 420x130+20+10 -title \"${INPUT1:-Another app}\" \"${INPUT1:-Another app}: a window of another app\" >/dev/null 2>&1 </dev/null & sleep 1; echo \"opened another app's window: ${INPUT1:-Another app}\"",
+      "help": "Opens a small window of another app at the upper left of the screen, above where the launcher opens, to click away from Valafind; its text is clickable"
+    },
+    {
+      "name": "Run Valafind from a terminal",
+      "inputs": [
+        "Options, such as --toggle",
+        "Display: leave empty for this desktop, or \"none\" for a terminal with no graphical session (no copy of Valafind running there)"
+      ],
+      "run": "scripts/ail/run-valafind.sh",
+      "help": "Runs Valafind with the options given, as from a terminal on this desktop (or, with Display \"none\", from a terminal with no graphical session and no copy running), and shows what it printed and its exit code"
+    },
+    {
+      "name": "Restart Valafind (also without the model, or as on its first start with an empty data folder)",
+      "inputs": [
+        "How it starts: as normal, without the model, with the Windows (or Mac, or Linux) design, with the system language Arabic (or a code such as de-AT), and/or as on its first start"
+      ],
+      "run": "scripts/ail/restart-valafind.sh",
+      "restart": true,
+      "help": "Quits Valafind and starts it again as asked, keeping the home folder; the screen says \"Starting the app…\" until it is up. \"as on its first start\" empties Valafind's data folder (its settings, index and logs, kept outside the home folder), so it starts as on a computer it never ran on; \"without the model\" starts a build that has no model installed"
+    },
+    {
+      "name": "List folders in Valafind's settings",
+      "inputs": [
+        "Folders, one per line: paths in the home folder, such as \".\" for the home folder itself or \"../Shelf\" for a folder next to it; empty for none"
+      ],
+      "run": "scripts/ail/index-folders.sh",
+      "restart": true,
+      "help": "Sets the folders Valafind indexes, as \"Add folder…\", \"Remove\" and Save in Settings would, then restarts Valafind keeping its index and the home folder; the screen says \"Starting the app…\" until it is up. For a scenario whose Given has folders listed already; to test Settings itself, use Settings"
+    },
+    {
+      "name": "Install the model while Valafind runs",
+      "inputs": [],
+      "run": "scripts/ail/install-model.sh",
+      "help": "Puts the EmbeddingGemma 2 model into the folder Valafind names when the model is missing (models/embeddinggemma-2 in its data folder), as the command it shows would, and does not restart Valafind. For a Valafind restarted \"without the model\""
+    },
+    {
+      "name": "Save an Outlook data file",
+      "inputs": [
+        "Path in the home folder, such as Documents/Outlook Files/archive.pst"
+      ],
+      "run": "f=\"$AIL_STATE/home/$INPUT1\"; mkdir -p \"$(dirname \"$f\")\" && gunzip -c tests/Valafind.Core.Tests/Fixtures/Outlook/example-2013.ost.gz >\"$f\" && echo \"saved ~/$INPUT1\"",
+      "help": "Saves classic Outlook's data file of a test account (written by Outlook 2013): its Inbox holds two messages \"Microsoft Outlook Test Message\", sent automatically by Outlook while testing the account, and its Sent Items \"Test 2\". Valafind takes it in within about a minute, while the search box is empty"
+    }
+  ],
+  "ocrOtherWindows": [
+    "Xmessage"
+  ]
+}

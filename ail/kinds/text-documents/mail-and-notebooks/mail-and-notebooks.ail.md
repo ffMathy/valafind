@@ -46,7 +46,7 @@ node MailAndNotebooks : flow   level: 2-experience
   children  MailApps
   sources
     README.md, "What gets indexed" (e-mail .eml, .mbox and Jupyter notebooks)
-    driven on Linux (Xvfb, openbox) 2026-11-25: an .eml, an .mbox and an .ipynb made with checks/e2e/kinds/make-file.py, saved and searched
+    driven on Linux (Xvfb, openbox) 2026-11-25: an .eml, an .mbox and an .ipynb made with scripts/ail/make-file.py, saved and searched
     src/Valafind.Core/Extraction/MailExtractor.cs, NotebookExtractor.cs, MetadataOnlyExtractor.cs (.msg)
     tests/Valafind.Core.Tests/Extraction/DocumentReaderTests.cs, Eml_HeadersAndPlainBody, Eml_HtmlOnlyBody_IsConverted, Mbox_ConcatenatesMessages, Msg_IsMetadataOnly, Notebook_SourcesWithoutOutputs
 ```

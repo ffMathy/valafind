@@ -1,0 +1,667 @@
+{
+  "node": "ActOnResult",
+  "shots": [
+    {
+      "test": "Enter opens the chosen file and closes the launcher",
+      "dir": "01-enter-opens-the-chosen-file-and-closes-t",
+      "file": "01-enter-opens-the-chosen-file-and-closes-t/final.png",
+      "doc": "01-enter-opens-the-chosen-file-and-closes-t/README.md",
+      "ok": true,
+      "why": "With the second result (lease-renewal.txt) chosen, pressing Enter opened it through the system: the desktop tools report \"Opened by the app: /home/user/valafind/.ail/desktop/2/state/home/Documents/lease-renewal.txt\". The launcher window then closed, and only the xfce4-panel window is left on the desktop.",
+      "data": [
+        "typed “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Residential lease agreement. The tenant…” into “Contents”",
+        "typed “Documents/lease-renewal.txt” into “Path in the home folder, such as Docume…”",
+        "typed “the lease where we negotiated the depos…” into “Search files by meaning”",
+        "~/Documents/lease-deposit.txt: a residential lease about the deposit",
+        "~/Documents/lease-renewal.txt: a residential lease where the security deposit was negotiated down to one month's rent",
+        "a search for \"the lease where we negotiated the deposit…\" that listed both files, with lease-renewal.txt second"
+      ],
+      "steps": [
+        {
+          "action": "type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-enter-opens-the-chosen-file-and-closes-t/step-01.png"
+        },
+        {
+          "action": "type “Residential lease agreement. The tenant…” into “Contents”",
+          "file": "01-enter-opens-the-chosen-file-and-closes-t/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-enter-opens-the-chosen-file-and-closes-t/step-03.png"
+        },
+        {
+          "action": "type “Documents/lease-renewal.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-enter-opens-the-chosen-file-and-closes-t/step-04.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-enter-opens-the-chosen-file-and-closes-t/step-05.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "01-enter-opens-the-chosen-file-and-closes-t/step-06.png"
+        },
+        {
+          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "01-enter-opens-the-chosen-file-and-closes-t/step-07.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "01-enter-opens-the-chosen-file-and-closes-t/step-08.png"
+        },
+        {
+          "action": "click “lease-renewal.txt”",
+          "file": "01-enter-opens-the-chosen-file-and-closes-t/step-09.png"
+        },
+        {
+          "action": "press Enter on “Search files by meaning”",
+          "file": "01-enter-opens-the-chosen-file-and-closes-t/step-10.png"
+        },
+        {
+          "action": "1.1 s after press Enter on “Search files by meaning”",
+          "file": "01-enter-opens-the-chosen-file-and-closes-t/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after press Enter on “Search files by meaning”",
+          "file": "01-enter-opens-the-chosen-file-and-closes-t/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after press Enter on “Search files by meaning”",
+          "file": "01-enter-opens-the-chosen-file-and-closes-t/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after press Enter on “Search files by meaning”",
+          "file": "01-enter-opens-the-chosen-file-and-closes-t/step-14.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "Ctrl+Enter shows the file in the file manager",
+      "dir": "02-ctrl-enter-shows-the-file-in-the-file-ma",
+      "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/final.png",
+      "doc": "02-ctrl-enter-shows-the-file-in-the-file-ma/README.md",
+      "ok": true,
+      "why": "With lease-deposit.txt chosen, Ctrl+Enter closed the launcher: it was gone about 3 s later. The desktop tools then reported \"Opened by the app: /home/user/valafind/.ail/desktop/2/state/home/Documents\", which is the file's folder (~/Documents). No file manager window appeared, so the folder fallback is what ran. I can't tell from the screen whether the app asked a file manager first.",
+      "data": [
+        "typed “deposit” into “Search files by meaning”",
+        "typed “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”",
+        "typed “The rental lease says the security depo…” into “Contents”",
+        "typed “security deposit” into “Search files by meaning”",
+        "typed “security deposit returned to tenant” into “Search files by meaning”",
+        "typed “lease deposit” into “Search files by meaning”",
+        "a text file ~/Documents/lease-deposit.txt saying the security deposit of 1200 euros is returned when the tenant moves out, found by searching \"lease deposit\""
+      ],
+      "steps": [
+        {
+          "action": "type “deposit” into “Search files by meaning”",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-01.png"
+        },
+        {
+          "action": "type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-02.png"
+        },
+        {
+          "action": "type “The rental lease says the security depo…” into “Contents”",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-04.png"
+        },
+        {
+          "action": "type “security deposit” into “Search files by meaning”",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-05.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-06.png"
+        },
+        {
+          "action": "wait 8 s",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-07.png"
+        },
+        {
+          "action": "wait 10 s",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-08.png"
+        },
+        {
+          "action": "type “deposit” into “Search files by meaning”",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-09.png"
+        },
+        {
+          "action": "wait 15 s",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-10.png"
+        },
+        {
+          "action": "type “security deposit returned to tenant” into “Search files by meaning”",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-11.png"
+        },
+        {
+          "action": "type “lease deposit” into “Search files by meaning”",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-12.png"
+        },
+        {
+          "action": "click “lease-deposit.txt”",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-13.png"
+        },
+        {
+          "action": "press Control+Enter on “Search files by meaning”",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-14.png"
+        },
+        {
+          "action": "1.1 s after press Control+Enter on “Search files by meaning”",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after press Control+Enter on “Search files by meaning”",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after press Control+Enter on “Search files by meaning”",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after press Control+Enter on “Search files by meaning”",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "5 s after press Control+Enter on “Search files by meaning”",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "6 s after press Control+Enter on “Search files by meaning”",
+          "file": "02-ctrl-enter-shows-the-file-in-the-file-ma/step-20.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "the buttons of the details pane",
+      "dir": "03-the-buttons-of-the-details-pane",
+      "file": "03-the-buttons-of-the-details-pane/final.png",
+      "doc": "03-the-buttons-of-the-details-pane/README.md",
+      "ok": true,
+      "why": "After clicking \"Open\" on the chosen result lease.txt, the launcher closed and the file was opened: the 'Opened by the app' line lists .../home/Documents/lease.txt. After reopening from the tray, searching \"security deposit\" again and clicking \"Show in Files\", the launcher window disappeared within about 2 s. The 'Opened by the app' line then also lists the file's folder .../home/Documents.",
+      "data": [
+        "typed “deposit” into “Search files by meaning”",
+        "typed “Documents/lease.txt” into “Path in the home folder, such as Docume…”",
+        "typed “The tenant pays a security deposit of t…” into “Contents”",
+        "typed “security deposit” into “Search files by meaning”",
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
+        "typed “as normal” into “How it starts: as normal, without the m…”",
+        "a text file ~/Documents/lease.txt reading \"The tenant pays a security deposit of two months' rent, refunded when the lease ends.\""
+      ],
+      "steps": [
+        {
+          "action": "type “deposit” into “Search files by meaning”",
+          "file": "03-the-buttons-of-the-details-pane/step-01.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "03-the-buttons-of-the-details-pane/step-02.png"
+        },
+        {
+          "action": "type “Documents/lease.txt” into “Path in the home folder, such as Docume…”",
+          "file": "03-the-buttons-of-the-details-pane/step-03.png"
+        },
+        {
+          "action": "type “The tenant pays a security deposit of t…” into “Contents”",
+          "file": "03-the-buttons-of-the-details-pane/step-04.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-the-buttons-of-the-details-pane/step-05.png"
+        },
+        {
+          "action": "type “security deposit” into “Search files by meaning”",
+          "file": "03-the-buttons-of-the-details-pane/step-06.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "03-the-buttons-of-the-details-pane/step-07.png"
+        },
+        {
+          "action": "wait 8 s",
+          "file": "03-the-buttons-of-the-details-pane/step-08.png"
+        },
+        {
+          "action": "wait 15 s",
+          "file": "03-the-buttons-of-the-details-pane/step-09.png"
+        },
+        {
+          "action": "wait 20 s",
+          "file": "03-the-buttons-of-the-details-pane/step-10.png"
+        },
+        {
+          "action": "wait 30 s",
+          "file": "03-the-buttons-of-the-details-pane/step-11.png"
+        },
+        {
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
+          "file": "03-the-buttons-of-the-details-pane/step-12.png"
+        },
+        {
+          "action": "type “as normal” into “How it starts: as normal, without the m…”",
+          "file": "03-the-buttons-of-the-details-pane/step-13.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-the-buttons-of-the-details-pane/step-14.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "03-the-buttons-of-the-details-pane/step-15.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "03-the-buttons-of-the-details-pane/step-16.png"
+        },
+        {
+          "action": "type “security deposit” into “Search files by meaning”",
+          "file": "03-the-buttons-of-the-details-pane/step-17.png"
+        },
+        {
+          "action": "click “Open”",
+          "file": "03-the-buttons-of-the-details-pane/step-18.png"
+        },
+        {
+          "action": "1 s after click “Open”",
+          "file": "03-the-buttons-of-the-details-pane/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Open”",
+          "file": "03-the-buttons-of-the-details-pane/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "03-the-buttons-of-the-details-pane/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "type “security deposit” into “Search files by meaning”",
+          "file": "03-the-buttons-of-the-details-pane/step-22.png"
+        },
+        {
+          "action": "click “Show in Files”",
+          "file": "03-the-buttons-of-the-details-pane/step-23.png"
+        },
+        {
+          "action": "1.1 s after click “Show in Files”",
+          "file": "03-the-buttons-of-the-details-pane/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Show in Files”",
+          "file": "03-the-buttons-of-the-details-pane/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Show in Files”",
+          "file": "03-the-buttons-of-the-details-pane/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after click “Show in Files”",
+          "file": "03-the-buttons-of-the-details-pane/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "5 s after click “Show in Files”",
+          "file": "03-the-buttons-of-the-details-pane/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "6 s after click “Show in Files”",
+          "file": "03-the-buttons-of-the-details-pane/step-29.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "Copy Path copies the full path and the launcher stays open",
+      "dir": "04-copy-path-copies-the-full-path-and-the-l",
+      "file": "04-copy-path-copies-the-full-path-and-the-l/final.png",
+      "doc": "04-copy-path-copies-the-full-path-and-the-l/README.md",
+      "ok": true,
+      "why": "After clicking \"Copy Path\" with lease-notes.txt chosen (highlighted, shown in the details pane), reading the clipboard gives \"/home/user/valafind/.ail/desktop/2/state/home/Documents/lease-notes.txt\". That is the file's full absolute path; the app shows it as ~/Documents. The Valafind window is still open with the search \"lease deposit\" and its result.",
+      "data": [
+        "typed “Documents/lease-notes.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Notes on the apartment lease: we negoti…” into “Contents”",
+        "typed “lease deposit” into “Search files by meaning”",
+        "chose “Read the clipboard” in “Tool to run”",
+        "a text file ~/Documents/lease-notes.txt about negotiating the apartment lease's security deposit"
+      ],
+      "steps": [
+        {
+          "action": "type “Documents/lease-notes.txt” into “Path in the home folder, such as Docume…”",
+          "file": "04-copy-path-copies-the-full-path-and-the-l/step-01.png"
+        },
+        {
+          "action": "type “Notes on the apartment lease: we negoti…” into “Contents”",
+          "file": "04-copy-path-copies-the-full-path-and-the-l/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-copy-path-copies-the-full-path-and-the-l/step-03.png"
+        },
+        {
+          "action": "type “lease deposit” into “Search files by meaning”",
+          "file": "04-copy-path-copies-the-full-path-and-the-l/step-04.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "04-copy-path-copies-the-full-path-and-the-l/step-05.png"
+        },
+        {
+          "action": "click “Copy Path”",
+          "file": "04-copy-path-copies-the-full-path-and-the-l/step-06.png"
+        },
+        {
+          "action": "choose “Read the clipboard” in “Tool to run”",
+          "file": "04-copy-path-copies-the-full-path-and-the-l/step-07.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-copy-path-copies-the-full-path-and-the-l/step-08.png"
+        }
+      ]
+    },
+    {
+      "test": "Ctrl+C copies the chosen file's path unless text is selected in the search box",
+      "dir": "05-ctrl-c-copies-the-chosen-file-s-path-unl",
+      "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/final.png",
+      "doc": "05-ctrl-c-copies-the-chosen-file-s-path-unl/README.md",
+      "ok": true,
+      "why": "With \"deposit\" typed and rental-deposit.txt chosen (highlighted, and shown in the details pane), Ctrl+C with no selected text put the file's full path on the clipboard: /home/user/.../Documents/rental-deposit.txt, as read with the Desktop tools. After Ctrl+A selected the question and Ctrl+C was pressed, reading the clipboard shows \"Read the clipboard: done (deposit)\".",
+      "data": [
+        "typed “deposit” into “Search files by meaning”",
+        "typed “Documents/rental-deposit.txt” into “Path in the home folder, such as Docume…”",
+        "typed “The security deposit for the apartment …” into “Contents”",
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
+        "chose “Read the clipboard” in “Tool to run”",
+        "a text file ~/Documents/rental-deposit.txt reading \"The security deposit for the apartment rental is 1200 euros, refundable when the lease ends.\""
+      ],
+      "steps": [
+        {
+          "action": "type “deposit” into “Search files by meaning”",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-01.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-02.png"
+        },
+        {
+          "action": "type “Documents/rental-deposit.txt” into “Path in the home folder, such as Docume…”",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-03.png"
+        },
+        {
+          "action": "type “The security deposit for the apartment …” into “Contents”",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-04.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-05.png"
+        },
+        {
+          "action": "type “deposit” into “Search files by meaning”",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-06.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-07.png"
+        },
+        {
+          "action": "wait 8 s",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-08.png"
+        },
+        {
+          "action": "wait 10 s",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-09.png"
+        },
+        {
+          "action": "wait 15 s",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-10.png"
+        },
+        {
+          "action": "wait 20 s",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-11.png"
+        },
+        {
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-12.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-13.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-14.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-15.png"
+        },
+        {
+          "action": "type “deposit” into “Search files by meaning”",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-16.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-17.png"
+        },
+        {
+          "action": "press Control+c on “Search files by meaning”",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-18.png"
+        },
+        {
+          "action": "choose “Read the clipboard” in “Tool to run”",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-19.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-20.png"
+        },
+        {
+          "action": "press Control+a on “Search files by meaning”",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-21.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-ctrl-c-copies-the-chosen-file-s-path-unl/step-22.png"
+        }
+      ]
+    },
+    {
+      "test": "a click chooses a result, a double click opens it",
+      "dir": "06-a-click-chooses-a-result-a-double-click",
+      "file": "06-a-click-chooses-a-result-a-double-click/final.png",
+      "doc": "06-a-click-chooses-a-result-a-double-click/README.md",
+      "ok": true,
+      "why": "With three results (retro-notes.txt, standup-notes.txt, meeting-notes.txt), clicking the third row highlighted it. The details pane showed it: \"meeting-notes.txt\", ~/Documents, \"TXT · 96 B\", match 0.82, and its own text as the preview. The double click on that row opened the file; the desktop reports \"Opened by the app: …/home/Documents/meeting-notes.txt\". The launcher window then closed, leaving the empty desktop.",
+      "data": [
+        "typed “notes” into “Search files by meaning”",
+        "typed “Documents/meeting-notes.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Meeting notes from the weekly team meet…” into “Contents”",
+        "typed “Documents/standup-notes.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Standup notes from the daily team meeti…” into “Contents”",
+        "typed “Documents/retro-notes.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Retro notes from the team retrospective…” into “Contents”",
+        "typed “meeting notes” into “Search files by meaning”",
+        "typed “team meeting notes” into “Search files by meaning”",
+        "typed “notes from a team meeting” into “Search files by meaning”",
+        "three text files in ~/Documents: meeting-notes.txt (weekly team meeting notes), standup-notes.txt (daily team meeting standup notes), retro-notes.txt (team retrospective meeting notes); searched \"notes from a team meeting\""
+      ],
+      "steps": [
+        {
+          "action": "type “notes” into “Search files by meaning”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-01.png"
+        },
+        {
+          "action": "type “Documents/meeting-notes.txt” into “Path in the home folder, such as Docume…”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-02.png"
+        },
+        {
+          "action": "type “Meeting notes from the weekly team meet…” into “Contents”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-04.png"
+        },
+        {
+          "action": "type “Documents/standup-notes.txt” into “Path in the home folder, such as Docume…”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-05.png"
+        },
+        {
+          "action": "type “Standup notes from the daily team meeti…” into “Contents”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-07.png"
+        },
+        {
+          "action": "type “Documents/retro-notes.txt” into “Path in the home folder, such as Docume…”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-08.png"
+        },
+        {
+          "action": "type “Retro notes from the team retrospective…” into “Contents”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-09.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-10.png"
+        },
+        {
+          "action": "type “meeting notes” into “Search files by meaning”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-11.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-12.png"
+        },
+        {
+          "action": "wait 10 s",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-13.png"
+        },
+        {
+          "action": "wait 15 s",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-14.png"
+        },
+        {
+          "action": "wait 20 s",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-15.png"
+        },
+        {
+          "action": "wait 30 s",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-16.png"
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-17.png"
+        },
+        {
+          "action": "click “Cancel”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-18.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-19.png"
+        },
+        {
+          "action": "type “team meeting notes” into “Search files by meaning”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-20.png"
+        },
+        {
+          "action": "type “notes from a team meeting” into “Search files by meaning”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-21.png"
+        },
+        {
+          "action": "click “standup-notes.txt”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-22.png"
+        },
+        {
+          "action": "click “Meeting notes from the weekly team meet…”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-23.png"
+        },
+        {
+          "action": "click “Double-click the next click”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-24.png"
+        },
+        {
+          "action": "click “Meeting notes from the weekly team meet…”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-25.png"
+        },
+        {
+          "action": "1.1 s after click “Meeting notes from the weekly team meet…”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Meeting notes from the weekly team meet…”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Meeting notes from the weekly team meet…”",
+          "file": "06-a-click-chooses-a-result-a-double-click/step-28.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "Enter with no results does nothing",
+      "dir": "07-enter-with-no-results-does-nothing",
+      "file": "07-enter-with-no-results-does-nothing/final.png",
+      "doc": "07-enter-with-no-results-does-nothing/README.md",
+      "ok": true,
+      "why": "With \"No matching files\" and \"0 results · 315 ms\" shown, pressing Enter once changed nothing over 2 s of watching. The Valafind window stays open with the same question and empty-state text. The desktop shows no other app window (only Valafind and xfce4-panel), so nothing was opened.",
+      "data": [
+        "typed “zqxjvw kplmrt” into “Search files by meaning”"
+      ],
+      "steps": [
+        {
+          "action": "type “zqxjvw kplmrt” into “Search files by meaning”",
+          "file": "07-enter-with-no-results-does-nothing/step-01.png"
+        },
+        {
+          "action": "press Enter on “Search files by meaning”",
+          "file": "07-enter-with-no-results-does-nothing/step-02.png"
+        },
+        {
+          "action": "0.6 s after press Enter on “Search files by meaning”",
+          "file": "07-enter-with-no-results-does-nothing/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after press Enter on “Search files by meaning”",
+          "file": "07-enter-with-no-results-does-nothing/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after press Enter on “Search files by meaning”",
+          "file": "07-enter-with-no-results-does-nothing/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after press Enter on “Search files by meaning”",
+          "file": "07-enter-with-no-results-does-nothing/step-06.png",
+          "watched": true
+        }
+      ]
+    }
+  ]
+}

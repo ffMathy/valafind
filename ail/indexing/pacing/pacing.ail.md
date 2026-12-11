@@ -8,6 +8,7 @@ node Pacing : flow   level: 2-experience
   why   Indexing can take days of processor time; it must never make the computer feel slow, yet must not stop every
         time something else runs, or it would never finish.   <- Indexing
   what
+    The CPU, Disk and GPU meters are progress bars to screen readers, named "CPU", "Disk" and "GPU".
     Scenario: the meters mark the targets of the default limits
       Given the limits in Settings are 30 % processor and 25 % disk busy, as they start
       And the user saved new files, so indexing is under way and the launcher shows the index panel
@@ -16,9 +17,10 @@ node Pacing : flow   level: 2-experience
       When the user points at the Disk meter
       Then a tooltip reads "Target 22%"
     Scenario: a higher processor limit moves the CPU target
-      Given indexing is under way
-      When the user opens Settings, moves "Maximum CPU" to 50 % and presses Save
-      And points at the CPU meter in the launcher's index panel
+      Given the user opened Settings, moved "Maximum CPU" from 30 % to 50 % (the arrow keys move it 5 % a press, so
+        four presses of the right arrow, and no more) and pressed Save
+      When the user then saves 300 new notes, so indexing is under way and the launcher shows the index panel
+      And, while they are indexed, points at the CPU meter in the index panel (the progress bar "CPU", beside its label)
       Then a tooltip reads "Target 45%"
     Scenario: pausing from the launcher's menu holds new files back until the user resumes
       Given the user chose "Pause indexing" in the launcher's menu
@@ -26,8 +28,9 @@ node Pacing : flow   level: 2-experience
       And the index panel's state reads "Paused by you"
       When the user saves "Paused/<id>/held-<id>.txt" about an orchard of apple trees
       Then searching for it does not list "held-<id>.txt", even after half a minute
-      When the user presses "Resume"
-      Then searching for "apple orchard" lists "held-<id>.txt" once indexing gets to it
+      When the user presses "Resume", clears the search box (while a question stands there, indexing holds back) and
+        waits until the footer reads "Up to date"
+      Then searching for "apple orchard" lists "held-<id>.txt"
     Each limit's target sits a little under it: the limit minus a tenth of it, at most 5 points (27 % for 30 %, 95 % for
       100 %). Indexing speeds up while the whole computer is under the targets and slows down as it nears them.
     Other programs' load slows indexing down, at worst to one file at a time with long rests, but never pauses it.

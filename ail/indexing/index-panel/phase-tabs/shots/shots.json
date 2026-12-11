@@ -1,0 +1,61 @@
+{
+  "node": "PhaseTabs",
+  "shots": [
+    {
+      "test": "the phase under way is the open tab",
+      "dir": "01-the-phase-under-way-is-the-open-tab",
+      "file": "01-the-phase-under-way-is-the-open-tab/final.png",
+      "doc": "01-the-phase-under-way-is-the-open-tab/README.md",
+      "ok": true,
+      "why": "With nothing typed, the launcher's index panel shows two tabs. \"Phase 1 · Frequently used\" has a green check and \"0 of 0 · done\". The open \"Phase 2 · Home folder\" tab has the blue \"Now\" pill, \"71%\" and \"5 of 7 · indexing\"; it is joined to the card below and its total kept growing as the notes were indexed. The line above the stages reads \"Everything else, in the same order.\"",
+      "data": [
+        "chose “Save many text files” in “Tool to run”",
+        "typed “Notes” into “Folder in the home folder, such as Notes”",
+        "typed “300” into “How many, such as 200”",
+        "300 new text notes saved in ~/Notes with the desktop tool \"Save many text files\""
+      ],
+      "steps": [
+        {
+          "action": "choose “Save many text files” in “Tool to run”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-01.png"
+        },
+        {
+          "action": "type “Notes” into “Folder in the home folder, such as Notes”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-02.png"
+        },
+        {
+          "action": "type “300” into “How many, such as 200”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-04.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-05.png"
+        },
+        {
+          "action": "1.1 s after wait 1.5 s",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after wait 1.5 s",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after wait 1.5 s",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after wait 1.5 s",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-09.png",
+          "watched": true
+        }
+      ]
+    }
+  ]
+}

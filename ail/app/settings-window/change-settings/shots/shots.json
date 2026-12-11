@@ -1,0 +1,578 @@
+{
+  "node": "ChangeSettings",
+  "shots": [
+    {
+      "test": "Save with a new shortcut moves the launcher to the new keys",
+      "dir": "01-save-with-a-new-shortcut-moves-the-launc",
+      "file": "01-save-with-a-new-shortcut-moves-the-launc/final.png",
+      "doc": "01-save-with-a-new-shortcut-moves-the-launc/README.md",
+      "ok": true,
+      "why": "After pressing Ctrl+Alt+K in the shortcut box and clicking \"Save\", the settings window closed. Tapping Ctrl+Alt+K then opened the launcher, and its hint read Ctrl+Alt+K. After Escape closed it, tapping Ctrl+Alt+Space opened nothing: every screen watched for 2 s shows only the empty desktop, and the status reads \"Tapped ctrl+alt+space\".",
+      "data": [
+        "typed “ctrl+alt+k” into “Keys to hold, such as ctrl+v”",
+        "typed “escape” into “Keys to hold, such as ctrl+v”",
+        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”"
+      ],
+      "steps": [
+        {
+          "action": "click “Index status and preferences”",
+          "file": "01-save-with-a-new-shortcut-moves-the-launc/step-01.png"
+        },
+        {
+          "action": "click “Global shortcut”",
+          "file": "01-save-with-a-new-shortcut-moves-the-launc/step-02.png"
+        },
+        {
+          "action": "press Control+Alt+k on “Global shortcut”",
+          "file": "01-save-with-a-new-shortcut-moves-the-launc/step-03.png"
+        },
+        {
+          "action": "click “Save”",
+          "file": "01-save-with-a-new-shortcut-moves-the-launc/step-04.png"
+        },
+        {
+          "action": "type “ctrl+alt+k” into “Keys to hold, such as ctrl+v”",
+          "file": "01-save-with-a-new-shortcut-moves-the-launc/step-05.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-save-with-a-new-shortcut-moves-the-launc/step-06.png"
+        },
+        {
+          "action": "type “escape” into “Keys to hold, such as ctrl+v”",
+          "file": "01-save-with-a-new-shortcut-moves-the-launc/step-07.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-save-with-a-new-shortcut-moves-the-launc/step-08.png"
+        },
+        {
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "file": "01-save-with-a-new-shortcut-moves-the-launc/step-09.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-save-with-a-new-shortcut-moves-the-launc/step-10.png"
+        },
+        {
+          "action": "0.6 s after click “Tap”",
+          "file": "01-save-with-a-new-shortcut-moves-the-launc/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Tap”",
+          "file": "01-save-with-a-new-shortcut-moves-the-launc/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "01-save-with-a-new-shortcut-moves-the-launc/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Tap”",
+          "file": "01-save-with-a-new-shortcut-moves-the-launc/step-14.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "a shortcut that cannot be used keeps the window open with the reason",
+      "dir": "02-a-shortcut-that-cannot-be-used-keeps-the",
+      "file": "02-a-shortcut-that-cannot-be-used-keeps-the/final.png",
+      "doc": "02-a-shortcut-that-cannot-be-used-keeps-the/README.md",
+      "ok": true,
+      "why": "After pressing Ctrl+Escape in the shortcut box and clicking \"Save\", the Settings window stayed open. Its box reads \"Ctrl+Escape\" and under it the window says \"Escape cannot be used as a global shortcut key.\" Tapping Ctrl+Alt+Space then opened the launcher, which shows the search box with the hint \"Ctrl+Alt+Space\" in front of the still-open settings window.",
+      "data": [
+        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”"
+      ],
+      "steps": [
+        {
+          "action": "click “Index status and preferences”",
+          "file": "02-a-shortcut-that-cannot-be-used-keeps-the/step-01.png"
+        },
+        {
+          "action": "click “Global shortcut”",
+          "file": "02-a-shortcut-that-cannot-be-used-keeps-the/step-02.png"
+        },
+        {
+          "action": "press Control+Escape on “Global shortcut”",
+          "file": "02-a-shortcut-that-cannot-be-used-keeps-the/step-03.png"
+        },
+        {
+          "action": "click “Save”",
+          "file": "02-a-shortcut-that-cannot-be-used-keeps-the/step-04.png"
+        },
+        {
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-shortcut-that-cannot-be-used-keeps-the/step-05.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-a-shortcut-that-cannot-be-used-keeps-the/step-06.png"
+        }
+      ]
+    },
+    {
+      "test": "Reset puts the default shortcut back",
+      "dir": "03-reset-puts-the-default-shortcut-back",
+      "file": "03-reset-puts-the-default-shortcut-back/final.png",
+      "doc": "03-reset-puts-the-default-shortcut-back/README.md",
+      "ok": true,
+      "why": "After pressing Ctrl+Alt+K the shortcut box read \"Ctrl+Alt+K\". After clicking \"Reset\" the Global shortcut box reads \"Ctrl+Alt+Space\" again, matching the default line \"Default: Ctrl+Alt+Space\".",
+      "steps": [
+        {
+          "action": "click “Index status and preferences”",
+          "file": "03-reset-puts-the-default-shortcut-back/step-01.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-reset-puts-the-default-shortcut-back/step-02.png"
+        },
+        {
+          "action": "click “Global shortcut”",
+          "file": "03-reset-puts-the-default-shortcut-back/step-03.png"
+        },
+        {
+          "action": "press Control+Alt+k on “Global shortcut”",
+          "file": "03-reset-puts-the-default-shortcut-back/step-04.png"
+        },
+        {
+          "action": "click “Reset”",
+          "file": "03-reset-puts-the-default-shortcut-back/step-05.png"
+        }
+      ]
+    },
+    {
+      "test": "Esc forgets a changed limit",
+      "dir": "04-esc-forgets-a-changed-limit",
+      "file": "04-esc-forgets-a-changed-limit/final.png",
+      "doc": "04-esc-forgets-a-changed-limit/README.md",
+      "ok": true,
+      "why": "In the redo, two ArrowRight steps took Maximum CPU from 30% to 40%. Pressing Esc closed the settings window, and when it opened again Maximum CPU reads \"30%\" (slider value 30). On the first try, two steps showed 70% instead of 40%; that try was redone and is not the basis of this verdict.",
+      "steps": [
+        {
+          "action": "click “Index status and preferences”",
+          "file": "04-esc-forgets-a-changed-limit/step-01.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "04-esc-forgets-a-changed-limit/step-02.png"
+        },
+        {
+          "action": "press ArrowRight on “Maximum CPU percent”",
+          "file": "04-esc-forgets-a-changed-limit/step-03.png"
+        },
+        {
+          "action": "press ArrowRight on “Maximum CPU percent”",
+          "file": "04-esc-forgets-a-changed-limit/step-04.png"
+        },
+        {
+          "action": "press Escape on “Maximum CPU percent”",
+          "file": "04-esc-forgets-a-changed-limit/step-05.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "04-esc-forgets-a-changed-limit/step-06.png"
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "04-esc-forgets-a-changed-limit/step-07.png"
+        },
+        {
+          "action": "press ArrowRight on “Maximum CPU percent”",
+          "file": "04-esc-forgets-a-changed-limit/step-08.png"
+        },
+        {
+          "action": "press ArrowRight on “Maximum CPU percent”",
+          "file": "04-esc-forgets-a-changed-limit/step-09.png"
+        },
+        {
+          "action": "press Escape on “Maximum CPU percent”",
+          "file": "04-esc-forgets-a-changed-limit/step-10.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "04-esc-forgets-a-changed-limit/step-11.png"
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "04-esc-forgets-a-changed-limit/step-12.png"
+        }
+      ]
+    },
+    {
+      "test": "Save keeps a changed limit",
+      "dir": "05-save-keeps-a-changed-limit",
+      "file": "05-save-keeps-a-changed-limit/final.png",
+      "doc": "05-save-keeps-a-changed-limit/README.md",
+      "ok": true,
+      "why": "I moved Maximum disk busy up to 35% and clicked \"Save\". When I opened the settings again from the launcher's \"Index status and preferences\" button, Maximum disk busy read \"35%\" (slider at 35%), so the saved limit was kept.",
+      "steps": [
+        {
+          "action": "click “Index status and preferences”",
+          "file": "05-save-keeps-a-changed-limit/step-01.png"
+        },
+        {
+          "action": "press ArrowRight on “Maximum disk busy percent”",
+          "file": "05-save-keeps-a-changed-limit/step-02.png"
+        },
+        {
+          "action": "press ArrowRight on “Maximum disk busy percent”",
+          "file": "05-save-keeps-a-changed-limit/step-03.png"
+        },
+        {
+          "action": "click “Save”",
+          "file": "05-save-keeps-a-changed-limit/step-04.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "05-save-keeps-a-changed-limit/step-05.png"
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "05-save-keeps-a-changed-limit/step-06.png"
+        }
+      ]
+    },
+    {
+      "test": "adding a folder keeps the home folder in the list",
+      "dir": "06-adding-a-folder-keeps-the-home-folder-in",
+      "file": "06-adding-a-folder-keeps-the-home-folder-in/final.png",
+      "doc": "06-adding-a-folder-keeps-the-home-folder-in/README.md",
+      "ok": true,
+      "why": "Given: after a first-start restart, the folders card listed \"Your home folder\" with \"Remove\". I then added Projects through \"Add folder…\" > Home > Projects > Select, and the card listed \"Your home folder\" and Projects, each with \"Remove\". After clicking the first \"Remove\", then the one left, the card shows only \"Your home folder (/home/user/valafind/.ail/desktop/3/state/home)\" with no \"Remove\". It sits above the default note \"Only the folders listed here are indexed — by default your home folder.\"",
+      "data": [
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
+        "typed “as on its first start” into “How it starts: as normal, without the m…”",
+        "typed “Projects” into “Text field of dotnet”",
+        "a folder \"Projects\" made in the home folder through the folder chooser's Create Folder",
+        "Valafind restarted as on its first start, with an empty data folder"
+      ],
+      "steps": [
+        {
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-01.png"
+        },
+        {
+          "action": "type “as on its first start” into “How it starts: as normal, without the m…”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-03.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-04.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-05.png"
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-06.png"
+        },
+        {
+          "action": "click “Add folder…”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-07.png"
+        },
+        {
+          "action": "click “Home”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-08.png"
+        },
+        {
+          "action": "click “Desktop”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-09.png"
+        },
+        {
+          "action": "click “Create Folder”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-10.png"
+        },
+        {
+          "action": "type “Projects” into “Text field of dotnet”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-11.png"
+        },
+        {
+          "action": "click “Create”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-12.png"
+        },
+        {
+          "action": "click “Select”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-13.png"
+        },
+        {
+          "action": "click “Remove”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-14.png"
+        },
+        {
+          "action": "click “Remove”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-15.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-16.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-17.png"
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-18.png"
+        },
+        {
+          "action": "click “Add folder…”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-19.png"
+        },
+        {
+          "action": "click “Home”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-20.png"
+        },
+        {
+          "action": "click “Projects”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-21.png"
+        },
+        {
+          "action": "click “Select”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-22.png"
+        },
+        {
+          "action": "click “Remove”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-23.png"
+        },
+        {
+          "action": "click “Remove”",
+          "file": "06-adding-a-folder-keeps-the-home-folder-in/step-24.png"
+        }
+      ]
+    },
+    {
+      "test": "choosing another language says it applies at the next start",
+      "dir": "07-choosing-another-language-says-it-applie",
+      "file": "07-choosing-another-language-says-it-applie/final.png",
+      "doc": "07-choosing-another-language-says-it-applie/README.md",
+      "ok": true,
+      "why": "After choosing Deutsch, the Language combobox reads \"Deutsch\". Directly under the \"Language\" label the paragraph \"Takes effect the next time Valafind starts.\" is shown, still in English.",
+      "data": [
+        "chose “Deutsch” in “Language”"
+      ],
+      "steps": [
+        {
+          "action": "click “Index status and preferences”",
+          "file": "07-choosing-another-language-says-it-applie/step-01.png"
+        },
+        {
+          "action": "click “Page down”",
+          "file": "07-choosing-another-language-says-it-applie/step-02.png"
+        },
+        {
+          "action": "click “Language”",
+          "file": "07-choosing-another-language-says-it-applie/step-03.png"
+        },
+        {
+          "action": "click “Deutsch”",
+          "file": "07-choosing-another-language-says-it-applie/step-04.png"
+        }
+      ]
+    },
+    {
+      "test": "choosing other dimensions warns that every file is indexed again",
+      "dir": "08-choosing-other-dimensions-warns-that-eve",
+      "file": "08-choosing-other-dimensions-warns-that-eve/final.png",
+      "doc": "08-choosing-other-dimensions-warns-that-eve/README.md",
+      "ok": true,
+      "why": "After choosing 256 in \"Embedding dimensions\", the box reads \"256\" and the warning \"Changing the dimensions re-indexes all files.\" appears under the Dimensions setting.",
+      "data": [
+        "chose “256” in “Embedding dimensions”"
+      ],
+      "steps": [
+        {
+          "action": "click “Index status and preferences”",
+          "file": "08-choosing-other-dimensions-warns-that-eve/step-01.png"
+        },
+        {
+          "action": "click “Page down”",
+          "file": "08-choosing-other-dimensions-warns-that-eve/step-02.png"
+        },
+        {
+          "action": "click “Embedding dimensions”",
+          "file": "08-choosing-other-dimensions-warns-that-eve/step-03.png"
+        },
+        {
+          "action": "click “256”",
+          "file": "08-choosing-other-dimensions-warns-that-eve/step-04.png"
+        }
+      ]
+    },
+    {
+      "test": "Start Valafind when I log in adds an entry that starts it at sign-in",
+      "dir": "09-start-valafind-when-i-log-in-adds-an-ent",
+      "file": "09-start-valafind-when-i-log-in-adds-an-ent/final.png",
+      "doc": "09-start-valafind-when-i-log-in-adds-an-ent/README.md",
+      "ok": true,
+      "why": "With \"Start Valafind when I log in\" on and saved, ~/.config/autostart/valafind.desktop existed and its Exec line started Valafind with --background. After turning it off and clicking Save, showing that file reports \"there is no ~/.config/autostart/valafind.desktop\", so the entry is gone.",
+      "data": [
+        "chose “List the home folder” in “Tool to run”",
+        "chose “Show a file of the home folder” in “Tool to run”",
+        "typed “.config/autostart” into “Path in the home folder, such as .confi…”",
+        "typed “.config/autostart/valafind.desktop” into “Path in the home folder, such as .confi…”"
+      ],
+      "steps": [
+        {
+          "action": "click “Index status and preferences”",
+          "file": "09-start-valafind-when-i-log-in-adds-an-ent/step-01.png"
+        },
+        {
+          "action": "click “Page down”",
+          "file": "09-start-valafind-when-i-log-in-adds-an-ent/step-02.png"
+        },
+        {
+          "action": "click “Start Valafind when I log in”",
+          "file": "09-start-valafind-when-i-log-in-adds-an-ent/step-03.png"
+        },
+        {
+          "action": "click “Save”",
+          "file": "09-start-valafind-when-i-log-in-adds-an-ent/step-04.png"
+        },
+        {
+          "action": "choose “List the home folder” in “Tool to run”",
+          "file": "09-start-valafind-when-i-log-in-adds-an-ent/step-05.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "09-start-valafind-when-i-log-in-adds-an-ent/step-06.png"
+        },
+        {
+          "action": "choose “Show a file of the home folder” in “Tool to run”",
+          "file": "09-start-valafind-when-i-log-in-adds-an-ent/step-07.png"
+        },
+        {
+          "action": "type “.config/autostart” into “Path in the home folder, such as .confi…”",
+          "file": "09-start-valafind-when-i-log-in-adds-an-ent/step-08.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "09-start-valafind-when-i-log-in-adds-an-ent/step-09.png"
+        },
+        {
+          "action": "type “.config/autostart/valafind.desktop” into “Path in the home folder, such as .confi…”",
+          "file": "09-start-valafind-when-i-log-in-adds-an-ent/step-10.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "09-start-valafind-when-i-log-in-adds-an-ent/step-11.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "09-start-valafind-when-i-log-in-adds-an-ent/step-12.png"
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "09-start-valafind-when-i-log-in-adds-an-ent/step-13.png"
+        },
+        {
+          "action": "click “Page down”",
+          "file": "09-start-valafind-when-i-log-in-adds-an-ent/step-14.png"
+        },
+        {
+          "action": "click “Start Valafind when I log in”",
+          "file": "09-start-valafind-when-i-log-in-adds-an-ent/step-15.png"
+        },
+        {
+          "action": "click “Save”",
+          "file": "09-start-valafind-when-i-log-in-adds-an-ent/step-16.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "09-start-valafind-when-i-log-in-adds-an-ent/step-17.png"
+        }
+      ]
+    },
+    {
+      "test": "Open log folder opens the folder of the logs",
+      "dir": "10-open-log-folder-opens-the-folder-of-the",
+      "file": "10-open-log-folder-opens-the-folder-of-the/final.png",
+      "doc": "10-open-log-folder-opens-the-folder-of-the/README.md",
+      "ok": true,
+      "why": "After clicking \"Open log folder\", the desktop's status reads \"Opened by the app: /home/user/valafind/.ail/desktop/0/state/data/logs\". That is the \"logs\" folder inside Valafind's data folder (…/state/data), and the same path the window shows as \"Logs: /home/user/valafind/.ail/desktop/0/state/data/logs\". The app handed that folder to the system to open in the file manager.",
+      "steps": [
+        {
+          "action": "click “Index status and preferences”",
+          "file": "10-open-log-folder-opens-the-folder-of-the/step-01.png"
+        },
+        {
+          "action": "click “Page down”",
+          "file": "10-open-log-folder-opens-the-folder-of-the/step-02.png"
+        },
+        {
+          "action": "click “Open log folder”",
+          "file": "10-open-log-folder-opens-the-folder-of-the/step-03.png"
+        },
+        {
+          "action": "1 s after click “Open log folder”",
+          "file": "10-open-log-folder-opens-the-folder-of-the/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Open log folder”",
+          "file": "10-open-log-folder-opens-the-folder-of-the/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Open log folder”",
+          "file": "10-open-log-folder-opens-the-folder-of-the/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after click “Open log folder”",
+          "file": "10-open-log-folder-opens-the-folder-of-the/step-07.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "the Check for updates button opens the releases page when this copy cannot update itself",
+      "dir": "11-the-check-for-updates-button-opens-the-r",
+      "file": "11-the-check-for-updates-button-opens-the-r/final.png",
+      "doc": "11-the-check-for-updates-button-opens-the-r/README.md",
+      "ok": true,
+      "why": "The General section says \"Updates are turned off (VALAFIND_NO_UPDATE)\", so this copy cannot update itself. After clicking \"Check for updates\", the desktop tools report \"Opened by the app: https://github.com/ffMathy/valafind/releases\", which is the project's releases page on GitHub.",
+      "steps": [
+        {
+          "action": "click “Index status and preferences”",
+          "file": "11-the-check-for-updates-button-opens-the-r/step-01.png"
+        },
+        {
+          "action": "click “Page down”",
+          "file": "11-the-check-for-updates-button-opens-the-r/step-02.png"
+        },
+        {
+          "action": "click “Check for updates”",
+          "file": "11-the-check-for-updates-button-opens-the-r/step-03.png"
+        },
+        {
+          "action": "1 s after click “Check for updates”",
+          "file": "11-the-check-for-updates-button-opens-the-r/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Check for updates”",
+          "file": "11-the-check-for-updates-button-opens-the-r/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Check for updates”",
+          "file": "11-the-check-for-updates-button-opens-the-r/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after click “Check for updates”",
+          "file": "11-the-check-for-updates-button-opens-the-r/step-07.png",
+          "watched": true
+        }
+      ]
+    }
+  ]
+}

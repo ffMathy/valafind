@@ -46,6 +46,14 @@ node AppShell : flow   level: 2-experience
       tray until summoned. A start at login (the background option) never shows a window.
     Started where there is no graphical session, it writes "Valafind could not start its user interface (no graphical
       session?)" with the reason, and where the log folder is, and ends with exit code 1.
+    Scenario: the first start shows the launcher, then the shortcut hides and shows it
+      Given Valafind starts for the first time, with no settings saved
+      Then the launcher is shown with the search box named "Search files by meaning" (it shows "Describe what you are
+        looking for" until something is typed), and the tray holds Valafind's icon
+      When the user presses Ctrl+Alt+Space
+      Then the launcher is gone and the icon stays in the tray
+      When the user presses Ctrl+Alt+Space again
+      Then the launcher is shown again
   how
     decide the tray icon and the shortcut are the way in; there is no main window or taskbar button besides the launcher
       because Valafind waits out of sight until it is summoned, like a launcher, so a window or taskbar button would

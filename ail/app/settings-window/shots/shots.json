@@ -3,7 +3,41 @@
   "shots": [
     {
       "test": "the settings window shows every setting with its current value",
-      "file": "01-the-settings-window-shows-every-setting-with-its-current-val.png"
+      "dir": "01-the-settings-window-shows-every-setting",
+      "file": "01-the-settings-window-shows-every-setting/final.png",
+      "doc": "01-the-settings-window-shows-every-setting/README.md",
+      "ok": true,
+      "why": "After restarting Valafind as on its first start and opening settings from the launcher: the shortcut box reads \"Ctrl+Alt+Space\" with \"Default: Ctrl+Alt+Space\" under it. The folders card lists \"Your home folder (/home/user/valafind/.ail/desktop/0/state/home)\" with \"Remove\". Maximum CPU reads 30%, Maximum disk busy 25% and Maximum GPU 30%, and pause on battery is on. Dimensions reads 768, and the model row says \"Detected: /home/user/valafind/.ail/desktop/0/state/data/models/embeddinggemma-2\". Language reads \"System default\", the start at login switch is off and the automatic updates switch is on. Version 1.0.0 and \"Logs: /home/user/valafind/.ail/desktop/0/state/data/logs\" with \"Open log folder\" are at the end.",
+      "data": [
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
+        "typed “as on its first start” into “How it starts: as normal, without the m…”"
+      ],
+      "steps": [
+        {
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
+          "file": "01-the-settings-window-shows-every-setting/step-01.png"
+        },
+        {
+          "action": "type “as on its first start” into “How it starts: as normal, without the m…”",
+          "file": "01-the-settings-window-shows-every-setting/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-settings-window-shows-every-setting/step-03.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "01-the-settings-window-shows-every-setting/step-04.png"
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "01-the-settings-window-shows-every-setting/step-05.png"
+        },
+        {
+          "action": "click “Page down”",
+          "file": "01-the-settings-window-shows-every-setting/step-06.png"
+        }
+      ]
     }
   ]
 }

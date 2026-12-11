@@ -47,10 +47,22 @@ if ! DBUS_SESSION_BUS_ADDRESS="$address" gdbus call --session -d org.freedesktop
     dbus-daemon --session --address="$address" --fork --print-pid >"$dir/dbus.pid"
 fi
 export DBUS_SESSION_BUS_ADDRESS="$address"
-if ! { [[ -f "$dir/panel.pid" ]] && kill -0 "$(cat "$dir/panel.pid")" 2>/dev/null; }; then
-  HOME="$dir" XDG_CONFIG_HOME="$dir/config" XDG_DATA_HOME="$dir/data" XDG_CACHE_HOME="$dir/cache" XDG_RUNTIME_DIR="$dir/runtime" \
-    nohup xfce4-panel --disable-wm-check >"$dir/panel.log" 2>&1 &
-  echo $! >"$dir/panel.pid"
-  sleep 2
-fi
+# The panel now and then quits as it starts (its settings service is still starting on the new bus): it counts as up
+# once its window shows, and is started again, up to five times, until it does.
+for try in 1 2 3 4 5; do
+  if ! { [[ -f "$dir/panel.pid" ]] && kill -0 "$(cat "$dir/panel.pid")" 2>/dev/null; }; then
+    HOME="$dir" XDG_CONFIG_HOME="$dir/config" XDG_DATA_HOME="$dir/data" XDG_CACHE_HOME="$dir/cache" XDG_RUNTIME_DIR="$dir/runtime" \
+      setsid nohup xfce4-panel --disable-wm-check >>"$dir/panel.log" 2>&1 </dev/null &
+    echo $! >"$dir/panel.pid"
+  fi
+  for _ in $(seq 20); do
+    xdotool search --onlyvisible --class xfce4-panel >/dev/null 2>&1 && break 2
+    kill -0 "$(cat "$dir/panel.pid")" 2>/dev/null || break
+    sleep 0.25
+  done
+  echo "tray-host: the panel did not show (try $try)" >>"$dir/panel.log"
+  kill "$(cat "$dir/panel.pid")" 2>/dev/null || true
+  rm -f "$dir/panel.pid"
+  sleep 0.5
+done
 echo "export DBUS_SESSION_BUS_ADDRESS='$address'"

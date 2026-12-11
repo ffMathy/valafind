@@ -168,14 +168,16 @@
         <c:MeterBar Classes="pressure" Classes.high="{Binding Status.IsCpuHigh}" Width="56" Height="4" Radius="2"
                     VerticalAlignment="Center" Value="{Binding Status.CpuFraction}" Track="{DynamicResource VfTrackBrush}"
                     Marker="{Binding Status.CpuTargetFraction}" MarkerBrush="{DynamicResource VfTextBrush}"
-                    ToolTip.Tip="{Binding Status.CpuTargetText}" />
+                    ToolTip.Tip="{Binding Status.CpuTargetText}"
+                    AutomationProperties.Name="{x:Static l:Strings.IndexCpu}" />
         <TextBlock Classes="num" Text="{Binding Status.CpuText}" Foreground="{DynamicResource VfTextBrush}"
                    VerticalAlignment="Center" Margin="0,0,6,0" />
         <TextBlock Text="{x:Static l:Strings.IndexDisk}" VerticalAlignment="Center" />
         <c:MeterBar Classes="pressure" Classes.high="{Binding Status.IsDiskHigh}" Width="56" Height="4" Radius="2"
                     VerticalAlignment="Center" Value="{Binding Status.DiskFraction}" Track="{DynamicResource VfTrackBrush}"
                     Marker="{Binding Status.DiskTargetFraction}" MarkerBrush="{DynamicResource VfTextBrush}"
-                    ToolTip.Tip="{Binding Status.DiskTargetText}" />
+                    ToolTip.Tip="{Binding Status.DiskTargetText}"
+                    AutomationProperties.Name="{x:Static l:Strings.IndexDisk}" />
         <TextBlock Classes="num" Text="{Binding Status.DiskText}" Foreground="{DynamicResource VfTextBrush}"
                    VerticalAlignment="Center" />
         <!-- Only where the platform reports GPU utilisation. -->
@@ -184,7 +186,8 @@
         <c:MeterBar Classes="pressure" Classes.high="{Binding Status.IsGpuHigh}" Width="56" Height="4" Radius="2"
                     VerticalAlignment="Center" Value="{Binding Status.GpuFraction}" Track="{DynamicResource VfTrackBrush}"
                     Marker="{Binding Status.GpuTargetFraction}" MarkerBrush="{DynamicResource VfTextBrush}"
-                    ToolTip.Tip="{Binding Status.GpuTargetText}" IsVisible="{Binding Status.HasGpu}" />
+                    ToolTip.Tip="{Binding Status.GpuTargetText}"
+                    AutomationProperties.Name="{x:Static l:Strings.IndexGpu}" IsVisible="{Binding Status.HasGpu}" />
         <TextBlock Classes="num" Text="{Binding Status.GpuText}" Foreground="{DynamicResource VfTextBrush}"
                    VerticalAlignment="Center" IsVisible="{Binding Status.HasGpu}" />
       </StackPanel>

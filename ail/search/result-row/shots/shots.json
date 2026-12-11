@@ -3,19 +3,265 @@
   "shots": [
     {
       "test": "a document's row",
-      "file": "01-a-document-s-row.png"
+      "dir": "01-a-document-s-row",
+      "file": "01-a-document-s-row/final.png",
+      "doc": "01-a-document-s-row/README.md",
+      "ok": true,
+      "why": "The row for scan_0042.txt shows a document icon, \"scan_0042.txt\" in bold, and \"~/Documents/Bolig · Today 20:30\" under it. Under that is the start of the excerpt (\"Lease agreement for the apartment at Bolig street 12, where we negotiated the deposit…\"), cut with \"…\" at the row's end. At the right is the match \"0.80\" in bold, above a blue bar filled about 80 % on a light grey track.",
+      "data": [
+        "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Lease agreement for the apartment at Bo…” into “Contents”",
+        "chose “Change a file's date” in “Tool to run”",
+        "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder”",
+        "typed “today 20:30” into “Date and time, such as 2020-03-03 10:00…”",
+        "typed “lease where we negotiated the deposit” into “Search files by meaning”",
+        "a text file ~/Documents/Bolig/scan_0042.txt holding a lease agreement text, its date changed to today 20:30",
+        "a search for \"lease where we negotiated the deposit\", which gave it as the one result with match 0.80"
+      ],
+      "steps": [
+        {
+          "action": "type “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-a-document-s-row/step-01.png"
+        },
+        {
+          "action": "type “Lease agreement for the apartment at Bo…” into “Contents”",
+          "file": "01-a-document-s-row/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-a-document-s-row/step-03.png"
+        },
+        {
+          "action": "choose “Change a file's date” in “Tool to run”",
+          "file": "01-a-document-s-row/step-04.png"
+        },
+        {
+          "action": "type “Documents/Bolig/scan_0042.txt” into “Path in the home folder”",
+          "file": "01-a-document-s-row/step-05.png"
+        },
+        {
+          "action": "type “today 20:30” into “Date and time, such as 2020-03-03 10:00…”",
+          "file": "01-a-document-s-row/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-a-document-s-row/step-07.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "01-a-document-s-row/step-08.png"
+        },
+        {
+          "action": "type “lease where we negotiated the deposit” into “Search files by meaning”",
+          "file": "01-a-document-s-row/step-09.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "01-a-document-s-row/step-10.png"
+        }
+      ]
     },
     {
       "test": "the dates",
-      "file": "02-the-dates.png"
+      "dir": "02-the-dates",
+      "file": "02-the-dates/final.png",
+      "doc": "02-the-dates/README.md",
+      "ok": true,
+      "why": "Searching \"orchard apple harvest notes\" lists the three files. orchard_2020.txt reads \"~/Documents/Datecheck · 3 Mar 2020\", orchard_yesterday.txt reads \"~/Documents/Datecheck · Yesterday\", and orchard_today.txt reads \"~/Documents/Datecheck · Today 09:12\". These match \"3 Mar 2020\", \"Yesterday\" and \"Today 09:12\".",
+      "data": [
+        "typed “Documents/Datecheck/orchard_today.txt” into “Path in the home folder, such as Docume…”",
+        "typed “The orchard apple harvest notes: we pic…” into “Contents”",
+        "typed “Documents/Datecheck/orchard_yesterday.t…” into “Path in the home folder, such as Docume…”",
+        "typed “Documents/Datecheck/orchard_2020.txt” into “Path in the home folder, such as Docume…”",
+        "chose “Change a file's date” in “Tool to run”",
+        "typed “Documents/Datecheck/orchard_today.txt” into “Path in the home folder”",
+        "typed “today 09:12” into “Date and time, such as 2020-03-03 10:00…”",
+        "typed “Documents/Datecheck/orchard_yesterday.t…” into “Path in the home folder”",
+        "typed “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”",
+        "typed “Documents/Datecheck/orchard_2020.txt” into “Path in the home folder”",
+        "typed “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
+        "typed “orchard apple harvest notes” into “Search files by meaning”",
+        "~/Documents/Datecheck/orchard_today.txt, changed today at 09:12",
+        "~/Documents/Datecheck/orchard_yesterday.txt, changed yesterday at 14:00",
+        "~/Documents/Datecheck/orchard_2020.txt, changed 2020-03-03 10:00",
+        "all three hold \"The orchard apple harvest notes: we picked apples in the orchard today.\""
+      ],
+      "steps": [
+        {
+          "action": "type “Documents/Datecheck/orchard_today.txt” into “Path in the home folder, such as Docume…”",
+          "file": "02-the-dates/step-01.png"
+        },
+        {
+          "action": "type “The orchard apple harvest notes: we pic…” into “Contents”",
+          "file": "02-the-dates/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-the-dates/step-03.png"
+        },
+        {
+          "action": "type “Documents/Datecheck/orchard_yesterday.t…” into “Path in the home folder, such as Docume…”",
+          "file": "02-the-dates/step-04.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-the-dates/step-05.png"
+        },
+        {
+          "action": "type “Documents/Datecheck/orchard_2020.txt” into “Path in the home folder, such as Docume…”",
+          "file": "02-the-dates/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-the-dates/step-07.png"
+        },
+        {
+          "action": "choose “Change a file's date” in “Tool to run”",
+          "file": "02-the-dates/step-08.png"
+        },
+        {
+          "action": "type “Documents/Datecheck/orchard_today.txt” into “Path in the home folder”",
+          "file": "02-the-dates/step-09.png"
+        },
+        {
+          "action": "type “today 09:12” into “Date and time, such as 2020-03-03 10:00…”",
+          "file": "02-the-dates/step-10.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-the-dates/step-11.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-the-dates/step-12.png"
+        },
+        {
+          "action": "type “Documents/Datecheck/orchard_yesterday.t…” into “Path in the home folder”",
+          "file": "02-the-dates/step-13.png"
+        },
+        {
+          "action": "type “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”",
+          "file": "02-the-dates/step-14.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-the-dates/step-15.png"
+        },
+        {
+          "action": "type “Documents/Datecheck/orchard_2020.txt” into “Path in the home folder”",
+          "file": "02-the-dates/step-16.png"
+        },
+        {
+          "action": "type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
+          "file": "02-the-dates/step-17.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-the-dates/step-18.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-the-dates/step-19.png"
+        },
+        {
+          "action": "type “orchard apple harvest notes” into “Search files by meaning”",
+          "file": "02-the-dates/step-20.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "02-the-dates/step-21.png"
+        }
+      ]
     },
     {
       "test": "the chosen row",
-      "file": "03-the-chosen-row.png"
+      "dir": "03-the-chosen-row",
+      "file": "03-the-chosen-row/final.png",
+      "doc": "03-the-chosen-row/README.md",
+      "ok": true,
+      "why": "The chosen row \"lease_notes.txt\" (~/Documents · Today 13:38, 0.86) has a light blue background. The details pane beside the list shows that same file: \"lease_notes.txt\", \"~/Documents\", \"TXT · 102 B · Modified Today 13:38\", match 0.86, and its preview.",
+      "data": [
+        "typed “Documents/lease_notes.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Notes on the apartment lease: we negoti…” into “Contents”",
+        "typed “lease where we negotiated the deposit” into “Search files by meaning”",
+        "a text file ~/Documents/lease_notes.txt about negotiating the lease deposit, found by searching \"lease where we negotiated the deposit\""
+      ],
+      "steps": [
+        {
+          "action": "type “Documents/lease_notes.txt” into “Path in the home folder, such as Docume…”",
+          "file": "03-the-chosen-row/step-01.png"
+        },
+        {
+          "action": "type “Notes on the apartment lease: we negoti…” into “Contents”",
+          "file": "03-the-chosen-row/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-the-chosen-row/step-03.png"
+        },
+        {
+          "action": "type “lease where we negotiated the deposit” into “Search files by meaning”",
+          "file": "03-the-chosen-row/step-04.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "03-the-chosen-row/step-05.png"
+        },
+        {
+          "action": "click “lease_notes.txt”",
+          "file": "03-the-chosen-row/step-06.png"
+        }
+      ]
     },
     {
       "test": "a picture's row",
-      "file": "04-a-picture-s-row.png"
+      "dir": "04-a-picture-s-row",
+      "file": "04-a-picture-s-row/final.png",
+      "doc": "04-a-picture-s-row/README.md",
+      "ok": true,
+      "why": "The red_apple.png row shows a small copy of the picture (a red circle) in the 38×38 icon place instead of a kind glyph. Under the name there is only \"~/Pictures · Today 13:39\" and no excerpt line, though the tree has an empty element named \"HighlightedTextBlock\".",
+      "data": [
+        "chose “Save a picture” in “Tool to run”",
+        "typed “Pictures/red_apple.png” into “Path in the home folder, such as Pictur…”",
+        "typed “a red circle” into “What it shows: a red circle, a blue squ…”",
+        "typed “a red circle” into “Search files by meaning”",
+        "typed “red circle” into “Search files by meaning”",
+        "a picture ~/Pictures/red_apple.png showing a red circle, saved today at 13:39"
+      ],
+      "steps": [
+        {
+          "action": "choose “Save a picture” in “Tool to run”",
+          "file": "04-a-picture-s-row/step-01.png"
+        },
+        {
+          "action": "type “Pictures/red_apple.png” into “Path in the home folder, such as Pictur…”",
+          "file": "04-a-picture-s-row/step-02.png"
+        },
+        {
+          "action": "type “a red circle” into “What it shows: a red circle, a blue squ…”",
+          "file": "04-a-picture-s-row/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-a-picture-s-row/step-04.png"
+        },
+        {
+          "action": "type “a red circle” into “Search files by meaning”",
+          "file": "04-a-picture-s-row/step-05.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "04-a-picture-s-row/step-06.png"
+        },
+        {
+          "action": "type “red circle” into “Search files by meaning”",
+          "file": "04-a-picture-s-row/step-07.png"
+        },
+        {
+          "action": "click “Images”",
+          "file": "04-a-picture-s-row/step-08.png"
+        }
+      ]
     }
   ]
 }
