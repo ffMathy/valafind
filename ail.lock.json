@@ -178,6 +178,14 @@
       "adopted": true,
       "intent": "989962bd73de7f6157f287e0b1d44c7d5815d1d2cf582db64122d19bfaa36c15"
     },
+    "Indexing": {
+      "hash": "e102484b85c9876120a65bc4c848b835be592a0f59d6778e12a888588217e3c4",
+      "spec": "7664022b1cae002ff16bca9dee54a27a34771d3ef87eb9d9e22327715d38b25a",
+      "files": {},
+      "by": "adopted",
+      "adopted": true,
+      "intent": "f02ae4f6163f7047397232c96dd4f02d5815a1115373cef6dd6519b124a5c1ed"
+    },
     "IndexOrder": {
       "hash": "4cf0f7baf33959bfb3908811d59c0de510812f9f687e5dc820aac4ee2559f2f0",
       "spec": "4cfb558a3cb0159124ecdd655e07e7509f472f165b8d3ec4a5aee6162a3763d4",
@@ -202,13 +210,13 @@
       "adopted": true,
       "intent": "a421f5d826d803270a5eaaabb3ca12abf78a05ba6a34a3cd1a1d6cfa80e177a2"
     },
-    "Indexing": {
-      "hash": "e102484b85c9876120a65bc4c848b835be592a0f59d6778e12a888588217e3c4",
-      "spec": "7664022b1cae002ff16bca9dee54a27a34771d3ef87eb9d9e22327715d38b25a",
+    "KindsOfFiles": {
+      "hash": "a3f01f026cbe3cffe4f43d45cea3b59886c9cad46b181d3f3f0d612a270550fc",
+      "spec": "49241e97e9ffd2d688f0b9c2a9038418c33e7aa7c7bd2c556d2caa4b22fbccb0",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "intent": "f02ae4f6163f7047397232c96dd4f02d5815a1115373cef6dd6519b124a5c1ed"
+      "intent": "4b2826ee18a2b10046af3c04a2906d392b2dec017ae7699dcb5af610d7f153ad"
     },
     "KindTable": {
       "hash": "b5eeaf9cc35b49faa74c90656eff4de9e4705223202f0bdea1f877b93861253d",
@@ -217,14 +225,6 @@
       "by": "adopted",
       "adopted": true,
       "intent": "626ab6603412012535ca05a40ffe47646b014202a7551f6c4790c74652b01134"
-    },
-    "KindsOfFiles": {
-      "hash": "a3f01f026cbe3cffe4f43d45cea3b59886c9cad46b181d3f3f0d612a270550fc",
-      "spec": "49241e97e9ffd2d688f0b9c2a9038418c33e7aa7c7bd2c556d2caa4b22fbccb0",
-      "files": {},
-      "by": "adopted",
-      "adopted": true,
-      "intent": "4b2826ee18a2b10046af3c04a2906d392b2dec017ae7699dcb5af610d7f153ad"
     },
     "LanguageRules": {
       "hash": "7294927762af6f4b4d33721169475144ce9c05653e42e5bcab926f8dc24816f2",
@@ -811,6 +811,12 @@
     "IndexDatabase": {
       "key": "88747d7fdd268cda7ee65c47cd17ae61cb07430146a2775d136e30a48574d4e0"
     },
+    "Indexing": {
+      "key": "166d9537df5bf1db1a67a9e6db012a7b6ab26a5b482f89e5e38ffc230bf89a9d",
+      "tests": [
+        "a file saved in the home folder can be found by meaning, one in a skipped folder cannot"
+      ]
+    },
     "IndexOrder": {
       "key": "2fb781033647e5ca4b21c9f025333b819bf6f91b55b42cdddc039e17cf147f03"
     },
@@ -825,20 +831,14 @@
     "IndexStatusText": {
       "key": "1c251481f4654e547d7db9799bc17a0683b2c0688f6d4d6bf9b80f24043b88bd"
     },
-    "Indexing": {
-      "key": "166d9537df5bf1db1a67a9e6db012a7b6ab26a5b482f89e5e38ffc230bf89a9d",
-      "tests": [
-        "a file saved in the home folder can be found by meaning, one in a skipped folder cannot"
-      ]
-    },
-    "KindTable": {
-      "key": "91811f00f0a0dedc36ef6c4092be731fe43f6b263b355426906b514dc17618cb"
-    },
     "KindsOfFiles": {
       "key": "666aecfee961f250996ed0a3423d2ed03768a7794f8a623b54388ca82b5a5046",
       "tests": [
         "a question finds files of every kind by what they hold"
       ]
+    },
+    "KindTable": {
+      "key": "91811f00f0a0dedc36ef6c4092be731fe43f6b263b355426906b514dc17618cb"
     },
     "LanguageRules": {
       "key": "2c767d06b7af3cfabbff3ae1197123cdf620069dc6acf1ffbfff8a624ce647fa"
@@ -1118,8 +1118,8 @@
         "clicking the tray icon opens the launcher",
         "Open Valafind opens the launcher",
         "Pause indexing pauses until Resume indexing",
-        "Settings\u2026 opens the settings, and only once",
-        "Check for updates\u2026 opens the releases page when this copy cannot update itself"
+        "Settings… opens the settings, and only once",
+        "Check for updates… opens the releases page when this copy cannot update itself"
       ]
     },
     "UiFlavours": {
