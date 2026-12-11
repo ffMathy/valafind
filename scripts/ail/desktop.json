@@ -173,6 +173,15 @@
       "help": "Quits Valafind and starts it again as asked, keeping the home folder; the screen says \"Starting the app…\" until it is up. \"as on its first start\" empties Valafind's data folder (its settings, index and logs, kept outside the home folder), so it starts as on a computer it never ran on; \"without the model\" starts a build that has no model installed"
     },
     {
+      "name": "List folders in Valafind's settings",
+      "inputs": [
+        "Folders, one per line: paths in the home folder, such as \".\" for the home folder itself or \"../Shelf\" for a folder next to it; empty for none"
+      ],
+      "run": "scripts/ail/index-folders.sh",
+      "restart": true,
+      "help": "Sets the folders Valafind indexes, as \"Add folder…\", \"Remove\" and Save in Settings would, then restarts Valafind keeping its index and the home folder; the screen says \"Starting the app…\" until it is up. For a scenario whose Given has folders listed already; to test Settings itself, use Settings"
+    },
+    {
       "name": "Save an Outlook data file",
       "inputs": [
         "Path in the home folder, such as Documents/Outlook Files/archive.pst"

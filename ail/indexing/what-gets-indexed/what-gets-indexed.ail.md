@@ -31,8 +31,8 @@ node WhatGetsIndexed : flow   level: 2-experience
       Then once the footer reads "Up to date", searching for the lighthouse lists "shelf-<id>.txt"
     Scenario: a folder removed in Settings leaves the results
       Given a folder "Shelf-<id>" next to the home folder (outside it) holding "shelf-<id>.txt" about a lighthouse,
-        added in Settings as above and saved, and searching for the lighthouse lists "shelf-<id>.txt"
-      When the user removes both folders again and presses Save
+        listed in Settings with the home folder, and searching for the lighthouse lists "shelf-<id>.txt"
+      When the user opens Settings, removes both folders and presses Save
       Then "shelf-<id>.txt" is no longer listed
     With no folders listed in Settings the home folder is indexed; adding a folder replaces the home folder, so the
       user adds it too to keep it. A folder listed inside another listed folder counts once.
