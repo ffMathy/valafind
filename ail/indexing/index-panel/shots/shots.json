@@ -6,146 +6,51 @@
       "dir": "01-the-panel-shows-while-new-files-are-indexed",
       "file": "01-the-panel-shows-while-new-files-are-indexed/final.png",
       "doc": "01-the-panel-shows-while-new-files-are-indexed/README.md",
-      "ok": false,
-      "why": "not decided after 30 actions",
+      "ok": true,
+      "why": "With nothing typed, the launcher shows the \"Index\" panel. It has the tabs \"Phase 1 · Frequently used\" and \"Phase 2 · Home folder\", with Phase 2 marked \"Now\" at \"90%\". The state reads \"Indexing in the background\" next to a green dot, followed by the CPU meter (63%) and the Disk meter (0.4 MB/s).",
       "data": [
-        "typed “Notes/note01.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 1: groceries and weekend plans” into “Contents”",
-        "typed “Notes/note02.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 2: call the plumber about the kitc…” into “Contents”",
-        "typed “Notes/note03.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 3: book the dentist for next month” into “Contents”",
-        "typed “Notes/note04.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 4: renew the library books” into “Contents”",
-        "typed “Notes/note05.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 5: water the plants on the balcony” into “Contents”",
-        "typed “Notes/note06.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 6: pick up the dry cleaning” into “Contents”",
-        "typed “Notes/note07.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 7: send the birthday card to grand…” into “Contents”",
-        "typed “Notes/note08.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 8: return the borrowed ladder to t…” into “Contents”"
+        "chose “Save many text files” in “Tool to run”",
+        "typed “Notes” into “Folder in the home folder, such as Notes”",
+        "typed “300” into “How many, such as 200”",
+        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+        "300 new text notes saved in ~/Notes with the 'Save many text files' desktop tool"
       ],
       "steps": [
         {
-          "action": "type “Notes/note01.txt” into “Path in the home folder, such as Docume…”",
+          "action": "choose “Save many text files” in “Tool to run”",
           "file": "01-the-panel-shows-while-new-files-are-indexed/step-01.png"
         },
         {
-          "action": "type “Note 1: groceries and weekend plans” into “Contents”",
+          "action": "type “Notes” into “Folder in the home folder, such as Notes”",
           "file": "01-the-panel-shows-while-new-files-are-indexed/step-02.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “300” into “How many, such as 200”",
           "file": "01-the-panel-shows-while-new-files-are-indexed/step-03.png"
         },
         {
-          "action": "type “Notes/note02.txt” into “Path in the home folder, such as Docume…”",
+          "action": "click “Run tool”",
           "file": "01-the-panel-shows-while-new-files-are-indexed/step-04.png"
         },
         {
-          "action": "type “Note 2: call the plumber about the kitc…” into “Contents”",
+          "action": "click “Close”",
           "file": "01-the-panel-shows-while-new-files-are-indexed/step-05.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
           "file": "01-the-panel-shows-while-new-files-are-indexed/step-06.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Tap”",
           "file": "01-the-panel-shows-while-new-files-are-indexed/step-07.png"
         },
         {
-          "action": "type “Notes/note03.txt” into “Path in the home folder, such as Docume…”",
+          "action": "click “Tap”",
           "file": "01-the-panel-shows-while-new-files-are-indexed/step-08.png"
         },
         {
-          "action": "type “Note 3: book the dentist for next month” into “Contents”",
+          "action": "wait 1.5 s",
           "file": "01-the-panel-shows-while-new-files-are-indexed/step-09.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-10.png"
-        },
-        {
-          "action": "type “Notes/note04.txt” into “Path in the home folder, such as Docume…”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-11.png"
-        },
-        {
-          "action": "type “Note 4: renew the library books” into “Contents”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-12.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-13.png"
-        },
-        {
-          "action": "wait 0.8 s",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-14.png"
-        },
-        {
-          "action": "type “Notes/note05.txt” into “Path in the home folder, such as Docume…”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-15.png"
-        },
-        {
-          "action": "type “Note 5: water the plants on the balcony” into “Contents”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-16.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-17.png"
-        },
-        {
-          "action": "wait 0.8 s",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-18.png"
-        },
-        {
-          "action": "type “Notes/note06.txt” into “Path in the home folder, such as Docume…”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-19.png"
-        },
-        {
-          "action": "type “Note 6: pick up the dry cleaning” into “Contents”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-20.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-21.png"
-        },
-        {
-          "action": "wait 0.8 s",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-22.png"
-        },
-        {
-          "action": "type “Notes/note07.txt” into “Path in the home folder, such as Docume…”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-23.png"
-        },
-        {
-          "action": "type “Note 7: send the birthday card to grand…” into “Contents”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-24.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-25.png"
-        },
-        {
-          "action": "wait 0.8 s",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-26.png"
-        },
-        {
-          "action": "type “Notes/note08.txt” into “Path in the home folder, such as Docume…”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-27.png"
-        },
-        {
-          "action": "type “Note 8: return the borrowed ladder to t…” into “Contents”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-28.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-29.png"
-        },
-        {
-          "action": "wait 0.8 s",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-30.png"
         }
       ]
     },
@@ -155,127 +60,83 @@
       "file": "02-the-panel-gives-way-to-up-to-date/final.png",
       "doc": "02-the-panel-gives-way-to-up-to-date/README.md",
       "ok": true,
-      "why": "While note-02 was being indexed the Index panel showed, reading \"1 of 2\". After the last file was done the panel is gone: no \"Index\" header, phase tabs or meters remain above the filter chips. The footer reads \"Up to date\", as the accessibility tree confirms.",
+      "why": "After saving 5 notes in ~/Notes the Index panel showed while they were indexed (seen in the screens after Run tool). With the search box empty, it is now gone: the launcher shows only the results area and the filter chips, and the footer reads \"Up to date\". It stayed that way across 10 s of watching.",
       "data": [
-        "typed “Documents/notes/note-01.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Meeting notes: discussed the lease depo…” into “Contents”",
-        "typed “Documents/notes/note-02.txt” into “Path in the home folder, such as Docume…”",
-        "~/Documents/notes/note-01.txt saved (meeting notes about the lease deposit)",
-        "~/Documents/notes/note-02.txt saved (same contents), saved while indexing to keep the panel showing"
+        "chose “Save many text files” in “Tool to run”",
+        "typed “Notes” into “Folder in the home folder, such as Notes”",
+        "typed “5” into “How many, such as 200”",
+        "5 new text notes saved in ~/Notes with the desktop tool \"Save many text files\""
       ],
       "steps": [
         {
-          "action": "type “Documents/notes/note-01.txt” into “Path in the home folder, such as Docume…”",
+          "action": "choose “Save many text files” in “Tool to run”",
           "file": "02-the-panel-gives-way-to-up-to-date/step-01.png"
         },
         {
-          "action": "type “Meeting notes: discussed the lease depo…” into “Contents”",
+          "action": "type “Notes” into “Folder in the home folder, such as Notes”",
           "file": "02-the-panel-gives-way-to-up-to-date/step-02.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “5” into “How many, such as 200”",
           "file": "02-the-panel-gives-way-to-up-to-date/step-03.png"
         },
         {
-          "action": "type “Documents/notes/note-02.txt” into “Path in the home folder, such as Docume…”",
+          "action": "click “Run tool”",
           "file": "02-the-panel-gives-way-to-up-to-date/step-04.png"
         },
         {
-          "action": "click “Run tool”",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-05.png"
-        },
-        {
-          "action": "1.1 s after click “Run tool”",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-06.png",
+          "action": "1 s after click “Run tool”",
+          "file": "02-the-panel-gives-way-to-up-to-date/step-05.png",
           "watched": true
         },
         {
           "action": "2 s after click “Run tool”",
+          "file": "02-the-panel-gives-way-to-up-to-date/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Run tool”",
           "file": "02-the-panel-gives-way-to-up-to-date/step-07.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click “Run tool”",
+          "action": "4 s after click “Run tool”",
           "file": "02-the-panel-gives-way-to-up-to-date/step-08.png",
           "watched": true
         },
         {
-          "action": "4.1 s after click “Run tool”",
+          "action": "5 s after click “Run tool”",
           "file": "02-the-panel-gives-way-to-up-to-date/step-09.png",
           "watched": true
         },
         {
-          "action": "5.1 s after click “Run tool”",
+          "action": "wait 1 s",
           "file": "02-the-panel-gives-way-to-up-to-date/step-10.png",
           "watched": true
         },
         {
-          "action": "6.1 s after click “Run tool”",
+          "action": "2 s after wait 1 s",
           "file": "02-the-panel-gives-way-to-up-to-date/step-11.png",
           "watched": true
         },
         {
-          "action": "7.1 s after click “Run tool”",
+          "action": "4 s after wait 1 s",
           "file": "02-the-panel-gives-way-to-up-to-date/step-12.png",
           "watched": true
         },
         {
-          "action": "8.1 s after click “Run tool”",
+          "action": "6 s after wait 1 s",
           "file": "02-the-panel-gives-way-to-up-to-date/step-13.png",
           "watched": true
         },
         {
-          "action": "wait 1 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-14.png"
+          "action": "8 s after wait 1 s",
+          "file": "02-the-panel-gives-way-to-up-to-date/step-14.png",
+          "watched": true
         },
         {
-          "action": "1 s after wait 1 s",
+          "action": "10 s after wait 1 s",
           "file": "02-the-panel-gives-way-to-up-to-date/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after wait 1 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after wait 1 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "4 s after wait 1 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "5 s after wait 1 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "6 s after wait 1 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "7 s after wait 1 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "8.1 s after wait 1 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "9 s after wait 1 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "10.1 s after wait 1 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-24.png",
           "watched": true
         }
       ]
@@ -286,54 +147,19 @@
       "file": "03-pausing-shows-in-the-panel/final.png",
       "doc": "03-pausing-shows-in-the-panel/README.md",
       "ok": true,
-      "why": "After choosing \"Pause indexing\" in the Main menu, the Index panel's state reads \"Paused by you\" and the Phase 2 · Home folder tab's caption reads \"0 of 0 · paused\", which ends in \"· paused\". A banner \"Indexing paused\" with a Resume button also appeared.",
+      "why": "After choosing \"Pause indexing\" in the Main menu, the Index panel's state reads \"Paused by you\" (amber dot). The Phase 2 · Home folder tab's caption reads \"0 of 0 · paused\".",
       "steps": [
         {
           "action": "click “Main menu”",
           "file": "03-pausing-shows-in-the-panel/step-01.png"
         },
         {
-          "action": "click “Pause indexing”",
+          "action": "wait 0.8 s",
           "file": "03-pausing-shows-in-the-panel/step-02.png"
         },
         {
-          "action": "click “Main menu”",
-          "file": "03-pausing-shows-in-the-panel/step-03.png"
-        },
-        {
-          "action": "0.6 s after click “Main menu”",
-          "file": "03-pausing-shows-in-the-panel/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Main menu”",
-          "file": "03-pausing-shows-in-the-panel/step-05.png",
-          "watched": true
-        },
-        {
           "action": "click “Pause indexing”",
-          "file": "03-pausing-shows-in-the-panel/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "0.5 s after click “Pause indexing”",
-          "file": "03-pausing-shows-in-the-panel/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Pause indexing”",
-          "file": "03-pausing-shows-in-the-panel/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Pause indexing”",
-          "file": "03-pausing-shows-in-the-panel/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Pause indexing”",
-          "file": "03-pausing-shows-in-the-panel/step-10.png",
-          "watched": true
+          "file": "03-pausing-shows-in-the-panel/step-03.png"
         }
       ]
     }

@@ -187,8 +187,8 @@
       "intent": "d2b28acb728bb87870c08b7d55502b9aab706d2c4f6e057e1d8eb3cae8946d91"
     },
     "IndexPanel": {
-      "hash": "d56774ccbb03d41585a1ccb32e37d32ac3a6cc4d91bc0359f578d5ab8088cf8c",
-      "spec": "e208f58c017b30d233113f825e67021014e4e73fa357560247918003acd78cca",
+      "hash": "e6fa27c7bcb36abe5e2d1d6eaa2618a23a9497b04c6dd0706f1a8c9b982c8356",
+      "spec": "7f36c04f78281d8dc9daf77e11e19be2f4cc25e5f247913b624727fbb088b3fa",
       "files": {},
       "by": "adopted",
       "adopted": true
@@ -390,8 +390,8 @@
       "spec": "658fa43990e0432e5251786da67127d13fee958ceabfe98490aaea5dd26f4173"
     },
     "PhaseTabs": {
-      "hash": "04e16dc43a4e57611dea90b0e3b5ef0c6f3baab15bdc58b0ff25ded640039f85",
-      "spec": "d0ad39508a346f4dbf66d84df3c66a5e6a230f2d6afae4226a430fe9065cc48d",
+      "hash": "c8b82cecaea6c9bd3d3d6a8f3913d39fda902e8354634d20a02321dfba107856",
+      "spec": "d54545c690b9ed344eaf9c19201bff1d06bfe1737900bb292df1dd063984198d",
       "files": {},
       "by": "adopted",
       "adopted": true
@@ -560,8 +560,8 @@
       "adopted": true
     },
     "TextDocuments": {
-      "hash": "ccf71c6fc1881a94c70cac06019fb318afe7f32e5739c294d7816f27c964a35e",
-      "spec": "f6a05bfd5f8f544d69568244cd60df3945cb36ded38579d1c40563a37434443d",
+      "hash": "20b2c99325c0df488b8d23e5596564fbf6757e93303be203ebffaad0a1f59185",
+      "spec": "2bf1da3603d3635d78c357916337c820b873462d42ea52479ca07050996036b4",
       "files": {},
       "by": "adopted",
       "adopted": true
