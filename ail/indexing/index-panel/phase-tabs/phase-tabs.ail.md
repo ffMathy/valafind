@@ -10,7 +10,8 @@ node PhaseTabs : view   level: 2-experience
   what
     Scenario: the phase under way is the open tab
       Given Valafind indexes the home folder, no file was used recently, and the user saved 300 new notes in it
-      When the user opens the launcher with nothing typed while they are indexed
+      When the user opens the launcher with nothing typed while they are indexed, and stays on it (the tabs are in the
+        launcher's index panel, not in Settings)
       Then the tabs read "Phase 1 · Frequently used" with a check and "0 of 0 · done", and "Phase 2 · Home folder" with
         "Now", a percentage and a caption such as "16 of 26 · indexing"
       And the line above the stages reads "Everything else, in the same order."

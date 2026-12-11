@@ -9,6 +9,8 @@ node TextDocuments : flow   level: 2-experience
         found by its words, not only by its name.   <- KindsOfFiles
   what
     Text, Markdown, logs, code, web pages, JSON, XML, YAML, CSV and similar files are read as text.
+    What a search finds is read from the launcher's list and its "Why it matched"; opening a result hides the
+      launcher, and Ctrl+Alt+Space (or a click on the tray icon) shows it again.
     A web page is read without its markup: scripts, styles and comments are left out.
     Each document gives up to its first 32,000 characters, cut into passages of about 320 tokens that overlap a
       little; at most 12 passages are kept, so in a long text only roughly the first 15,000 to 20,000 characters are
