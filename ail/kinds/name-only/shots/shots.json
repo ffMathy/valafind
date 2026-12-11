@@ -6,235 +6,44 @@
       "dir": "01-an-archive-is-found-by-its-name-not-by-w",
       "file": "01-an-archive-is-found-by-its-name-not-by-w/final.png",
       "doc": "01-an-archive-is-found-by-its-name-not-by-w/README.md",
-      "ok": false,
-      "why": "not decided after 60 actions",
+      "ok": true,
+      "why": "Searching \"holiday photos from Crete\" lists holiday-photos-from-crete-K7Q2.zip (1 result, match 0.79). Neither the result row nor the preview shows any excerpt of the archive's content: only \"ZIP · 157 B · Modified Today 14:47\". The inner code ZX93W is not shown anywhere in the app.",
       "data": [
-        "chose “Save an encoded or binary file” in “Tool to run”",
-        "chose “Copy a sample file” in “Tool to run”",
-        "typed “Documents/holiday-photos-from-crete-k7q…” into “Path in the home folder, such as Logs/r…”",
-        "typed “latin-1” into “Encoding: utf-16le, utf-16be, utf-16 wi…”",
-        "typed “PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000!\u0000\u0000\u0000\u0000\u0000.\u0000\u0000\u0000.\u0000\u0000\u0000\t\u0000\u0000\u0000notes.txt…” into “Text (for random bytes: how many, such …”",
+        "chose “Make a document or a zip archive” in “Tool to run”",
+        "typed “zip” into “Format: docx, xlsx, pptx, odt, epub, rt…”",
+        "typed “holiday-photos-from-crete-K7Q2.zip” into “Path in the home folder”",
+        "typed “The submarine sonar heard a whale song …” into “Paragraphs, separated by |”",
         "typed “holiday photos from Crete” into “Search files by meaning”",
-        "chose “List the home folder” in “Tool to run”",
-        "chose “List folders in Valafind's settings” in “Tool to run”",
-        "chose “Show a file of the home folder” in “Tool to run”",
-        "typed “Documents” into “Path in the home folder, such as .confi…”",
-        "typed “holiday-photos-from-crete-k7q2.zip” into “Path in the home folder, such as Logs/r…”",
-        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
-        "typed “holiday-photos-from-crete-k7q2.zip” into “Path in the home folder, such as .confi…”"
+        "a zip archive ~/holiday-photos-from-crete-K7Q2.zip holding a text file that says \"The submarine sonar heard a whale song ZX93W.\""
       ],
       "steps": [
         {
-          "action": "choose “Save an encoded or binary file” in “Tool to run”",
+          "action": "choose “Make a document or a zip archive” in “Tool to run”",
           "file": "01-an-archive-is-found-by-its-name-not-by-w/step-01.png"
         },
         {
-          "action": "choose “Copy a sample file” in “Tool to run”",
+          "action": "type “zip” into “Format: docx, xlsx, pptx, odt, epub, rt…”",
           "file": "01-an-archive-is-found-by-its-name-not-by-w/step-02.png"
         },
         {
-          "action": "choose “Save an encoded or binary file” in “Tool to run”",
+          "action": "type “holiday-photos-from-crete-K7Q2.zip” into “Path in the home folder”",
           "file": "01-an-archive-is-found-by-its-name-not-by-w/step-03.png"
         },
         {
-          "action": "type “Documents/holiday-photos-from-crete-k7q…” into “Path in the home folder, such as Logs/r…”",
+          "action": "type “The submarine sonar heard a whale song …” into “Paragraphs, separated by |”",
           "file": "01-an-archive-is-found-by-its-name-not-by-w/step-04.png"
         },
         {
-          "action": "type “latin-1” into “Encoding: utf-16le, utf-16be, utf-16 wi…”",
+          "action": "click “Run tool”",
           "file": "01-an-archive-is-found-by-its-name-not-by-w/step-05.png"
         },
         {
-          "action": "type “PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000!\u0000\u0000\u0000\u0000\u0000.\u0000\u0000\u0000.\u0000\u0000\u0000\t\u0000\u0000\u0000notes.txt…” into “Text (for random bytes: how many, such …”",
+          "action": "type “holiday photos from Crete” into “Search files by meaning”",
           "file": "01-an-archive-is-found-by-its-name-not-by-w/step-06.png"
         },
         {
-          "action": "click “Run tool”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-07.png"
-        },
-        {
-          "action": "type “holiday photos from Crete” into “Search files by meaning”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-08.png"
-        },
-        {
-          "action": "wait 2 s",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-09.png"
-        },
-        {
-          "action": "choose “List the home folder” in “Tool to run”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-10.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-11.png"
-        },
-        {
-          "action": "type “holiday photos from Crete” into “Search files by meaning”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-12.png"
-        },
-        {
-          "action": "choose “List folders in Valafind's settings” in “Tool to run”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-13.png"
-        },
-        {
-          "action": "choose “Show a file of the home folder” in “Tool to run”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-14.png"
-        },
-        {
-          "action": "type “Documents” into “Path in the home folder, such as .confi…”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-15.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-16.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-17.png"
-        },
-        {
-          "action": "choose “List the home folder” in “Tool to run”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-18.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-19.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-20.png"
-        },
-        {
-          "action": "click “Index status and preferences”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-21.png"
-        },
-        {
-          "action": "click “Cancel”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-22.png"
-        },
-        {
-          "action": "choose “Save an encoded or binary file” in “Tool to run”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-23.png"
-        },
-        {
-          "action": "type “holiday-photos-from-crete-k7q2.zip” into “Path in the home folder, such as Logs/r…”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-24.png"
-        },
-        {
-          "action": "type “latin-1” into “Encoding: utf-16le, utf-16be, utf-16 wi…”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-25.png"
-        },
-        {
-          "action": "type “PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000!\u0000\u0000\u0000\u0000\u0000.\u0000\u0000\u0000.\u0000\u0000\u0000\t\u0000\u0000\u0000notes.txt…” into “Text (for random bytes: how many, such …”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-26.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-27.png"
-        },
-        {
-          "action": "choose “List the home folder” in “Tool to run”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-28.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-29.png"
-        },
-        {
-          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-30.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-31.png"
-        },
-        {
           "action": "wait 3 s",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-32.png"
-        },
-        {
-          "action": "click “Tray icon”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-33.png"
-        },
-        {
-          "action": "type “holiday photos from Crete” into “Search files by meaning”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-34.png"
-        },
-        {
-          "action": "wait 2.5 s",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-35.png"
-        },
-        {
-          "action": "choose “List the home folder” in “Tool to run”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-36.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-37.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-38.png"
-        },
-        {
-          "action": "choose “Show a file of the home folder” in “Tool to run”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-39.png"
-        },
-        {
-          "action": "type “holiday-photos-from-crete-k7q2.zip” into “Path in the home folder, such as .confi…”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-40.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-41.png"
-        },
-        {
-          "action": "choose “Save an encoded or binary file” in “Tool to run”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-42.png"
-        },
-        {
-          "action": "type “holiday-photos-from-crete-k7q2.zip” into “Path in the home folder, such as Logs/r…”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-43.png"
-        },
-        {
-          "action": "type “latin-1” into “Encoding: utf-16le, utf-16be, utf-16 wi…”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-44.png"
-        },
-        {
-          "action": "type “PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000!\u0000\u0000\u0000\u0000\u0000.\u0000\u0000\u0000.\u0000\u0000\u0000\t\u0000\u0000\u0000notes.txt…” into “Text (for random bytes: how many, such …”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-45.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-46.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-47.png"
-        },
-        {
-          "action": "choose “Show a file of the home folder” in “Tool to run”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-48.png"
-        },
-        {
-          "action": "type “holiday-photos-from-crete-k7q2.zip” into “Path in the home folder, such as .confi…”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-49.png"
-        },
-        {
-          "action": "choose “Save an encoded or binary file” in “Tool to run”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-50.png"
-        },
-        {
-          "action": "type “holiday-photos-from-crete-k7q2.zip” into “Path in the home folder, such as Logs/r…”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-51.png"
-        },
-        {
-          "action": "type “latin-1” into “Encoding: utf-16le, utf-16be, utf-16 wi…”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-52.png"
-        },
-        {
-          "action": "type “PK\u0003\u0004\u0014\u0000\u0000\u0000\u0000\u0000\u0000\u0000!\u0000\u0000\u0000\u0000\u0000.\u0000\u0000\u0000.\u0000\u0000\u0000\t\u0000\u0000\u0000notes.txt…” into “Text (for random bytes: how many, such …”",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-53.png"
+          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-07.png"
         }
       ]
     },
@@ -244,33 +53,39 @@
       "file": "02-an-old-word-file-is-found-by-its-name-on/final.png",
       "doc": "02-an-old-word-file-is-found-by-its-name-on/README.md",
       "ok": true,
-      "why": "After searching \"board meeting minutes\", Valafind shows \"1 result\" listing \"minutes-of-the-board-meeting-K7Q2.doc\" (~/Documents, match 0.78). Its preview pane shows only the name, folder, \"DOC · 51 B · Modified Today 14:26\" and the match bar, with no excerpt. \"ZX93W\" appears nowhere in the Valafind window; it is only in the Desktop tools Contents box, which is outside the app.",
+      "why": "Searching \"board meeting minutes\" lists \"minutes-of-the-board-meeting-q7k4.doc\" (~/Documents, match 0.78, 1 result). Its row and preview show only the name, folder, \"DOC · 55 B · Modified Today 14:48\" and the match bar, with no excerpt. The other code ZEBRA5821 appears nowhere in the Valafind window.",
       "data": [
+        "chose “Make a document or a zip archive” in “Tool to run”",
+        "chose “Save a text file” in “Tool to run”",
         "typed “Documents/minutes-of-the-board-meeting-…” into “Path in the home folder, such as Docume…”",
-        "typed “The elephant parade ZX93W passed the ca…” into “Contents”",
+        "typed “The elephant parade ZEBRA5821 passed th…” into “Contents”",
         "typed “board meeting minutes” into “Search files by meaning”",
-        "a file ~/Documents/minutes-of-the-board-meeting-K7Q2.doc holding the text \"The elephant parade ZX93W passed the castle gates.\""
+        "a file ~/Documents/minutes-of-the-board-meeting-q7k4.doc holding the text \"The elephant parade ZEBRA5821 passed the castle gates.\""
       ],
       "steps": [
         {
-          "action": "type “Documents/minutes-of-the-board-meeting-…” into “Path in the home folder, such as Docume…”",
+          "action": "choose “Make a document or a zip archive” in “Tool to run”",
           "file": "02-an-old-word-file-is-found-by-its-name-on/step-01.png"
         },
         {
-          "action": "type “The elephant parade ZX93W passed the ca…” into “Contents”",
+          "action": "choose “Save a text file” in “Tool to run”",
           "file": "02-an-old-word-file-is-found-by-its-name-on/step-02.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Documents/minutes-of-the-board-meeting-…” into “Path in the home folder, such as Docume…”",
           "file": "02-an-old-word-file-is-found-by-its-name-on/step-03.png"
         },
         {
-          "action": "type “board meeting minutes” into “Search files by meaning”",
+          "action": "type “The elephant parade ZEBRA5821 passed th…” into “Contents”",
           "file": "02-an-old-word-file-is-found-by-its-name-on/step-04.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click “Run tool”",
           "file": "02-an-old-word-file-is-found-by-its-name-on/step-05.png"
+        },
+        {
+          "action": "type “board meeting minutes” into “Search files by meaning”",
+          "file": "02-an-old-word-file-is-found-by-its-name-on/step-06.png"
         }
       ]
     },
@@ -280,14 +95,14 @@
       "file": "03-a-video-no-decoder-can-read-is-still-fou/final.png",
       "doc": "03-a-video-no-decoder-can-read-is-still-fou/README.md",
       "ok": true,
-      "why": "After searching \"sailing trip to Norway\", the results show \"1 result\" listing \"sailing-trip-to-norway-k7q3.mp4\" in ~/Videos (MP4 · 4 KB, match 0.79). The file was saved as 4096 random bytes, so no decoder can read it.",
+      "why": "Searching \"sailing trip to Norway\" lists \"sailing-trip-to-norway-k7q2.mp4\" (~/Videos, MP4 · 4 KB, match 0.78) as the one result, though the file holds 4096 random bytes no decoder can read.",
       "data": [
         "chose “Save an encoded or binary file” in “Tool to run”",
-        "typed “Videos/sailing-trip-to-norway-k7q3.mp4” into “Path in the home folder, such as Logs/r…”",
+        "typed “Videos/sailing-trip-to-norway-k7q2.mp4” into “Path in the home folder, such as Logs/r…”",
         "typed “random bytes” into “Encoding: utf-16le, utf-16be, utf-16 wi…”",
         "typed “4096” into “Text (for random bytes: how many, such …”",
         "typed “sailing trip to Norway” into “Search files by meaning”",
-        "a file ~/Videos/sailing-trip-to-norway-k7q3.mp4 of 4096 random bytes"
+        "~/Videos/sailing-trip-to-norway-k7q2.mp4, 4096 random bytes"
       ],
       "steps": [
         {
@@ -295,7 +110,7 @@
           "file": "03-a-video-no-decoder-can-read-is-still-fou/step-01.png"
         },
         {
-          "action": "type “Videos/sailing-trip-to-norway-k7q3.mp4” into “Path in the home folder, such as Logs/r…”",
+          "action": "type “Videos/sailing-trip-to-norway-k7q2.mp4” into “Path in the home folder, such as Logs/r…”",
           "file": "03-a-video-no-decoder-can-read-is-still-fou/step-02.png"
         },
         {
@@ -315,7 +130,7 @@
           "file": "03-a-video-no-decoder-can-read-is-still-fou/step-06.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "wait 5 s",
           "file": "03-a-video-no-decoder-can-read-is-still-fou/step-07.png"
         }
       ]

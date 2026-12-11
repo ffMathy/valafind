@@ -710,7 +710,7 @@
       "key": "d12b78e167568b400c7261da4391b6fe0c452dc293a97df3be0203b0aac6c9ba"
     },
     "AppShell": {
-      "key": "105e4134b30d210addd990276feeaf395bdfb646165d656bc0942cdcd4a082ac",
+      "key": "5c22d677814dcac7aeccf7e8d87290d5754a8a809b7580fe7f9b015a8a771f62",
       "tests": [
         "the first start shows the launcher, then the shortcut hides and shows it"
       ]
@@ -935,7 +935,7 @@
       ]
     },
     "NameOnly": {
-      "key": "811dd6de4af396b91306c60beec1eba167cf25ea4ea3353d1036a25e2c4b823b",
+      "key": "bfc21363d57dcb51cf28fd83c14b4b9333a1ba69d93f5fe27dee02ce2d93b710",
       "tests": [
         "an archive is found by its name, not by what is in it",
         "an old Word file is found by its name only",
@@ -1004,7 +1004,7 @@
       "key": "5d57ff23cac1f481d82904773f0c7b82e3d1cb3a660296fd9823bbc4885cc3af"
     },
     "Pictures": {
-      "key": "08f7b84277558dd62ece66e88c338c9d885e552a7238b570d5e41695dc85dea0",
+      "key": "656e75500d8089f686444e95e0b89370249e2d0f7c8cbf616dbd5b6ce488bc2d",
       "tests": [
         "a picture is found by what it shows",
         "a picture is found by the words written in it",
@@ -1169,7 +1169,7 @@
       ]
     },
     "WhatGetsIndexed": {
-      "key": "e94b1a7ca8318602d4a14d6b69fca326a395c9ece664a2a6796ca75a019ac720",
+      "key": "b691a75c49f54f285d73dc4bf9edaa962d955c7a2f58b0bbd28dcfcc6734a921",
       "tests": [
         "a file saved anywhere in the home folder is found",
         "hidden folders, installed packages and version control are skipped",
