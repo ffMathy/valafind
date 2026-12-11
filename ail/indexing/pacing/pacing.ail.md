@@ -28,8 +28,9 @@ node Pacing : flow   level: 2-experience
       And the index panel's state reads "Paused by you"
       When the user saves "Paused/<id>/held-<id>.txt" about an orchard of apple trees
       Then searching for it does not list "held-<id>.txt", even after half a minute
-      When the user presses "Resume"
-      Then searching for "apple orchard" lists "held-<id>.txt" once indexing gets to it
+      When the user presses "Resume", clears the search box (while a question stands there, indexing holds back) and
+        waits until the footer reads "Up to date"
+      Then searching for "apple orchard" lists "held-<id>.txt"
     Each limit's target sits a little under it: the limit minus a tenth of it, at most 5 points (27 % for 30 %, 95 % for
       100 %). Indexing speeds up while the whole computer is under the targets and slows down as it nears them.
     Other programs' load slows indexing down, at worst to one file at a time with long rests, but never pauses it.
