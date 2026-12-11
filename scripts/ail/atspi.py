@@ -61,7 +61,9 @@ def tree():
         except Exception:
             pass
 
-    def walk(acc, app, depth, win):
+    # Each element is cut to what holds it: a list reports all its rows, those scrolled out of its view too, at
+    # their places below or above it, where they would cover what the window shows there.
+    def walk(acc, app, depth, win, clip=None):
         if len(out) >= MAX or depth > 60:
             return
         try:
@@ -73,6 +75,13 @@ def tree():
             x, y, w, h = acc.queryComponent().getExtents(pyatspi.DESKTOP_COORDS)
         except Exception:
             return
+        if clip is not None and w > 0 and h > 0:
+            cx0, cy0, cx1, cy1 = clip
+            x0, y0, x1, y1 = max(x, cx0), max(y, cy0), min(x + w, cx1), min(y + h, cy1)
+            if x1 - x0 <= 0 or y1 - y0 <= 0:
+                return
+            x, y, w, h = x0, y0, x1 - x0, y1 - y0
+        inner = (x, y, x + w, y + h) if w > 0 and h > 0 else clip
         structural = role in STRUCTURE and (not name or TYPE_NAME.match(name))
         if not structural and w > 0 and h > 0:
             entry = {"role": role, "name": "" if name in CONTROL_TYPES or DOTTED_TYPE.match(name) or (role in STRUCTURE and TYPE_NAME.match(name)) else name,
@@ -89,7 +98,7 @@ def tree():
             children = []
         for child in children:
             if child is not None:
-                walk(child, app, depth + 1, win)
+                walk(child, app, depth + 1, win, inner)
 
     win = 0
     for app in desktop:

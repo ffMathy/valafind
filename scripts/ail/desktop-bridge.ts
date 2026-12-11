@@ -371,7 +371,12 @@ async function serve(req: Request): Promise<Response> {
       xdo(slot, ["key", "ctrl+a"]);
       xdo(slot, ["key", "BackSpace"]);
       const value = String(body.value ?? "");
-      if (value) xdo(slot, ["type", "--delay", "12", "--", value]);
+      // Typed without holding up the bridge, at a typist's pace, so the screens taken meanwhile show what the app does
+      // while a question is being typed (such as "Searching…").
+      if (value) {
+        await Bun.spawn(["xdotool", "type", "--delay", "40", "--", value], { env: { ...process.env, ...slot.env }, stdout: "ignore", stderr: "ignore" }).exited;
+        slot.shot = null; slot.version++;
+      }
       return json({ ok: true });
     }
     case "/api/hold": {
