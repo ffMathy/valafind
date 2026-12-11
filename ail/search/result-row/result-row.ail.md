@@ -4,7 +4,7 @@ A row of the list: what kind of file it is, its name, where it is and when it ch
 how close the match is.
 
 ```ail
-node ResultRow : view   level: experience
+node ResultRow : view   level: 2-experience
   why   The user must tell at a glance which result is the file they meant, from what it says, not only from its name.   <- SearchFiles
   what
     Scenario: a document's row
@@ -44,7 +44,7 @@ node ResultRow : view   level: experience
     date.yesterday    "Yesterday"
     date.other        "{d MMM yyyy}"
   binds
-    props   fileName: text, caption: text, snippet: text, highlights: list of TextSpan, scoreText: text, scoreFraction: number, kind: FileKind, thumbnail: a picture or nothing, isSelected: boolean
+    shows   from the launcher's state: fileName: text, caption: text, snippet: text, highlights: list of TextSpan, scoreText: text, scoreFraction: number, kind: FileKind, thumbnail: a picture or nothing, isSelected: boolean
     events  a click on the row chooses it; a double click opens it
   uses      ResultFormat
   children  ResultFormat

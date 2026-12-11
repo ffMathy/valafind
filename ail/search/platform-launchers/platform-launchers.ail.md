@@ -5,7 +5,7 @@ a macOS floating bar. They share LauncherState, the messages, the chips, the tim
 what differs. Read from the code and the README's screenshots.
 
 ```ail
-node PlatformLaunchers : view   level: system
+node PlatformLaunchers : view   level: 3-system
   why   On each system the launcher should look like part of it: Fluent on Windows, a Spotlight-like bar on macOS,
         GNOME on Linux (PR #1: "Each OS uses the design direction approved on the design canvas").   <- SearchFiles
   what

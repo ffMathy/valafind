@@ -3,7 +3,7 @@
 The entry that starts Valafind in the background when the user signs in, one per platform.
 
 ```ail
-node StartAtLogin : fn   level: system
+node StartAtLogin : fn   level: 3-system
   why   Indexing runs while the computer is idle, and the shortcut only works while Valafind runs, so it should
         already be running, out of sight, when the user signs in.   <- SelfInstall
   what

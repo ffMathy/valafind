@@ -4,7 +4,7 @@ Two feedback controllers, one on whole-computer processor use and one on disk bu
 while the model runs there), decide how hard indexing works.
 
 ```ail
-node PaceControl : fn   level: system
+node PaceControl : fn   level: 3-system
   why   The same limit must hold on 2 cores and on 32, whether one indexing worker keeps one core busy or three, and
         whatever else the computer is doing.   <- Pacing
   what

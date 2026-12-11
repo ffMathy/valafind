@@ -3,7 +3,7 @@
 Which folders are walked, how Phase 1 finds the files used most, and how Phase 2 walks everything.
 
 ```ail
-node FileDiscovery : fn   level: system
+node FileDiscovery : fn   level: 3-system
   why   Indexing a large home folder on the processor can take days, so the files the user is likely to look for must
         be found first, and the full walk must cost no more than reading the folders.   <- WhatGetsIndexed
   what

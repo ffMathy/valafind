@@ -4,7 +4,7 @@ Beside the list, the chosen result in full: where it is, what it is, how close i
 file itself, with buttons to open it, show it in Files or copy its path.
 
 ```ail
-node DetailsPane : view   level: experience
+node DetailsPane : view   level: 2-experience
   why   Before opening a file the user wants to be sure it is the right one, without leaving the launcher.   <- SearchFiles
   what
     Scenario: a document in the pane
@@ -54,7 +54,7 @@ node DetailsPane : view   level: experience
     pane.reveal        "Show in Files"
     pane.copy          "Copy Path"
   binds
-    props   selectedResult: ResultItem or nothing, previewText: text or nothing, previewImage: a picture or nothing, isPreviewMonospace: boolean, isPreviewVisible: boolean
+    shows   from the launcher's state: selectedResult: ResultItem or nothing, previewText: text or nothing, previewImage: a picture or nothing, isPreviewMonospace: boolean, isPreviewVisible: boolean
     events  "Open" opens the file and hides the launcher; "Show in Files" shows it in the file manager and hides the launcher; "Copy Path" copies its full path and keeps the launcher open
   uses      ResultFormat, ActOnResult
   sources

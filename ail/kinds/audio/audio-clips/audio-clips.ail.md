@@ -3,7 +3,7 @@
 Which parts of a recording are listened to, and how they are decoded into the model's 16 kHz mono samples.
 
 ```ail
-node AudioClips : fn   level: system
+node AudioClips : fn   level: 3-system
   why   The audio encoder takes 30 seconds at a time, and every clip costs about 7 s of the processor's time; the
         clips chosen must stand for the whole recording at a bounded cost.   <- Audio
   what

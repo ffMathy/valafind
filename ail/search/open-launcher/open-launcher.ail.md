@@ -4,7 +4,7 @@ Ctrl+Alt+Space brings the launcher up from anywhere, ready to type into; the sam
 what was asked, so the user can come back to the results.
 
 ```ail
-node OpenLauncher : flow   level: experience
+node OpenLauncher : flow   level: 2-experience
   why   The search must be one key press away from whatever the user is doing, and gone again just as fast.   <- SearchFiles
   what
     Scenario: Ctrl+Alt+Space opens the launcher, ready to type into

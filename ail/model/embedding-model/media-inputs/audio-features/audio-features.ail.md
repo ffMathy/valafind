@@ -3,7 +3,7 @@
 A port of the Gemma 4 audio feature extractor that EmbeddingGemma 2 uses: log-mel frames of 16 kHz mono sound.
 
 ```ail
-node AudioFeatures : fn   level: specialist
+node AudioFeatures : fn   level: 3-system
   why   The audio encoder understands speech and sound only from the features it was trained on, so they must match
         the reference extractor to within 0.001.   <- MediaInputs
   what

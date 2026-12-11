@@ -4,7 +4,7 @@ EmbeddingGemma 2 on ONNX Runtime: one text model that turns token sequences into
 output takes the place of placeholder tokens for pictures, video frames and sound.
 
 ```ail
-node EmbeddingModel : fn   level: system
+node EmbeddingModel : fn   level: 3-system
   why   Every search and every indexed file goes through the model, so its inputs, its output and its options must
         be exact: a vector made differently from the reference is a search that finds the wrong file.   <- ModelAndIndex
   what

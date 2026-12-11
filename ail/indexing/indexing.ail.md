@@ -5,7 +5,7 @@ folder (or the folders chosen in Settings), starts with the files the user uses 
 and stays out of the way of whatever else the computer is doing.
 
 ```ail
-node Indexing : flow   level: experience
+node Indexing : flow   level: 2-experience
   why   A search can only find what has been read, so every file the user cares about must get into the index, and
         stay current, without the user ever having to start, stop or babysit it.   <- Valafind
   what
@@ -24,6 +24,12 @@ node Indexing : flow   level: experience
     Online-only cloud files are downloaded, read and made online-only again (on Windows and on a Mac).
     The index is one database file in the data folder; deleting it while Valafind is closed makes Valafind build the
       index again from scratch.
+    Scenario: a file saved in the home folder can be found by meaning, one in a skipped folder cannot
+      Given the user saved "Recipes/pancakes.txt" and "code/app/node_modules/pancakes.txt" in the home folder, both
+        reading "Pancakes: mix flour, eggs and milk, then fry them in butter and serve with maple syrup."
+      When indexing is done and the launcher's footer reads "Up to date"
+      And the user searches "breakfast with syrup"
+      Then there is "1 result", pancakes.txt in ~/Recipes
   children  WhatGetsIndexed, IndexOrder, WatchChanges, Pacing, IndexPanel, CloudFiles, RebuildIndex
   sources
     README.md, "Stays out of your way", "What gets indexed", "Where your data lives"

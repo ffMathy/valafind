@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<!-- The page of the AIL desktop bridge (scripts/ail/desktop-bridge.ts): the desktop's screen, an invisible element over
+     everything its accessibility tree shows, and the desktop tools. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Desktop</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #111; font: 12px/1.3 system-ui, sans-serif; overflow: hidden; }
+  /* The desktop at its own size in #stage, scaled to fit the page's width (__SCALE__): clicks are mapped back. */
+  #desktop { position: relative; width: calc(__WIDTH__px * __SCALE__); height: calc(__HEIGHT__px * __SCALE__); overflow: clip; background: #222; cursor: default; }
+  #stage { position: absolute; left: 0; top: 0; width: __WIDTH__px; height: __HEIGHT__px; overflow: clip; transform: scale(__SCALE__); transform-origin: 0 0; }
+  #screen { position: absolute; left: 0; top: 0; width: __WIDTH__px; height: __HEIGHT__px; user-select: none; pointer-events: none; }
+  #overlay { position: absolute; inset: 0; }
+  #overlay * { position: absolute; box-sizing: border-box; color: transparent; background: transparent; border: 0; margin: 0;
+    padding: 0; font: inherit; overflow: hidden; white-space: pre; outline: none; resize: none; appearance: none; }
+  #overlay input[type=range] { opacity: 0; }
+  /* A text box's placeholder or caret is drawn over it, but can't be inside an input: the box stays on top. */
+  #overlay input, #overlay textarea { z-index: 2; }
+  #wait { position: absolute; inset: 0; display: none; place-items: center; color: #ddd; font-size: 16px; background: #222; }
+  #tools { width: 1024px; height: 64px; box-sizing: border-box; padding: 4px 8px; background: #e8e8e8; color: #222;
+    border-top: 1px solid #999; display: grid; grid-template-rows: 28px 28px; gap: 2px; }
+  #tools .row { display: flex; gap: 6px; align-items: center; white-space: nowrap; overflow: hidden; }
+  #tools input, #tools select, #tools button { font: inherit; height: 24px; box-sizing: border-box; }
+  #tools input { width: 150px; }
+  #tools .note { color: #555; overflow: hidden; text-overflow: ellipsis; }
+  #tools b { font-weight: 600; }
+</style>
+</head>
+<body>
+<main id="desktop" aria-label="The desktop">
+  <div id="stage">
+    <img id="screen" alt="">
+    <div id="overlay"></div>
+    <div id="wait" role="status">Starting the app…</div>
+  </div>
+</main>
+<section id="tools" aria-label="Desktop tools, outside the app">
+  <div class="row">
+    <b>Desktop tools:</b>
+    <select id="tool" aria-label="Tool to run"></select>
+    <span id="toolInputs" style="display:contents"></span>
+    <button id="runTool">Run tool</button>
+    <span id="status" class="note" role="status"></span>
+  </div>
+  <div class="row">
+    <b>Keys:</b>
+    <input id="keys" aria-label="Keys to hold, such as ctrl+v" placeholder="such as ctrl+v">
+    <button id="holdDown">Hold down</button>
+    <button id="letGo">Let go</button>
+    <button id="tap">Tap</button>
+    <label><input type="checkbox" id="rightNext" style="width:auto;height:auto"> Right-click the next click</label>
+    <span id="held" class="note"></span>
+    <span id="opened" class="note"></span>
+  </div>
+</section>
+<script>
+const TOOLS = __TOOLS__;
+const overlay = document.getElementById("overlay"), screenImg = document.getElementById("screen");
+const post = (path, body) => fetch(path, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }).then((r) => r.json()).catch(() => ({}));
+let queue = Promise.resolve();
+// Everything sent to the desktop goes in order: a key's down before its up, a click before the keys after it.
+const send = (path, body) => (queue = queue.then(() => post(path, body)).then((r) => { soon(); return r; }));
+
+// The tools.
+const toolSel = document.getElementById("tool"), toolInputs = document.getElementById("toolInputs");
+for (const t of TOOLS) { const o = document.createElement("option"); o.value = o.textContent = t.name; o.title = t.help; toolSel.append(o); }
+function showInputs() {
+  toolInputs.textContent = "";
+  const t = TOOLS.find((x) => x.name === toolSel.value);
+  for (const label of t?.inputs ?? []) { const i = document.createElement("input"); i.setAttribute("aria-label", label); i.placeholder = label; toolInputs.append(i); }
+  if (t?.help) toolSel.title = t.help;
+}
+toolSel.addEventListener("change", showInputs);
+showInputs();
+document.getElementById("runTool").addEventListener("click", () => send("/api/tool", { name: toolSel.value, inputs: [...toolInputs.querySelectorAll("input")].map((i) => i.value) }));
+const keysInput = document.getElementById("keys");
+document.getElementById("holdDown").addEventListener("click", () => send("/api/hold", { keys: keysInput.value, action: "down" }));
+document.getElementById("letGo").addEventListener("click", () => send("/api/hold", { keys: keysInput.value, action: "up" }));
+document.getElementById("tap").addEventListener("click", () => send("/api/hold", { keys: keysInput.value, action: "tap" }));
+
+// The accessibility tree, as elements over the screen.
+const ROLES = {
+  "push button": "button", "toggle button": "button", "button": "button", "check box": "checkbox", "radio button": "radio",
+  "menu item": "menuitem", "check menu item": "menuitemcheckbox", "radio menu item": "menuitemradio", "menu": "menu",
+  "menu bar": "menubar", "popup menu": "menu", "page tab": "tab", "page tab list": "tablist", "list": "list", "list box": "listbox",
+  "list item": "listitem", "table": "table", "table cell": "cell", "tree": "tree", "tree item": "treeitem", "link": "link",
+  "combo box": "combobox", "slider": "slider", "spin button": "spinbutton", "progress bar": "progressbar", "scroll bar": "scrollbar",
+  "image": "img", "icon": "img", "tool tip": "tooltip", "heading": "heading", "separator": "separator", "dialog": "dialog",
+  "alert": "alert", "notification": "alert", "status bar": "status", "tool bar": "toolbar", "group": "group", "form": "form",
+};
+const TEXTS = new Set(["label", "static", "text", "paragraph", "caption", "description term", "description value"]);
+const WINDOWS = new Set(["frame", "window", "dialog", "alert", "file chooser"]);
+let lastTree = "";
+function render(elements) {
+  const key = JSON.stringify(elements);
+  if (key === lastTree) return;
+  lastTree = key;
+  overlay.textContent = "";
+  // Each element goes inside the smallest one of its window that holds it, so a row holds its texts, as on a web page:
+  // its name comes from them, and a click on a text in it is a click on it.
+  const ordered = [...elements].sort((a, b) => (WINDOWS.has(b.role) - WINDOWS.has(a.role)) || b.w * b.h - a.w * a.h || a.depth - b.depth);
+  const placed = [];
+  const holds = (o, e) => o.e.win === e.win && e.x >= o.e.x - 2 && e.y >= o.e.y - 2 && e.x + e.w <= o.e.x + o.e.w + 2 && e.y + e.h <= o.e.y + o.e.h + 2;
+  for (const e0 of ordered) {
+    // Only what is on the screen: a window larger than it shows only its part on it.
+    const x0 = Math.max(0, e0.x), y0 = Math.max(0, e0.y), x1 = Math.min(__WIDTH__, e0.x + e0.w), y1 = Math.min(__HEIGHT__, e0.y + e0.h);
+    if (x1 - x0 < 2 || y1 - y0 < 2) continue;
+    const e = { ...e0, x: x0, y: y0, w: x1 - x0, h: y1 - y0 };
+    const editable = e.states.includes("editable") || e.role === "entry" || e.role === "password text";
+    let el;
+    if (editable) {
+      el = document.createElement(e.states.includes("multiline") ? "textarea" : "input");
+      if (e.role === "password text") el.type = "password";
+      el.value = e.text ?? "";
+      if (e.name) el.setAttribute("aria-label", e.name);
+      el.addEventListener("input", () => send("/api/fill", { x: e.x + Math.min(e.w / 2, 40), y: e.y + e.h / 2, value: el.value }));
+    } else if (e.role === "slider" && e.value) {
+      el = document.createElement("input");
+      el.type = "range"; el.min = e.value.min; el.max = e.value.max; el.step = "any"; el.value = e.value.now;
+      if (e.name) el.setAttribute("aria-label", e.name);
+      el.addEventListener("input", () => {
+        const f = (Number(el.value) - e.value.min) / ((e.value.max - e.value.min) || 1);
+        send("/api/mouse", { action: "click", x: e.x + 8 + f * (e.w - 16), y: e.y + e.h / 2 });
+      });
+    } else if (WINDOWS.has(e.role)) {
+      el = document.createElement("section");
+      el.setAttribute("role", e.role === "dialog" || e.role === "alert" ? e.role : "region");
+      el.setAttribute("aria-label", `Window: ${e.name || e.app || "untitled"}`);
+    } else if (TEXTS.has(e.role) || (!ROLES[e.role] && !e.name)) {
+      if (!e.name && !e.text) continue;
+      el = document.createElement("p");
+      el.textContent = e.name || e.text;
+    } else {
+      if ((ROLES[e.role] === "img" || !ROLES[e.role]) && !e.name) continue;
+      el = document.createElement("div");
+      el.setAttribute("role", ROLES[e.role] ?? "group");
+      // The panel's notification area names no icon: on these desktops the only one is the app's.
+      if (!e.name && e.app === "xfce4-panel" && ROLES[e.role] === "button") e.name = "Tray icon";
+      if (e.name) el.setAttribute("aria-label", e.name);
+      if (e.value && e.role === "progress bar") el.setAttribute("aria-valuenow", e.value.now);
+    }
+    const st = e.states;
+    if (["checkbox", "radio", "menuitemcheckbox", "menuitemradio"].includes(el.getAttribute("role"))) el.setAttribute("aria-checked", st.includes("checked"));
+    else if (e.role === "toggle button") el.setAttribute("aria-pressed", st.includes("checked") || st.includes("pressed"));
+    if (st.includes("selected") && ["tab", "listitem", "option", "treeitem", "cell"].includes(el.getAttribute("role"))) el.setAttribute("aria-selected", "true");
+    if (st.includes("expanded")) el.setAttribute("aria-expanded", "true");
+    if (!st.includes("sensitive") && !WINDOWS.has(e.role) && !TEXTS.has(e.role)) el.setAttribute("aria-disabled", "true");
+    el.tabIndex = -1;
+    let parent = null;
+    for (let i = placed.length - 1; i >= 0; i--) if (placed[i].box && holds(placed[i], e)) { parent = placed[i]; break; }
+    const px = parent ? parent.e.x : 0, py = parent ? parent.e.y : 0;
+    el.style.left = e.x - px + "px"; el.style.top = e.y - py + "px"; el.style.width = e.w + "px"; el.style.height = e.h + "px";
+    (parent ? parent.el : overlay).append(el);
+    // Smaller ones come later: the innermost that holds an element is the last one placed that holds it.
+    placed.push({ e, el, box: el.tagName === "DIV" || el.tagName === "SECTION" });
+  }
+  // Reading order: in each element, what it holds from top to bottom, then left to right.
+  const pos = (el) => [parseFloat(el.style.top), parseFloat(el.style.left)];
+  for (const box of [overlay, ...placed.filter((p) => p.box).map((p) => p.el)]) {
+    const kids = [...box.children];
+    kids.sort((a, b) => { const [ay, ax] = pos(a), [by, bx] = pos(b); return Math.abs(ay - by) > 4 ? ay - by : ax - bx; });
+    for (const k of kids) box.append(k);
+  }
+  // A named element with nothing in it shows its name as its text, so it is found by its text too.
+  for (const { e, el } of placed) if (el.tagName === "DIV" && e.name && !el.children.length && el.getAttribute("role") !== "img") el.textContent = e.name;
+}
+
+// What the page does with the pointer and the keys goes to the desktop, at the same place.
+const SCALE = __SCALE__;
+const at = (ev) => { const r = overlay.getBoundingClientRect(); return { x: Math.round((ev.clientX - r.left) / SCALE), y: Math.round((ev.clientY - r.top) / SCALE) }; };
+const desktop = document.getElementById("desktop");
+const rightNext = document.getElementById("rightNext");
+desktop.addEventListener("click", (ev) => {
+  if (ev.detail > 1) return;
+  ev.preventDefault();
+  const right = rightNext.checked;
+  rightNext.checked = false;
+  send("/api/mouse", { action: right ? "right" : "click", ...at(ev) });
+});
+desktop.addEventListener("dblclick", (ev) => { ev.preventDefault(); send("/api/mouse", { action: "dblclick", ...at(ev) }); });
+desktop.addEventListener("contextmenu", (ev) => { ev.preventDefault(); send("/api/mouse", { action: "right", ...at(ev) }); });
+desktop.addEventListener("wheel", (ev) => { ev.preventDefault(); send("/api/mouse", { action: "wheel", dy: ev.deltaY, ...at(ev) }); }, { passive: false });
+let lastMove = 0;
+desktop.addEventListener("mousemove", (ev) => { const now = Date.now(); if (now - lastMove < 60) return; lastMove = now; send("/api/mouse", { action: "move", ...at(ev) }); });
+desktop.addEventListener("mousedown", (ev) => { if (ev.target instanceof HTMLInputElement || ev.target instanceof HTMLTextAreaElement) return; ev.preventDefault(); });
+// Keys typed into the tools' own boxes stay there; every other key goes to the desktop, as to the window in front.
+const local = (t) => t instanceof Element && !!t.closest("#tools") && /^(INPUT|SELECT|TEXTAREA)$/.test(t.tagName) && t.type !== "checkbox";
+for (const type of ["keydown", "keyup"]) document.addEventListener(type, (ev) => {
+  if (local(ev.target)) return;
+  ev.preventDefault();
+  if (type === "keydown" && ev.repeat) return;
+  send("/api/key", { type: type === "keydown" ? "down" : "up", code: ev.code, key: ev.key });
+}, true);
+
+// The screen, as it is now: asked for about every second, and more often just after an action.
+let version = -1, timer = null, polling = false;
+async function poll() {
+  if (polling) return; polling = true;
+  try {
+    const s = await fetch("/api/state", { cache: "no-store" }).then((r) => r.json());
+    document.getElementById("wait").style.display = s.state === "ready" ? "none" : "grid";
+    document.getElementById("wait").textContent = s.state === "failed" ? `The app failed to start: ${s.detail}` : "Starting the app…";
+    await new Promise((res) => { screenImg.onload = screenImg.onerror = res; screenImg.src = "/api/screen.png?v=" + Date.now(); });
+    if (s.state === "ready") render(s.elements); else render([]);
+    document.getElementById("status").textContent = s.status || "";
+    document.getElementById("held").textContent = s.held.length ? `Held: ${s.held.join("+")}` : "No keys held";
+    document.getElementById("opened").textContent = s.opened.length ? `Opened by the app: ${s.opened.join(" · ")}` : "";
+    version = s.version;
+  } catch { /* the bridge restarts a desktop: ask again */ }
+  polling = false;
+}
+function soon() { for (const ms of [150, 600, 1400]) setTimeout(poll, ms); }
+poll();
+setInterval(poll, 1000);
+</script>
+</body>
+</html>

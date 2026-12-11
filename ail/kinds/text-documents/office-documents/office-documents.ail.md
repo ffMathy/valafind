@@ -4,7 +4,7 @@ Word, Excel and PowerPoint files, their OpenDocument counterparts, EPUB books, R
 text, read in the order a reader meets it.
 
 ```ail
-node OfficeDocuments : flow   level: experience
+node OfficeDocuments : flow   level: 2-experience
   why   Letters, reports, spreadsheets, slides and books are where people keep what they will look for later, and
         they rarely remember a file name like "scan_0042.pdf".   <- TextDocuments
   what
@@ -59,7 +59,7 @@ node OfficeDocuments : flow   level: experience
   uses      FormatRules
   sources
     README.md, "What gets indexed"; PR #1, Extraction & chunking
-    driven on Linux (Xvfb, openbox) 2026-11-25: one file of each format, made with checks/e2e/kinds/make-file.py, saved and searched
+    driven on Linux (Xvfb, openbox) 2026-11-25: one file of each format, made with scripts/ail/make-file.py, saved and searched
     src/Valafind.Core/Extraction/OpenXmlExtractor.cs, OpenDocumentExtractor.cs, EpubExtractor.cs, RtfExtractor.cs, PdfExtractor.cs
     tests/Valafind.Core.Tests/Extraction/DocumentReaderTests.cs, Docx_…, Pptx_…, Xlsx_…, Pdf_…, Odt_…, Epub_…, Rtf_…
 ```

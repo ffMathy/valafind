@@ -4,7 +4,7 @@ The home folder by default, or the folders listed in Settings; inside them every
 hold no files of the user's own.
 
 ```ail
-node WhatGetsIndexed : flow   level: experience
+node WhatGetsIndexed : flow   level: 2-experience
   why   The index should hold the user's own files and nothing else: installed packages, version control, build
         output and caches would bury real results and cost hours of indexing.   <- Indexing
   what

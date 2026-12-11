@@ -3,7 +3,7 @@
 The exact command line the missing-model screen and the settings show, built from where the app runs.
 
 ```ail
-node ModelInstallHelp : fn   level: system
+node ModelInstallHelp : fn   level: 3-system
   why   A command copied into a terminal must work from any folder, with any path, the first time; so it names the
         shipped script by its full path and quotes it for the shell that runs it.   <- ModelSetup
   what

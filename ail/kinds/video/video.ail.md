@@ -4,7 +4,7 @@ A video is found by what its pictures show, from eight frames spread over it, an
 from up to two 30-second clips of its sound.
 
 ```ail
-node Video : flow   level: experience
+node Video : flow   level: 2-experience
   why   Home videos and screen recordings carry names like "VID_20240612.mp4"; people remember what happened in them
         or what was said.   <- KindsOfFiles
   what

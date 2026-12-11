@@ -4,7 +4,7 @@ Text, Markdown, code, web pages and data files are read as text. Office files, e
 have children of their own. Whatever the format, only the first part of a long document is searched.
 
 ```ail
-node TextDocuments : flow   level: experience
+node TextDocuments : flow   level: 2-experience
   why   Most of what people look for is something they wrote or read, so every common document format must be
         found by its words, not only by its name.   <- KindsOfFiles
   what

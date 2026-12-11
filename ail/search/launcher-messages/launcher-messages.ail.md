@@ -4,7 +4,7 @@ What the list shows when there are no results to show: the hint before anything 
 and "No matching files".
 
 ```ail
-node LauncherMessages : view   level: experience
+node LauncherMessages : view   level: 2-experience
   why   An empty list says nothing; the user needs to know what to type, and what to try when nothing matched.   <- SearchFiles
   what
     Scenario: the hint
@@ -40,7 +40,7 @@ node LauncherMessages : view   level: experience
     noresults.body      "Try describing it differently, pick another filter, or wait for indexing to cover more of your files."
     error.title         "Search failed"
   binds
-    props   isHintVisible: boolean, isNoResultsVisible: boolean, isErrorVisible: boolean, isSearching: boolean, hotkeyLabel: text, hasHotkeyError: boolean, errorText: text
+    shows   from the launcher's state: isHintVisible: boolean, isNoResultsVisible: boolean, isErrorVisible: boolean, isSearching: boolean, hotkeyLabel: text, hasHotkeyError: boolean, errorText: text
   sources
     PR #1 (the launcher's states); PR #10 (translations)
     driven on Linux (Xvfb, openbox) 2026-11-25, state .ail/search: the hint, "No matching files" with the Spreadsheets

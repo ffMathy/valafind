@@ -26,7 +26,7 @@ languages/language-rules/language-rules.ail.md                LanguageRules: the
 ```
 
 ```ail
-node AppShell : flow   level: experience
+node AppShell : flow   level: 2-experience
   why   Valafind waits out of sight until it is summoned, so it needs a quiet home around the launcher: a sign that it
         runs, one place for every choice, a way to start with the computer and stay current, and a first start that
         works without any setup.   <- Valafind
@@ -46,6 +46,13 @@ node AppShell : flow   level: experience
       tray until summoned. A start at login (the background option) never shows a window.
     Started where there is no graphical session, it writes "Valafind could not start its user interface (no graphical
       session?)" with the reason, and where the log folder is, and ends with exit code 1.
+    Scenario: the first start shows the launcher, then the shortcut hides and shows it
+      Given Valafind starts for the first time, with no settings saved
+      Then the launcher is shown with the search box "Search files by meaning", and the tray holds Valafind's icon
+      When the user presses Ctrl+Alt+Space
+      Then the launcher is gone and the icon stays in the tray
+      When the user presses Ctrl+Alt+Space again
+      Then the launcher is shown again
   how
     decide the tray icon and the shortcut are the way in; there is no main window or taskbar button besides the launcher
       because "unknown, confirm with the owner: PR #1 describes the tray and the launcher, not why there is no window"

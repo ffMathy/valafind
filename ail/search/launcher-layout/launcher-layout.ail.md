@@ -4,7 +4,7 @@ The GNOME-style launcher as a whole: the header with the search box, the list of
 kind chips, and the footer with the index status and the keys. Its parts have nodes of their own.
 
 ```ail
-node LauncherLayout : view   level: experience
+node LauncherLayout : view   level: 2-experience
   why   One window holds the whole search, laid out like a GNOME dialog so it looks at home on Linux.   <- SearchFiles
   what
     Scenario: the launcher at rest
@@ -67,7 +67,7 @@ node LauncherLayout : view   level: experience
     notice.incomplete      "Indexing isn’t finished yet, so results may be incomplete"
     notice.searchable      "{percent} of your files are searchable"   after " · "
   binds
-    props   query: text, hotkeyLabel: text, resultSummary: text, isUpToDate: boolean, upToDateDetail: text, showIncompleteNotice: boolean, searchableDetail: text
+    shows   from the launcher's state: query: text, hotkeyLabel: text, resultSummary: text, isUpToDate: boolean, upToDateDetail: text, showIncompleteNotice: boolean, searchableDetail: text
     events  the close button hides the launcher; the sliders button opens Settings; the menu button opens "Preferences", "Pause indexing" or "Resume indexing", "Index Now" and "Quit Valafind"
   uses      LauncherMessages, ResultRow, DetailsPane, NarrowResults, LauncherKeys
   sources

@@ -1,0 +1,25 @@
+{
+  "port": 4791,
+  "slots": 5,
+  "firstDisplay": 120,
+  "screen": { "width": 1280, "height": 800 },
+  "ocrWindows": ["wrapper-2.0"],
+  "build": "export PATH=\"$HOME/.dotnet:$PATH\"; dotnet build src/Valafind.App -c Release -v quiet -nologo",
+  "app": {
+    "start": "scripts/ail/start-app.sh",
+    "ready": "grep -q 'Core services ready' \"$AIL_STATE/valafind.log\"",
+    "timeout": 300
+  },
+  "tools": [
+    { "name": "Save a text file", "inputs": ["Path in the home folder, such as Documents/notes.txt", "Contents"], "run": "f=\"$AIL_STATE/home/$INPUT1\" && mkdir -p \"$(dirname \"$f\")\" && printf '%s\\n' \"$INPUT2\" >\"$f\" && echo \"saved ~/$INPUT1\"", "help": "Saves a text file in the home folder, as an editor does" },
+    { "name": "Make a document", "inputs": ["Format: docx, xlsx, pptx, odt, epub, rtf, pdf, eml, mbox or ipynb", "Path in the home folder", "Paragraphs, separated by |"], "run": "f=\"$AIL_STATE/home/$INPUT2\" && mkdir -p \"$(dirname \"$f\")\" && python3 -I scripts/ail/make-file.py \"$INPUT1\" \"$f\" \"$(printf '%s' \"$INPUT3\" | python3 -I -c 'import json,sys; print(json.dumps([p.strip() for p in sys.stdin.read().split(\"|\")]))')\" && echo \"saved ~/$INPUT2\"", "help": "Saves a document in the format named, the way the app that makes it would" },
+    { "name": "Save a picture", "inputs": ["Path in the home folder, such as Pictures/beach.jpg", "What it shows: a red circle, a blue square, or a word to write"], "run": "f=\"$AIL_STATE/home/$INPUT1\" && mkdir -p \"$(dirname \"$f\")\" && case \"$INPUT2\" in *red*circle*) convert -size 400x300 xc:white -fill red -draw 'circle 200,150 200,60' \"$f\";; *blue*square*) convert -size 400x300 xc:white -fill blue -draw 'rectangle 110,60 290,240' \"$f\";; *) convert -size 600x200 xc:white -fill black -pointsize 64 -gravity center -annotate 0 \"$INPUT2\" \"$f\";; esac && echo \"saved ~/$INPUT1\"", "help": "Saves a picture in the format its extension names" },
+    { "name": "Copy a sample file", "inputs": ["Sample: speech.wav or speech.mp3 (a weather forecast), clip.mp4, invoice.png, red-circle.png or rotated.jpg", "Path in the home folder"], "run": "f=\"$AIL_STATE/home/$INPUT2\" && mkdir -p \"$(dirname \"$f\")\" && cp \"tests/Valafind.Core.Tests/Fixtures/Media/$INPUT1\" \"$f\" && echo \"saved ~/$INPUT2\"", "help": "Copies one of the sample files into the home folder" },
+    { "name": "Make a video", "inputs": ["Path in the home folder, such as Videos/clip.mp4", "What it shows: a red circle or a blue square"], "run": "f=\"$AIL_STATE/home/$INPUT1\" && mkdir -p \"$(dirname \"$f\")\" && c=red && case \"$INPUT2\" in *blue*) c=blue;; esac && ffmpeg -loglevel error -y -f lavfi -i \"color=c=white:s=320x240:d=4\" -vf \"drawbox=x=100:y=60:w=120:h=120:color=$c:t=fill\" -pix_fmt yuv420p \"$f\" && echo \"saved ~/$INPUT1\"", "help": "Makes a four-second video" },
+    { "name": "Change a file's date", "inputs": ["Path in the home folder", "Date and time, such as 2020-03-03 10:00 or yesterday 14:00"], "run": "touch -d \"$INPUT2\" \"$AIL_STATE/home/$INPUT1\" && echo \"~/$INPUT1 now changed $(date -r \"$AIL_STATE/home/$INPUT1\" '+%Y-%m-%d %H:%M')\"", "help": "Sets when a file was last changed" },
+    { "name": "Delete a file", "inputs": ["Path in the home folder"], "run": "rm -rf \"$AIL_STATE/home/$INPUT1\" && echo \"deleted ~/$INPUT1\"", "help": "Deletes a file or folder of the home folder" },
+    { "name": "Rename a file", "inputs": ["Path in the home folder", "New path in the home folder"], "run": "mkdir -p \"$(dirname \"$AIL_STATE/home/$INPUT2\")\" && mv \"$AIL_STATE/home/$INPUT1\" \"$AIL_STATE/home/$INPUT2\" && echo \"moved to ~/$INPUT2\"", "help": "Renames or moves a file of the home folder" },
+    { "name": "List the home folder", "inputs": [], "run": "cd \"$AIL_STATE/home\" && find . -type f -not -path './.*' | sed 's#^\\./#~/#' | head -40 | tr '\\n' ' '", "help": "Lists the files in the home folder" },
+    { "name": "Read the clipboard", "inputs": [], "run": "xclip -selection clipboard -o 2>/dev/null | head -c 200", "help": "Shows the clipboard's text" }
+  ]
+}

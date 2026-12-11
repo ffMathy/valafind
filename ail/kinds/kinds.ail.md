@@ -28,7 +28,7 @@ kind-table/kind-table.ail.md                                   KindTable: the ki
 ```
 
 ```ail
-node KindsOfFiles : flow   level: experience
+node KindsOfFiles : flow   level: 2-experience
   why   People look for a file by what was in it: what a letter said, what a photo showed, what was said in a
         meeting. Valafind is only useful if every kind of file is read for that, and the rest can still be found
         by name.   <- Valafind

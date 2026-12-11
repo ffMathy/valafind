@@ -3,7 +3,7 @@
 Release builds carry the model files inside the executable and copy them out into the data folder on the first start.
 
 ```ail
-node BundledModel : fn   level: system
+node BundledModel : fn   level: 3-system
   why   A single file to download, with nothing else to fetch, is what makes the app work out of the box and offline.
         <- ModelFolder
   what
@@ -49,5 +49,5 @@ node BundledModel : fn   level: system
     src/Valafind.Core/Embedding/BundledModel.cs; src/Valafind.Model/Valafind.Model.csproj; src/Valafind.Model/ModelResources.cs
     src/Valafind.App/Services/CoreServicesFactory.cs, InstallBundledModel and RemoveLegacyModel; AppHost.cs (ModelUnpackFailed)
     tests/Valafind.Core.Tests/Embedding/BundledModelTests.cs
-    not driven: the checkout's build has no model embedded; run-legacy.sh links the model folder into the data folder
+    not driven: the checkout's build has no model embedded; scripts/ail/start-app.sh links the model folder into the data folder
 ```

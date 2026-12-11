@@ -3,7 +3,7 @@
 Everything Valafind keeps is in one folder per user, in each platform's usual place, and only that user can read it.
 
 ```ail
-node DataLocations : data   level: system
+node DataLocations : data   level: 3-system
   why   The index holds excerpts of the user's files, so other users of the computer must not be able to read it, and
         people must be able to find, back up or delete what Valafind keeps.   <- AppShell
   what

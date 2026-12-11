@@ -5,7 +5,7 @@ of them anywhere, which is how the other two are tried out. The launcher's own l
 search area; this node says how a design is chosen and what sets them apart at a glance.
 
 ```ail
-node UiFlavours : view   level: experience
+node UiFlavours : view   level: 2-experience
   why   Each platform has a launcher designed for it: a Fluent command bar on Windows, a Spotlight-like floating bar
         on a Mac, a GNOME dialog on Linux; and each design must be reviewable on any machine.   <- AppShell
   what

@@ -3,7 +3,7 @@
 A picture is found by what it shows, including the words written in it, and by its name.
 
 ```ail
-node Pictures : flow   level: experience
+node Pictures : flow   level: 2-experience
   why   People remember a photo by what was in it ("a red car in the snow") or a screenshot by the words on it, almost
         never by a camera's file name.   <- KindsOfFiles
   what

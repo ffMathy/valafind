@@ -4,7 +4,7 @@ A question becomes one vector; every chunk in the index is scored against it in 
 files whose best chunk scored highest are scored again exactly from the stored float vectors.
 
 ```ail
-node VectorSearch : fn   level: specialist
+node VectorSearch : fn   level: 3-system
   why   A home folder can hold a million chunks, and the launcher must answer while the user types; an exact scan of
         float vectors is too slow and too big, an approximate one alone ranks close files wrongly.   <- ModelAndIndex
   what

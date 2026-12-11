@@ -4,7 +4,7 @@ The kind chips under the list keep only one kind of file, and the "Any time" men
 apply to the question on screen at once.
 
 ```ail
-node NarrowResults : flow   level: experience
+node NarrowResults : flow   level: 2-experience
   why   A question in words can match a mail, a slide and a note alike; often the user knows the kind of file, or that
         it is recent, and says so with one click.   <- SearchFiles
   what

@@ -3,7 +3,7 @@
 Where each mail app keeps its messages, which files there are messages, and how each kind of message file is read.
 
 ```ail
-node MailStores : fn   level: system
+node MailStores : fn   level: 3-system
   why   The folders mail apps write to are skipped like every other app-data or hidden folder; the walk, the watchers
         and the readers must agree on exactly which of their files are mail, on every platform, testable on any
         host. Which of them the walk and the watchers keep is decided by the exclusion rules, with this table.   <- MailApps

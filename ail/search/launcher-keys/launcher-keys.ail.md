@@ -4,7 +4,7 @@ The whole search works from the keyboard: the arrows choose a result, Tab hides 
 footer says which keys do what. Enter and Ctrl+Enter are in ActOnResult, Esc in OpenLauncher.
 
 ```ail
-node LauncherKeys : flow   level: experience
+node LauncherKeys : flow   level: 2-experience
   why   A launcher is for the keyboard: the hands stay where they typed the question.   <- SearchFiles
   what
     Scenario: the first result is chosen as the results come

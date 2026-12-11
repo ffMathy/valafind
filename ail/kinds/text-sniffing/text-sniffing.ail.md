@@ -4,7 +4,7 @@ A file whose extension Valafind does not know (or that has none, like "README" o
 its first bytes look like text, in whatever encoding it was written. Anything else of no known kind is left out.
 
 ```ail
-node TextSniffing : flow   level: experience
+node TextSniffing : flow   level: 2-experience
   why   Plenty of people's notes, logs and configuration files have no extension or an unusual one, and they are as
         worth finding as a .txt; binary files of no known kind are not worth an entry.   <- KindsOfFiles
   what

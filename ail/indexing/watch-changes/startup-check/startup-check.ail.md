@@ -1,7 +1,7 @@
 # The check after start, and the daily walk
 
 ```ail
-node StartupCheck : fn   level: system
+node StartupCheck : fn   level: 3-system
   why   Files edited, added or deleted while Valafind was closed stayed stale for up to 24 hours; catching up must not
         compete with everything else that starts at login.   <- WatchChanges
   what

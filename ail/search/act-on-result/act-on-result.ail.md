@@ -3,7 +3,7 @@
 What the user does with the file once it is found: open it, see it in the file manager, or copy where it is.
 
 ```ail
-node ActOnResult : flow   level: experience
+node ActOnResult : flow   level: 2-experience
   why   Finding the file is only half the job; the user wants it open, or wants to know where it is.   <- SearchFiles
   what
     Scenario: Enter opens the chosen file and closes the launcher

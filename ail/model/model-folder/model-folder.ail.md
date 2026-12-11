@@ -4,7 +4,7 @@ The app never downloads the model. It looks for an EmbeddingGemma 2 export in a 
 folder only when its files say it really is that model.
 
 ```ail
-node ModelFolder : data   level: system
+node ModelFolder : data   level: 3-system
   why   The app must find the model on its own, offline, and must never load the previous model by mistake: its
         vectors live in another space and would make every search wrong.   <- ModelAndIndex
   what

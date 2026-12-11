@@ -3,25 +3,12 @@
   "checksDir": "checks",
   "migrate": "node-by-node",
   "run": {
-    "legacy": {
-      "start": "scripts/ail/run-legacy.sh",
-      "cwd": ".",
-      "ready": "pgrep -f '[V]alafind.dll --no-install' >/dev/null && grep -q 'Core services ready' .ail/legacy/valafind.log",
-      "timeout": 300,
-      "env": {
-        "DISPLAY": ":97",
-        "VALAFIND_HOME": ".ail/legacy/home"
-      }
-    },
     "app": {
-      "start": "scripts/ail/run-legacy.sh",
+      "start": "bun scripts/ail/desktop-bridge.ts",
       "cwd": ".",
-      "ready": "pgrep -f '[V]alafind.dll --no-install' >/dev/null && grep -q 'Core services ready' .ail/legacy/valafind.log",
-      "timeout": 300,
-      "env": {
-        "DISPLAY": ":97",
-        "VALAFIND_HOME": ".ail/legacy/home"
-      }
+      "ready": "http://127.0.0.1:4791/ready",
+      "url": "http://127.0.0.1:4791/",
+      "timeout": 900
     }
   }
 }

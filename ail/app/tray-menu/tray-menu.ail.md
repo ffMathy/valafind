@@ -6,7 +6,7 @@ The system draws the icon and the menu, not Valafind, so they have no screen of 
 is under `what`, and the end-to-end check proves it on the desktop.
 
 ```ail
-node TrayMenu : flow   level: experience
+node TrayMenu : flow   level: 2-experience
   why   With no window of its own, Valafind needs a visible sign that it runs, a way to open it with the mouse, and a
         place to pause indexing, reach the settings and quit.   <- AppShell
   what

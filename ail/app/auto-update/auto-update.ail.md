@@ -3,7 +3,7 @@
 Described from the code and PR #6; no real release was downloaded, and every driven run had VALAFIND_NO_UPDATE=1.
 
 ```ail
-node AutoUpdate : fn   level: system
+node AutoUpdate : fn   level: 3-system
   why   Most people never look for a new version; fixes only reach them if Valafind fetches them itself, safely, and
         restarts into them without interrupting a search.   <- AppShell
   what

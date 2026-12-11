@@ -4,7 +4,7 @@ The e-mail that mail apps keep on the computer is found by what it says, without
 Mail and Outlook on a Mac, Thunderbird on every platform, Evolution and KMail on Linux.
 
 ```ail
-node MailApps : flow   level: experience
+node MailApps : flow   level: 2-experience
   why   Most people never save an e-mail as a file: an agreement or an appointment lives only in their mail app.
         Valafind must find it there, the same way it finds a saved e-mail.   <- MailAndNotebooks
   what

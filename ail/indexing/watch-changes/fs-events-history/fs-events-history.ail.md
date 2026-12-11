@@ -3,7 +3,7 @@
 Described from the code only: it runs on macOS, which could not be driven here.
 
 ```ail
-node FsEventsHistory : fn   level: system
+node FsEventsHistory : fn   level: 3-system
   why   On macOS the system keeps a log of changed paths that survives restarts, so the check after start can ask what
         changed instead of walking every folder.   <- WatchChanges
   what
