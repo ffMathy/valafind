@@ -53,6 +53,13 @@ def value_of(acc):
 def tree():
     out = []
     desktop = pyatspi.Registry.getDesktop(0)
+    # libatspi caches names, states and children until the app announces a change, and Avalonia does not announce
+    # every one (a title shown in place of another kept its old text and state): read every app afresh.
+    for app in desktop:
+        try:
+            app.clear_cache()
+        except Exception:
+            pass
 
     def walk(acc, app, depth, win):
         if len(out) >= MAX or depth > 60:
