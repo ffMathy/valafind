@@ -24,7 +24,8 @@ node DetailsPane : view   level: 2-experience
       Given a picture is the chosen result
       Then the pane shows the picture as large as fits, in place of "Why it matched" and "Preview"
     Scenario: the pane follows the choice
-      Given two or more results, their files indexed before the search
+      Given two or more results, their files indexed before the search (saved while the search box was empty, then the
+        footer read "Up to date")
       When the user chooses another result
       Then the pane shows that file, its preview scrolled to the top
     Scenario: no pane without results

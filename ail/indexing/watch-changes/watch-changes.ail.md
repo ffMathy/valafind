@@ -14,7 +14,8 @@ node WatchChanges : flow   level: 2-experience
       Then, a few seconds later on an idle computer and later on a busy one, searching for "harbour sailing boats" lists "added-<id>.txt"
     Scenario: an edited file is found by its new text
       Given "Inbox/<id>/edited-<id>.txt" says "notes about a chess tournament" and is listed when searching for it
-      When the user replaces its text with "a recipe for mushroom risotto with parmesan"
+      When the user replaces its text with "a recipe for mushroom risotto with parmesan" and leaves the search box empty
+        for a minute
       Then searching for "mushroom risotto" lists "edited-<id>.txt" with "mushroom risotto" in its excerpt
     Scenario: a renamed file is found under its new name only
       Given "Inbox/<id>/before-<id>.txt" about a volcano eruption is listed when searching for it
@@ -30,7 +31,7 @@ node WatchChanges : flow   level: 2-experience
       Then searching for "polar bear ice" soon no longer lists "deleted-<id>.txt"
     Scenario: a file emptied by the user disappears from the results
       Given "Inbox/<id>/emptied-<id>.txt" about a jazz trumpet solo is listed when searching for it
-      When the user empties the file, keeping it
+      When the user empties the file, keeping it, and leaves the search box empty for a minute
       Then searching for "jazz trumpet solo" no longer lists "emptied-<id>.txt"
     A change is handled about two seconds after the last change to the same file, so a file saved in several steps is
       read once; reading it then takes seconds, longer while other programs keep the computer busy (Pacing). Deletions are handled first, then documents, pictures, audio and video, as in a pass.
