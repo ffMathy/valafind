@@ -34,6 +34,9 @@ public sealed class SearchService : ISearchService
     /// a little higher than whole chunks, unrelated ones up to about 0.65).</summary>
     internal const float MinExplainSentenceScore = 0.65f;
 
+    /// <summary>A question with fewer letters or digits than this is not explained.</summary>
+    internal const int MinExplainQueryCharacters = 2;
+
     /// <summary>Added to the score when a query term matches the file name (see <see cref="NameMatches"/>).</summary>
     internal const float FileNameBoost = 0.03f;
 
@@ -122,8 +125,8 @@ public sealed class SearchService : ISearchService
         ArgumentNullException.ThrowIfNull(results);
         cancellationToken.ThrowIfCancellationRequested();
         var text = query?.Trim() ?? string.Empty;
-        if (text.Length == 0 || results.Count == 0)
-            return results;
+        if (text.Count(char.IsLetterOrDigit) < MinExplainQueryCharacters || results.Count == 0)
+            return results; // A single letter has no meaning to explain: any "closest sentence" would be noise.
 
         var (stems, lastPrefix) = TextAnalysis.QueryTerms(text);
         var documents = new List<DocumentText>();

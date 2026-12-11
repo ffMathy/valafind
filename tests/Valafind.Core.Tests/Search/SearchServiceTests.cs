@@ -143,6 +143,16 @@ public sealed class SearchServiceTests : IDisposable
     }
 
     [Fact]
+    public async Task Explain_leaves_a_one_letter_question_unexplained()
+    {
+        var service = Service(_model, new FixedStore(Hit(P("/d/a.txt"), 0.9f, "Our trip starts on Friday. Pack a bag. Bring water.")));
+        var results = await service.SearchAsync("a", SearchFilter.None, 5, Ct);
+
+        Assert.Same(results, await service.ExplainAsync(" a ", results, Ct));
+        Assert.Equal(0, _model.DocumentCalls);
+    }
+
+    [Fact]
     public async Task Explain_returns_input_unchanged_when_the_model_fails()
     {
         var service = Service(_model, new FixedStore(
