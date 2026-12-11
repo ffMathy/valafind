@@ -3,46 +3,44 @@
   "shots": [
     {
       "test": "the first start shows the launcher, then the shortcut hides and shows it",
-      "dir": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a",
-      "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/final.png",
-      "doc": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/README.md",
-      "ok": false,
-      "why": "After the second tap of ctrl+alt+space (the status says \"Tapped ctrl+alt+space\"), the screen stayed an empty black desktop with no launcher, at 0.5, 1, 1.5 and 2.1 s after the tap and on the screen now. The scenario says \"the launcher is shown again\". The desktop never showed a tray either, so \"the tray holds Valafind's icon\" and \"the icon stays in the tray\" could not be confirmed.",
+      "dir": "01-the-first-start-shows-the-launcher-then",
+      "file": "01-the-first-start-shows-the-launcher-then/final.png",
+      "doc": "01-the-first-start-shows-the-launcher-then/README.md",
+      "ok": true,
+      "why": "After the restart as a first start, the launcher showed with the textbox \"Search files by meaning\", and the xfce panel held a \"Tray icon\". The first Ctrl+Alt+Space tap removed the launcher while the tray icon stayed. After the second tap, and a short wait, the launcher window \"Valafind\" with the textbox \"Search files by meaning\" is shown again, and the tray icon is still there.",
       "data": [
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
+        "typed “as on its first start” into “How it starts: as normal, without the m…”",
         "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”"
       ],
       "steps": [
         {
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
+          "file": "01-the-first-start-shows-the-launcher-then/step-01.png"
+        },
+        {
+          "action": "type “as on its first start” into “How it starts: as normal, without the m…”",
+          "file": "01-the-first-start-shows-the-launcher-then/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-first-start-shows-the-launcher-then/step-03.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "01-the-first-start-shows-the-launcher-then/step-04.png"
+        },
+        {
           "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-          "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/step-01.png"
+          "file": "01-the-first-start-shows-the-launcher-then/step-05.png"
         },
         {
           "action": "click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/step-02.png"
+          "file": "01-the-first-start-shows-the-launcher-then/step-06.png"
         },
         {
-          "action": "click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/step-03.png"
-        },
-        {
-          "action": "0.5 s after click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/step-07.png",
-          "watched": true
+          "action": "wait 2 s",
+          "file": "01-the-first-start-shows-the-launcher-then/step-07.png"
         }
       ]
     }

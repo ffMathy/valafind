@@ -710,7 +710,10 @@
       "key": "93d591c9201d48bb32e33b052b5b13944e9f5ad14d8e02ebcd9b201c3efdcea0"
     },
     "AppShell": {
-      "key": "ac2a07b808ee5dc660315ffc0d709887eddd5c668a549078c4f3e5ee88078d73"
+      "key": "1597b129b28273de83f18d66d2b7ab7483d665f6fdc8b9873dcfa09463ba0d6e",
+      "tests": [
+        "the first start shows the launcher, then the shortcut hides and shows it"
+      ]
     },
     "Audio": {
       "key": "9ef210ea672df4fbd574613c1c96041a05749fe7ec0f276dc9e4dc2ed44e3c48",
@@ -755,7 +758,7 @@
       "key": "1cc4ffcd8d585da5a6933a75513f39f32a8d0180d6b1a27d5bb1ad5133082c84"
     },
     "CloudStrip": {
-      "key": "c165a80d584228dfed9c1d3db44ad1531feba85664a80315c27c12db6ef6b448",
+      "key": "f7e340b1019ac4f93a9c3de14437661477fc66d66f79908f2221af1c6c7a9d60",
       "tests": [
         "no cloud folder, no cloud strip"
       ]
