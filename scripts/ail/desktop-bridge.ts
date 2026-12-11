@@ -341,6 +341,14 @@ async function serve(req: Request): Promise<Response> {
       if (body.action === "click") xdo(slot, ["click", "1"]);
       else if (body.action === "dblclick") xdo(slot, ["click", "--repeat", "2", "--delay", "80", "1"]);
       else if (body.action === "right") xdo(slot, ["click", "3"]);
+      else if (body.action === "drag") {
+        // Press here, move in steps to (toX, toY) and let go there, as a hand drags a slider's thumb.
+        const tx = Math.round(Number(body.toX)), ty = Math.round(Number(body.toY));
+        xdo(slot, ["mousedown", "1"]);
+        for (let i = 1; i <= 8; i++) { xdo(slot, ["mousemove", "--sync", String(Math.round(x + (tx - x) * i / 8)), String(Math.round(y + (ty - y) * i / 8))]); await sleep(30); }
+        xdo(slot, ["mouseup", "1"]);
+        slot.pointer = { x: tx, y: ty, at: Date.now() };
+      }
       else if (body.action === "wheel") xdo(slot, ["click", "--repeat", String(Math.min(20, Math.max(1, Math.round(Math.abs(Number(body.dy) || 1) / 50)))), Number(body.dy) > 0 ? "5" : "4"]);
       return json({ ok: true });
     }

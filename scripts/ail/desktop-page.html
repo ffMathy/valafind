@@ -105,8 +105,13 @@ function clip(e0) {
   return x1 - x0 < 2 || y1 - y0 < 2 ? null : { ...e0, x: x0, y: y0, w: x1 - x0, h: y1 - y0 };
 }
 // What the page made of an element, beyond its place: its text, name, value and states.
+// Where a slider's thumb is on the desktop, from its value.
+function thumb(e) {
+  const f = (e.value.now - e.value.min) / ((e.value.max - e.value.min) || 1);
+  return { x: Math.round(e.x + 10 + f * (e.w - 20)), y: Math.round(e.y + e.h / 2) };
+}
 function dress(el, e) {
-  if (el.tagName === "INPUT" && el.type === "range") { if (document.activeElement !== el) el.value = e.value.now; }
+  if (el.tagName === "INPUT" && el.type === "range") { el.ail = e; if (document.activeElement !== el) el.value = e.value.now; }
   else if (el.tagName === "INPUT" || el.tagName === "TEXTAREA") { if (document.activeElement !== el) el.value = e.text ?? ""; }
   else if (el.tagName === "P") el.textContent = e.name || e.text;
   if (el.tagName !== "P" && el.tagName !== "SECTION") { if (e.name) el.setAttribute("aria-label", e.name); else el.removeAttribute("aria-label"); }
@@ -148,12 +153,16 @@ function render(elements) {
       el.addEventListener("input", () => send("/api/fill", { x: e.x + Math.min(e.w / 2, 40), y: e.y + e.h / 2, value: el.value }));
     } else if (e.role === "slider" && e.value) {
       el = document.createElement("input");
-      el.type = "range"; el.min = e.value.min; el.max = e.value.max; el.step = "any"; el.value = e.value.now;
+      el.type = "range"; el.min = e.value.min; el.max = e.value.max; el.step = "any"; el.value = e.value.now; el.ail = e;
       if (e.name) el.setAttribute("aria-label", e.name);
+      // A slider is set by dragging its thumb to the value, and takes keys once a click on its thumb focuses it:
+      // a click on its track would only move it a step.
       el.addEventListener("input", () => {
-        const f = (Number(el.value) - e.value.min) / ((e.value.max - e.value.min) || 1);
-        send("/api/mouse", { action: "click", x: e.x + 8 + f * (e.w - 16), y: e.y + e.h / 2 });
+        const f = (Number(el.value) - el.ail.value.min) / ((el.ail.value.max - el.ail.value.min) || 1);
+        const from = thumb(el.ail);
+        send("/api/mouse", { action: "drag", ...from, toX: Math.round(el.ail.x + 10 + f * (el.ail.w - 20)), toY: from.y });
       });
+
     } else if (WINDOWS.has(e.role)) {
       el = document.createElement("section");
       el.setAttribute("role", e.role === "dialog" || e.role === "alert" ? e.role : "region");
@@ -244,6 +253,8 @@ for (const type of ["keydown", "keyup"]) document.addEventListener(type, (ev) =>
   if (local(ev.target)) return;
   ev.preventDefault();
   if (type === "keydown" && ev.repeat) return;
+  // A key on a slider goes to it: a click on its thumb gives it the keyboard first.
+  if (type === "keydown" && ev.target instanceof HTMLInputElement && ev.target.type === "range" && ev.target.ail) send("/api/mouse", { action: "click", ...thumb(ev.target.ail) });
   send("/api/key", { type: type === "keydown" ? "down" : "up", code: ev.code, key: ev.key });
 }, true);
 
