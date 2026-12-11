@@ -55,7 +55,7 @@
       "help": "Saves many short notes at once, so indexing has work for a while. Valafind takes the change in within about a minute, but only while the launcher's search box is empty: while a question stands there, indexing holds back (up to two minutes), and the footer can still read \"Up to date\"."
     },
     {
-      "name": "Make a document",
+      "name": "Make a document or a zip archive",
       "inputs": [
         "Format: docx, xlsx, pptx, odt, epub, rtf, pdf, eml, mbox, ipynb or zip",
         "Path in the home folder",

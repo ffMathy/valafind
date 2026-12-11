@@ -48,7 +48,8 @@ node AppShell : flow   level: 2-experience
       session?)" with the reason, and where the log folder is, and ends with exit code 1.
     Scenario: the first start shows the launcher, then the shortcut hides and shows it
       Given Valafind starts for the first time, with no settings saved
-      Then the launcher is shown with the search box "Search files by meaning", and the tray holds Valafind's icon
+      Then the launcher is shown with the search box named "Search files by meaning" (it shows "Describe what you are
+        looking for" until something is typed), and the tray holds Valafind's icon
       When the user presses Ctrl+Alt+Space
       Then the launcher is gone and the icon stays in the tray
       When the user presses Ctrl+Alt+Space again

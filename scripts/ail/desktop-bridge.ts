@@ -70,6 +70,8 @@ interface Slot {
   acted?: number;
   /** The tree read under way, if one is. */
   reading?: Promise<unknown[]>;
+  /** Desktop tools run in this session. */
+  runs?: number;
   /** Where the pointer is, and since when: a click waits until it has rested there a moment. */
   pointer?: { x: number; y: number; at: number };
 }
@@ -254,6 +256,7 @@ async function resetApp(slot: Slot, keep = false) {
   slot.state = "ready";
   slot.detail = "";
   slot.status = "";
+  slot.runs = 0;
   slot.version++;
   log(`desktop ${slot.id} (${slot.display}): the app is ready`);
 }
@@ -462,7 +465,9 @@ async function serve(req: Request): Promise<Response> {
       }
       // All of what the tool said, line after line: what it found out is often several lines (the clipboard's files).
       const said = r.out.split("\n").map((l) => l.trim()).filter(Boolean).join(" · ");
-      slot.status = `${tool.name}: ${r.ok ? "done" : "failed"}${said ? ` (${said.length > 1200 ? `${said.slice(0, 1200)}…` : said})` : ""}`;
+      // Each run is counted, so a second run of the same tool shows as new, not as the last one's status still there.
+      slot.runs = (slot.runs ?? 0) + 1;
+      slot.status = `Run ${slot.runs}, ${tool.name}: ${r.ok ? "done" : "failed"}${said ? ` (${said.length > 1200 ? `${said.slice(0, 1200)}…` : said})` : ""}`;
       slot.shot = null;
       slot.version++;
       return json({ ok: r.ok, out: r.out });

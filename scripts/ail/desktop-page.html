@@ -260,9 +260,11 @@ let lastMove = 0;
 desktop.addEventListener("mousemove", (ev) => { const now = Date.now(); if (now - lastMove < 60) return; lastMove = now; send("/api/mouse", { action: "move", ...at(ev) }); });
 desktop.addEventListener("mousedown", (ev) => { if (ev.target instanceof HTMLInputElement || ev.target instanceof HTMLTextAreaElement) return; ev.preventDefault(); });
 // Keys typed into the tools' own boxes stay there; every other key goes to the desktop, as to the window in front.
-const local = (t) => t instanceof Element && !!t.closest("#tools") && /^(INPUT|SELECT|TEXTAREA)$/.test(t.tagName) && t.type !== "checkbox";
+// Enter or Space on one of the tools' own buttons presses it (any other key still goes to the desktop): sent on, it
+// reached the app instead, and the tool did not run again while its status still told of the last run.
+const local = (t, key) => t instanceof Element && !!t.closest("#tools") && (/^(INPUT|SELECT|TEXTAREA)$/.test(t.tagName) && t.type !== "checkbox" || (t.tagName === "BUTTON" || t.type === "checkbox") && (key === "Enter" || key === " "));
 for (const type of ["keydown", "keyup"]) document.addEventListener(type, (ev) => {
-  if (local(ev.target)) return;
+  if (local(ev.target, ev.key)) return;
   ev.preventDefault();
   if (type === "keydown" && ev.repeat) return;
   // A key on a slider goes to it: a click on its thumb gives it the keyboard first, unless it has the keyboard
