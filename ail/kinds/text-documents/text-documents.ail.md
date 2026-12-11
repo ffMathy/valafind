@@ -42,7 +42,9 @@ node TextDocuments : flow   level: 2-experience
     decide read about 32,000 characters and embed at most 12 passages of a document
       because that is about 6 s of the processor's time per document; reading more would be parsed but never
       embedded (PR #1, "Known limitations"; ExtractionLimits)
-      rejected embedding the whole of a long document because "unknown, confirm with the owner: text beyond the first
+      because each document's cost would grow with its length while a large home folder already takes days; the first
+        pass covers every file, leaving a deeper pass for later (TextChunker.MaxChunks remarks ('first-pass budget',
+        'until a deeper pass indexes it'); PR #1 'Known limitations'; inferred, approved by the owner 2026-12-11)
       12 passages cannot be found by meaning; is a deeper pass planned?"
     decide files over 64 MB and reading over 20 seconds give the name only
       because a hostile or huge file must never stop indexing, and is not retried endlessly (DocumentReader)

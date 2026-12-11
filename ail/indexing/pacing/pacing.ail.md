@@ -45,11 +45,15 @@ node Pacing : flow   level: 2-experience
     decide the targets sit under the limits
       because the noise of real readings then averages out below the limit instead of around it (code comment)
     decide 30 % processor and 25 % disk by default
-      because "unknown, confirm with the owner: why 30 % and 25 %"
+      because indexing should leave most of the computer to the user's own work while still making steady progress; no
+        source explains these exact numbers (ValafindSettings.cs; README 'Stays out of your way'; PR #14,
+        #16 use them, say no why; inferred, approved by the owner 2026-12-11)
     decide indexing waits while the user is searching, but not while the panel is merely open
       because a search must answer quickly, and the panel's counts froze exactly while the user watched them (PR #11)
     decide pause on battery is on by default
-      because "unknown, confirm with the owner"
+      because indexing can take days of work, and doing it on battery would drain a laptop the user is carrying; it
+        resumes once plugged in (ValafindSettings.PauseOnBattery; ThrottleGate.cs; README; PR #16;
+        inferred, approved by the owner 2026-12-11)
   copy
     menu.pause            "Pause indexing"
     menu.resume           "Resume indexing"

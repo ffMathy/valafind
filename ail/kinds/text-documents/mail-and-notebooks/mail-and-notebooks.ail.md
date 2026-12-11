@@ -37,7 +37,9 @@ node MailAndNotebooks : flow   level: 2-experience
     decide plain text before the web-page body
       because the web-page body of a mail is mostly layout, and its text is the same (MailExtractor)
     decide attachments are not read
-      because "unknown, confirm with the owner: should attachments of a saved e-mail be searchable?"
+      because a mail is read as one file within one character budget, and attachments are often large binary files;
+        attachments saved separately are indexed on their own (MailExtractor.cs and OutlookDataFile.cs
+        comments 'Attachments are not extracted'; inferred, approved by the owner 2026-12-11)
     decide notebook outputs are left out
       because they are often large, binary or noisy (NotebookExtractor)
   uses      FormatRules

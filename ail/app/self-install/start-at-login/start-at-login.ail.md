@@ -41,7 +41,9 @@ node StartAtLogin : fn   level: 3-system
     decide each platform's own per-user mechanism, needing no administrator rights
       because nothing Valafind does may need elevation (PR #1, Autostart)
     decide a fresh install turns it on
-      because "unknown, confirm with the owner: PR #6 says so, not why"
+      because indexing runs while the computer is idle and the shortcut works only while Valafind runs, so it should
+        already be running when the user signs in (StartAtLogin why; README 'Installing' (sets itself to start at
+        login); inferred, approved by the owner 2026-12-11)
     decide start with --background
       because a start at login must not show the launcher; and when a copy already runs it leaves quietly (CommandLine)
   sources

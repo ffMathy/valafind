@@ -49,12 +49,16 @@ node UiFlavours : view   level: 2-experience
     linux.keys            "navigate", "open", "show in Files", "preview"
   how
     decide one design per platform, each approved on a design canvas
-      because "unknown, confirm with the owner: PR #1 names the approved designs (Command Launcher, Floating Bar,
+      because each platform's users should get a launcher that looks at home there: a Fluent bar on Windows, a
+        Spotlight-like bar on a Mac, a GNOME dialog on Linux (UiFlavours why; PR #1 (three approved
+        designs); inferred, approved by the owner 2026-12-11)
         GNOME-style dialog), not why each platform gets its own"
     decide VALAFIND_UI overrides the platform
       because the other designs must be testable on any machine (UiFlavor)
     decide the Windows design shows the PowerShell command for the model even on Linux
-      because "unknown, confirm with the owner: keep this? it follows the design, not the system (ModelInstallHelp)"
+      because each design shows the command of the system it was drawn for, and VALAFIND_UI is only for trying
+        designs, so real users never see a mismatch (LauncherViewModel.BuildFetchCommand (the Windows flavour);
+        UiFlavours why; inferred, approved by the owner 2026-12-11)
   sources
     PR #1 (the three designs); PR #3, PR #4, PR #5 (Windows details pane, Mica, Linux details pane)
     driven on Linux 2026-11-25: VALAFIND_UI=windows on display 242, mac on 243, linux on 204 and 241 (screenshots)

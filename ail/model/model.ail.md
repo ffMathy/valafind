@@ -46,7 +46,9 @@ node ModelAndIndex : library   level: 2-experience
     decide the model ships inside the app
       because there should be nothing else to download, and the app works offline (PR #2, README)
     decide the full 768-sized meanings by default
-      because "unknown, confirm with the owner: PR #21 changes the default from 256 to 768 without saying why"
+      because 768 is the most accurate size the model gives, worth about three times the memory of 256 (PR #21 (memory
+        ~3x); SettingsFile decision 'because 768 is the most accurate size (PR #21)'; inferred, approved by the owner
+        2026-12-11)
   copy
     log.ready   "Core services ready in {milliseconds} ms (model {model} on {device})"
     log.device  "CPU" | "GPU: {adapter} (WebGPU)", followed by " ({why the graphics card was not used})" when it was not

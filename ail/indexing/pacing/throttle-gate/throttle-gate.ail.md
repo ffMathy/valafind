@@ -46,7 +46,9 @@ node ThrottleGate : fn   level: 3-system
     decide sampling slows to once a minute while idle
       because an idle indexer should not wake the computer every two seconds (code comment)
     decide "Index Now" lasts 30 minutes
-      because "unknown, confirm with the owner: why 30 minutes"
+      because the user asks to index now for a while, not forever; after half an hour the battery rule applies again
+        on its own (inferred, no source gives the number) (LauncherViewModel.ResumeNowDuration; AppHost.ResumeNow;
+        commit 3909ab0; inferred, approved by the owner 2026-12-11)
   sources
     GitHub PRs #1 (pressure monitors, own load excluded), #11 (hold only while searching), #16 (gate only for user and battery)
     src/Valafind.Core/Indexing/ThrottleGate.cs, src/Valafind.Core/Indexing/IndexingCoordinator.cs (SetInteractive, WaitWhileInteractive, CoordinatorTuning)

@@ -38,7 +38,9 @@ node FileDiscovery : fn   level: 3-system
       score(2, now + 3 days, now) => 2.09861228866811
   how
     decide Phase 1 ranks by frequency and recency together, halving every 21 days
-      because "unknown, confirm with the owner: why 21 days, 90 days and 10,000 files"
+      because a file used often and lately is the one most likely to be searched for, and a capped Phase 1 makes those
+        files searchable early (inferred; 21, 90 and 10,000 are not explained) (UserFileDiscovery.Score,
+        MaxFrequentFiles, RecentWindow; README Phase 1; inferred, approved by the owner 2026-12-11)
     decide the walk is breadth first
       because shallow folders are usually more relevant and come first (code comment)
     decide each folder is listed in full before its files are handed on

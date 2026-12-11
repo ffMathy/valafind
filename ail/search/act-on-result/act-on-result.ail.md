@@ -43,16 +43,23 @@ node ActOnResult : flow   level: 2-experience
       Then nothing is opened and the launcher stays open
   how
     decide Open and Show in Files close the launcher; Copy Path does not
-      because "unknown, confirm with the owner"
+      because opening the file or its folder moves the user on to that app, while a copied path is usually pasted
+        somewhere else and the user may want more (inferred; PR #29 lists opening a result among what hides it)
+        (LauncherViewModel OpenSelected/RevealSelected/CopyPath; PR #29; inferred, approved by the owner 2026-12-11)
     decide the keys act on the chosen result, or on the first one when none is chosen
-      because "unknown, confirm with the owner"
+      because Enter right after typing should open the best match without first moving to it (inferred from
+        CurrentOrFirst) (LauncherViewModel CurrentOrFirst; inferred, approved by the owner 2026-12-11)
     decide on Linux, Show in Files asks the desktop's file manager over D-Bus to show the file, and opens its folder when no file manager answers within 5 s
       because the desktop may have no file manager that answers (ShellIntegration falls back "if no FileManager1 service
         answered")
     decide on Linux a file is opened with xdg-open, then gio, then kde-open
-      because "unknown, confirm with the owner"
+      because xdg-open is the freedesktop standard, and gio and kde-open are last resorts on desktops without
+        xdg-utils (ShellIntegration.Open comment and error text "install xdg-utils"; inferred, approved by the owner
+        2026-12-11)
     decide the reveal button is "Show in Files" on Linux, "Show in Finder" on a Mac and "Show in folder" on Windows
-      because "unknown, confirm with the owner"
+      because each label names the file manager the user knows on that system: Finder on a Mac, Files on GNOME, a
+        folder in Explorer (LauncherViewModel RevealLabel; PR #1 per-OS designs; PR #3, PR #4; inferred,
+        approved by the owner 2026-12-11)
   uses      LauncherState
   sources
     README.md, "Keyboard"; PR #3 and PR #4 (the buttons of the details pane)

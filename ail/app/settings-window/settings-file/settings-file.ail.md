@@ -59,7 +59,9 @@ node SettingsFile : data   level: 3-system
     decide write a temporary file and move it over the old one
       because a crash in the middle of a save must not leave half a file
     decide Excludes and UseGpu have no control in the window
-      because "unknown, confirm with the owner: they are only reachable by editing settings.json (README names UseGpu)"
+      because both are rarely needed escape hatches; the built-in skip rules cover most folders, and a switch would
+        need a text in every language (PR #17) (PR #17 (no toggle, would need 20 translations); README UseGpu; no
+        Excludes control in any PR; inferred, approved by the owner 2026-12-11)
     decide the dimensions default to 768
       because 768 is the most accurate size (PR #21)
   uses      DataLocations, ShortcutRules, StartAtLogin, ComputeDevice

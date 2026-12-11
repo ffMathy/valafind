@@ -40,9 +40,14 @@ node ModelInstallHelp : fn   level: 3-system
     decide the full path of the script, quoted
       because the command must work from any terminal, whatever its current folder
     decide the launcher follows the design and the settings follow the system
-      because "unknown, confirm with the owner: keep this? VALAFIND_UI=windows on Linux shows a PowerShell command"
+      because each design shows the command of the system it was drawn for, and VALAFIND_UI is only for trying
+        designs, so real users always see their own system's command (LauncherViewModel.BuildFetchCommand (Flavor) vs
+        SettingsViewModel.UpdateModelDetection (OperatingSystem); UiFlavours why; inferred, approved by the owner
+        2026-12-11)
     decide the settings never pass the target folder
-      because "unknown, confirm with the owner: keep this? with VALAFIND_DATA_DIR set it installs where the app does not look"
+      because likely an oversight; PR #31 added the target to the launcher's command when VALAFIND_DATA_DIR is set,
+        but not to the settings line (PR #31; SettingsViewModel.UpdateModelDetection passes nothing; inferred, approved
+        by the owner 2026-12-11)
   sources
     PR #1 (the exact command, detection without a restart); PR #31 (target passed when VALAFIND_DATA_DIR is set)
     src/Valafind.App/ViewModels/ModelInstallHelp.cs; LauncherViewModel.cs, SetModelMissing; SettingsViewModel.cs, UpdateModelDetection

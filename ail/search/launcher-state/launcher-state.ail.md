@@ -44,13 +44,19 @@ node LauncherState : fn   level: 3-system
     decide explanations patch the shown rows by path, in place, only when their count and paths match the shown results
       because the list is not rebuilt and the choice stays (LauncherViewModel, ApplyExplanations)
     decide the chosen row's preview loads the first time it is chosen while the pane is shown; choosing another cancels it
-      because "unknown, confirm with the owner"
+      because reading a file's text can take seconds, so only the file the user is looking at is read, and arrowing
+        past rows does not start reads (LauncherViewModel LoadSelectedPreview comment; PR #22; inferred,
+        approved by the owner 2026-12-11)
     decide the time shown is the search alone, rounded, at least 1 ms; the 150 ms wait before it is not counted
-      because "unknown, confirm with the owner"
+      because the number tells how fast the search itself is; the pause only waits for typing to stop
+        (LauncherViewModel RunSearchAsync timing after the debounce; PR #1 quotes search times; inferred, approved by
+        the owner 2026-12-11)
     decide while the model loads, is missing or failed, the search is detached; results in flight are dropped
       because no search may reach services that are being disposed (LauncherViewModel, SetModelLoading)
     decide with the model ready again, a query already typed is searched at once
-      because "unknown, confirm with the owner"
+      because a question typed while the model loaded is not lost; the user need not type it again
+        (LauncherViewModel.AttachSearch ("runs the pending query, if any"); inferred, approved by the owner
+        2026-12-11)
   verify
     property: whatever the order the answers arrive in, the results shown belong to the last query typed
     property: the summary's count equals the number of rows shown

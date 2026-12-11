@@ -29,7 +29,9 @@ node FsEventsHistory : fn   level: 3-system
     decide the volume's event-store id is part of the checkpoint
       because event ids from a reset store no longer line up with the checkpoint (code comment, PR #20)
     decide a replay that runs over two minutes gives way to a walk
-      because "unknown, confirm with the owner: why 2 minutes"
+      because a replay that never reports it is done must not hold back the check; a walk finds the same changes
+        anyway (inferred, the number is not explained) (FsEventsHistory.Instance comment; PR #20 'replay times out (2
+        min)'; inferred, approved by the owner 2026-12-11)
   sources
     GitHub PR #20 (FSEvents replay, UUIDs, 2 min timeout, /private mapping, rescans above a root)
     README.md, "Stays out of your way" ("On macOS it asks the system's change log (FSEvents) what changed since it last ran")

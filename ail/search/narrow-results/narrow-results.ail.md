@@ -30,15 +30,24 @@ node NarrowResults : flow   level: 2-experience
       Then "Code" is still chosen and only code is listed
   how
     decide the chips are All, Documents (documents, PDFs, text and notebooks), PDFs, Spreadsheets, Slides, Mail, Code (code and notebooks) and Images
-      because "unknown, confirm with the owner: audio and video have no chip"
+      because the chips come from the first design, when audio and video were found by name only; PR #9 added
+        searching them by content without a chip (FilterChipViewModel (unchanged since PR #1/PR #10); PR #1, PR #9;
+        inferred, approved by the owner 2026-12-11)
     decide one chip at a time
-      because "unknown, confirm with the owner"
+      because only: chips work like tabs in the design; nothing says why (LauncherViewModel.SelectFilter; inferred,
+        approved by the owner 2026-12-11)
     decide the time menu offers Any time, Today (the last 24 hours), Past week (7 days), Past month (31 days) and Past year (366 days), counted back from the moment of the search
-      because "unknown, confirm with the owner"
+      because 31 and 366 days cover the longest month and a leap year, so Past month and Past year never miss a day
+        (FilterChipViewModel TimeRangeOption.CreateDefaults; LauncherViewModel.BuildFilter; inferred,
+        approved by the owner 2026-12-11)
     decide a change of chip or time searches again at once, without waiting for typing to pause
-      because "unknown, confirm with the owner"
+      because the pause only waits for typing to stop, and a click is one finished choice
+        (LauncherViewModel SelectFilter and SelectTimeRange search with no delay; inferred, approved by the owner
+        2026-12-11)
     decide the filters are kept when the launcher closes, but not when Valafind restarts
-      because "unknown, confirm with the owner: keep this?"
+      because closing only hides the launcher and keeps its state in memory, and filters are not saved in settings
+        (inferred; says what, not whether wanted) (LauncherWindow.HideLauncher; ValafindSettings has no filter;
+        inferred, approved by the owner 2026-12-11)
   look
     the chips and the time button sit in one row under the list; the menu opens upwards from its button, right-aligned, listing the five times, the current one shaded
   copy

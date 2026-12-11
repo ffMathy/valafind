@@ -34,7 +34,9 @@ node StartupCheck : fn   level: 3-system
   how
     decide 90 seconds after start
       because it stays out of the way of everything else starting at login (PR #20, README)
-      because "unknown, confirm with the owner: why 90 s exactly"
+      because by about a minute and a half the burst of programs starting at login has usually settled, while changes
+        made offline are still caught soon (CoordinatorTuning.StartupCheckDelay comment; PR #20; README;
+        inferred, approved by the owner 2026-12-11)
     decide the daily walk waits for the check too, rather than starting at once
       because a due daily walk at start would compete with login like the check (PR #20)
     decide a checkpoint is saved only after a quiet spell with nothing pending

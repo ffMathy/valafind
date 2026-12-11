@@ -78,7 +78,9 @@ node IndexStatusText : fn   level: 3-system
       cloudTexts({ phase: "all", allStages: [{ cloudTotal: 0, … }, …], … }) => nothing
   how
     decide percentages round toward zero
-      because "unknown, confirm with the owner: so that 100% is shown only when all is done?"
+      because a stage or phase must never read 100% while files are still left; rounding toward zero shows 100% only
+        when everything is done (DisplayFormat.Percent (MidpointRounding.ToZero); commit 3909ab0;
+        IndexStatusViewModelTests; inferred, approved by the owner 2026-12-11)
     decide the "user paused" captions follow the saved setting, not the indexer
       because the tray and launcher toggles must agree with their captions while the indexer is starting or has no model (code comment)
   sources

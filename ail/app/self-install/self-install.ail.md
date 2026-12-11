@@ -54,7 +54,9 @@ node SelfInstall : fn   level: 3-system
     decide install for the current user, in the user's own folders
       because no administrator rights must be needed (PR #6)
     decide an older download starts the installed, newer copy instead of replacing it
-      because "unknown, confirm with the owner: PR #6 states the rule, not the reason"
+      because starting an old download, such as one left in Downloads, must never downgrade an installation the
+        updater has already moved forward (InstallLayout.StateFile comment; SelfInstaller summary; PR #6; inferred,
+        approved by the owner 2026-12-11)
     decide ask the running copy to quit, rather than ending it, and wait up to 60 s
       because quitting saves the index; 15 s was too short and left the old version installed (PR #30)
     decide one installer at a time per location
@@ -62,7 +64,9 @@ node SelfInstall : fn   level: 3-system
     decide only single-file release builds install themselves
       because dotnet run and the tests must stay where they are (RunningApp)
     decide a build without the model installs without its tools folder
-      because "unknown, confirm with the owner: keep this? the installed copy then shows a command whose script is missing (ModelSetup)"
+      because the installer copies only the single executable, like Shapeshifter's; release builds bundle the model,
+        so only builds without it miss the script (SelfInstaller; PR #2 (model bundled in releases); PR #6; inferred,
+        approved by the owner 2026-12-11)
   children  StartAtLogin
   sources
     PR #6 "Install on first start and update from GitHub releases"; PR #30; PR #36; README.md, "Installing, updating and uninstalling"

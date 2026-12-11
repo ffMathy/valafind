@@ -39,7 +39,9 @@ node Audio : flow   level: 2-experience
     decide WAV is read directly, everything else through the platform's codecs and ffmpeg on Linux
       because WAV then sounds the same to the model on every platform, and Valafind ships no codecs (PR #9; FfmpegBackend)
     decide nothing between the clips of a long recording is listened to
-      because "unknown, confirm with the owner: words said between the four clips of a long recording cannot be found; is that acceptable?"
+      because listening to the whole of a long recording would cost processor time without bound; four 30-second clips
+        keep each file's cost fixed (inferred from the clip limit) (PR #9 'audio: up to 4 × 30 s clips'; 'Defaults
+        chosen for CPU cost'; inferred, approved by the owner 2026-12-11)
   look
     a recording's result row shows the pink audio icon (a note) with its name, folder and date, and no excerpt
   children  AudioClips

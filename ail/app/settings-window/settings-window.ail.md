@@ -62,11 +62,15 @@ node SettingsWindow : view   level: 2-experience
       because a fresh install lists the home folder (SettingsFile), and it should read the same as the default it
         replaces (owner, 2026-12-08)
     decide a Save button, not changes that apply at once
-      because "unknown, confirm with the owner: folders and dimensions restart indexing, but every setting waits for Save"
+      because changing folders or the embedding size restarts indexing, so changes are gathered and applied once,
+        after the shortcut is checked (SettingsViewModel.Save (ApplyAsync with before/after snapshot); AppShell
+        'nothing changes until Save'; inferred, approved by the owner 2026-12-11)
     decide the folders, the limits, the model and the rest each get a card with a heading
       because the old window had no visible cards and nothing lined up (PR #13)
     decide the window scrolls inside a fixed size, the footer always visible
-      because "unknown, confirm with the owner: on a screen 800 high the footer sits under a bottom panel"
+      because Save and Cancel must stay reachable however many folders are listed and however long a translation is
+        (SettingsWindow.axaml (ScrollViewer, footer surface; PR #13); PR #10 (longer translations wrap); inferred,
+        approved by the owner 2026-12-11)
   uses      ChangeSettings, SettingsFile, ShortcutRules, ModelInstallHelp, AutoUpdate, StartAtLogin, Languages, UiFlavours
   children  ChangeSettings, SettingsFile, ShortcutRules
   sources

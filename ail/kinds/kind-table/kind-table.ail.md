@@ -36,9 +36,13 @@ node KindTable : data   level: 3-system
       classify("/home/u/README") => "other";  classify("/home/u/blob.bin") => "other";  classify("/home/u/report.docm") => "other"
   how
     decide by extension only, never by content (the one exception: text sniffing for "other")
-      because "unknown, confirm with the owner"
+      because a kind is needed for every file during the walk and must be cheap; only unknown files are opened, for a
+        quick text check (FileKinds.Classify; TextSniffer 'cheap heuristics'; MetadataOnlyExtractor.KindOf;
+        inferred, approved by the owner 2026-12-11)
     decide web pages, JSON, XML and YAML count as text, not code
-      because "unknown, confirm with the owner"
+      because web pages, data and settings files are read as text and belong with the user's documents under the
+        Documents filter rather than with source code (FileKind.cs table; FilterChipViewModel (Documents vs
+        Code); PlainTextExtractor; inferred, approved by the owner 2026-12-11)
   uses      IndexOrder
   sources
     src/Valafind.Core/Abstractions/FileKind.cs (FileKind, FileKinds.Classify)

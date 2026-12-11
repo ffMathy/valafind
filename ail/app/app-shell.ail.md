@@ -48,7 +48,9 @@ node AppShell : flow   level: 2-experience
       session?)" with the reason, and where the log folder is, and ends with exit code 1.
   how
     decide the tray icon and the shortcut are the way in; there is no main window or taskbar button besides the launcher
-      because "unknown, confirm with the owner: PR #1 describes the tray and the launcher, not why there is no window"
+      because Valafind waits out of sight until it is summoned, like a launcher, so a window or taskbar button would
+        only be clutter; the tray shows it runs (AppShell why; TrayMenu why; LauncherWindow ShowInTaskbar=False,
+        LSUIElement (PR #1); why inferred; inferred, approved by the owner 2026-12-11)
     decide the first start shows the launcher once, then saves the defaults so it never shows by itself again
       because a fresh install must visibly do something, and a start at login must not (PR #30)
     decide a start without a display ends with a clear message and exit code 1 instead of a crash

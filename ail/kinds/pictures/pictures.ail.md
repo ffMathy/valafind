@@ -43,7 +43,9 @@ node Pictures : flow   level: 2-experience
     decide decode with the picture library the app already ships, and the system's decoder on a Mac for its formats
       because it adds nothing to the app's size; HEIC and TIFF need the system's codecs (PR #9, "Decoding")
     decide HEIC and TIFF are not read on Windows and Linux
-      because "unknown, confirm with the owner: Windows and Linux have codecs for these; should they be used?"
+      because the picture library the app ships cannot read them, and only the Mac's own decoder was wired in; Windows
+        and Linux codecs were not (PR #9 'Decoding: HEIC/TIFF go through ImageIO on the Mac';
+        MediaDecoder.cs; inferred, approved by the owner 2026-12-11)
     decide pictures are scaled down while decoding
       because a 50-megapixel photo must never need 150 MB (SkiaImageDecoder)
   look

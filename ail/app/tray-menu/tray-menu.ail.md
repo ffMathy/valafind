@@ -48,7 +48,9 @@ node TrayMenu : flow   level: 2-experience
     Opening the settings hides the launcher.
   how
     decide a left click opens the launcher, not the settings
-      because "unknown, confirm with the owner: PR #1 says only that the tray has Open, Pause, Settings and Quit"
+      because the launcher is what people come for; the tray's job is a visible sign and a way to open it with the
+        mouse, with Settings one item away (TrayIconController comment; TrayMenu why; inferred, approved by the owner
+        2026-12-11)
     decide pausing is the user's choice only and is remembered across restarts
       because indexing never pauses for load; only the user (or running on battery) pauses it (PR #16, README)
     decide "Check for updates…" in a copy that cannot update itself opens the releases page instead

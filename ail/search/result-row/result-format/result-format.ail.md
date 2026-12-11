@@ -34,12 +34,13 @@ node ResultFormat : fn   level: 3-system
       DisplayFormat.extensionLabel("/a/b/x.verylong") => "FILE"
       DisplayFormat.collapseWhitespace("a  \n b", []).text => "a b"
   how
-    decide the folder is shortened with "~" on Linux and macOS, compared exactly on Linux and ignoring case elsewhere
+    decide the folder is shortened with "~" on Linux and the Mac, compared exactly on Linux and ignoring case elsewhere
       because Linux file names are case-sensitive; on Windows the full folder is shown (ResultItemViewModel)
     decide the score's bar is the score clamped to 0 … 1
       because a cosine can in principle be negative
     decide the time of today is always 24-hour "HH:mm"; other dates follow the user's culture
-      because "unknown, confirm with the owner"
+      because only: the design writes today's time as "Today 14:32"; nothing says why only that part ignores the
+        user's culture (DisplayFormat.RelativeDate; PR #10; inferred, approved by the owner 2026-12-11)
   sources
     src/Valafind.App/ViewModels/DisplayFormat.cs; src/Valafind.App/ViewModels/ResultItemViewModel.cs
     tests/Valafind.App.Tests/ViewModels/DisplayFormatTests.cs

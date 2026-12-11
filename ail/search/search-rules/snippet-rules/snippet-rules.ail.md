@@ -31,11 +31,13 @@ node SnippetRules : fn   level: 3-system
     decide a line break ends a sentence
       because mail headers, list items, table rows and code otherwise fused into one sentence, and "Why it matched" highlighted whole header blocks (PR #3)
     decide the excerpt is about 240 characters
-      because "unknown, confirm with the owner"
+      because only: about two lines in the row and a few sentences in the pane; nothing says why 240
+        (Snippet.TargetLength; TextAnalysis.MaxSentenceChars; inferred, approved by the owner 2026-12-11)
     decide text without sentence punctuation is cut into windows of nine words for the explanation
       because code, tables and lists have "no sentence punctuation to split on" (TextAnalysis)
     decide the "…" at a cut end is never part of a sentence the explanation embeds
-      because "unknown, confirm with the owner"
+      because the "…" only marks where the excerpt was cut, it is not the file's text
+        (SearchService.SnippetSentences doc comment; commit fd180b9; inferred, approved by the owner 2026-12-11)
   sources
     src/Valafind.Core/Search/Snippet.cs; src/Valafind.Core/Search/TextAnalysis.cs, Sentences, CandidateSentences, WordWindows
     PR #3 ("Bug fix found while taking the screenshots": line breaks as sentence boundaries)

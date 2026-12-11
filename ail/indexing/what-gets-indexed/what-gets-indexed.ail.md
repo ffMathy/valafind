@@ -45,13 +45,18 @@ node WhatGetsIndexed : flow   level: 2-experience
     Further folder names or paths can be skipped through "Excludes" in the settings file; Settings has no control for it.
   how
     decide the home folder by default, and the folders in Settings replace it rather than add to it
-      because "unknown, confirm with the owner: why replace rather than add (the hint in Settings tells the user to add the home folder too)"
+      because the list in Settings is the whole set of indexed folders, so a user can index only a drive or project; a
+        fresh install now lists the home folder, so adding keeps it (UserFileDiscovery ctor; commit d65e7d8 'adding a
+        drive keeps it instead of replacing it'; the Mac's sandbox allows picked folders only; inferred, approved by the
+        owner 2026-12-11)
     decide folder-name rules apply only below the folder the user listed, so a listed folder is never skipped for its own name
       because a folder the user picked on purpose must be indexed (ExclusionRules, code comment)
     decide build folders are skipped only next to the project file that makes them
       because a folder called "build" or "dist" may hold the user's own files (ExclusionRules, IsExcludedByContext)
     decide every dot folder is skipped, not a list of known ones
-      because "unknown, confirm with the owner"
+      because dot folders hold settings, caches, the Trash and repositories rather than the user's own files, and no
+        list could name them all (ExclusionRules.IsExcludedDirectoryName comment '.git, .cache, .config,
+        .local, .Trash, .venv, … and every other dot-directory'; inferred, approved by the owner 2026-12-11)
     decide changes to the folders restart indexing and walk the new folders straight away
       because files newly in scope must not wait for the daily check (PR #1, "Changing roots or excludes triggers a rescan")
   uses      ExclusionRules, MailApps

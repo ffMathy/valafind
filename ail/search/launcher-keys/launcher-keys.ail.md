@@ -31,15 +31,20 @@ node LauncherKeys : flow   level: 2-experience
       Then the question is still "travel budget" and the search box keeps the keyboard
   how
     decide the arrows stop at the first and the last result instead of wrapping
-      because "unknown, confirm with the owner"
+      because only: the code clamps at both ends and nothing says why (LauncherViewModel MoveUp/MoveDown; inferred,
+        approved by the owner 2026-12-11)
     decide the keys work while the search box has the keyboard, so the user never has to leave it
       because "the keyboard drives the result list" (LauncherWindow), with the focus left in the search box
     decide Tab toggles the preview, not the focus
       because the pane is the preview; it was the Mac design's key first, and every design took it over (PR #3)
     decide the choice is kept when the pane is hidden and shown again, and when the launcher closes and opens
-      because "unknown, confirm with the owner"
+      because closing only hides the launcher, so the user comes back to the same results and the same file, as they
+        left them (LauncherViewModel OnShown ("keeps the query"), OnIsPreviewVisibleChanged;
+        LauncherWindow.HideLauncher; inferred, approved by the owner 2026-12-11)
     decide a newly chosen result's preview starts at its top
-      because "unknown, confirm with the owner" (LauncherViewBase only says that it does)
+      because otherwise a newly chosen file would open scrolled to where the previous one was left, and the preview is
+        the start of the file (LauncherViewBase OnViewModelPropertyChanged comment; inferred, approved by
+        the owner 2026-12-11)
   uses      LauncherState
   sources
     README.md, "Keyboard"; PR #3 ("Tab hides the pane, as on macOS"); PR #4

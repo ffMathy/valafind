@@ -57,7 +57,9 @@ node CloudFiles : fn   level: 3-system
     decide never drop a file's data directly; unpin and let the sync client free it
       because dehydrating from Valafind's side deadlocked with OneDrive for hours (PR #36)
     decide the 1,000-file and 10 % limits
-      because "unknown, confirm with the owner: why these numbers"
+      because the sync client may download many files in parallel, but a long run of downloads must never fill the
+        disk; the exact numbers are not explained anywhere (CloudPrefetcher.cs CloudPrefetchOptions; PR #18
+        says what, not why; inferred, approved by the owner 2026-12-11)
   sources
     README.md, "What gets indexed" (online-only cloud files)
     GitHub PRs #18, #26, #34, #36, #40

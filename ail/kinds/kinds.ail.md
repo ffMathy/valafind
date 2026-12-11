@@ -59,7 +59,9 @@ node KindsOfFiles : flow   level: 2-experience
     decide every kept file also has a meaning made of its name and folder
       because a file whose content cannot be read, or reads as nothing, must still be findable (PR #9, "each media file also keeps a vector of its name")
     decide documents are read for their text only, not for the pictures in them
-      because "unknown, confirm with the owner: should pictures inside documents (a scanned PDF) be read?"
+      because reading the pictures inside documents would run the costly picture model on every page, while a
+        document's text already says what it is about (PR #9 'Documents … are still embedded by their text
+        only'; IndexOrder comment on media cost; inferred, approved by the owner 2026-12-11)
     decide documents are indexed before pictures, audio and video
       because media cost far more to read and are searched for less often, so documents are always searchable first (PR #9, README)
   uses      KindTable, IndexOrder

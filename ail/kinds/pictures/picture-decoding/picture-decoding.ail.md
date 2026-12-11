@@ -47,5 +47,5 @@ node PictureDecoding : fn   level: 3-system
     src/Valafind.Core/Extraction/Media/SkiaImageDecoder.cs, MediaDecoder.cs (DecodeImageAsync, Guard), AvFoundationBackend.cs (DecodeImage)
     src/Valafind.Core/Indexing/IndexingCoordinator.cs, CoordinatorTuning (ImageMaxSide 2048), EmbedMedia
     tests/Valafind.Core.Tests/Extraction/MediaDecoderTests.cs; tests/Valafind.Core.Tests/Embedding/MediaEmbeddingTests.cs (rotated.jpg)
-    PR #9, "Decoding: Pictures: SkiaSharp … Alpha is dropped and EXIF orientation applied. HEIC/TIFF go through ImageIO on macOS."
+    PR #9, "Decoding: Pictures: SkiaSharp … Alpha is dropped and EXIF orientation applied. HEIC/TIFF go through ImageIO on the Mac."
 ```

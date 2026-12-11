@@ -48,7 +48,9 @@ node ChangeRules : fn   level: 3-system
     decide a deleted root is not removed from the index
       because a root "deleted" is usually a drive going away (code comment)
     decide 2 seconds of quiet before a change is handled
-      because "unknown, confirm with the owner: why 2 seconds"
+      because saving a file raises several events in a row; waiting until they stop handles the file once, after the
+        write has finished (CoordinatorTuning.Default Debounce; PendingChanges.cs; README 'a few seconds
+        after'; inferred, approved by the owner 2026-12-11)
   sources
     src/Valafind.Core/Indexing/PendingChanges.cs
     src/Valafind.Core/Indexing/IndexingCoordinator.cs (StartWatchers, StartInotify, StartFileSystemWatcher, OnWatcherEvent, ScheduleRootRescan, DrainPending, HandleChange, RescanDirectory, Prepare, CoordinatorTuning.Default)

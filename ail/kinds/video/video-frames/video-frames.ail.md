@@ -43,7 +43,9 @@ node VideoFrames : fn   level: 3-system
     decide on Windows a frame may come from up to half the gap to its neighbours (at most 2 s) before its time
       because decoding forward to the exact time made frame extraction 3 to 6 times slower (PR #17)
     decide even frame sizes
-      because "unknown, confirm with the owner: why even sides?"
+      because video is decoded with its colour at half resolution, and the platform scalers and converters (ffmpeg,
+        Media Foundation) expect even sides (MediaDecoder.FitSize ('aspect kept, even sides');
+        FfmpegBackend scale filter; no comment says why; inferred, approved by the owner 2026-12-11)
   uses      MediaDecoders, AudioClips
   sources
     src/Valafind.Core/Extraction/Media/MediaDecoder.cs (DecodeVideoAsync, FrameTimes, FitSize), FfmpegBackend.cs (ParseProbe)

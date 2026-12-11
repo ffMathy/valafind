@@ -50,9 +50,12 @@ node Languages : view   level: 2-experience
       because PR #10 picked the 20 most spoken (leaving out Nigerian Pidgin and Egyptian Arabic, which English and
         Arabic cover) and PR #15 added Danish
     decide the language applies at the next start
-      because "unknown, confirm with the owner: PR #10 says so, not why not at once"
+      because the texts are read once when a window is built (a fixed lookup in XAML), so a new language needs every
+        window rebuilt; a restart is simpler (PR #10 (XAML uses x:Static); Loc.Apply sets the culture for
+        the whole process; inferred, approved by the owner 2026-12-11)
     decide machine translations
-      because "unknown, confirm with the owner: PR #10 asks for a native review of Hausa, Telugu and Tamil"
+      because 20 languages at once were only possible with machine translation; a native review is still wanted,
+        especially for Hausa, Telugu and Tamil (PR #10 last line; inferred, approved by the owner 2026-12-11)
   uses      LanguageRules
   children  LanguageRules
   sources

@@ -39,7 +39,9 @@ node SingleInstance : fn   level: 3-system
     decide a lock file on macOS and Linux, a named mutex on Windows
       because the system drops a lock when the process dies, so a stale file never blocks a start (SingleInstance)
     decide the key includes the home folder on macOS and Linux
-      because "unknown, confirm with the owner: two homes of one account get two copies; keep this?"
+      because on macOS and Linux the instance lock sits in the data folder under the home folder, so a different home
+        means a different data folder and index (SingleInstance.UserKey comment and class summary (lock file in
+        AppPaths.DataDirectory); inferred, approved by the owner 2026-12-11)
     decide the command socket lives in XDG_RUNTIME_DIR when there is one
       because that folder is private to the user, so no other user can take the name in the shared /tmp
     decide only toggle, show and quit travel between copies
