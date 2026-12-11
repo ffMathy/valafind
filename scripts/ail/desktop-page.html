@@ -266,8 +266,10 @@ for (const type of ["keydown", "keyup"]) document.addEventListener(type, (ev) =>
 
 // The screen, as it is now: asked for about every second, and more often just after an action.
 let version = -1, timer = null, polling = false;
-async function poll() {
-  if (polling) return; polling = true;
+let inFlight = null;
+function poll() { return inFlight ??= ask().finally(() => { inFlight = null; }); }
+async function ask() {
+  polling = true;
   try {
     const s = await fetch("/api/state", { cache: "no-store" }).then((r) => r.json());
     document.getElementById("wait").style.display = s.state === "ready" ? "none" : "grid";
@@ -281,7 +283,23 @@ async function poll() {
   } catch { /* the bridge restarts a desktop: ask again */ }
   polling = false;
 }
-function soon() { for (const ms of [150, 600, 1400]) setTimeout(poll, ms); }
+// After an action the page keeps asking until the screen has stayed the same a moment (at least 1.2 s, at most 3 s):
+// a menu or a window can take a second to open, and the page must not look settled before it shows.
+let settling = false, settleMin = 0, settleMax = 0;
+async function soon() {
+  settleMin = Date.now() + 1200; settleMax = Date.now() + 3000;
+  if (settling) return;
+  settling = true;
+  let prev = null, same = 0;
+  while (Date.now() < settleMax) {
+    await new Promise((res) => setTimeout(res, 200));
+    await poll();
+    same = lastTree === prev ? same + 1 : 0;
+    prev = lastTree;
+    if (same >= 2 && Date.now() >= settleMin) break;
+  }
+  settling = false;
+}
 poll();
 setInterval(poll, 1000);
 </script>
