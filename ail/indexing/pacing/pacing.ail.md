@@ -8,6 +8,7 @@ node Pacing : flow   level: 2-experience
   why   Indexing can take days of processor time; it must never make the computer feel slow, yet must not stop every
         time something else runs, or it would never finish.   <- Indexing
   what
+    The CPU, Disk and GPU meters are progress bars to screen readers, named "CPU", "Disk" and "GPU".
     Scenario: the meters mark the targets of the default limits
       Given the limits in Settings are 30 % processor and 25 % disk busy, as they start
       And the user saved new files, so indexing is under way and the launcher shows the index panel

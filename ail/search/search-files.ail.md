@@ -50,10 +50,13 @@ node SearchFiles : flow   level: 2-experience
       When the user searches for "pineapple"
       Then the word "pineapple" is highlighted, and the words around it are not
     Scenario: the excerpt is cut around the sentence that matches
-      Given the same "farm.txt": eight sentences "Sentence number 1 … 8 talks about the weather …", then the pineapple sentence, then four "Line 1 … 4 lists tractor parts for the workshop."
+      Given the same "farm.txt": eight sentences "Sentence number N talks about the weather in the north of the country
+        and nothing else." (N from 1 to 8), then the pineapple sentence, then four "Line N lists tractor parts for the
+        workshop." (N from 1 to 4), all on one line, separated by single spaces
       When the user searches for "pineapple"
       Then its excerpt starts with "…Sentence number 8" and goes on to the pineapple sentence and "Line 2 lists tractor parts"
     Scenario: a one-letter question still searches
+      Given a few text files, saved and indexed (the footer reads "Up to date") before anything is typed
       When the user types "a"
       Then the launcher lists results with their scores, and nothing is highlighted
     Scenario: a blank question shows the hint again

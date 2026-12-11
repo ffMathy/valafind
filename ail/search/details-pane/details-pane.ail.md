@@ -8,7 +8,8 @@ node DetailsPane : view   level: 2-experience
   why   Before opening a file the user wants to be sure it is the right one, without leaving the launcher.   <- SearchFiles
   what
     Scenario: a document in the pane
-      Given "scan_0042.txt", 266 bytes, in "~/Documents/Bolig", changed today at 20:30, is the chosen result, with a match such as 0.77
+      Given "scan_0042.txt", 266 bytes, in "~/Documents/Bolig", changed today at 20:30 and indexed before the search,
+        is the chosen result, with a match such as 0.77
       Then the pane shows its icon, "scan_0042.txt" in bold, "~/Documents/Bolig", and "TXT · 266 B · Modified Today 20:30"
       And "Match" with a bar filled as far as its match, beside the match with two decimals (for 0.77, 77 % and "0.77";
         the match itself is the model's, so it differs a little from run to run)
@@ -22,6 +23,7 @@ node DetailsPane : view   level: 2-experience
       Given a picture is the chosen result
       Then the pane shows the picture as large as fits, in place of "Why it matched" and "Preview"
     Scenario: the pane follows the choice
+      Given two or more results, their files indexed before the search
       When the user chooses another result
       Then the pane shows that file, its preview scrolled to the top
     Scenario: no pane without results

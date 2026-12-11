@@ -35,7 +35,7 @@ node TextDocuments : flow   level: 2-experience
       And neither "crimson" nor "trackingPixel" is shown anywhere
     Scenario: only the first part of a long document is searched
       Given a text file of 40,000 characters of filler, ending "The astronaut floated outside the space station to
-        repair a solar panel, mission <code>."
+        repair a solar panel, mission <code>.", indexed (the footer reads "Up to date") before the search
       When the user searches for "an astronaut repairing a solar panel"
       Then the code is not shown anywhere
   how

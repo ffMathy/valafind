@@ -29,7 +29,7 @@ node StageCards : view   level: 2-experience
       blue with white text for "Indexing now", amber for "Paused", light grey with grey text otherwise); the done
       count in semibold 20, "of total" in grey 12.5 and the percentage in semibold 12.5 at the right; a 6-tall bar,
       green once done, blue otherwise; the cloud line in grey 12 after a teal cloud icon. Stages not yet started have
-      grey names and numbers.
+      their names and numbers in the dim grey of secondary text (#55555C on Linux) instead of near-black.
   copy
     stage.of             "Stage {0} of 4"
     stage.documents      "Documents"

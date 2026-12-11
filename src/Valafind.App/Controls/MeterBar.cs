@@ -1,4 +1,6 @@
 using Avalonia;
+using Avalonia.Automation;
+using Avalonia.Automation.Peers;
 using Avalonia.Controls;
 using Avalonia.Media;
 
@@ -31,6 +33,20 @@ public sealed class MeterBar : Control
     /// <summary>Defines <see cref="MarkerBrush"/>.</summary>
     public static readonly StyledProperty<IBrush?> MarkerBrushProperty =
         AvaloniaProperty.Register<MeterBar, IBrush?>(nameof(MarkerBrush));
+
+    /// <summary>A bar with an <see cref="AutomationProperties.NameProperty"/> (the CPU, disk and GPU meters) is a
+    /// progress bar to screen readers, so its tooltip can be reached; unnamed bars (scores, phase progress) stay
+    /// decoration, as their numbers are written beside them.</summary>
+    protected override AutomationPeer OnCreateAutomationPeer() => new MeterBarAutomationPeer(this);
+
+    private sealed class MeterBarAutomationPeer(MeterBar owner) : ControlAutomationPeer(owner)
+    {
+        protected override AutomationControlType GetAutomationControlTypeCore() => AutomationControlType.ProgressBar;
+
+        protected override bool IsControlElementCore() => !string.IsNullOrEmpty(AutomationProperties.GetName(Owner));
+
+        protected override bool IsContentElementCore() => IsControlElementCore();
+    }
 
     /// <summary>How far the marker reaches above and below the bar, in pixels.</summary>
     internal const double MarkerOverhang = 3;

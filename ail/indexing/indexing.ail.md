@@ -19,7 +19,8 @@ node Indexing : flow   level: 2-experience
     Indexing uses the computer's spare capacity up to the limits in Settings (30 % processor and 25 % disk by
       default). Load from other programs slows it down but never stops it; only the user, or running on battery when
       "Pause indexing on battery power" is on, pauses it.
-    While the user is searching, indexing holds back so the search answers quickly, for at most two minutes.
+    While a question stands in the open launcher's search box, indexing holds back so the search answers quickly:
+      it goes on once the box is cleared or the launcher hides, and after two minutes at most.
     The launcher shows the index panel while indexing is under way or paused, and a small "Up to date" otherwise.
     Online-only cloud files are downloaded, read and made online-only again (on Windows and on a Mac).
     The index is one database file in the data folder; deleting it while Valafind is closed makes Valafind build the

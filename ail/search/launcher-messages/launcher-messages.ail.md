@@ -17,7 +17,8 @@ node LauncherMessages : view   level: 2-experience
       Then the list shows "No matching files" and "Try describing it differently, pick another filter, or wait for indexing to cover more of your files."
       And the heading row still reads "0 results · 1 ms" or so
     Scenario: a search on the way from the hint
-      Given the hint is shown
+      Given a few files are indexed, so a search reads the question with the model and takes a moment
+      And the hint is shown
       When the user types and the first search has not answered yet
       Then the hint's title reads "Searching…" until the results come
   how
