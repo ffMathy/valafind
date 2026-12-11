@@ -7,12 +7,12 @@
       "file": "01-a-file-saved-anywhere-in-the-home-folder-is-found/final.png",
       "doc": "01-a-file-saved-anywhere-in-the-home-folder-is-found/README.md",
       "ok": true,
-      "why": "The search \"blueberry pancakes recipe\" lists \"pancakes-k7q2.txt\" with the location \"~/Recipes/k7q2 · Today 00:52\" and the snippet \"a recipe for blueberry pancakes\". The details pane shows the same file under \"~/Recipes/k7q2\".",
+      "why": "After searching \"blueberry pancakes recipe\", the launcher lists \"pancakes-k7q2.txt\" with location \"~/Recipes/k7q2 · Today 05:18\" (match 0.85).",
       "data": [
         "typed “Recipes/k7q2/pancakes-k7q2.txt” into “Path in the home folder, such as Docume…”",
         "typed “a recipe for blueberry pancakes” into “Contents”",
         "typed “blueberry pancakes recipe” into “Search files by meaning”",
-        "a text file ~/Recipes/k7q2/pancakes-k7q2.txt saying \"a recipe for blueberry pancakes\", saved with the desktop tool"
+        "a text file ~/Recipes/k7q2/pancakes-k7q2.txt saying \"a recipe for blueberry pancakes\""
       ],
       "steps": [
         {
@@ -32,43 +32,8 @@
           "file": "01-a-file-saved-anywhere-in-the-home-folder-is-found/step-04.png"
         },
         {
-          "action": "1.1 s after type “blueberry pancakes recipe” into “Search files by meaning”",
-          "file": "01-a-file-saved-anywhere-in-the-home-folder-is-found/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after type “blueberry pancakes recipe” into “Search files by meaning”",
-          "file": "01-a-file-saved-anywhere-in-the-home-folder-is-found/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after type “blueberry pancakes recipe” into “Search files by meaning”",
-          "file": "01-a-file-saved-anywhere-in-the-home-folder-is-found/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "wait 5 s",
-          "file": "01-a-file-saved-anywhere-in-the-home-folder-is-found/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "type “blueberry pancakes recipe” into “Search files by meaning”",
-          "file": "01-a-file-saved-anywhere-in-the-home-folder-is-found/step-09.png"
-        },
-        {
-          "action": "1.1 s after type “blueberry pancakes recipe” into “Search files by meaning”",
-          "file": "01-a-file-saved-anywhere-in-the-home-folder-is-found/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after type “blueberry pancakes recipe” into “Search files by meaning”",
-          "file": "01-a-file-saved-anywhere-in-the-home-folder-is-found/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "type “” into “Search files by meaning”",
-          "file": "01-a-file-saved-anywhere-in-the-home-folder-is-found/step-12.png",
-          "watched": true
+          "action": "wait 2 s",
+          "file": "01-a-file-saved-anywhere-in-the-home-folder-is-found/step-05.png"
         }
       ]
     },
@@ -78,19 +43,19 @@
       "file": "02-hidden-folders-installed-packages-and-version-control-are-sk/final.png",
       "doc": "02-hidden-folders-installed-packages-and-version-control-are-sk/README.md",
       "ok": true,
-      "why": "Searching \"blueberry pancakes recipe\" shows \"1 result\": kept-q7k3.txt under ~/Kitchen/q7k3, and the footer says \"Up to date\". hidden-q7k3.txt, package-q7k3.txt and git-q7k3.txt are not listed, though all four files were saved with the same text.",
+      "why": "Searching \"blueberry pancakes recipe\" lists kept-k7q3.txt under ~/Kitchen/k7q3 as the only result (\"1 result\"), and the footer reads \"Up to date\". hidden-k7q3.txt, package-k7q3.txt and git-k7q3.txt are not listed.",
       "data": [
-        "typed “Kitchen/q7k3/kept-q7k3.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Kitchen/k7q3/kept-k7q3.txt” into “Path in the home folder, such as Docume…”",
         "typed “a recipe for blueberry pancakes” into “Contents”",
-        "typed “.hidden-q7k3/hidden-q7k3.txt” into “Path in the home folder, such as Docume…”",
-        "typed “node_modules/q7k3/package-q7k3.txt” into “Path in the home folder, such as Docume…”",
-        "typed “.git/q7k3/git-q7k3.txt” into “Path in the home folder, such as Docume…”",
+        "typed “.hidden-k7q3/hidden-k7q3.txt” into “Path in the home folder, such as Docume…”",
+        "typed “node_modules/k7q3/package-k7q3.txt” into “Path in the home folder, such as Docume…”",
+        "typed “.git/k7q3/git-k7q3.txt” into “Path in the home folder, such as Docume…”",
         "typed “blueberry pancakes recipe” into “Search files by meaning”",
-        "the text \"a recipe for blueberry pancakes\" saved as ~/Kitchen/q7k3/kept-q7k3.txt, ~/.hidden-q7k3/hidden-q7k3.txt, ~/node_modules/q7k3/package-q7k3.txt and ~/.git/q7k3/git-q7k3.txt"
+        "~/Kitchen/k7q3/kept-k7q3.txt, ~/.hidden-k7q3/hidden-k7q3.txt, ~/node_modules/k7q3/package-k7q3.txt and ~/.git/k7q3/git-k7q3.txt, each saying \"a recipe for blueberry pancakes\""
       ],
       "steps": [
         {
-          "action": "type “Kitchen/q7k3/kept-q7k3.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Kitchen/k7q3/kept-k7q3.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-hidden-folders-installed-packages-and-version-control-are-sk/step-01.png"
         },
         {
@@ -102,7 +67,7 @@
           "file": "02-hidden-folders-installed-packages-and-version-control-are-sk/step-03.png"
         },
         {
-          "action": "type “.hidden-q7k3/hidden-q7k3.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “.hidden-k7q3/hidden-k7q3.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-hidden-folders-installed-packages-and-version-control-are-sk/step-04.png"
         },
         {
@@ -110,11 +75,11 @@
           "file": "02-hidden-folders-installed-packages-and-version-control-are-sk/step-05.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "wait 1 s",
           "file": "02-hidden-folders-installed-packages-and-version-control-are-sk/step-06.png"
         },
         {
-          "action": "type “node_modules/q7k3/package-q7k3.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “node_modules/k7q3/package-k7q3.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-hidden-folders-installed-packages-and-version-control-are-sk/step-07.png"
         },
         {
@@ -122,11 +87,11 @@
           "file": "02-hidden-folders-installed-packages-and-version-control-are-sk/step-08.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "wait 1 s",
           "file": "02-hidden-folders-installed-packages-and-version-control-are-sk/step-09.png"
         },
         {
-          "action": "type “.git/q7k3/git-q7k3.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “.git/k7q3/git-k7q3.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-hidden-folders-installed-packages-and-version-control-are-sk/step-10.png"
         },
         {
@@ -134,11 +99,11 @@
           "file": "02-hidden-folders-installed-packages-and-version-control-are-sk/step-11.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "wait 1 s",
           "file": "02-hidden-folders-installed-packages-and-version-control-are-sk/step-12.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "wait 2 s",
           "file": "02-hidden-folders-installed-packages-and-version-control-are-sk/step-13.png"
         }
       ]
@@ -149,17 +114,17 @@
       "file": "03-build-output-next-to-a-project-file-is-skipped-a-folder-of-t/final.png",
       "doc": "03-build-output-next-to-a-project-file-is-skipped-a-folder-of-t/README.md",
       "ok": true,
-      "why": "Searching \"blueberry pancakes recipe\" lists notes-k7q2.txt under ~/Notes-k7q2/dist (0.81) and package.json under ~/Web-k7q2; built-k7q2.txt from Web-k7q2/dist is not listed (2 results, index \"Up to date\").",
+      "why": "Searching \"blueberry pancakes recipe\" lists \"notes-k7q2.txt\" under \"~/Notes-k7q2/dist\" (0.81), and the footer reads \"Up to date\". The only other result is ~/Web-k7q2/package.json. \"built-k7q2.txt\" (in Web-k7q2/dist, next to package.json) is not listed.",
       "data": [
         "typed “Web-k7q2/package.json” into “Path in the home folder, such as Docume…”",
-        "typed “{\"name\": \"web\", \"version\": \"1.0.0\"}” into “Contents”",
+        "typed “{\"name\": \"web-k7q2\", \"version\": \"1.0.0\"}” into “Contents”",
         "typed “Web-k7q2/dist/built-k7q2.txt” into “Path in the home folder, such as Docume…”",
         "typed “a recipe for blueberry pancakes” into “Contents”",
         "typed “Notes-k7q2/dist/notes-k7q2.txt” into “Path in the home folder, such as Docume…”",
         "typed “blueberry pancakes recipe” into “Search files by meaning”",
-        "~/Web-k7q2/package.json with {\"name\": \"web\", \"version\": \"1.0.0\"}",
+        "~/Web-k7q2/package.json with {\"name\": \"web-k7q2\", \"version\": \"1.0.0\"}",
         "~/Web-k7q2/dist/built-k7q2.txt saying \"a recipe for blueberry pancakes\"",
-        "~/Notes-k7q2/dist/notes-k7q2.txt saying \"a recipe for blueberry pancakes\""
+        "~/Notes-k7q2/dist/notes-k7q2.txt saying \"a recipe for blueberry pancakes\" (no project file in Notes-k7q2)"
       ],
       "steps": [
         {
@@ -167,7 +132,7 @@
           "file": "03-build-output-next-to-a-project-file-is-skipped-a-folder-of-t/step-01.png"
         },
         {
-          "action": "type “{\"name\": \"web\", \"version\": \"1.0.0\"}” into “Contents”",
+          "action": "type “{\"name\": \"web-k7q2\", \"version\": \"1.0.0\"}” into “Contents”",
           "file": "03-build-output-next-to-a-project-file-is-skipped-a-folder-of-t/step-02.png"
         },
         {
@@ -187,7 +152,7 @@
           "file": "03-build-output-next-to-a-project-file-is-skipped-a-folder-of-t/step-06.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "wait 1.5 s",
           "file": "03-build-output-next-to-a-project-file-is-skipped-a-folder-of-t/step-07.png"
         },
         {
@@ -199,36 +164,12 @@
           "file": "03-build-output-next-to-a-project-file-is-skipped-a-folder-of-t/step-09.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "wait 1.5 s",
           "file": "03-build-output-next-to-a-project-file-is-skipped-a-folder-of-t/step-10.png"
         },
         {
-          "action": "type “blueberry pancakes recipe” into “Search files by meaning”",
+          "action": "wait 2 s",
           "file": "03-build-output-next-to-a-project-file-is-skipped-a-folder-of-t/step-11.png"
-        },
-        {
-          "action": "wait 3 s",
-          "file": "03-build-output-next-to-a-project-file-is-skipped-a-folder-of-t/step-12.png"
-        },
-        {
-          "action": "1.5 s after wait 3 s",
-          "file": "03-build-output-next-to-a-project-file-is-skipped-a-folder-of-t/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after wait 3 s",
-          "file": "03-build-output-next-to-a-project-file-is-skipped-a-folder-of-t/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "4.6 s after wait 3 s",
-          "file": "03-build-output-next-to-a-project-file-is-skipped-a-folder-of-t/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "6 s after wait 3 s",
-          "file": "03-build-output-next-to-a-project-file-is-skipped-a-folder-of-t/step-16.png",
-          "watched": true
         }
       ]
     },
@@ -237,13 +178,16 @@
       "dir": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo",
       "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/final.png",
       "doc": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/README.md",
-      "ok": false,
-      "why": "not decided after 30 actions",
+      "ok": true,
+      "why": "First Then: after adding the home folder and Shelf-k7q2 in Settings and pressing Save, the footer read \"Up to date\" and searching \"the old lighthouse keeper lighting the lamp\" listed \"shelf-k7q2.txt\" (step 20). Second Then: after removing both folders and pressing Save, the reopened launcher's footer reads \"Up to date\" and the same search shows \"0 results\" and \"No matching files\". \"shelf-k7q2.txt\" is no longer listed.",
       "data": [
         "typed “../Shelf-k7q2/shelf-k7q2.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Notes on the old lighthouse keeper who …” into “Contents”",
+        "typed “Notes on the old lighthouse at the harb…” into “Contents”",
         "typed “ctrl+l” into “Keys to hold, such as ctrl+v”",
-        "typed “/home/user/valafind/.ail/desktop/0/stat…”"
+        "typed “~/../Shelf-k7q2/”",
+        "typed “the old lighthouse keeper lighting the …” into “Search files by meaning”",
+        "a file Shelf-k7q2/shelf-k7q2.txt next to the home folder (~/../Shelf-k7q2/), about the old lighthouse keeper lighting the lamp",
+        "Settings folders set to the home folder plus ~/../Shelf-k7q2, then both removed again"
       ],
       "steps": [
         {
@@ -251,7 +195,7 @@
           "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/step-01.png"
         },
         {
-          "action": "type “Notes on the old lighthouse keeper who …” into “Contents”",
+          "action": "type “Notes on the old lighthouse at the harb…” into “Contents”",
           "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/step-02.png"
         },
         {
@@ -271,59 +215,59 @@
           "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/step-06.png"
         },
         {
-          "action": "click “Home”",
+          "action": "type “ctrl+l” into “Keys to hold, such as ctrl+v”",
           "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/step-07.png"
         },
         {
-          "action": "click “Up Path”",
+          "action": "click “Tap”",
           "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/step-08.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click “Files”",
           "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/step-09.png"
         },
         {
-          "action": "type “ctrl+l” into “Keys to hold, such as ctrl+v”",
+          "action": "type “~/../Shelf-k7q2/”",
           "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/step-10.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "press Enter",
           "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/step-11.png"
         },
         {
-          "action": "press Enter on “state”",
+          "action": "click “Select”",
           "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/step-12.png"
         },
         {
-          "action": "type “/home/user/valafind/.ail/desktop/0/stat…”",
+          "action": "click “Save”",
           "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/step-13.png"
         },
         {
-          "action": "press Enter",
+          "action": "wait 1.5 s",
           "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/step-14.png"
         },
         {
-          "action": "press Enter",
+          "action": "wait 2 s",
           "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/step-15.png"
         },
         {
-          "action": "press End",
+          "action": "wait 1.5 s",
           "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/step-16.png"
         },
         {
-          "action": "press Enter",
+          "action": "click “Remove”",
           "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/step-17.png"
         },
         {
-          "action": "click “Home”",
+          "action": "click “Remove”",
           "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/step-18.png"
         },
         {
-          "action": "press Enter",
+          "action": "click “Save”",
           "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/step-19.png"
         },
         {
-          "action": "click “Up Path”",
+          "action": "wait 1.5 s",
           "file": "04-a-folder-added-in-settings-is-indexed-along-with-the-home-fo/step-20.png"
         }
       ]
