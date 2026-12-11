@@ -111,7 +111,7 @@ function thumb(e) {
   return { x: Math.round(e.x + 10 + f * (e.w - 20)), y: Math.round(e.y + e.h / 2) };
 }
 function dress(el, e) {
-  if (el.tagName === "INPUT" && el.type === "range") { el.ail = e; if (document.activeElement !== el) el.value = e.value.now; }
+  if (el.tagName === "INPUT" && el.type === "range") { el.ail = e; el.value = e.value.now; }
   else if (el.tagName === "INPUT" || el.tagName === "TEXTAREA") { if (document.activeElement !== el) el.value = e.text ?? ""; }
   else if (el.tagName === "P") el.textContent = e.name || e.text;
   if (el.tagName !== "P" && el.tagName !== "SECTION") { if (e.name) el.setAttribute("aria-label", e.name); else el.removeAttribute("aria-label"); }
@@ -161,6 +161,7 @@ function render(elements) {
         const f = (Number(el.value) - el.ail.value.min) / ((el.ail.value.max - el.ail.value.min) || 1);
         const from = thumb(el.ail);
         send("/api/mouse", { action: "drag", ...from, toX: Math.round(el.ail.x + 10 + f * (el.ail.w - 20)), toY: from.y });
+        keyed = el; // the drag gave it the keyboard
       });
 
     } else if (WINDOWS.has(e.role)) {
@@ -234,7 +235,9 @@ const SCALE = __SCALE__;
 const at = (ev) => { const r = overlay.getBoundingClientRect(); return { x: Math.round((ev.clientX - r.left) / SCALE), y: Math.round((ev.clientY - r.top) / SCALE) }; };
 const desktop = document.getElementById("desktop");
 const rightNext = document.getElementById("rightNext");
+let keyed = null; // the slider the last key went to; a click anywhere else takes the keyboard from it
 desktop.addEventListener("click", (ev) => {
+  keyed = null;
   if (ev.detail > 1) return;
   ev.preventDefault();
   const right = rightNext.checked;
@@ -253,8 +256,11 @@ for (const type of ["keydown", "keyup"]) document.addEventListener(type, (ev) =>
   if (local(ev.target)) return;
   ev.preventDefault();
   if (type === "keydown" && ev.repeat) return;
-  // A key on a slider goes to it: a click on its thumb gives it the keyboard first.
-  if (type === "keydown" && ev.target instanceof HTMLInputElement && ev.target.type === "range" && ev.target.ail) send("/api/mouse", { action: "click", ...thumb(ev.target.ail) });
+  // A key on a slider goes to it: a click on its thumb gives it the keyboard first, unless it has the keyboard
+  // already (a click on where the thumb was a step ago would move it back).
+  const sl = ev.target instanceof HTMLInputElement && ev.target.type === "range" && ev.target.ail ? ev.target : null;
+  if (type === "keydown" && sl && keyed !== sl && !sl.ail.states.includes("focused")) send("/api/mouse", { action: "click", ...thumb(sl.ail) });
+  if (type === "keydown") keyed = sl;
   send("/api/key", { type: type === "keydown" ? "down" : "up", code: ev.code, key: ev.key, ctrl: ev.ctrlKey, alt: ev.altKey, meta: ev.metaKey });
 }, true);
 
