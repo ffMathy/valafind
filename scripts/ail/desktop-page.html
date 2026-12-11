@@ -17,6 +17,11 @@
   #overlay input[type=range] { opacity: 0; }
   /* A text box's placeholder or caret is drawn over it, but can't be inside an input: the box stays on top. */
   #overlay input, #overlay textarea { z-index: 2; }
+  /* A window's box never takes the pointer itself, only what is in it: a window that overlaps another (the
+     launcher reaching over the panel) does not hide its elements. The panel lies under the apps' windows. */
+  #overlay section { pointer-events: none; z-index: 1; }
+  #overlay section :not(section) { pointer-events: auto; }
+  #overlay section.panel { z-index: 0; }
   #wait { position: absolute; inset: 0; display: none; place-items: center; color: #ddd; font-size: 16px; background: #222; }
   #tools { width: 1024px; height: 64px; box-sizing: border-box; padding: 4px 8px; background: #e8e8e8; color: #222;
     border-top: 1px solid #999; display: grid; grid-template-rows: 28px 28px; gap: 2px; }
@@ -129,6 +134,7 @@ function render(elements) {
       el = document.createElement("section");
       el.setAttribute("role", e.role === "dialog" || e.role === "alert" ? e.role : "region");
       el.setAttribute("aria-label", `Window: ${e.name || e.app || "untitled"}`);
+      if (e.app === "xfce4-panel") el.className = "panel";
     } else if (TEXTS.has(e.role) || (!ROLES[e.role] && !e.name)) {
       if (!e.name && !e.text) continue;
       el = document.createElement("p");

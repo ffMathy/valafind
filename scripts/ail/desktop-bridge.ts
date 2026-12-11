@@ -382,7 +382,9 @@ async function serve(req: Request): Promise<Response> {
       const env: Record<string, string> = { ...slot.env, AIL_STATE: join(slot.dir, "state"), AIL_ROOT: root };
       inputs.forEach((v, i) => { env[`INPUT${i + 1}`] = v; });
       const r = sh(tool.run, env, 60000);
-      slot.status = `${tool.name}: ${r.ok ? "done" : "failed"}${r.out ? ` (${r.out.split("\n").slice(-2).join(" ").slice(0, 160)})` : ""}`;
+      // All of what the tool said, line after line: what it found out is often several lines (the clipboard's files).
+      const said = r.out.split("\n").map((l) => l.trim()).filter(Boolean).join(" · ");
+      slot.status = `${tool.name}: ${r.ok ? "done" : "failed"}${said ? ` (${said.length > 1200 ? `${said.slice(0, 1200)}…` : said})` : ""}`;
       slot.shot = null;
       slot.version++;
       return json({ ok: r.ok, out: r.out });
