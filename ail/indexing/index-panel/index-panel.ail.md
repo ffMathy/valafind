@@ -16,8 +16,8 @@ node IndexPanel : view   level: 2-experience
       Then the "Index" panel shows the tabs "Phase 1 · Frequently used" and "Phase 2 · Home folder" with a percentage,
         the state "Indexing in the background" with the CPU and Disk meters
     Scenario: the panel gives way to "Up to date"
-      Given the panel shows while files are indexed
-      When the last file is done
+      Given the user saved a handful of new notes (such as 5), and the panel shows while they are indexed
+      When the last of them is done (a minute or two; keep the search box empty, or indexing holds back)
       Then the panel is gone and the footer reads "Up to date"
     Scenario: pausing shows in the panel
       When the user chooses "Pause indexing" in the launcher's menu
