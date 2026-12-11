@@ -8,6 +8,8 @@ node WhatGetsIndexed : flow   level: 2-experience
   why   The index should hold the user's own files and nothing else: installed packages, version control, build
         output and caches would bury real results and cost hours of indexing.   <- Indexing
   what
+    Whether a file is found is read from the launcher's list; opening a result hides the launcher, and Ctrl+Alt+Space
+      (or a click on the tray icon) shows it again.
     Scenario: a file saved anywhere in the home folder is found
       Given a file "Recipes/<id>/pancakes-<id>.txt" in the home folder that says "a recipe for blueberry pancakes"
       When the user searches for "blueberry pancakes recipe"
