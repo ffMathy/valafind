@@ -1,6 +1,6 @@
 # IndexPanel · pausing shows in the panel
 
-✅ **Holds.** After choosing "Pause indexing" in the Main menu, the Index panel's state reads "Paused by you" (with an amber dot) and Phase 2's caption reads "7 of 9 · paused", which ends with "· paused".
+✅ **Holds.** After choosing "Pause indexing" in the main menu, the Index panel's state reads "Paused by you" and the Phase 2 · Home folder tab's caption reads "0 of 0 · paused", which ends in "· paused".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,38 +14,47 @@ Then the state reads "Paused by you" and Phase 2's caption ends "· paused"
 
 **Test data**
 
-- chose “Save many text files” in “Tool to run”
-- typed “Notes” into “Folder in the home folder, such as Notes”
-- typed “300” into “How many, such as 200”
-- 300 new text notes saved in ~/Notes so the Index panel shows while they are indexed
+- nothing typed or made beyond what the steps below show
 
-**Steps** (8)
+**Steps** (12)
 
 _Each screen is the app just before the agent's action, or what it showed while the agent watched._
 
 1. before: click “Main menu”<br>
    <img src="step-01.png" width="320" alt="step 1: before: click “Main menu”">
 
-2. before: choose “Save many text files” in “Tool to run”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: choose “Save many text files” in “Tool to run”">
+2. 👁 watched, 0.6 s after click “Main menu”<br>
+   <img src="step-02.png" width="320" alt="step 2: 👁 watched, 0.6 s after click “Main menu”">
 
-3. before: type “Notes” into “Folder in the home folder, such as Notes”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: type “Notes” into “Folder in the home folder, such as Notes”">
+3. 👁 watched, 1.1 s after click “Main menu”<br>
+   <img src="step-03.png" width="320" alt="step 3: 👁 watched, 1.1 s after click “Main menu”">
 
-4. before: type “300” into “How many, such as 200”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “300” into “How many, such as 200”">
+4. 👁 watched, 1.6 s after click “Main menu”<br>
+   <img src="step-04.png" width="320" alt="step 4: 👁 watched, 1.6 s after click “Main menu”">
 
-5. before: click “Run tool”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: click “Run tool”">
+5. before: click “Main menu”<br>
+   <img src="step-05.png" width="320" alt="step 5: before: click “Main menu”">
 
-6. before: wait 2 s<br>
-   <img src="step-06.png" width="320" alt="step 6: before: wait 2 s">
+6. 👁 watched, 0.3 s after click “Main menu”<br>
+   <img src="step-06.png" width="320" alt="step 6: 👁 watched, 0.3 s after click “Main menu”">
 
-7. before: click “Pause indexing”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Pause indexing”">
+7. 👁 watched, 0.6 s after click “Main menu”<br>
+   <img src="step-07.png" width="320" alt="step 7: 👁 watched, 0.6 s after click “Main menu”">
 
-8. before: click “Pause indexing”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: click “Pause indexing”">
+8. 👁 watched, click “Pause indexing”<br>
+   <img src="step-08.png" width="320" alt="step 8: 👁 watched, click “Pause indexing”">
+
+9. 👁 watched, 0.5 s after click “Pause indexing”<br>
+   <img src="step-09.png" width="320" alt="step 9: 👁 watched, 0.5 s after click “Pause indexing”">
+
+10. 👁 watched, 1 s after click “Pause indexing”<br>
+   <img src="step-10.png" width="320" alt="step 10: 👁 watched, 1 s after click “Pause indexing”">
+
+11. 👁 watched, 1.5 s after click “Pause indexing”<br>
+   <img src="step-11.png" width="320" alt="step 11: 👁 watched, 1.5 s after click “Pause indexing”">
+
+12. 👁 watched, 2 s after click “Pause indexing”<br>
+   <img src="step-12.png" width="320" alt="step 12: 👁 watched, 2 s after click “Pause indexing”">
 
 **The screen it ended on**
 

@@ -1,6 +1,6 @@
 # LauncherMessages · the hint
 
-✅ **Holds.** The search box is blank and the status reads "Up to date". The list's card shows "Search your files by meaning", then "Describe what you are looking for in your own words — “the lease where we negotiated the deposit”. Everything runs on this computer.", then "Summon Valafind from anywhere with Ctrl+Alt+Space.", which is exactly what the scenario requires.
+✅ **Holds.** With the search box blank and the status reading "Up to date", the list's card shows "Search your files by meaning", then "Describe what you are looking for in your own words — “the lease where we negotiated the deposit”. Everything runs on this computer.", then "Summon Valafind from anywhere with Ctrl+Alt+Space."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

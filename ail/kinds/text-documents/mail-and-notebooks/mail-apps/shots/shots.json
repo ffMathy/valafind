@@ -1,0 +1,295 @@
+{
+  "node": "MailApps",
+  "shots": [
+    {
+      "test": "a message in Thunderbird is found",
+      "dir": "01-a-message-in-thunderbird-is-found",
+      "file": "01-a-message-in-thunderbird-is-found/final.png",
+      "doc": "01-a-message-in-thunderbird-is-found/README.md",
+      "ok": false,
+      "why": "not decided after 30 actions",
+      "data": [
+        "chose “Save a long text file” in “Tool to run”",
+        "chose “Save a text file” in “Tool to run”",
+        "typed “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as Docume…”",
+        "typed “From - Tue Dec 08 09:00:00 2026\nSubject…” into “Contents”",
+        "typed “when do I see the dentist” into “Search files by meaning”",
+        "chose “Show a file of the home folder” in “Tool to run”",
+        "typed “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as .confi…”",
+        "chose “Restart Valafind” in “Tool to run”",
+        "chose “List the home folder” in “Tool to run”"
+      ],
+      "steps": [
+        {
+          "action": "choose “Save a long text file” in “Tool to run”",
+          "file": "01-a-message-in-thunderbird-is-found/step-01.png"
+        },
+        {
+          "action": "choose “Save a text file” in “Tool to run”",
+          "file": "01-a-message-in-thunderbird-is-found/step-02.png"
+        },
+        {
+          "action": "type “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as Docume…”",
+          "file": "01-a-message-in-thunderbird-is-found/step-03.png"
+        },
+        {
+          "action": "type “From - Tue Dec 08 09:00:00 2026\nSubject…” into “Contents”",
+          "file": "01-a-message-in-thunderbird-is-found/step-04.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-a-message-in-thunderbird-is-found/step-05.png"
+        },
+        {
+          "action": "type “when do I see the dentist” into “Search files by meaning”",
+          "file": "01-a-message-in-thunderbird-is-found/step-06.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "01-a-message-in-thunderbird-is-found/step-07.png"
+        },
+        {
+          "action": "type “when do I see the dentist” into “Search files by meaning”",
+          "file": "01-a-message-in-thunderbird-is-found/step-08.png"
+        },
+        {
+          "action": "choose “Show a file of the home folder” in “Tool to run”",
+          "file": "01-a-message-in-thunderbird-is-found/step-09.png"
+        },
+        {
+          "action": "type “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as .confi…”",
+          "file": "01-a-message-in-thunderbird-is-found/step-10.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-a-message-in-thunderbird-is-found/step-11.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "01-a-message-in-thunderbird-is-found/step-12.png"
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "01-a-message-in-thunderbird-is-found/step-13.png"
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "01-a-message-in-thunderbird-is-found/step-14.png"
+        },
+        {
+          "action": "click “Cancel”",
+          "file": "01-a-message-in-thunderbird-is-found/step-15.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "01-a-message-in-thunderbird-is-found/step-16.png"
+        },
+        {
+          "action": "choose “Restart Valafind” in “Tool to run”",
+          "file": "01-a-message-in-thunderbird-is-found/step-17.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-a-message-in-thunderbird-is-found/step-18.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "01-a-message-in-thunderbird-is-found/step-19.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "01-a-message-in-thunderbird-is-found/step-20.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "01-a-message-in-thunderbird-is-found/step-21.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "01-a-message-in-thunderbird-is-found/step-22.png"
+        },
+        {
+          "action": "choose “List the home folder” in “Tool to run”",
+          "file": "01-a-message-in-thunderbird-is-found/step-23.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-a-message-in-thunderbird-is-found/step-24.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "01-a-message-in-thunderbird-is-found/step-25.png"
+        }
+      ]
+    },
+    {
+      "test": "Thunderbird's newest message comes first",
+      "dir": "02-thunderbird-s-newest-message-comes-first",
+      "file": "02-thunderbird-s-newest-message-comes-first/final.png",
+      "doc": "02-thunderbird-s-newest-message-comes-first/README.md",
+      "ok": false,
+      "why": "Searching \"chess competition\" shows \"0 results\" and \"No matching files\", under All and under the Mail filter. The scenario says the Inbox is listed with a passage starting \"Subject:\" that holds the code. Setup was confirmed: the Inbox file is on disk with the fence message and then the newer \"Chess tournament\" message holding CHX-4821, the home folder is indexed, and the status reads \"Up to date\".",
+      "data": [
+        "typed “.thunderbird/k3x9q2.default-release/Mai…” into “Path in the home folder, such as Docume…”",
+        "typed “From - Mon Dec 07 10:00:00 2026\nSubject…” into “Contents”",
+        "typed “chess competition” into “Search files by meaning”",
+        "chose “Show a file of the home folder” in “Tool to run”",
+        "typed “.thunderbird/k3x9q2.default-release/Mai…” into “Path in the home folder, such as .confi…”",
+        "a Thunderbird Inbox at ~/.thunderbird/k3x9q2.default-release/Mail/Local Folders/Inbox with two messages: \"Fence painting\" (Mon 07 Dec 2026, \"We should paint the fence green this weekend.\") and then the newer \"Chess tournament\" (Tue 08 Dec 2026, \"The chess tournament CHX-4821 starts at noon.\")"
+      ],
+      "steps": [
+        {
+          "action": "type “.thunderbird/k3x9q2.default-release/Mai…” into “Path in the home folder, such as Docume…”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-01.png"
+        },
+        {
+          "action": "type “From - Mon Dec 07 10:00:00 2026\nSubject…” into “Contents”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-03.png"
+        },
+        {
+          "action": "type “chess competition” into “Search files by meaning”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-04.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-05.png"
+        },
+        {
+          "action": "choose “Show a file of the home folder” in “Tool to run”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-06.png"
+        },
+        {
+          "action": "type “.thunderbird/k3x9q2.default-release/Mai…” into “Path in the home folder, such as .confi…”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-07.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-08.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-09.png"
+        },
+        {
+          "action": "type “chess competition” into “Search files by meaning”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-10.png"
+        },
+        {
+          "action": "1 s after type “chess competition” into “Search files by meaning”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after type “chess competition” into “Search files by meaning”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after type “chess competition” into “Search files by meaning”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "click “Main menu”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "click “Cancel”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-15.png"
+        },
+        {
+          "action": "click “Cancel”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-16.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-17.png"
+        },
+        {
+          "action": "type “chess competition” into “Search files by meaning”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-18.png"
+        },
+        {
+          "action": "1 s after type “chess competition” into “Search files by meaning”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after type “chess competition” into “Search files by meaning”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after type “chess competition” into “Search files by meaning”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "click “Mail”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-22.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "a message in Evolution is found, and the rest of its folders are not read",
+      "dir": "03-a-message-in-evolution-is-found-and-the-rest-of-its-folders-",
+      "file": "03-a-message-in-evolution-is-found-and-the-rest-of-its-folders-/final.png",
+      "doc": "03-a-message-in-evolution-is-found-and-the-rest-of-its-folders-/README.md",
+      "ok": true,
+      "why": "Searching \"who repairs the kitchen sink\" lists 1 result: the Evolution message ~/.local/share/evolution/mail/local/cur/1765400000.M1P1.desktop:2,S. Its passage reads \"Subject: Sink repair visit … The plumber K7Q4PLM comes on Friday to fix the sink.\" The settings.ini next to it, which holds Z9W2XRT, is not listed. Z9W2XRT appears nowhere in Valafind's list, Why it matched or Preview. The index shows \"Up to date\".",
+      "data": [
+        "typed “.local/share/evolution/mail/local/cur/1…” into “Path in the home folder, such as Docume…”",
+        "typed “From: Joe Plumbing <joe@plumbers.exampl…” into “Contents”",
+        "typed “.local/share/evolution/mail/local/setti…” into “Path in the home folder, such as Docume…”",
+        "typed “[Settings]\nNote=Kitchen sink repair sch…” into “Contents”",
+        "typed “who repairs the kitchen sink” into “Search files by meaning”",
+        "an Evolution local Inbox message ~/.local/share/evolution/mail/local/cur/1765400000.M1P1.desktop:2,S, \"Sink repair visit\" from Joe Plumbing, saying \"The plumber K7Q4PLM comes on Friday to fix the sink.\"",
+        "an Evolution settings file ~/.local/share/evolution/mail/local/settings.ini saying \"Kitchen sink repair schedule Z9W2XRT\""
+      ],
+      "steps": [
+        {
+          "action": "type “.local/share/evolution/mail/local/cur/1…” into “Path in the home folder, such as Docume…”",
+          "file": "03-a-message-in-evolution-is-found-and-the-rest-of-its-folders-/step-01.png"
+        },
+        {
+          "action": "type “From: Joe Plumbing <joe@plumbers.exampl…” into “Contents”",
+          "file": "03-a-message-in-evolution-is-found-and-the-rest-of-its-folders-/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-a-message-in-evolution-is-found-and-the-rest-of-its-folders-/step-03.png"
+        },
+        {
+          "action": "type “.local/share/evolution/mail/local/setti…” into “Path in the home folder, such as Docume…”",
+          "file": "03-a-message-in-evolution-is-found-and-the-rest-of-its-folders-/step-04.png"
+        },
+        {
+          "action": "type “[Settings]\nNote=Kitchen sink repair sch…” into “Contents”",
+          "file": "03-a-message-in-evolution-is-found-and-the-rest-of-its-folders-/step-05.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-a-message-in-evolution-is-found-and-the-rest-of-its-folders-/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-a-message-in-evolution-is-found-and-the-rest-of-its-folders-/step-07.png"
+        },
+        {
+          "action": "type “who repairs the kitchen sink” into “Search files by meaning”",
+          "file": "03-a-message-in-evolution-is-found-and-the-rest-of-its-folders-/step-08.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "03-a-message-in-evolution-is-found-and-the-rest-of-its-folders-/step-09.png"
+        }
+      ]
+    }
+  ]
+}

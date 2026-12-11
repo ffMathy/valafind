@@ -1,6 +1,6 @@
 # IndexPanel · the panel shows while new files are indexed
 
-✅ **Holds.** With the search box empty, the launcher shows the "Index" panel. It has the tabs "Phase 1 · Frequently used" (0 of 0 · done) and "Phase 2 · Home folder" (11 of 13 · indexing, "Now", 84%). The state reads "Indexing in the background" with a green dot, followed by the CPU meter (65%) and the Disk meter (0.6 MB/s).
+✅ **Holds.** With the launcher opened by Ctrl+Alt+Space and nothing typed, the "Index" panel shows two tabs. One is "Phase 1 · Frequently used" ("0 of 0 · done"). The other is "Phase 2 · Home folder" ("10 of 12 · indexing", marked "Now" with "83%"). The state reads "Indexing in the background" after a green dot. The CPU meter reads 62% and the Disk meter 0.5 MB/s, each a progress bar. Caveat: I did not see the app say "Up to date" before saving the notes, so that part of the Given was assumed, not seen. Phase 2 counts only 12 files so far against the 300 notes saved, which the scenario does not check.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,7 +20,7 @@ the state "Indexing in the background" with the CPU and Disk meters
 - typed “Notes” into “Folder in the home folder, such as Notes”
 - typed “300” into “How many, such as 200”
 - typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
-- 300 new text notes saved in ~/Notes with the 'Save many text files' desktop tool
+- 300 new text notes saved in ~/Notes with the "Save many text files" tool
 
 **Steps** (8)
 
@@ -47,8 +47,8 @@ _Each screen is the app just before the agent's action, or what it showed while 
 7. before: click “Tap”<br>
    <img src="step-07.png" width="320" alt="step 7: before: click “Tap”">
 
-8. before: wait 1.5 s<br>
-   <img src="step-08.png" width="320" alt="step 8: before: wait 1.5 s">
+8. before: wait 1 s<br>
+   <img src="step-08.png" width="320" alt="step 8: before: wait 1 s">
 
 **The screen it ended on**
 

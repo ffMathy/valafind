@@ -7,95 +7,94 @@
       "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/final.png",
       "doc": "01-a-question-finds-files-of-every-kind-by-what-they-hold/README.md",
       "ok": true,
-      "why": "Each search put the file that holds the answer first. \"looking after the vegetable garden\": item-c.txt (the tomato note) 0.65, above item-a.wav 0.58 and item-b.png 0.54. \"a red circle\": item-b.png (red circle picture) 0.76, above item-c.txt 0.64 and item-a.wav 0.60. \"a weather forecast\": item-a.wav (forecast recording) 0.76, above item-c.txt 0.59 and item-b.png 0.59. The file names say nothing about what the files hold.",
+      "why": "All three searches put the right file first. \"looking after the vegetable garden\" listed item-a.txt (the note) 0.67 above item-c.wav 0.58 and item-b.png 0.54. \"a red circle\" listed item-b.png (the picture) 0.76 above item-a.txt 0.65 and item-c.wav 0.59. \"a weather forecast\" now lists item-c.wav (the recording) 0.76 above item-a.txt 0.61 and item-b.png 0.59. The names item-a/b/c say nothing about what the files hold.",
       "data": [
-        "chose “Make a recording” in “Tool to run”",
-        "typed “Music/item-a.wav” into “Path in the home folder, such as Music/…”",
-        "typed “the forecast” into “What it holds: a steady tone, the forec…”",
+        "typed “Documents/item-a.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Remember to water the tomato plants eve…” into “Contents”",
         "chose “Save a picture” in “Tool to run”",
         "typed “Pictures/item-b.png” into “Path in the home folder, such as Pictur…”",
         "typed “a red circle” into “What it shows: a red circle, a blue squ…”",
-        "chose “Save a text file” in “Tool to run”",
-        "typed “Documents/item-c.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Remember to water the tomato plants eve…” into “Contents”",
+        "chose “Make a recording” in “Tool to run”",
+        "typed “Music/item-c.wav” into “Path in the home folder, such as Music/…”",
+        "typed “the forecast” into “What it holds: a steady tone, the forec…”",
         "typed “looking after the vegetable garden” into “Search files by meaning”",
         "typed “a red circle” into “Search files by meaning”",
         "typed “a weather forecast” into “Search files by meaning”",
-        "a recording ~/Music/item-a.wav of a weather forecast being read out (Make a recording, 'the forecast')",
-        "a picture ~/Pictures/item-b.png of a red circle",
-        "a note ~/Documents/item-c.txt saying \"Remember to water the tomato plants every morning before work.\""
+        "~/Documents/item-a.txt, a note saying \"Remember to water the tomato plants every morning before work.\"",
+        "~/Pictures/item-b.png, a picture of a red circle",
+        "~/Music/item-c.wav, a recording of a weather forecast read out"
       ],
       "steps": [
         {
-          "action": "choose “Make a recording” in “Tool to run”",
+          "action": "type “Documents/item-a.txt” into “Path in the home folder, such as Docume…”",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-01.png"
         },
         {
-          "action": "type “Music/item-a.wav” into “Path in the home folder, such as Music/…”",
+          "action": "type “Remember to water the tomato plants eve…” into “Contents”",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-02.png"
         },
         {
-          "action": "type “the forecast” into “What it holds: a steady tone, the forec…”",
+          "action": "click “Run tool”",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-03.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "choose “Save a picture” in “Tool to run”",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-04.png"
         },
         {
-          "action": "choose “Save a picture” in “Tool to run”",
+          "action": "type “Pictures/item-b.png” into “Path in the home folder, such as Pictur…”",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-05.png"
         },
         {
-          "action": "type “Pictures/item-b.png” into “Path in the home folder, such as Pictur…”",
+          "action": "type “a red circle” into “What it shows: a red circle, a blue squ…”",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-06.png"
         },
         {
-          "action": "type “a red circle” into “What it shows: a red circle, a blue squ…”",
+          "action": "click “Run tool”",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-07.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "wait 2 s",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-08.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "choose “Make a recording” in “Tool to run”",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-09.png"
         },
         {
-          "action": "choose “Save a text file” in “Tool to run”",
+          "action": "type “Music/item-c.wav” into “Path in the home folder, such as Music/…”",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-10.png"
         },
         {
-          "action": "type “Documents/item-c.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “the forecast” into “What it holds: a steady tone, the forec…”",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-11.png"
         },
         {
-          "action": "type “Remember to water the tomato plants eve…” into “Contents”",
+          "action": "click “Run tool”",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-12.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "wait 2 s",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-13.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "wait 3 s",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-14.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "wait 1.5 s",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-15.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "type “a red circle” into “Search files by meaning”",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-16.png"
         },
         {
-          "action": "type “a weather forecast” into “Search files by meaning”",
+          "action": "wait 1.5 s",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-17.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "wait 1.5 s",
           "file": "01-a-question-finds-files-of-every-kind-by-what-they-hold/step-18.png"
         }
       ]

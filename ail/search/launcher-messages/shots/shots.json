@@ -7,7 +7,7 @@
       "file": "01-the-hint/final.png",
       "doc": "01-the-hint/README.md",
       "ok": true,
-      "why": "The search box is blank and the status reads \"Up to date\". The list's card shows \"Search your files by meaning\", then \"Describe what you are looking for in your own words — “the lease where we negotiated the deposit”. Everything runs on this computer.\", then \"Summon Valafind from anywhere with Ctrl+Alt+Space.\", which is exactly what the scenario requires."
+      "why": "With the search box blank and the status reading \"Up to date\", the list's card shows \"Search your files by meaning\", then \"Describe what you are looking for in your own words — “the lease where we negotiated the deposit”. Everything runs on this computer.\", then \"Summon Valafind from anywhere with Ctrl+Alt+Space.\""
     },
     {
       "test": "nothing matched",
@@ -15,18 +15,38 @@
       "file": "02-nothing-matched/final.png",
       "doc": "02-nothing-matched/README.md",
       "ok": true,
-      "why": "With the Images filter chosen, searching \"the lease where we negotiated the deposit\" returned nothing that passes the filter. The list shows \"No matching files\" and \"Try describing it differently, pick another filter, or wait for indexing to cover more of your files.\" The heading row above still reads \"0 results · 450 ms\".",
+      "why": "With the Images filter chosen (highlighted) and \"tractor parts for the workshop\" searched, the list shows \"No matching files\" and \"Try describing it differently, pick another filter, or wait for indexing to cover more of your files.\" The heading row above it still reads \"0 results · 405 ms\", the \"0 results · … ms\" form the spec describes.",
       "data": [
-        "typed “the lease where we negotiated the depos…” into “Search files by meaning”"
+        "typed “tractor parts for the workshop” into “Search files by meaning”"
       ],
       "steps": [
         {
-          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "click “Images”",
           "file": "02-nothing-matched/step-01.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "type “tractor parts for the workshop” into “Search files by meaning”",
           "file": "02-nothing-matched/step-02.png"
+        },
+        {
+          "action": "0.5 s after type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "02-nothing-matched/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "02-nothing-matched/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "02-nothing-matched/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "wait 3 s",
+          "file": "02-nothing-matched/step-06.png",
+          "watched": true
         }
       ]
     },
@@ -36,16 +56,15 @@
       "file": "03-a-search-on-the-way-from-the-hint/final.png",
       "doc": "03-a-search-on-the-way-from-the-hint/README.md",
       "ok": true,
-      "why": "Before typing, the hint showed the title \"Search your files by meaning\". After typing the question, the watched screens from 2.0 s to 3.0 s show the hint's title reading \"Searching…\" while no results had come. Then the list showed \"3 results · 300 ms\" with lease-notes.txt first, and the hint was gone.",
+      "why": "Before typing, the list showed the hint titled \"Search your files by meaning\". After typing the question, the hint's title read \"Searching…\" from about 1.8 s to 2.6 s, with the hint lines still under it. At 2.8 s the results arrived (\"2 results · 348 ms\": lease-notes.txt 0.87, garden-plan.txt 0.58) and replaced the hint.",
       "data": [
         "typed “Documents/lease-notes.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Lease notes: we negotiated the deposit …” into “Contents”",
-        "chose “Save many text files” in “Tool to run”",
-        "typed “Notes” into “Folder in the home folder, such as Notes”",
-        "typed “5” into “How many, such as 200”",
+        "typed “Notes on the apartment lease: we negoti…” into “Contents”",
+        "typed “Documents/garden-plan.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Garden plan for spring: tomatoes along …” into “Contents”",
         "typed “the lease where we negotiated the depos…” into “Search files by meaning”",
-        "~/Documents/lease-notes.txt containing \"Lease notes: we negotiated the deposit down to one month of rent with the landlord.\"",
-        "5 notes saved in ~/Notes (note-1.txt … note-5.txt)"
+        "~/Documents/lease-notes.txt: notes on the apartment lease where the deposit was negotiated",
+        "~/Documents/garden-plan.txt: a spring garden plan"
       ],
       "steps": [
         {
@@ -53,7 +72,7 @@
           "file": "03-a-search-on-the-way-from-the-hint/step-01.png"
         },
         {
-          "action": "type “Lease notes: we negotiated the deposit …” into “Contents”",
+          "action": "type “Notes on the apartment lease: we negoti…” into “Contents”",
           "file": "03-a-search-on-the-way-from-the-hint/step-02.png"
         },
         {
@@ -61,98 +80,94 @@
           "file": "03-a-search-on-the-way-from-the-hint/step-03.png"
         },
         {
-          "action": "choose “Save many text files” in “Tool to run”",
+          "action": "type “Documents/garden-plan.txt” into “Path in the home folder, such as Docume…”",
           "file": "03-a-search-on-the-way-from-the-hint/step-04.png"
         },
         {
-          "action": "type “Notes” into “Folder in the home folder, such as Notes”",
+          "action": "type “Garden plan for spring: tomatoes along …” into “Contents”",
           "file": "03-a-search-on-the-way-from-the-hint/step-05.png"
         },
         {
-          "action": "type “5” into “How many, such as 200”",
+          "action": "click “Run tool”",
           "file": "03-a-search-on-the-way-from-the-hint/step-06.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-07.png"
         },
         {
-          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-08.png"
+          "action": "0.2 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-08.png",
+          "watched": true
         },
         {
-          "action": "0.2 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "0.4 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-09.png",
           "watched": true
         },
         {
-          "action": "0.5 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "0.6 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-10.png",
           "watched": true
         },
         {
-          "action": "0.7 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "0.8 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-11.png",
           "watched": true
         },
         {
-          "action": "0.8 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "1 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-12.png",
           "watched": true
         },
         {
-          "action": "1.1 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "1.2 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-13.png",
           "watched": true
         },
         {
-          "action": "1.2 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "1.5 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-14.png",
           "watched": true
         },
         {
-          "action": "1.5 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "1.6 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-15.png",
           "watched": true
         },
         {
-          "action": "1.6 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "1.8 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-16.png",
           "watched": true
         },
         {
-          "action": "1.8 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "2 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-17.png",
           "watched": true
         },
         {
-          "action": "2 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "2.2 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-18.png",
           "watched": true
         },
         {
-          "action": "2.2 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "2.4 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-19.png",
           "watched": true
         },
         {
-          "action": "2.4 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "2.6 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-20.png",
           "watched": true
         },
         {
-          "action": "2.6 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "2.8 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-21.png",
           "watched": true
         },
         {
-          "action": "2.8 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-22.png",
-          "watched": true
-        },
-        {
           "action": "3 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-23.png",
+          "file": "03-a-search-on-the-way-from-the-hint/step-22.png",
           "watched": true
         }
       ]

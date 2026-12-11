@@ -1,6 +1,6 @@
 # Indexing · a file saved in the home folder can be found by meaning, one in a skipped folder cannot
 
-✅ **Holds.** With the footer reading "Up to date", searching "breakfast with syrup" shows "1 result · 390 ms". The single entry is pancakes.txt in ~/Recipes (score 0.72). The ~/code/app/node_modules/pancakes.txt copy is not among the results.
+✅ **Holds.** After both files were saved and the footer read "Up to date", searching "breakfast with syrup" shows "1 result · 407 ms": pancakes.txt in ~/Recipes (match 0.72). The node_modules copy is not listed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,12 +20,11 @@ Then there is "1 result", pancakes.txt in ~/Recipes
 - typed “Recipes/pancakes.txt” into “Path in the home folder, such as Docume…”
 - typed “Pancakes: mix flour, eggs and milk, the…” into “Contents”
 - typed “code/app/node_modules/pancakes.txt” into “Path in the home folder, such as Docume…”
-- chose “List the home folder” in “Tool to run”
 - typed “breakfast with syrup” into “Search files by meaning”
 - ~/Recipes/pancakes.txt reading "Pancakes: mix flour, eggs and milk, then fry them in butter and serve with maple syrup."
 - ~/code/app/node_modules/pancakes.txt with the same text
 
-**Steps** (11)
+**Steps** (7)
 
 _Each screen is the app just before the agent's action, or what it showed while the agent watched._
 
@@ -44,23 +43,11 @@ _Each screen is the app just before the agent's action, or what it showed while 
 5. before: click “Run tool”<br>
    <img src="step-05.png" width="320" alt="step 5: before: click “Run tool”">
 
-6. before: choose “List the home folder” in “Tool to run”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: choose “List the home folder” in “Tool to run”">
+6. before: wait 3 s<br>
+   <img src="step-06.png" width="320" alt="step 6: before: wait 3 s">
 
-7. before: click “Run tool”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Run tool”">
-
-8. before: type “breakfast with syrup” into “Search files by meaning”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: type “breakfast with syrup” into “Search files by meaning”">
-
-9. 👁 watched, 1 s after type “breakfast with syrup” into “Search files by meaning”<br>
-   <img src="step-09.png" width="320" alt="step 9: 👁 watched, 1 s after type “breakfast with syrup” into “Search files by meaning”">
-
-10. 👁 watched, 2 s after type “breakfast with syrup” into “Search files by meaning”<br>
-   <img src="step-10.png" width="320" alt="step 10: 👁 watched, 2 s after type “breakfast with syrup” into “Search files by meaning”">
-
-11. 👁 watched, 3 s after type “breakfast with syrup” into “Search files by meaning”<br>
-   <img src="step-11.png" width="320" alt="step 11: 👁 watched, 3 s after type “breakfast with syrup” into “Search files by meaning”">
+7. before: wait 2 s<br>
+   <img src="step-07.png" width="320" alt="step 7: before: wait 2 s">
 
 **The screen it ended on**
 

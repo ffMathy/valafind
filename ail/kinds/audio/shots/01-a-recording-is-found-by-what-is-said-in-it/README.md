@@ -1,6 +1,6 @@
 # Audio · a recording is found by what is said in it
 
-✅ **Holds.** Searching "a weather forecast" lists rec_0417.wav (the forecast) first, at 0.76, above rec_0932.wav (the steady tone) at 0.58. The footer reads "Up to date".
+✅ **Holds.** Searching "a weather forecast" lists 2 results: rec_0417.wav (the read-out forecast) first with 0.76, above rec_0932.wav (the steady 440 Hz tone) at 0.58. Neither name says what the file holds, so the forecast was found by what is said in it.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,10 +22,10 @@ Then the forecast is listed above the tone
 - typed “Music/rec_0932.wav” into “Path in the home folder, such as Music/…”
 - typed “a steady tone” into “What it holds: a steady tone, the forec…”
 - typed “a weather forecast” into “Search files by meaning”
-- ~/Music/rec_0417.wav: a WAV recording of the forecast read out
+- ~/Music/rec_0417.wav: a WAV of the weather forecast read out
 - ~/Music/rec_0932.wav: a WAV of 5 seconds of a steady 440 Hz tone
 
-**Steps** (10)
+**Steps** (11)
 
 _Each screen is the app just before the agent's action, or what it showed while the agent watched._
 
@@ -56,8 +56,11 @@ _Each screen is the app just before the agent's action, or what it showed while 
 9. before: wait 5 s<br>
    <img src="step-09.png" width="320" alt="step 9: before: wait 5 s">
 
-10. before: wait 2 s<br>
-   <img src="step-10.png" width="320" alt="step 10: before: wait 2 s">
+10. before: type “a weather forecast” into “Search files by meaning”<br>
+   <img src="step-10.png" width="320" alt="step 10: before: type “a weather forecast” into “Search files by meaning”">
+
+11. before: wait 3 s<br>
+   <img src="step-11.png" width="320" alt="step 11: before: wait 3 s">
 
 **The screen it ended on**
 

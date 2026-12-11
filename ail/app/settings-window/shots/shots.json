@@ -7,59 +7,19 @@
       "file": "01-the-settings-window-shows-every-setting-with-its-current-val/final.png",
       "doc": "01-the-settings-window-shows-every-setting-with-its-current-val/README.md",
       "ok": true,
-      "why": "Settings opened from the tray's \"Settings…\". Top of the window (checked earlier): shortcut \"Ctrl+Alt+Space\" with \"Default: Ctrl+Alt+Space\" under it; \"Your home folder\" with its path and \"Remove\"; Maximum CPU 30%, Maximum disk busy 25%, Maximum GPU 30%; pause on battery switch pressed (on). Now visible: Dimensions reads 768 and the model row reads \"Detected: /home/user/valafind/.ail/desktop/1/state/data/models/embeddinggemma-2\"; Language reads \"System default\"; \"Start Valafind when I log in\" switch is off; \"Install new versions automatically\" switch is on; at the end, Version 1.0.0 and \"Logs: /home/user/valafind/.ail/desktop/1/state/data/logs\" with \"Open log folder\".",
+      "why": "Settings opened from the launcher's settings button. Top of the window (seen in earlier steps): the shortcut reads Ctrl+Alt+Space with \"Default: Ctrl+Alt+Space\" under it; the home folder row has Remove; Maximum CPU reads 30, Maximum disk busy 25, Maximum GPU 30; \"Pause indexing on battery power\" is pressed. Now: Dimensions reads 768; the model row reads \"Detected: /home/user/valafind/.ail/desktop/0/state/data/models/embeddinggemma-2\"; Language reads \"System default\"; \"Start Valafind when I log in\" is off; \"Install new versions automatically\" is pressed (on); Version 1.0.0 and \"Logs: /home/user/valafind/.ail/desktop/0/state/data/logs\" with \"Open log folder\" are the last rows.",
       "steps": [
         {
           "action": "click “Index status and preferences”",
           "file": "01-the-settings-window-shows-every-setting-with-its-current-val/step-01.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "wait 1.5 s",
           "file": "01-the-settings-window-shows-every-setting-with-its-current-val/step-02.png"
         },
         {
-          "action": "click “Page down”",
+          "action": "click “Line down”",
           "file": "01-the-settings-window-shows-every-setting-with-its-current-val/step-03.png"
-        },
-        {
-          "action": "click “Page down”",
-          "file": "01-the-settings-window-shows-every-setting-with-its-current-val/step-04.png"
-        },
-        {
-          "action": "click “Close”",
-          "file": "01-the-settings-window-shows-every-setting-with-its-current-val/step-05.png"
-        },
-        {
-          "action": "click “Tray icon”",
-          "file": "01-the-settings-window-shows-every-setting-with-its-current-val/step-06.png"
-        },
-        {
-          "action": "click “Page down”",
-          "file": "01-the-settings-window-shows-every-setting-with-its-current-val/step-07.png"
-        },
-        {
-          "action": "scroll to “Indexing only while the computer is idle”",
-          "file": "01-the-settings-window-shows-every-setting-with-its-current-val/step-08.png"
-        },
-        {
-          "action": "press End on “Reset”",
-          "file": "01-the-settings-window-shows-every-setting-with-its-current-val/step-09.png"
-        },
-        {
-          "action": "click “Right-click the next click”",
-          "file": "01-the-settings-window-shows-every-setting-with-its-current-val/step-10.png"
-        },
-        {
-          "action": "click “Right-click the next click”",
-          "file": "01-the-settings-window-shows-every-setting-with-its-current-val/step-11.png"
-        },
-        {
-          "action": "click “Page down”",
-          "file": "01-the-settings-window-shows-every-setting-with-its-current-val/step-12.png"
-        },
-        {
-          "action": "press End on “Position”",
-          "file": "01-the-settings-window-shows-every-setting-with-its-current-val/step-13.png"
         }
       ]
     }

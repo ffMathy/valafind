@@ -1,6 +1,6 @@
 # DetailsPane · a picture in the pane
 
-✅ **Holds.** sunset_beach.png is the chosen result (highlighted in the list). The pane shows its header ('sunset_beach.png', '~/Pictures', 'PNG · 7.3 KB · Modified Today 08:05') and the Match row with 0.74. Below that, the picture (a red circle) fills the space between the Match row and the Open / Show in Files / Copy Path buttons. There is no 'Why it matched' heading and no 'Preview' heading or panel.
+✅ **Holds.** With sunset_beach.png chosen (highlighted in the list), the pane shows its header ("sunset_beach.png", "~/Pictures", "PNG · 7.3 KB · Modified Today 08:30"), the Match bar and 0.76. Below that, the picture (a red circle) is shown large, filling the space down to the Open / Show in Files / Copy Path buttons. Neither a "Why it matched" nor a "Preview" heading is shown, on screen or in the accessibility tree.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,10 +17,10 @@ Then the pane shows the picture as large as fits, in place of "Why it matched" a
 - chose “Save a picture” in “Tool to run”
 - typed “Pictures/sunset_beach.png” into “Path in the home folder, such as Pictur…”
 - typed “a red circle” into “What it shows: a red circle, a blue squ…”
+- typed “a picture of a red circle” into “Search files by meaning”
 - typed “a red circle” into “Search files by meaning”
-- typed “red circle” into “Search files by meaning”
 - typed “sunset beach” into “Search files by meaning”
-- a picture ~/Pictures/sunset_beach.png showing a red circle, saved with the desktop tool and indexed (footer 'Up to date') before the search
+- a picture ~/Pictures/sunset_beach.png showing a red circle, saved with the desktop tool and indexed (footer "Up to date")
 
 **Steps** (8)
 
@@ -38,8 +38,8 @@ _Each screen is the app just before the agent's action, or what it showed while 
 4. before: click “Run tool”<br>
    <img src="step-04.png" width="320" alt="step 4: before: click “Run tool”">
 
-5. before: type “a red circle” into “Search files by meaning”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “a red circle” into “Search files by meaning”">
+5. before: type “a picture of a red circle” into “Search files by meaning”<br>
+   <img src="step-05.png" width="320" alt="step 5: before: type “a picture of a red circle” into “Search files by meaning”">
 
 6. before: wait 3 s<br>
    <img src="step-06.png" width="320" alt="step 6: before: wait 3 s">

@@ -7,13 +7,13 @@
       "file": "01-the-panel-shows-while-new-files-are-indexed/final.png",
       "doc": "01-the-panel-shows-while-new-files-are-indexed/README.md",
       "ok": true,
-      "why": "With the search box empty, the launcher shows the \"Index\" panel. It has the tabs \"Phase 1 · Frequently used\" (0 of 0 · done) and \"Phase 2 · Home folder\" (11 of 13 · indexing, \"Now\", 84%). The state reads \"Indexing in the background\" with a green dot, followed by the CPU meter (65%) and the Disk meter (0.6 MB/s).",
+      "why": "With the launcher opened by Ctrl+Alt+Space and nothing typed, the \"Index\" panel shows two tabs. One is \"Phase 1 · Frequently used\" (\"0 of 0 · done\"). The other is \"Phase 2 · Home folder\" (\"10 of 12 · indexing\", marked \"Now\" with \"83%\"). The state reads \"Indexing in the background\" after a green dot. The CPU meter reads 62% and the Disk meter 0.5 MB/s, each a progress bar. Caveat: I did not see the app say \"Up to date\" before saving the notes, so that part of the Given was assumed, not seen. Phase 2 counts only 12 files so far against the 300 notes saved, which the scenario does not check.",
       "data": [
         "chose “Save many text files” in “Tool to run”",
         "typed “Notes” into “Folder in the home folder, such as Notes”",
         "typed “300” into “How many, such as 200”",
         "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-        "300 new text notes saved in ~/Notes with the 'Save many text files' desktop tool"
+        "300 new text notes saved in ~/Notes with the \"Save many text files\" tool"
       ],
       "steps": [
         {
@@ -45,7 +45,7 @@
           "file": "01-the-panel-shows-while-new-files-are-indexed/step-07.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 1 s",
           "file": "01-the-panel-shows-while-new-files-are-indexed/step-08.png"
         }
       ]
@@ -56,13 +56,12 @@
       "file": "02-the-panel-gives-way-to-up-to-date/final.png",
       "doc": "02-the-panel-gives-way-to-up-to-date/README.md",
       "ok": true,
-      "why": "After saving 5 notes in ~/Notes2, the Index panel showed while they were indexed; my step-7 note records this, though those screens are no longer in front of me. Afterwards, with the search box kept empty, the launcher shows no 'Index' panel between the results and the filter chips. The footer reads \"Up to date\" (the paragraph 'Up to date' is in the accessibility tree and shows at the bottom of the window).",
+      "why": "After saving 5 notes, the Index panel showed while they were indexed. Once they were done it is gone: no 'Index' header above the filter chips, and the footer reads 'Up to date' with a check mark. The search box stayed empty throughout.",
       "data": [
         "chose “Save many text files” in “Tool to run”",
         "typed “Notes” into “Folder in the home folder, such as Notes”",
         "typed “5” into “How many, such as 200”",
-        "typed “Notes2” into “Folder in the home folder, such as Notes”",
-        "5 new text notes saved in ~/Notes2 through the desktop tool \"Save many text files\" (and 5 earlier in ~/Notes)"
+        "5 new text notes saved in ~/Notes with the desktop tool 'Save many text files'"
       ],
       "steps": [
         {
@@ -87,7 +86,7 @@
           "watched": true
         },
         {
-          "action": "2 s after click “Run tool”",
+          "action": "2.1 s after click “Run tool”",
           "file": "02-the-panel-gives-way-to-up-to-date/step-06.png",
           "watched": true
         },
@@ -97,7 +96,7 @@
           "watched": true
         },
         {
-          "action": "4.1 s after click “Run tool”",
+          "action": "4 s after click “Run tool”",
           "file": "02-the-panel-gives-way-to-up-to-date/step-08.png",
           "watched": true
         },
@@ -107,121 +106,18 @@
           "watched": true
         },
         {
-          "action": "6 s after click “Run tool”",
+          "action": "wait 1 s",
           "file": "02-the-panel-gives-way-to-up-to-date/step-10.png",
           "watched": true
         },
         {
-          "action": "7 s after click “Run tool”",
+          "action": "5 s after wait 1 s",
           "file": "02-the-panel-gives-way-to-up-to-date/step-11.png",
           "watched": true
         },
         {
-          "action": "8 s after click “Run tool”",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "9 s after click “Run tool”",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "10 s after click “Run tool”",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "wait 3 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-15.png"
-        },
-        {
-          "action": "2 s after wait 3 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after wait 3 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "6 s after wait 3 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "8 s after wait 3 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "type “Notes2” into “Folder in the home folder, such as Notes”",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-21.png"
-        },
-        {
-          "action": "0.8 s after click “Run tool”",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Run tool”",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Run tool”",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "3.3 s after click “Run tool”",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click “Run tool”",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "4.8 s after click “Run tool”",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "5.6 s after click “Run tool”",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "6.4 s after click “Run tool”",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "7.3 s after click “Run tool”",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "wait 1 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "5 s after wait 1 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-32.png",
-          "watched": true
-        },
-        {
           "action": "10 s after wait 1 s",
-          "file": "02-the-panel-gives-way-to-up-to-date/step-33.png",
+          "file": "02-the-panel-gives-way-to-up-to-date/step-12.png",
           "watched": true
         }
       ]
@@ -232,45 +128,65 @@
       "file": "03-pausing-shows-in-the-panel/final.png",
       "doc": "03-pausing-shows-in-the-panel/README.md",
       "ok": true,
-      "why": "After choosing \"Pause indexing\" in the Main menu, the Index panel's state reads \"Paused by you\" (with an amber dot) and Phase 2's caption reads \"7 of 9 · paused\", which ends with \"· paused\".",
-      "data": [
-        "chose “Save many text files” in “Tool to run”",
-        "typed “Notes” into “Folder in the home folder, such as Notes”",
-        "typed “300” into “How many, such as 200”",
-        "300 new text notes saved in ~/Notes so the Index panel shows while they are indexed"
-      ],
+      "why": "After choosing \"Pause indexing\" in the main menu, the Index panel's state reads \"Paused by you\" and the Phase 2 · Home folder tab's caption reads \"0 of 0 · paused\", which ends in \"· paused\".",
       "steps": [
         {
           "action": "click “Main menu”",
           "file": "03-pausing-shows-in-the-panel/step-01.png"
         },
         {
-          "action": "choose “Save many text files” in “Tool to run”",
-          "file": "03-pausing-shows-in-the-panel/step-02.png"
+          "action": "0.6 s after click “Main menu”",
+          "file": "03-pausing-shows-in-the-panel/step-02.png",
+          "watched": true
         },
         {
-          "action": "type “Notes” into “Folder in the home folder, such as Notes”",
-          "file": "03-pausing-shows-in-the-panel/step-03.png"
+          "action": "1.1 s after click “Main menu”",
+          "file": "03-pausing-shows-in-the-panel/step-03.png",
+          "watched": true
         },
         {
-          "action": "type “300” into “How many, such as 200”",
-          "file": "03-pausing-shows-in-the-panel/step-04.png"
+          "action": "1.6 s after click “Main menu”",
+          "file": "03-pausing-shows-in-the-panel/step-04.png",
+          "watched": true
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Main menu”",
           "file": "03-pausing-shows-in-the-panel/step-05.png"
         },
         {
-          "action": "wait 2 s",
-          "file": "03-pausing-shows-in-the-panel/step-06.png"
+          "action": "0.3 s after click “Main menu”",
+          "file": "03-pausing-shows-in-the-panel/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click “Main menu”",
+          "file": "03-pausing-shows-in-the-panel/step-07.png",
+          "watched": true
         },
         {
           "action": "click “Pause indexing”",
-          "file": "03-pausing-shows-in-the-panel/step-07.png"
+          "file": "03-pausing-shows-in-the-panel/step-08.png",
+          "watched": true
         },
         {
-          "action": "click “Pause indexing”",
-          "file": "03-pausing-shows-in-the-panel/step-08.png"
+          "action": "0.5 s after click “Pause indexing”",
+          "file": "03-pausing-shows-in-the-panel/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Pause indexing”",
+          "file": "03-pausing-shows-in-the-panel/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Pause indexing”",
+          "file": "03-pausing-shows-in-the-panel/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Pause indexing”",
+          "file": "03-pausing-shows-in-the-panel/step-12.png",
+          "watched": true
         }
       ]
     }

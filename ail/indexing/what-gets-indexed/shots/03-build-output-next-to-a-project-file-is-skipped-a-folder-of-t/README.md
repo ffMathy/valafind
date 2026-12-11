@@ -1,6 +1,6 @@
 # WhatGetsIndexed · build output next to a project file is skipped, a folder of the same name elsewhere is not
 
-✅ **Holds.** After searching "blueberry pancakes recipe", the launcher lists "notes-k7q2.txt" under "~/Notes-k7q2/dist" (0.81) and "package.json" under "~/Web-k7q2" (0.52), with the footer reading "Up to date". "built-k7q2.txt" from ~/Web-k7q2/dist is not listed.
+✅ **Holds.** Searching "blueberry pancakes recipe" lists "notes-k7q2.txt" under ~/Notes-k7q2/dist (0.81) and package.json from ~/Web-k7q2, 2 results in all; "built-k7q2.txt" from ~/Web-k7q2/dist is not listed, and the footer reads "Up to date".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -26,7 +26,7 @@ Then "built-<id>.txt" is not listed
 - ~/Web-k7q2/dist/built-k7q2.txt saying "a recipe for blueberry pancakes"
 - ~/Notes-k7q2/dist/notes-k7q2.txt saying "a recipe for blueberry pancakes" (no project file in Notes-k7q2)
 
-**Steps** (11)
+**Steps** (12)
 
 _Each screen is the app just before the agent's action, or what it showed while the agent watched._
 
@@ -60,8 +60,11 @@ _Each screen is the app just before the agent's action, or what it showed while 
 10. before: wait 1 s<br>
    <img src="step-10.png" width="320" alt="step 10: before: wait 1 s">
 
-11. before: wait 3 s<br>
-   <img src="step-11.png" width="320" alt="step 11: before: wait 3 s">
+11. before: type “blueberry pancakes recipe” into “Search files by meaning”<br>
+   <img src="step-11.png" width="320" alt="step 11: before: type “blueberry pancakes recipe” into “Search files by meaning”">
+
+12. before: wait 2 s<br>
+   <img src="step-12.png" width="320" alt="step 12: before: wait 2 s">
 
 **The screen it ended on**
 

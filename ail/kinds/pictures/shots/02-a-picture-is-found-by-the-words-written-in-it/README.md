@@ -1,6 +1,6 @@
 # Pictures · a picture is found by the words written in it
 
-✅ **Holds.** Searching "a sign that says banana" lists qz7.png (the picture of "BANANA", match 0.77) first, above mv3.png (the picture of "TRACTOR", match 0.62). The preview of qz7.png shows the word BANANA.
+✅ **Holds.** Searching "a sign that says banana" lists qx7f2.png (the BANANA picture, its preview shows "BANANA") first at 0.77, above zr4m9.png (TRACTOR) at 0.62.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,23 +16,23 @@ Then the picture of "BANANA" is listed above the other
 **Test data**
 
 - chose “Save a picture” in “Tool to run”
-- typed “Pictures/qz7.png” into “Path in the home folder, such as Pictur…”
+- typed “Pictures/qx7f2.png” into “Path in the home folder, such as Pictur…”
 - typed “BANANA” into “What it shows: a red circle, a blue squ…”
-- typed “Pictures/mv3.png” into “Path in the home folder, such as Pictur…”
+- typed “Pictures/zr4m9.png” into “Path in the home folder, such as Pictur…”
 - typed “TRACTOR” into “What it shows: a red circle, a blue squ…”
 - typed “a sign that says banana” into “Search files by meaning”
-- ~/Pictures/qz7.png: a picture of the word "BANANA" in large black letters
-- ~/Pictures/mv3.png: a picture of the word "TRACTOR"
+- ~/Pictures/qx7f2.png: a picture of the word BANANA
+- ~/Pictures/zr4m9.png: a picture of the word TRACTOR
 
-**Steps** (10)
+**Steps** (11)
 
 _Each screen is the app just before the agent's action, or what it showed while the agent watched._
 
 1. before: choose “Save a picture” in “Tool to run”<br>
    <img src="step-01.png" width="320" alt="step 1: before: choose “Save a picture” in “Tool to run”">
 
-2. before: type “Pictures/qz7.png” into “Path in the home folder, such as Pictur…”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Pictures/qz7.png” into “Path in the home folder, such as Pictur…”">
+2. before: type “Pictures/qx7f2.png” into “Path in the home folder, such as Pictur…”<br>
+   <img src="step-02.png" width="320" alt="step 2: before: type “Pictures/qx7f2.png” into “Path in the home folder, such as Pictur…”">
 
 3. before: type “BANANA” into “What it shows: a red circle, a blue squ…”<br>
    <img src="step-03.png" width="320" alt="step 3: before: type “BANANA” into “What it shows: a red circle, a blue squ…”">
@@ -40,8 +40,8 @@ _Each screen is the app just before the agent's action, or what it showed while 
 4. before: click “Run tool”<br>
    <img src="step-04.png" width="320" alt="step 4: before: click “Run tool”">
 
-5. before: type “Pictures/mv3.png” into “Path in the home folder, such as Pictur…”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “Pictures/mv3.png” into “Path in the home folder, such as Pictur…”">
+5. before: type “Pictures/zr4m9.png” into “Path in the home folder, such as Pictur…”<br>
+   <img src="step-05.png" width="320" alt="step 5: before: type “Pictures/zr4m9.png” into “Path in the home folder, such as Pictur…”">
 
 6. before: type “TRACTOR” into “What it shows: a red circle, a blue squ…”<br>
    <img src="step-06.png" width="320" alt="step 6: before: type “TRACTOR” into “What it shows: a red circle, a blue squ…”">
@@ -52,11 +52,14 @@ _Each screen is the app just before the agent's action, or what it showed while 
 8. before: wait 3 s<br>
    <img src="step-08.png" width="320" alt="step 8: before: wait 3 s">
 
-9. before: wait 5 s<br>
-   <img src="step-09.png" width="320" alt="step 9: before: wait 5 s">
+9. before: wait 3 s<br>
+   <img src="step-09.png" width="320" alt="step 9: before: wait 3 s">
 
-10. before: wait 2 s<br>
-   <img src="step-10.png" width="320" alt="step 10: before: wait 2 s">
+10. before: wait 3 s<br>
+   <img src="step-10.png" width="320" alt="step 10: before: wait 3 s">
+
+11. before: wait 2 s<br>
+   <img src="step-11.png" width="320" alt="step 11: before: wait 2 s">
 
 **The screen it ended on**
 

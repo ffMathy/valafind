@@ -7,15 +7,16 @@
       "file": "01-a-document-in-the-pane/final.png",
       "doc": "01-a-document-in-the-pane/README.md",
       "ok": true,
-      "why": "With scan_0042.txt chosen (match 0.78, footer \"Up to date\"), the pane shows:\n- the TXT icon, \"scan_0042.txt\" in bold, \"~/Documents/Bolig\" and \"TXT · 176 B · Modified Today 20:30\".\n- \"Match\" with a bar filled about 78 % beside \"0.78\".\n- \"Why it matched\" over a three-line excerpt, with \"We negotiated the deposit down to two months of rent.\" highlighted.\n- \"Preview\" over the file's text as written, on a grey panel filling the rest of the height.\n- \"Open\", \"Show in Files\" and \"Copy Path\" in a row at the bottom.",
+      "why": "With scan_0042.txt the chosen (only, highlighted) result, the pane shows the document icon, \"scan_0042.txt\" in bold, \"~/Documents/Bolig\", \"TXT · 267 B · Modified Today 20:30\"; \"Match\" with a bar about 81% filled beside \"0.81\"; \"Why it matched\" over four lines of excerpt with \"The tenant and landlord negotiated the deposit down to three months of rent.\" highlighted; \"Preview\" over the file's text as saved on a grey panel filling the remaining height; and the buttons \"Open\", \"Show in Files\", \"Copy Path\" at the bottom.",
       "data": [
         "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Lease agreement for the flat in Bolig. …” into “Contents”",
+        "typed “Lease agreement for the flat on Bolig s…” into “Contents”",
         "chose “Change a file's date” in “Tool to run”",
         "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder”",
         "typed “today 20:30” into “Date and time, such as 2020-03-03 10:00…”",
-        "typed “lease deposit for the flat” into “Search files by meaning”",
-        "a text file ~/Documents/Bolig/scan_0042.txt (176 B) with a lease agreement text, its date set to today 20:30, found by searching \"lease deposit for the flat\""
+        "typed “lease where we negotiated the deposit” into “Search files by meaning”",
+        "a text file ~/Documents/Bolig/scan_0042.txt (267 B) with a lease-agreement text about negotiating the deposit, its date set to today 20:30, indexed until the footer read \"Up to date\"",
+        "the search \"lease where we negotiated the deposit\""
       ],
       "steps": [
         {
@@ -23,7 +24,7 @@
           "file": "01-a-document-in-the-pane/step-01.png"
         },
         {
-          "action": "type “Lease agreement for the flat in Bolig. …” into “Contents”",
+          "action": "type “Lease agreement for the flat on Bolig s…” into “Contents”",
           "file": "01-a-document-in-the-pane/step-02.png"
         },
         {
@@ -47,12 +48,20 @@
           "file": "01-a-document-in-the-pane/step-07.png"
         },
         {
-          "action": "type “lease deposit for the flat” into “Search files by meaning”",
+          "action": "wait 2 s",
           "file": "01-a-document-in-the-pane/step-08.png"
         },
         {
           "action": "wait 3 s",
           "file": "01-a-document-in-the-pane/step-09.png"
+        },
+        {
+          "action": "type “lease where we negotiated the deposit” into “Search files by meaning”",
+          "file": "01-a-document-in-the-pane/step-10.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "01-a-document-in-the-pane/step-11.png"
         }
       ]
     },
@@ -62,43 +71,48 @@
       "file": "02-code-in-the-pane/final.png",
       "doc": "02-code-in-the-pane/README.md",
       "ok": true,
-      "why": "sort.py is the chosen result (the pane shows \"sort.py\", \"~/Code\", \"PY · 266 B · Modified Today 08:04\"). Its Preview panel shows the code in a fixed-width font, indented as in the file: \"def bubble_sort(items):\" flush left, the docstring, \"n = len(items)\" and \"for i in range(n):\" one level in, \"for j in range(n - i - 1):\" two levels, \"if items[j] > items[j + 1]:\" three, the swap four, and \"return items\" back at one level.",
+      "why": "With sort.py chosen, the pane's Preview shows the code in a fixed-width (monospace) font, indented as in the file: 'def sort_items(items):' flush left, 'result = list(items)', 'for i …' and 'return result' at 4 spaces, 'for j …' at 8, 'if result[j] > result[j + 1]:' at 12 and the swap at 16.",
       "data": [
-        "chose “Copy a sample file” in “Tool to run”",
-        "chose “Save a text file” in “Tool to run”",
-        "typed “Code/sort.py” into “Path in the home folder, such as Docume…”",
-        "typed “def bubble_sort(items):\n    \"\"\"Sort a l…” into “Contents”",
-        "typed “python function that sorts a list” into “Search files by meaning”",
-        "a text file ~/Code/sort.py holding an indented Python bubble_sort function, saved and indexed (\"Up to date\") before searching \"python function that sorts a list\""
+        "typed “Documents/sort.py” into “Path in the home folder, such as Docume…”",
+        "typed “def sort_items(items):\n    result = lis…” into “Contents”",
+        "typed “python function that sorts a list of it…” into “Search files by meaning”",
+        "a file ~/Documents/sort.py holding an indented Python bubble-sort function sort_items, saved and indexed (footer 'Up to date'), found by searching 'python function that sorts a list of items'"
       ],
       "steps": [
         {
-          "action": "choose “Copy a sample file” in “Tool to run”",
+          "action": "type “Documents/sort.py” into “Path in the home folder, such as Docume…”",
           "file": "02-code-in-the-pane/step-01.png"
         },
         {
-          "action": "choose “Save a text file” in “Tool to run”",
+          "action": "type “def sort_items(items):\n    result = lis…” into “Contents”",
           "file": "02-code-in-the-pane/step-02.png"
         },
         {
-          "action": "type “Code/sort.py” into “Path in the home folder, such as Docume…”",
+          "action": "click “Run tool”",
           "file": "02-code-in-the-pane/step-03.png"
         },
         {
-          "action": "type “def bubble_sort(items):\n    \"\"\"Sort a l…” into “Contents”",
-          "file": "02-code-in-the-pane/step-04.png"
+          "action": "1 s after click “Run tool”",
+          "file": "02-code-in-the-pane/step-04.png",
+          "watched": true
         },
         {
-          "action": "click “Run tool”",
-          "file": "02-code-in-the-pane/step-05.png"
+          "action": "2 s after click “Run tool”",
+          "file": "02-code-in-the-pane/step-05.png",
+          "watched": true
         },
         {
-          "action": "type “python function that sorts a list” into “Search files by meaning”",
-          "file": "02-code-in-the-pane/step-06.png"
+          "action": "3 s after click “Run tool”",
+          "file": "02-code-in-the-pane/step-06.png",
+          "watched": true
         },
         {
-          "action": "wait 3 s",
+          "action": "wait 4 s",
           "file": "02-code-in-the-pane/step-07.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "02-code-in-the-pane/step-08.png"
         }
       ]
     },
@@ -108,15 +122,15 @@
       "file": "03-a-picture-in-the-pane/final.png",
       "doc": "03-a-picture-in-the-pane/README.md",
       "ok": true,
-      "why": "sunset_beach.png is the chosen result (highlighted in the list). The pane shows its header ('sunset_beach.png', '~/Pictures', 'PNG · 7.3 KB · Modified Today 08:05') and the Match row with 0.74. Below that, the picture (a red circle) fills the space between the Match row and the Open / Show in Files / Copy Path buttons. There is no 'Why it matched' heading and no 'Preview' heading or panel.",
+      "why": "With sunset_beach.png chosen (highlighted in the list), the pane shows its header (\"sunset_beach.png\", \"~/Pictures\", \"PNG · 7.3 KB · Modified Today 08:30\"), the Match bar and 0.76. Below that, the picture (a red circle) is shown large, filling the space down to the Open / Show in Files / Copy Path buttons. Neither a \"Why it matched\" nor a \"Preview\" heading is shown, on screen or in the accessibility tree.",
       "data": [
         "chose “Save a picture” in “Tool to run”",
         "typed “Pictures/sunset_beach.png” into “Path in the home folder, such as Pictur…”",
         "typed “a red circle” into “What it shows: a red circle, a blue squ…”",
+        "typed “a picture of a red circle” into “Search files by meaning”",
         "typed “a red circle” into “Search files by meaning”",
-        "typed “red circle” into “Search files by meaning”",
         "typed “sunset beach” into “Search files by meaning”",
-        "a picture ~/Pictures/sunset_beach.png showing a red circle, saved with the desktop tool and indexed (footer 'Up to date') before the search"
+        "a picture ~/Pictures/sunset_beach.png showing a red circle, saved with the desktop tool and indexed (footer \"Up to date\")"
       ],
       "steps": [
         {
@@ -136,7 +150,7 @@
           "file": "03-a-picture-in-the-pane/step-04.png"
         },
         {
-          "action": "type “a red circle” into “Search files by meaning”",
+          "action": "type “a picture of a red circle” into “Search files by meaning”",
           "file": "03-a-picture-in-the-pane/step-05.png"
         },
         {
@@ -159,18 +173,17 @@
       "file": "04-the-pane-follows-the-choice/final.png",
       "doc": "04-the-pane-follows-the-choice/README.md",
       "ok": true,
-      "why": "After scrolling compost_guide.txt's preview down with Page down, I chose compost_notes.txt. The pane now shows \"compost_notes.txt\", \"~/Documents\", \"TXT · 39 KB · Modified Today 08:06\" and Match 0.65. Its Preview begins with the file's first text, and the scrollbar thumb is at the top of the track.",
+      "why": "After I scrolled tractor_parts_b.txt's preview down ('Page down') and then clicked tractor_parts_a.txt in the list, the pane changed to that file. It shows 'tractor_parts_a.txt', '~/Documents', 'TXT · 5.9 KB · Modified Today 08:31' and Match 0.81, the same as the chosen row. Its preview starts at the file's first line ('Plain filler words follow here, …') and the scrollbar thumb sits at the top of the track, so the preview is scrolled to the top.",
       "data": [
         "chose “Save a long text file” in “Tool to run”",
-        "typed “Documents/compost_guide.txt” into “Path in the home folder, such as Docume…”",
-        "typed “40000” into “Characters of filler before the ending,…”",
-        "typed “This guide explains how to make garden …” into “The ending, a sentence”",
-        "typed “Documents/compost_notes.txt” into “Path in the home folder, such as Docume…”",
-        "typed “These notes describe turning a garden c…” into “The ending, a sentence”",
-        "typed “garden compost from kitchen scraps” into “Search files by meaning”",
-        "~/Documents/compost_guide.txt: 40,000 characters of filler ending \"This guide explains how to make garden compost from kitchen scraps.\"",
-        "~/Documents/compost_notes.txt: 40,000 characters of filler ending \"These notes describe turning a garden compost heap of kitchen scraps.\"",
-        "both saved while the search box was empty and indexed (footer \"Up to date\") before searching \"garden compost from kitchen scraps\""
+        "typed “Documents/tractor_parts_a.txt” into “Path in the home folder, such as Docume…”",
+        "typed “6000” into “Characters of filler before the ending,…”",
+        "typed “This file lists tractor parts for the w…” into “The ending, a sentence”",
+        "typed “Documents/tractor_parts_b.txt” into “Path in the home folder, such as Docume…”",
+        "typed “tractor parts for the workshop” into “Search files by meaning”",
+        "~/Documents/tractor_parts_a.txt: 6000 characters of filler, then 'This file lists tractor parts for the workshop: gearbox, clutch plate and hydraulic pump.'",
+        "~/Documents/tractor_parts_b.txt: the same text",
+        "both files saved with the search box empty, indexed until the footer read 'Up to date', then searched 'tractor parts for the workshop' (2 results)"
       ],
       "steps": [
         {
@@ -178,15 +191,15 @@
           "file": "04-the-pane-follows-the-choice/step-01.png"
         },
         {
-          "action": "type “Documents/compost_guide.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/tractor_parts_a.txt” into “Path in the home folder, such as Docume…”",
           "file": "04-the-pane-follows-the-choice/step-02.png"
         },
         {
-          "action": "type “40000” into “Characters of filler before the ending,…”",
+          "action": "type “6000” into “Characters of filler before the ending,…”",
           "file": "04-the-pane-follows-the-choice/step-03.png"
         },
         {
-          "action": "type “This guide explains how to make garden …” into “The ending, a sentence”",
+          "action": "type “This file lists tractor parts for the w…” into “The ending, a sentence”",
           "file": "04-the-pane-follows-the-choice/step-04.png"
         },
         {
@@ -194,19 +207,19 @@
           "file": "04-the-pane-follows-the-choice/step-05.png"
         },
         {
-          "action": "type “Documents/compost_notes.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/tractor_parts_b.txt” into “Path in the home folder, such as Docume…”",
           "file": "04-the-pane-follows-the-choice/step-06.png"
         },
         {
-          "action": "type “These notes describe turning a garden c…” into “The ending, a sentence”",
+          "action": "click “Run tool”",
           "file": "04-the-pane-follows-the-choice/step-07.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "wait 4 s",
           "file": "04-the-pane-follows-the-choice/step-08.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "wait 5 s",
           "file": "04-the-pane-follows-the-choice/step-09.png"
         },
         {
@@ -218,32 +231,24 @@
           "file": "04-the-pane-follows-the-choice/step-11.png"
         },
         {
-          "action": "wait 10 s",
+          "action": "type “tractor parts for the workshop” into “Search files by meaning”",
           "file": "04-the-pane-follows-the-choice/step-12.png"
         },
         {
-          "action": "wait 10 s",
+          "action": "wait 3 s",
           "file": "04-the-pane-follows-the-choice/step-13.png"
         },
         {
-          "action": "wait 10 s",
+          "action": "click “Page down”",
           "file": "04-the-pane-follows-the-choice/step-14.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "click “tractor_parts_a.txt”",
           "file": "04-the-pane-follows-the-choice/step-15.png"
         },
         {
-          "action": "click “Page down”",
-          "file": "04-the-pane-follows-the-choice/step-16.png"
-        },
-        {
-          "action": "click “compost_notes.txt”",
-          "file": "04-the-pane-follows-the-choice/step-17.png"
-        },
-        {
           "action": "wait 1.5 s",
-          "file": "04-the-pane-follows-the-choice/step-18.png"
+          "file": "04-the-pane-follows-the-choice/step-16.png"
         }
       ]
     },
@@ -253,13 +258,13 @@
       "file": "05-no-pane-without-results/final.png",
       "doc": "05-no-pane-without-results/README.md",
       "ok": true,
-      "why": "With the nonsense query \"zxqvbnm qwrtplk\" the launcher shows \"No matching files\" and \"0 results\". No details pane is shown: no \"Match\", \"Why it matched\", \"Preview\" or Open/Show in Files/Copy Path buttons. The list card fills the full width of the window (about x 133–890). With the empty box (the hint), there was likewise no pane and the card spanned the full width.",
+      "why": "With the nonsense query \"zqxjvw kplmnrt wqzx\" the app shows \"0 results\" and \"No matching files\" in a white card that fills the full width of the window, with no details pane beside it (no file name, \"Match\", \"Preview\" or \"Open\"/\"Show in Files\"/\"Copy Path\" buttons). Earlier, with the empty search box showing the hint, there was also no pane and the list filled the width.",
       "data": [
-        "typed “zxqvbnm qwrtplk” into “Search files by meaning”"
+        "typed “zqxjvw kplmnrt wqzx” into “Search files by meaning”"
       ],
       "steps": [
         {
-          "action": "type “zxqvbnm qwrtplk” into “Search files by meaning”",
+          "action": "type “zqxjvw kplmnrt wqzx” into “Search files by meaning”",
           "file": "05-no-pane-without-results/step-01.png"
         },
         {

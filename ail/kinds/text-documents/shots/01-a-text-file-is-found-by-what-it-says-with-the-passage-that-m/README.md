@@ -1,6 +1,6 @@
 # TextDocuments · a text file is found by what it says, with the passage that matched
 
-✅ **Holds.** Searching "who looks after the lighthouse" lists zq81.txt (~/Documents, 0.72) with the passage "Logbook LH4827: the lighthouse keeper repaired the foghorn before the winter storm arrived." under its name, code LH4827 included. The details repeat it under "Why it matched".
+✅ **Holds.** After searching "who looks after the lighthouse", the list shows the meaningless-named qx7f2b.txt (score 0.73) with the passage "Logbook LH-4821: the lighthouse keeper repaired the foghorn before the winter storm arrived." under its name. That passage includes the code LH-4821, and it appears again under "Why it matched".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,20 +16,20 @@ Then the file is listed with that passage, code included
 
 **Test data**
 
-- typed “Documents/zq81.txt” into “Path in the home folder, such as Docume…”
-- typed “Logbook LH4827: the lighthouse keeper r…” into “Contents”
+- typed “Documents/qx7f2b.txt” into “Path in the home folder, such as Docume…”
+- typed “Logbook LH-4821: the lighthouse keeper …” into “Contents”
 - typed “who looks after the lighthouse” into “Search files by meaning”
-- a text file ~/Documents/zq81.txt saying "Logbook LH4827: the lighthouse keeper repaired the foghorn before the winter storm arrived."
+- a text file ~/Documents/qx7f2b.txt saying "Logbook LH-4821: the lighthouse keeper repaired the foghorn before the winter storm arrived."
 
-**Steps** (9)
+**Steps** (5)
 
 _Each screen is the app just before the agent's action, or what it showed while the agent watched._
 
-1. before: type “Documents/zq81.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/zq81.txt” into “Path in the home folder, such as Docume…”">
+1. before: type “Documents/qx7f2b.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/qx7f2b.txt” into “Path in the home folder, such as Docume…”">
 
-2. before: type “Logbook LH4827: the lighthouse keeper r…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Logbook LH4827: the lighthouse keeper r…” into “Contents”">
+2. before: type “Logbook LH-4821: the lighthouse keeper …” into “Contents”<br>
+   <img src="step-02.png" width="320" alt="step 2: before: type “Logbook LH-4821: the lighthouse keeper …” into “Contents”">
 
 3. before: click “Run tool”<br>
    <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
@@ -37,20 +37,8 @@ _Each screen is the app just before the agent's action, or what it showed while 
 4. before: type “who looks after the lighthouse” into “Search files by meaning”<br>
    <img src="step-04.png" width="320" alt="step 4: before: type “who looks after the lighthouse” into “Search files by meaning”">
 
-5. before: wait 3 s<br>
-   <img src="step-05.png" width="320" alt="step 5: before: wait 3 s">
-
-6. 👁 watched, 1.5 s after wait 3 s<br>
-   <img src="step-06.png" width="320" alt="step 6: 👁 watched, 1.5 s after wait 3 s">
-
-7. 👁 watched, 3.1 s after wait 3 s<br>
-   <img src="step-07.png" width="320" alt="step 7: 👁 watched, 3.1 s after wait 3 s">
-
-8. 👁 watched, 4.5 s after wait 3 s<br>
-   <img src="step-08.png" width="320" alt="step 8: 👁 watched, 4.5 s after wait 3 s">
-
-9. 👁 watched, 6 s after wait 3 s<br>
-   <img src="step-09.png" width="320" alt="step 9: 👁 watched, 6 s after wait 3 s">
+5. before: wait 5 s<br>
+   <img src="step-05.png" width="320" alt="step 5: before: wait 5 s">
 
 **The screen it ended on**
 

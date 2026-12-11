@@ -1,6 +1,6 @@
 # NarrowResults · a kind with no files shows No matching files
 
-✅ **Holds.** After searching "notes about the garden" and clicking "Spreadsheets" (now the highlighted chip), the list shows "No matching files" and the heading row reads "0 results · 1 ms". No spreadsheet was indexed: I checked the home folder listing for one.
+✅ **Holds.** After searching "budget numbers" and clicking "Spreadsheets", that chip is shaded as chosen. The list shows "No matching files" and the heading row reads "0 results · 1 ms", which matches "0 results · … ms". The home folder listing earlier showed no spreadsheet files, so none are indexed. The "All" search already found 0 results before the click, so this shows the empty state, not the chip filtering files out.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,9 +16,10 @@ Then the list shows "No matching files", and the heading row reads "0 results ·
 **Test data**
 
 - chose “List the home folder” in “Tool to run”
-- typed “notes about the garden” into “Search files by meaning”
+- typed “budget numbers” into “Search files by meaning”
+- a home folder with no spreadsheet files (checked with the home folder listing)
 
-**Steps** (5)
+**Steps** (8)
 
 _Each screen is the app just before the agent's action, or what it showed while the agent watched._
 
@@ -34,8 +35,17 @@ _Each screen is the app just before the agent's action, or what it showed while 
 4. before: click “Spreadsheets”<br>
    <img src="step-04.png" width="320" alt="step 4: before: click “Spreadsheets”">
 
-5. before: wait 1 s<br>
-   <img src="step-05.png" width="320" alt="step 5: before: wait 1 s">
+5. 👁 watched, 0.5 s after click “Spreadsheets”<br>
+   <img src="step-05.png" width="320" alt="step 5: 👁 watched, 0.5 s after click “Spreadsheets”">
+
+6. 👁 watched, 1 s after click “Spreadsheets”<br>
+   <img src="step-06.png" width="320" alt="step 6: 👁 watched, 1 s after click “Spreadsheets”">
+
+7. 👁 watched, 1.5 s after click “Spreadsheets”<br>
+   <img src="step-07.png" width="320" alt="step 7: 👁 watched, 1.5 s after click “Spreadsheets”">
+
+8. 👁 watched, 2 s after click “Spreadsheets”<br>
+   <img src="step-08.png" width="320" alt="step 8: 👁 watched, 2 s after click “Spreadsheets”">
 
 **The screen it ended on**
 

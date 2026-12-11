@@ -1,6 +1,6 @@
 # NameOnly · an archive is found by its name, not by what is in it
 
-✅ **Holds.** it held when it was last performed
+✅ **Holds.** Searching "holiday photos from Crete" lists the archive holiday-photos-from-crete-K7Q2.zip as the only result (0.79). The row and the details pane show only its name, folder "~", "ZIP · 157 B · Modified Today 09:21" and the match bar. The inner text's code Z9WX4 (and the whale-song sentence) appears nowhere in the app.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,11 +17,41 @@ And the other code is not shown anywhere
 
 **Test data**
 
-- none: the scenario starts from the app as it opens
+- chose “Save an encoded or binary file” in “Tool to run”
+- chose “Make a document” in “Tool to run”
+- typed “zip” into “Format: docx, xlsx, pptx, odt, epub, rt…”
+- typed “holiday-photos-from-crete-K7Q2.zip” into “Path in the home folder”
+- typed “The submarine sonar heard a whale song …” into “Paragraphs, separated by |”
+- typed “holiday photos from Crete” into “Search files by meaning”
+- ~/holiday-photos-from-crete-K7Q2.zip, a zip archive holding a text file that says "The submarine sonar heard a whale song Z9WX4."
 
-**Steps** (0)
+**Steps** (8)
 
-The agent took no action: it judged the screen the app opened on.
+_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+
+1. before: choose “Save an encoded or binary file” in “Tool to run”<br>
+   <img src="step-01.png" width="320" alt="step 1: before: choose “Save an encoded or binary file” in “Tool to run”">
+
+2. before: choose “Make a document” in “Tool to run”<br>
+   <img src="step-02.png" width="320" alt="step 2: before: choose “Make a document” in “Tool to run”">
+
+3. before: type “zip” into “Format: docx, xlsx, pptx, odt, epub, rt…”<br>
+   <img src="step-03.png" width="320" alt="step 3: before: type “zip” into “Format: docx, xlsx, pptx, odt, epub, rt…”">
+
+4. before: type “holiday-photos-from-crete-K7Q2.zip” into “Path in the home folder”<br>
+   <img src="step-04.png" width="320" alt="step 4: before: type “holiday-photos-from-crete-K7Q2.zip” into “Path in the home folder”">
+
+5. before: type “The submarine sonar heard a whale song …” into “Paragraphs, separated by |”<br>
+   <img src="step-05.png" width="320" alt="step 5: before: type “The submarine sonar heard a whale song …” into “Paragraphs, separated by |”">
+
+6. before: click “Run tool”<br>
+   <img src="step-06.png" width="320" alt="step 6: before: click “Run tool”">
+
+7. before: type “holiday photos from Crete” into “Search files by meaning”<br>
+   <img src="step-07.png" width="320" alt="step 7: before: type “holiday photos from Crete” into “Search files by meaning”">
+
+8. before: wait 2 s<br>
+   <img src="step-08.png" width="320" alt="step 8: before: wait 2 s">
 
 **The screen it ended on**
 

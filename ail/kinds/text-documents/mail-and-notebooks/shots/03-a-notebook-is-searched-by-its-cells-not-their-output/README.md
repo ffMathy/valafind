@@ -1,6 +1,6 @@
 # MailAndNotebooks · a notebook is searched by its cells, not their output
 
-✅ **Holds.** Searching "teaching a computer to recognise cats" lists cat-training.ipynb (0.81). Its passage reads "# Training TRN-4821: a neural network that recognises cats model.fit(images, labels)". The same text appears in "Why it matched" and the Preview. The output's code "OUT-9375" ("accuracy report OUT-9375") is not shown anywhere in the launcher.
+✅ **Holds.** Searching "teaching a computer to recognise cats" lists cat-training.ipynb (0.81). Its passage, "Why it matched" and Preview all read "# Training KT-4471: a neural network that recognises cats model.fit(images, labels)". The output's code ZR-9083 ("accuracy report ZR-9083") is not shown in the list, the details or the preview. It appears only in the desktop tool's Contents box, which is outside the app.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,9 @@ And the output's code is not shown anywhere
 **Test data**
 
 - typed “Documents/cat-training.ipynb” into “Path in the home folder, such as Docume…”
-- typed “{"cells":[{"cell_type":"markdown","meta…” into “Contents”
+- typed “{"cells": [{"cell_type": "markdown", "m…” into “Contents”
 - typed “teaching a computer to recognise cats” into “Search files by meaning”
-- a notebook ~/Documents/cat-training.ipynb with a Markdown cell "# Training TRN-4821: a neural network that recognises cats" and a code cell "model.fit(images, labels)" whose stdout output is "accuracy report OUT-9375"
+- ~/Documents/cat-training.ipynb: a notebook with a Markdown cell "# Training KT-4471: a neural network that recognises cats" and a code cell "model.fit(images, labels)" whose stdout output is "accuracy report ZR-9083"
 
 **Steps** (5)
 
@@ -29,8 +29,8 @@ _Each screen is the app just before the agent's action, or what it showed while 
 1. before: type “Documents/cat-training.ipynb” into “Path in the home folder, such as Docume…”<br>
    <img src="step-01.png" width="320" alt="step 1: before: type “Documents/cat-training.ipynb” into “Path in the home folder, such as Docume…”">
 
-2. before: type “{"cells":[{"cell_type":"markdown","meta…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “{&quot;cells&quot;:[{&quot;cell_type&quot;:&quot;markdown&quot;,&quot;meta…” into “Contents”">
+2. before: type “{"cells": [{"cell_type": "markdown", "m…” into “Contents”<br>
+   <img src="step-02.png" width="320" alt="step 2: before: type “{&quot;cells&quot;: [{&quot;cell_type&quot;: &quot;markdown&quot;, &quot;m…” into “Contents”">
 
 3. before: click “Run tool”<br>
    <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
