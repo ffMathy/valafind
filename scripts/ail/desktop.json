@@ -1,6 +1,6 @@
 {
   "port": 4791,
-  "slots": 3,
+  "slots": 4,
   "firstDisplay": 120,
   "screen": {
     "width": 1600,

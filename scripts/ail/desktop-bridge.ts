@@ -228,9 +228,11 @@ function reset(slot: Slot) {
 }
 
 /** A desktop for a new browser session: a fresh one, waiting for one to come free. */
-async function claim(): Promise<Slot | null> {
+// A request whose browser gave up waiting (its signal aborted) gets none: a desktop handed to it would sit unused until
+// the idle check reset it, and with more pages waiting than desktops every desktop freed went that way.
+async function claim(signal?: AbortSignal): Promise<Slot | null> {
   const until = Date.now() + 120000;
-  while (Date.now() < until) {
+  while (Date.now() < until && !signal?.aborted) {
     const free = slots.find((s) => !s.session && s.state === "ready" && !s.resetting) ?? slots.find((s) => !s.session && !s.resetting && s.state === "failed");
     if (free) {
       if (free.state === "failed") { void reset(free); }
@@ -324,7 +326,7 @@ async function serve(req: Request): Promise<Response> {
     // A page: a session that has no desktop yet gets a fresh one.
     let cookie: string | undefined;
     if (!slot) {
-      slot = await claim();
+      slot = await claim(req.signal);
       if (!slot) return new Response("every desktop is busy", { status: 503 });
       cookie = `ail-desktop=${slot.session}; Path=/; SameSite=Lax`;
       log(`desktop ${slot.id}: new session`);
