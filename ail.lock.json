@@ -171,19 +171,12 @@
       "spec": "d4c360307d44ad1be689d89363e21cd5283b5ae3d52250d8586627e6abc140d2"
     },
     "IndexDatabase": {
-      "hash": "aa92dd356025bbdb9be140a208f28c3a59b4d476fe4f64850b658813d280fd6b",
+      "hash": "f47567875bde039c33b0d227a961363febecdcad56da5b0b47c35f82c7fd5745",
+      "spec": "2dcfd5fdad4924e54ca89a61400f32121cfe8e0dcee589d697cb039083c6352b",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "72cace04bba59f73ed8dd0b4efa840962ba3ae2104146eccad89cd8469493a7a"
-    },
-    "Indexing": {
-      "hash": "e102484b85c9876120a65bc4c848b835be592a0f59d6778e12a888588217e3c4",
-      "spec": "7664022b1cae002ff16bca9dee54a27a34771d3ef87eb9d9e22327715d38b25a",
-      "files": {},
-      "by": "adopted",
-      "adopted": true,
-      "intent": "f02ae4f6163f7047397232c96dd4f02d5815a1115373cef6dd6519b124a5c1ed"
+      "intent": "989962bd73de7f6157f287e0b1d44c7d5815d1d2cf582db64122d19bfaa36c15"
     },
     "IndexOrder": {
       "hash": "4cf0f7baf33959bfb3908811d59c0de510812f9f687e5dc820aac4ee2559f2f0",
@@ -209,13 +202,13 @@
       "adopted": true,
       "intent": "a421f5d826d803270a5eaaabb3ca12abf78a05ba6a34a3cd1a1d6cfa80e177a2"
     },
-    "KindsOfFiles": {
-      "hash": "a3f01f026cbe3cffe4f43d45cea3b59886c9cad46b181d3f3f0d612a270550fc",
-      "spec": "49241e97e9ffd2d688f0b9c2a9038418c33e7aa7c7bd2c556d2caa4b22fbccb0",
+    "Indexing": {
+      "hash": "e102484b85c9876120a65bc4c848b835be592a0f59d6778e12a888588217e3c4",
+      "spec": "7664022b1cae002ff16bca9dee54a27a34771d3ef87eb9d9e22327715d38b25a",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "intent": "4b2826ee18a2b10046af3c04a2906d392b2dec017ae7699dcb5af610d7f153ad"
+      "intent": "f02ae4f6163f7047397232c96dd4f02d5815a1115373cef6dd6519b124a5c1ed"
     },
     "KindTable": {
       "hash": "b5eeaf9cc35b49faa74c90656eff4de9e4705223202f0bdea1f877b93861253d",
@@ -224,6 +217,14 @@
       "by": "adopted",
       "adopted": true,
       "intent": "626ab6603412012535ca05a40ffe47646b014202a7551f6c4790c74652b01134"
+    },
+    "KindsOfFiles": {
+      "hash": "a3f01f026cbe3cffe4f43d45cea3b59886c9cad46b181d3f3f0d612a270550fc",
+      "spec": "49241e97e9ffd2d688f0b9c2a9038418c33e7aa7c7bd2c556d2caa4b22fbccb0",
+      "files": {},
+      "by": "adopted",
+      "adopted": true,
+      "intent": "4b2826ee18a2b10046af3c04a2906d392b2dec017ae7699dcb5af610d7f153ad"
     },
     "LanguageRules": {
       "hash": "7294927762af6f4b4d33721169475144ce9c05653e42e5bcab926f8dc24816f2",
@@ -278,16 +279,16 @@
       "spec": "245c7402860418f7f25f3d9cfd6a3296caea80ad91fef1ebc4925dabf9fec2da"
     },
     "MailAndNotebooks": {
-      "hash": "5065d3ecd541018b3d8b4ae3034401b43265cf0bbf3617a819a33eda874103ff",
-      "spec": "44aa743a716da2d87c63923032f9ab188b7bbc9bbb9f248e0d43788c0209b042",
+      "hash": "e3e3df61f1ce7ee57e67e68c65b28cd8837a49ac327f4cb8fae093cc32d74b39",
+      "spec": "44c1e9ab96b6b4f84c5497e5b6ec22674e222a4e830457066990966bb66ff3f5",
       "files": {},
       "by": "adopted",
       "adopted": true,
       "intent": "8edb92ef0b448709d1211aae6cd5c8756644164d0390d659063bf7f418fe4598"
     },
     "MailApps": {
-      "hash": "f6e87fa4fba5525eb194e6a4a6db90dbae8a3122d32e3d743c110d275db9ba7a",
-      "spec": "a5d59b6f7b97936c7152eb713a2daa9601bfbf4022f61255f29f0e1bab47c3ae",
+      "hash": "c2c72c790b54d14c78890e424b31b2ef96948107701de126e81e5f41a997ce6f",
+      "spec": "4ed50107413dd30e93c6a4d009f6444779ed4129e8c520d014999497023c95e6",
       "files": {},
       "by": "adopted",
       "adopted": true,
@@ -302,8 +303,8 @@
       "intent": "f58ad3feedccf4e083d55c3cf2453437f987bc68978a9c2cbdb94c145f489449"
     },
     "MailStores": {
-      "hash": "9182a5ee3bcfcbf587e9650e7eb64ae72721ff711e5364f81f2ec2f9e70d329c",
-      "spec": "30eb66a8c6dc6f02ff30429df1099bd8e86f296d52803a09692bc60c8077c2d3",
+      "hash": "efd3abdb75d8354cfb54418f75dedcf0e2d76c7cce8d6f12c6bdc4f5511ae845",
+      "spec": "7eb3bbc280582fa771137f3f36c342a4d02c2ad928d963eb48a9ffe3df4c428f",
       "files": {},
       "by": "adopted",
       "adopted": true,
@@ -381,6 +382,14 @@
       "adopted": true,
       "spec": "8c152a8dd77f8d13284fb9820acebd4c30aa58a2b247e41933feae30db93ecf8"
     },
+    "OutlookDataFiles": {
+      "hash": "7a2c646cf735f1ceb6cccb620900a4b096bfeb5f0d078e642a4e89ca1b3d6d5e",
+      "spec": "60054db6979793e17b7f1ac72cde1316b4a65031150b5133eafad14158e7fa0e",
+      "files": {},
+      "by": "adopted",
+      "adopted": true,
+      "intent": "eb1791235ae553e6a505520f6a0eac5f71502c716309676cd2a4f64a7e859313"
+    },
     "PaceControl": {
       "hash": "b0b20af75c4c3fd44106d6262013f9f5ef907fb86c4e006d97c051d1926b3ff6",
       "files": {},
@@ -433,11 +442,12 @@
       "adopted": true
     },
     "RebuildIndex": {
-      "hash": "a862eca35cc4946afac2a429098e0b8ce6b4f44ea1a12b3c492ae5964848ceb9",
+      "hash": "466aa974da653587b4704b98510566737fc94ea8234f7500bfc208db13e3b4c1",
+      "spec": "2eeb3990bc6bbcfe8803bfa829ce5c7aaaac366416e2002fc098978a6a3d0242",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "c90565e72f02c855fd9f02d0cccf0f31d3ecfe55335f3c6be2adab208470907f"
+      "intent": "5f89f704bf7f25d271b838b0312eb45aa5bd00e2d42f7a76be5b939fa2930b5c"
     },
     "ReferenceParity": {
       "hash": "7476a71ab2576f4ab1287029a8195b5a70ca26bee1830f53b804dbe1ce0dd1af",
@@ -685,7 +695,7 @@
   "glue": {},
   "checked": {
     "ActOnResult": {
-      "key": "4e2714bc2c47b58b26b5edb5eba603eb9de82fe2c0e712eee59b89e1a45e61d1",
+      "key": "06b5f817fdcc09d4a08516fe06ba178f9c6134a233aef0a5246274ce0720b423",
       "e2e": [
         "Enter opens the chosen file and closes the launcher",
         "Ctrl+Enter shows the file in the file manager",
@@ -700,7 +710,7 @@
       "key": "53b2df8b6a877d925eb6a056379f7afa0d33616a43f071a036c81821cbcd1455"
     },
     "AppShell": {
-      "key": "f559dcb3fdc005254685efa8ed8bfb090b7b95ce9602b2c875f8dde0ad592e75"
+      "key": "ac2a07b808ee5dc660315ffc0d709887eddd5c668a549078c4f3e5ee88078d73"
     },
     "Audio": {
       "key": "eb341d24986c43fb50b9e1ad7e273a6f54e41b2b931491961a874392138eabcd",
@@ -726,7 +736,7 @@
       "key": "3e61ed478f2207d793b9f908a31425572c08e2bd4ec463bf0b2f0ca49c1f8b5a"
     },
     "ChangeSettings": {
-      "key": "e33d2cb3bbbc6f3d9100ae318a95de6f9af6a2c48cc9452ce31f215f7df49118",
+      "key": "145fe95a0a438cafcecefe249fc286f677e53cacb454ea5c36269812d0d36cd8",
       "e2e": [
         "Save with a new shortcut moves the launcher to the new keys",
         "a shortcut that cannot be used keeps the window open with the reason",
@@ -751,7 +761,7 @@
       ]
     },
     "CommandLine": {
-      "key": "16b332093d7afc0cc14220b215f4ed372b7bda4da5cb638f76ce2e37e73f4875",
+      "key": "b26f65d8ca07a51cc976ee935c19ee14eb30f3e0210ca43cf0d548226e48a33b",
       "e2e": [
         "--toggle opens the launcher and closes it again",
         "--show opens the launcher",
@@ -768,7 +778,7 @@
       "key": "c7f263a483a6661be953ece671b7c1492fbd5a02a5eb01b9bbe963fc53499d81"
     },
     "DetailsPane": {
-      "key": "0bb5396279638eae3d8d6f70e04406cf45899a960b126d3572008564fa5e0a96"
+      "key": "8d130cb87a93c853778907e7b7b501b2d8b4e111d0dc2c53dffc565bebde291c"
     },
     "DocumentReading": {
       "key": "e68765b11e5f6d8094ea880f87d429f822869c07372565e6157a06337efcbcd0"
@@ -794,12 +804,6 @@
     "IndexDatabase": {
       "key": "11a0cfd80e2c3d178c8c1ad3791132826e08149f36a4d55a4f0759f4077a6867"
     },
-    "Indexing": {
-      "key": "fc680c09da0bf92b165b959ba266c7fa5d085e302e0d36615ef92de1148a77b0",
-      "tests": [
-        "a file saved in the home folder can be found by meaning, one in a skipped folder cannot"
-      ]
-    },
     "IndexOrder": {
       "key": "82b52958face5a07649a657c6d17efb93a512fedf55bf312380fa56cca178b4d"
     },
@@ -814,14 +818,20 @@
     "IndexStatusText": {
       "key": "44ff3209af62e8a5df97e9a8f25ef2dbf4a11efc9c71f42407c6fec3e90bbc58"
     },
+    "Indexing": {
+      "key": "fc680c09da0bf92b165b959ba266c7fa5d085e302e0d36615ef92de1148a77b0",
+      "tests": [
+        "a file saved in the home folder can be found by meaning, one in a skipped folder cannot"
+      ]
+    },
+    "KindTable": {
+      "key": "0c7618722eb0f365fc517e0fc05d03c6396c7eff1ea1d8172446305b7229ea7a"
+    },
     "KindsOfFiles": {
       "key": "ea02904f94a843b5ea9b7a81a1c152275a79e609e83ba3f1496897d0604591e9",
       "tests": [
         "a question finds files of every kind by what they hold"
       ]
-    },
-    "KindTable": {
-      "key": "0c7618722eb0f365fc517e0fc05d03c6396c7eff1ea1d8172446305b7229ea7a"
     },
     "LanguageRules": {
       "key": "1cbfb5385ed01775d1284b241f2565b32b1b551ad37853c47a248e0b69bc7630"
@@ -830,7 +840,7 @@
       "key": "a6f3dffd26d72eb79647931ecddfb86928d9cb150aeb804affa76d2ea00dc3ca"
     },
     "LauncherKeys": {
-      "key": "1bc1eec2f8211833eb1f62fddf58a7b24d617f34841202d1dbeda4d5e07487b2",
+      "key": "533dfdfcf2bf84f04ab3773020d397ed4ecfda0234585684845db2be7ef0642c",
       "e2e": [
         "the first result is chosen as the results come",
         "Down and Up move through the results, stopping at both ends",
@@ -873,11 +883,12 @@
       ]
     },
     "MailApps": {
-      "key": "9966d99bf5cbace68079c0676777a0f2a844bdeedf64cf62314949255550b4d2",
+      "key": "a64b85686a8cf17a2c53fc61a2badba273ead4b57741884075c4f04e69c329b7",
       "e2e": [
         "a message in Thunderbird is found",
         "Thunderbird's newest message comes first",
-        "a message in Evolution is found, and the rest of its folders are not read"
+        "a message in Evolution is found, and the rest of its folders are not read",
+        "a message in an Outlook data file is a result of its own and opens as an e-mail"
       ]
     },
     "MailStoreRules": {
@@ -929,7 +940,7 @@
       ]
     },
     "OfficeDocuments": {
-      "key": "fbdaf093491ba994131f04a72cdc2486e019e45f622ced241c6877a2db79ed43",
+      "key": "d31083369d635b10f01cec5ea3db7eb173243a79d898c799f53762c93fa8375d",
       "e2e": [
         "a Word document is found by its text",
         "an Excel workbook is found by its sheet names and cells",
@@ -941,7 +952,7 @@
       ]
     },
     "OpenLauncher": {
-      "key": "3e844ed1b855c73f7c16434f7215dc2141d74f5cdb4b997f68bcab17e874ba7d",
+      "key": "65cf3bd512abc6264ce62b22f1f1901c33696bddb123a5ea86afb4d2d77830ca",
       "e2e": [
         "Ctrl+Alt+Space opens the launcher, ready to type into",
         "Ctrl+Alt+Space closes it again",
@@ -950,6 +961,9 @@
         "opened with the shortcut, it closes when the user clicks another window",
         "it appears centred across the screen, near the top"
       ]
+    },
+    "OutlookDataFiles": {
+      "key": "d48da75e7e2aa74cabdad5738e0582c27911b995823356884f394a88103e25a0"
     },
     "PaceControl": {
       "key": "2f39713d8d57b08ae7e9507f37fb47802b41e9e57ca220ae923edf26615c41d5"
@@ -1092,13 +1106,13 @@
       "key": "b3bd3151e81832517bbf7469bd023a4d1c7ab081409e2e24c1f10bf108d1dc78"
     },
     "TrayMenu": {
-      "key": "4f40cfec611b7f355408ab18610b598821da8e8e1cfd96caa0b06e6f62c48618",
+      "key": "2b579e480b0194e3c322b947a1b792116f5b7379538864a13b77e91e2c0c6512",
       "e2e": [
         "clicking the tray icon opens the launcher",
         "Open Valafind opens the launcher",
         "Pause indexing pauses until Resume indexing",
-        "Settings… opens the settings, and only once",
-        "Check for updates… opens the releases page when this copy cannot update itself"
+        "Settings\u2026 opens the settings, and only once",
+        "Check for updates\u2026 opens the releases page when this copy cannot update itself"
       ]
     },
     "UiFlavours": {
@@ -1124,7 +1138,7 @@
       "key": "5aaaad0874b4196fc69ab2d9503b5e7a9806dfc147377c547b56cbd1dd2cb54d"
     },
     "WatchChanges": {
-      "key": "903c4bae328102cc719e5db7bcf946d220f095d12a5d08d89051b7574bb25434",
+      "key": "cea81007e4b75357976206ef35098951e1559dc4977fe2e2f2b5207eaccd09a9",
       "e2e": [
         "a new file is found within seconds",
         "an edited file is found by its new text",
@@ -1135,7 +1149,7 @@
       ]
     },
     "WhatGetsIndexed": {
-      "key": "42aa0d3829e2cf3b261597b40c3b7502c270fb2d9a83bb94fb6bf4d481872c4c",
+      "key": "7195a3117ce51228ef933913fd3a879fac5353cae344f9cc011757f62277d6c9",
       "e2e": [
         "a file saved anywhere in the home folder is found",
         "hidden folders, installed packages and version control are skipped",

@@ -82,6 +82,22 @@ public sealed class SearchServiceTests : IDisposable
     }
 
     [Fact]
+    public async Task A_message_inside_a_data_file_is_shown_by_its_title_and_its_title_gets_the_name_boost()
+    {
+        var message = Valafind.Core.Indexing.MailItemPath.Compose(P("/d/me.pst"), ["Inbox"], "0123456789abcdef");
+        var titled = Hit(message, 0.50f, "Subject: Invoice for March") with { Title = "Invoice for March" };
+        var plain = Hit(P("/d/other.txt"), 0.52f, "Something about a bill");
+        var service = Service(_model, new FixedStore(titled, plain));
+
+        var results = await service.SearchAsync("invoice", SearchFilter.None, 2, Ct);
+
+        Assert.Equal(message, results[0].Path);
+        Assert.Equal("Invoice for March", results[0].FileName);
+        Assert.Equal(P("/d/me.pst") + System.IO.Path.DirectorySeparatorChar + "Inbox", results[0].Directory);
+        Assert.Equal("other.txt", results[1].FileName);
+    }
+
+    [Fact]
     public async Task Search_never_waits_on_document_embedding()
     {
         _model.OnEmbedDocuments = ct => Task.Delay(Timeout.Infinite, ct).GetAwaiter().GetResult();

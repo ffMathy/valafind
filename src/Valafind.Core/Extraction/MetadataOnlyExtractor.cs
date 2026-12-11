@@ -23,7 +23,7 @@ namespace Valafind.Core.Extraction;
 public sealed class MetadataOnlyExtractor : ITextExtractor
 {
     private static readonly string[] UnparsedDocumentExtensions =
-        [".doc", ".dot", ".xls", ".xlt", ".ppt", ".pps", ".pot", ".msg", ".pages", ".key", ".numbers", ".epub"];
+        [".doc", ".dot", ".xls", ".xlt", ".ppt", ".pps", ".pot", ".msg", ".pst", ".ost", ".pages", ".key", ".numbers", ".epub"];
 
     /// <inheritdoc />
     public bool CanHandle(string path) =>
