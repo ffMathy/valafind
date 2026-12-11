@@ -4,7 +4,7 @@ While Valafind runs it watches the indexed folders: a file added, changed, moved
 seconds later. Changes made while it was not running are caught up shortly after it starts.
 
 ```ail
-node WatchChanges : flow   level: experience
+node WatchChanges : flow   level: 2-experience
   why   A search that misses yesterday's file, or still offers a file that was deleted, cannot be trusted; and the
         user should never have to ask for the index to be refreshed.   <- Indexing
   what
@@ -46,7 +46,9 @@ node WatchChanges : flow   level: experience
     decide a daily walk on top of the watchers
       because watchers can lose events or hit system limits; the daily walk picks up what they missed (PR #1, code comment)
     decide an emptied file is removed from the index
-      because "unknown, confirm with the owner: keep this? an empty file can no longer be found even by its name"
+      because empty files are skipped when folders are walked, so a file that becomes empty leaves the index just as a
+        fresh walk would leave it out (IndexingCoordinator.Prepare (an empty file); UserFileDiscovery skips
+        empty files; WhatGetsIndexed 'empty files' skipped; inferred, approved by the owner 2026-12-11)
     decide on Linux only indexed folders are watched
       because watching every folder (node_modules, .git, ~/.cache) can exhaust the per-user limit shared with editors and sync clients (code comment)
   uses      ChangeRules

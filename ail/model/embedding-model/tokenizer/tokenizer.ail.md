@@ -4,7 +4,7 @@ A re-implementation of the part of Hugging Face `tokenizers` that EmbeddingGemma
 text becomes exactly the token ids the reference produces.
 
 ```ail
-node Tokenizer : fn   level: specialist
+node Tokenizer : fn   level: 3-system
   why   The model only means what it learned for the ids the reference tokenizer gives; one different id is a
         different vector. There is no .NET library that matches it on every text.   <- EmbeddingModel
   what

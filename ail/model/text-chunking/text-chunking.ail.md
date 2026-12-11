@@ -4,7 +4,7 @@ A document's text is cut into overlapping chunks that each fit the model's token
 text itself breaks: between paragraphs, then sentences, then lines, then words.
 
 ```ail
-node TextChunking : fn   level: specialist
+node TextChunking : fn   level: 3-system
   why   The model reads at most 512 tokens at a time, and a meaning is sharpest for a passage about one thing; a cut in
         the middle of a sentence blurs both halves.   <- ModelAndIndex
   what
@@ -49,7 +49,9 @@ node TextChunking : fn   level: specialist
       because a sum of unit counts is slightly optimistic for BPE at the joins
     decide cut earlier than the greedy maximum only when the chunk is at least half full
       because a paragraph break near the start would otherwise make tiny chunks
-    rejected embedding a whole long document because "unknown, confirm with the owner: text past the first 12 chunks of
+    because embedding takes about half a second per chunk on a laptop CPU, so the first 12 chunks are a first-pass
+      budget of about 6 s per file; a deeper pass is foreseen (ChunkerOptions.MaxChunks remarks; PR #1 known
+      limitations ('first pass'); inferred, approved by the owner 2026-12-11)
       a long document cannot be found by meaning; is a deeper pass planned?"
   verify
     property: with a counter, every chunk measures at most targetTokens, unless one grapheme alone is more

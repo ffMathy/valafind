@@ -3,7 +3,7 @@
 What each control in the settings window does, and what Save and Cancel do with it.
 
 ```ail
-node ChangeSettings : flow   level: experience
+node ChangeSettings : flow   level: 2-experience
   why   A choice must be easy to make and easy to take back: nothing should change by accident while looking around,
         and a shortcut that cannot work must be caught before it replaces one that does.   <- SettingsWindow
   what
@@ -60,13 +60,21 @@ node ChangeSettings : flow   level: experience
     Adding a folder that is already listed does nothing.
   how
     decide check the shortcut before anything is saved, and keep the window open on a problem
-      because "unknown, confirm with the owner: a shortcut that registers but fails later is saved anyway; keep this?"
+      because a mistyped shortcut is caught before anything changes, and a shortcut the system refuses keeps the
+        window open so the user can pick another (SettingsViewModel.Save comments; inferred, approved by the owner
+        2026-12-11)
     decide the switch for start at login writes or removes the entry itself, on Save, rather than a saved setting
-      because the entry, not a setting, is what makes it start (Autostart); "unknown, confirm with the owner"
+      because the system's entry is the truth, and the user can also remove it in the system's own settings, so a
+        saved copy could disagree with it (SettingsViewModel.Save (SetAutostartEnabled, IsAutostartEnabled);
+        Autostart; inferred, approved by the owner 2026-12-11)
     decide limits stay between 5% and 100%, in steps of 5
-      because "unknown, confirm with the owner: why 5 as the lowest limit"
+      because indexing never pauses for load, it slows to a trickle; a limit of 0 would stop it, and stopping is left
+        to Pause (SettingsViewModel.Save clamps to 5..100; README (never pauses for load); PR #16; inferred, approved
+        by the owner 2026-12-11)
     decide the language waits for the next start
-      because "unknown, confirm with the owner: PR #10 says it applies at the next start, not why not at once"
+      because the texts are read once when a window is built (a fixed lookup in XAML), so a new language needs every
+        window rebuilt; a restart is simpler (PR #10 (XAML uses x:Static);
+        SettingsViewModel.ShowLanguageRestartHint; inferred, approved by the owner 2026-12-11)
   uses      SettingsFile, ShortcutRules, StartAtLogin, AutoUpdate, DataLocations
   sources
     PR #10 (language at the next start), PR #13 (switches, sliders), PR #6 (updates switch and button)

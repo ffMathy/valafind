@@ -3,7 +3,7 @@
 Which paths inside the indexed folders are left out, decided by name, by place and by what sits next to a folder.
 
 ```ail
-node ExclusionRules : fn   level: system
+node ExclusionRules : fn   level: 3-system
   why   The walk, the watchers and the clean-up of stale entries must all agree on what is out of scope, on every
         platform, and the rules must be testable without the platform at hand.   <- WhatGetsIndexed
   what

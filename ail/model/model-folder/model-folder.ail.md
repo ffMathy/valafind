@@ -4,7 +4,7 @@ The app never downloads the model. It looks for an EmbeddingGemma 2 export in a 
 folder only when its files say it really is that model.
 
 ```ail
-node ModelFolder : data   level: system
+node ModelFolder : data   level: 3-system
   why   The app must find the model on its own, offline, and must never load the previous model by mistake: its
         vectors live in another space and would make every search wrong.   <- ModelAndIndex
   what
@@ -48,7 +48,8 @@ node ModelFolder : data   level: system
     decide prefer 8-bit, then full precision, then 4-bit, and never fp16
       because EmbeddingGemma's activations overflow in fp16 (ModelLocator, EmbeddingOptions)
     decide no folder chosen by the user: only the data folder, the app's folder and the macOS bundle
-      because "unknown, confirm with the owner: PR #31 removes the custom model location without saying why"
+      because release builds carry the model and unpack it into the data folder, so a folder of the user's own was no
+        longer needed (PR #31 (what only); PR #2 (model bundled); inferred, approved by the owner 2026-12-11)
     decide a folder that cannot be read counts as "not here", never as an error
       because finding the model is a probe that runs again when the files change (ModelLocator.IsValid)
   children  BundledModel

@@ -4,7 +4,7 @@ A video is found by what its pictures show, from eight frames spread over it, an
 from up to two 30-second clips of its sound.
 
 ```ail
-node Video : flow   level: experience
+node Video : flow   level: 2-experience
   why   Home videos and screen recordings carry names like "VID_20240612.mp4"; people remember what happened in them
         or what was said.   <- KindsOfFiles
   what
@@ -32,7 +32,9 @@ node Video : flow   level: experience
     decide one frame per second, thinned out evenly
       because that is how the model's reference samples video (PR #9, "video: one frame per second, thinned out evenly")
     decide two clips of sound for a video, four for an audio file
-      because "unknown, confirm with the owner: why two clips for a video's sound?"
+      because a video's frames carry most of what it shows, so its sound is a smaller extra and two clips keep a
+        video's cost bounded (PR #9 'a video: up to 8 frames, plus up to 2 clips of its sound'; 'Defaults
+        chosen for CPU cost'; inferred, approved by the owner 2026-12-11)
     decide video comes last of all kinds
       because it is the slowest work (README, "Stays out of your way")
   look

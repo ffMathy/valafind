@@ -4,7 +4,7 @@ Phase 1 (files used often), Phase 2 (everything else), and within each phase doc
 then video.
 
 ```ail
-node IndexOrder : fn   level: system
+node IndexOrder : fn   level: 3-system
   why   On the processor a large home folder takes days to index, so the files the user uses most must be searchable
         first, whatever their kind; and within each phase what the user writes and reads must be searchable before
         the photo library, and the slow video work must come last.   <- Indexing

@@ -5,7 +5,7 @@ of each are done, how many of the files in cloud folders are indexed, and the st
 shows only while indexing is under way, paused or waiting for the model.
 
 ```ail
-node IndexPanel : view   level: experience
+node IndexPanel : view   level: 2-experience
   why   Indexing runs for hours or days on a big home folder; the user needs to see that it progresses, which phase and
         which kind of file it is on, what comes next, and that it keeps to their limits and leaves no cloud files on
         the disk, without it cluttering the launcher once it is done.   <- Indexing

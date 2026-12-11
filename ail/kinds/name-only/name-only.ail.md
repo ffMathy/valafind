@@ -4,7 +4,7 @@ Archives, older Office and Outlook files, iWork files, and media that no decoder
 found by their name and the folders they are in, never by what is inside.
 
 ```ail
-node NameOnly : flow   level: experience
+node NameOnly : flow   level: 2-experience
   why   A file whose content Valafind cannot read is still one the user may look for, and its name often says what it
         is ("contract_apartment.doc").   <- KindsOfFiles
   what
@@ -38,9 +38,13 @@ node NameOnly : flow   level: experience
       because they are compound or proprietary containers Valafind has no reader for; reading them would be a
         feature of its own, and saving them as .docx, .xlsx, .pptx or .eml makes them searchable (MetadataOnlyExtractor)
     decide archives are not opened
-      because "unknown, confirm with the owner: should files inside archives be searchable?"
+      because reading inside archives would mean unpacking them, with the cost and decompression-bomb risks that
+        brings; it would be a feature of its own (MetadataOnlyExtractor; PR #1 'Known limitations' and
+        zip-bomb hardening; FileKind Archive; inferred, approved by the owner 2026-12-11)
     decide a name-only file's meaning is made from its path below the indexed folder
-      because "unknown, confirm with the owner: folder names are part of it; is that on purpose?"
+      because folder names often say what a file is ("Trips/Norway 2024"), while the part above the indexed folder is
+        the same for every file (IndexingCoordinator.NameOnlyText doc comment; NameOnly spec examples;
+        inferred, approved by the owner 2026-12-11)
   look
     a name-only result row shows its kind's icon (an archive box, a document, the video camera) and no excerpt
   uses      NameOnlyRules, CloudFiles

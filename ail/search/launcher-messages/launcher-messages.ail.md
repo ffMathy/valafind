@@ -4,7 +4,7 @@ What the list shows when there are no results to show: the hint before anything 
 and "No matching files".
 
 ```ail
-node LauncherMessages : view   level: experience
+node LauncherMessages : view   level: 2-experience
   why   An empty list says nothing; the user needs to know what to type, and what to try when nothing matched.   <- SearchFiles
   what
     Scenario: the hint
@@ -22,9 +22,13 @@ node LauncherMessages : view   level: experience
       Then the hint's title reads "Searching…" until the results come
   how
     decide the summon line shows the shortcut the user chose, in bold, and is left out when the shortcut could not be registered
-      because "unknown, confirm with the owner"
+      because the line must tell the user the shortcut that actually works, and a shortcut that failed to register
+        would be a false promise (LauncherMessageView.axaml (IsVisible=!HasHotkeyError);
+        LauncherViewModel.HotkeyError; inferred, approved by the owner 2026-12-11)
     decide "0 results · … ms" stays in the heading row above "No matching files"
-      because "unknown, confirm with the owner: keep this?"
+      because only: the heading row is the same as for results and still shows that the search ran and how fast;
+        nothing says it was chosen (LauncherViewModel.ApplyResults sets ResultSummary for 0 results; inferred,
+        approved by the owner 2026-12-11)
     decide the summon line is split around the shortcut in each language
       because word order differs between languages (PR #10)
   look

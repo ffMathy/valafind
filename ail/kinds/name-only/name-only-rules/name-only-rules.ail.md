@@ -4,7 +4,7 @@ Which files are never opened, the kind they are given, and the text that stands 
 read.
 
 ```ail
-node NameOnlyRules : fn   level: system
+node NameOnlyRules : fn   level: 3-system
   why   A file whose content is not read must still get a kind (for its icon and the filters) and a meaning, and the
         same file must get the same meaning on every platform.   <- NameOnly
   what
@@ -35,7 +35,9 @@ node NameOnlyRules : fn   level: system
       because a picture or recording must stay findable by its name when its content cannot be read, and a decoding
       failure leaves exactly that (PR #9, "each media file also keeps a vector of its name")
     decide the longest matching root wins
-      because "unknown, confirm with the owner" (IndexingCoordinator.NameOnlyText picks the longest)
+      because a file covered by two listed folders should get the shortest, most specific path as its meaning, so its
+        own name counts most (IndexingCoordinator.NameOnlyText (picks longest root); no comment or PR says
+        why; inferred, approved by the owner 2026-12-11)
   sources
     src/Valafind.Core/Extraction/MetadataOnlyExtractor.cs (CanHandle, KindOf)
     src/Valafind.Core/Indexing/IndexingCoordinator.cs (Index: "Unknown, unreadable file: not worth a name-only entry", NameOnlyText)

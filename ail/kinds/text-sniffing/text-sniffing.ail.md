@@ -4,7 +4,7 @@ A file whose extension Valafind does not know (or that has none, like "README" o
 its first bytes look like text, in whatever encoding it was written. Anything else of no known kind is left out.
 
 ```ail
-node TextSniffing : flow   level: experience
+node TextSniffing : flow   level: 2-experience
   why   Plenty of people's notes, logs and configuration files have no extension or an unusual one, and they are as
         worth finding as a .txt; binary files of no known kind are not worth an entry.   <- KindsOfFiles
   what
@@ -36,7 +36,9 @@ node TextSniffing : flow   level: experience
     decide Windows-1252 as the last resort
       because it is a superset of printable Latin-1, so any 8-bit Western text decodes (TextSniffer)
     decide an unknown binary file gets no entry
-      because "unknown, confirm with the owner: such files cannot be found even by name; keep this?"
+      because unknown binary files in a home folder are mostly program data, caches and leftovers the user does not
+        look for, so a name entry would only add noise (IndexingCoordinator.Index comment 'Unknown,
+        unreadable file: not worth a name-only entry'; inferred, approved by the owner 2026-12-11)
   look
     a text file without a known extension shows the grey plain-file icon, and "FILE" before its size in the details
   children  SniffRules

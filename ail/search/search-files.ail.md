@@ -23,7 +23,7 @@ platform-launchers/platform-launchers.ail.md          PlatformLaunchers: the Win
 ```
 
 ```ail
-node SearchFiles : flow   level: experience
+node SearchFiles : flow   level: 2-experience
   why   People remember what a file was about, not its name or where they put it, and often not even the language it
         is written in: the user asks in their own words and gets the file.   <- Valafind
   what
@@ -62,9 +62,12 @@ node SearchFiles : flow   level: experience
       Then the results go and "Search your files by meaning" is shown
   how
     decide every indexed file can be a result, up to 30, however weak; there is no lower limit on the score
-      because "unknown, confirm with the owner: keep this? An unrelated file is listed with a score of about 0.5"
+      because only: no threshold was ever set; the score shows how weak a match is (LauncherViewModel MaxResults;
+        SearchService has no cut-off; inferred, approved by the owner 2026-12-11)
     decide the search runs as the user types, a moment after the last key, never with a search button
-      because "unknown, confirm with the owner" (PR #1 and SearchService say that each key press cancels the search before it)
+      because a launcher answers as the user types, like Spotlight, and the short pause and cancelling keep each key
+        press from costing a search (LauncherViewModel DebounceDelay; SearchService remarks; PR #1;
+        inferred, approved by the owner 2026-12-11)
     decide the excerpt and its highlight come at once from the words of the question; the sentence closest in meaning replaces them a moment later, for the two best results only
       because the model's second pass is slower, and the list must not wait for it (PR #1, "Storage & search")
     decide no sentence is highlighted for a weak match or a sentence that is unrelated

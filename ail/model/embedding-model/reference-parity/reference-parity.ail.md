@@ -4,7 +4,7 @@ Valafind's own tokenizer, preprocessing and model calls are checked against a co
 official Python pipeline on the same ONNX files.
 
 ```ail
-node ReferenceParity : fn   level: specialist
+node ReferenceParity : fn   level: 3-system
   why   The whole pipeline is a port; the only proof that it means what the model means is that its numbers agree
         with the reference's, and stay so when either side changes.   <- EmbeddingModel
   what

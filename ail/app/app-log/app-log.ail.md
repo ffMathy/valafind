@@ -3,7 +3,7 @@
 What Valafind writes about itself, where, and how much.
 
 ```ail
-node AppLog : fn   level: system
+node AppLog : fn   level: 3-system
   why   When something goes wrong on a user's computer, the log is the only record of what happened; it must always
         be there, never stop the app, and stay small.   <- AppShell
   what
@@ -35,7 +35,9 @@ node AppLog : fn   level: system
     decide Information by default, Debug only on request
       because Debug messages may contain file paths
     decide a day per file, 5 MB at most, 7 files kept
-      because "unknown, confirm with the owner: why these limits"
+      because a file per day with a size cap and a week of files keeps about a week of history to diagnose a problem
+        while the log folder stays small (RollingFileLoggerProvider.cs defaults (what only); AppLog why 'stay small';
+        inferred, approved by the owner 2026-12-11)
     decide logging problems are swallowed
       because logging must never take the app down
     decide two processes may append to the same file

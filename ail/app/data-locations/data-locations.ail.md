@@ -3,7 +3,7 @@
 Everything Valafind keeps is in one folder per user, in each platform's usual place, and only that user can read it.
 
 ```ail
-node DataLocations : data   level: system
+node DataLocations : data   level: 3-system
   why   The index holds excerpts of the user's files, so other users of the computer must not be able to read it, and
         people must be able to find, back up or delete what Valafind keeps.   <- AppShell
   what
@@ -34,11 +34,15 @@ node DataLocations : data   level: system
     Valafind never writes to the user's files; the only data that leaves the computer is the update check (AutoUpdate).
   how
     decide follow each platform's own place for per-user app data
-      because "unknown, confirm with the owner"
+      because users and their backup tools expect app data where their system keeps it, and a per-user folder needs no
+        administrator rights (AppPaths.DataDirectory; DataLocations why (find, back up or delete); README
+        'Where your data lives'; inferred, approved by the owner 2026-12-11)
     decide owner-only folders and files on macOS and Linux
       because the index holds excerpts of the user's files (README, "Where your data lives"; PR #1)
     decide install.json is written without the owner-only mode
-      because "unknown, confirm with the owner: keep this? it sits inside the private folder, so others cannot read it"
+      because install.json holds only the installed version and path, nothing from the user's files, and the shared
+        install code (from Shapeshifter) does not apply Valafind's private modes (SelfInstaller.WriteInstalledVersion;
+        PR #6 (code matches Shapeshifter); inferred, approved by the owner 2026-12-11)
     decide VALAFIND_DATA_DIR moves everything at once
       because tests and portable copies need their own folder (AppPaths)
   sources

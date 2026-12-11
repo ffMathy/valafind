@@ -4,7 +4,7 @@ How the question becomes words to look for in an excerpt and in a file name: wor
 ten languages, compounds, and scripts written without spaces (TextAnalysis).
 
 ```ail
-node TermMatching : fn   level: system
+node TermMatching : fn   level: 3-system
   why   The words that explain a match should light up whatever their form ("files", "filed", "filing") and whatever
         the language, without lighting up "the" or "and" in every sentence.   <- SearchRules
   what
@@ -43,7 +43,9 @@ node TermMatching : fn   level: system
       isStopword("The") => true;  isStopword("budget") => false
   how
     decide a very small English stemmer, not a full one per language
-      because "unknown, confirm with the owner"
+      because the words only highlight and pick the excerpt; matching across languages comes from the model's meaning,
+        not from the words (TextAnalysis summary ("light English stemming used for snippets and
+        highlights"); SearchService remarks; inferred, approved by the owner 2026-12-11)
     decide stopwords are left out of the terms
       because "the", "where", "with" … "would light up every sentence" (TextAnalysis)
     decide the word being typed matches as a prefix

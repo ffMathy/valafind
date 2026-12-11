@@ -4,7 +4,7 @@ Which pictures are decoded where, and the pixels the model is given: upright, wi
 than it needs.
 
 ```ail
-node PictureDecoding : fn   level: system
+node PictureDecoding : fn   level: 3-system
   why   The model must see a picture the way a person does (upright, whole) and the way the reference loader did, and
         a hostile or huge picture must not cost unbounded memory.   <- Pictures
   what
@@ -47,5 +47,5 @@ node PictureDecoding : fn   level: system
     src/Valafind.Core/Extraction/Media/SkiaImageDecoder.cs, MediaDecoder.cs (DecodeImageAsync, Guard), AvFoundationBackend.cs (DecodeImage)
     src/Valafind.Core/Indexing/IndexingCoordinator.cs, CoordinatorTuning (ImageMaxSide 2048), EmbedMedia
     tests/Valafind.Core.Tests/Extraction/MediaDecoderTests.cs; tests/Valafind.Core.Tests/Embedding/MediaEmbeddingTests.cs (rotated.jpg)
-    PR #9, "Decoding: Pictures: SkiaSharp … Alpha is dropped and EXIF orientation applied. HEIC/TIFF go through ImageIO on macOS."
+    PR #9, "Decoding: Pictures: SkiaSharp … Alpha is dropped and EXIF orientation applied. HEIC/TIFF go through ImageIO on the Mac."
 ```

@@ -3,7 +3,7 @@
 A port of the EmbeddingGemma 2 (Gemma 4) image and video processors.
 
 ```ail
-node VisionPreprocessing : fn   level: specialist
+node VisionPreprocessing : fn   level: 3-system
   why   The vision encoder only sees what it was trained on when the pixels it gets match the reference processor's
         to within a couple of 8-bit levels.   <- MediaInputs
   what

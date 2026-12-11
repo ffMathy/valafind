@@ -4,7 +4,7 @@ The search as plain code (SearchService): one question in, ranked results out, e
 that explain it; and the optional second pass that finds the sentence closest in meaning.
 
 ```ail
-node SearchRules : fn   level: system
+node SearchRules : fn   level: 3-system
   why   What a question finds, in what order, and why each result matched must be exact and testable without a
         desktop or the real model.   <- SearchFiles
   what
@@ -39,7 +39,8 @@ node SearchRules : fn   level: system
     decide the first pass is lexical only: one query embedding, one index search, no other model work
       because the list must appear while the user types (PR #1: "Lexical snippets come back fast")
     decide the boost is 0.03
-      because "unknown, confirm with the owner"
+      because a small nudge lifts a file named for the question over near ties without beating a clearly closer
+        meaning (SearchService FileNameBoost comment; commit 5d6bf2b; inferred, approved by the owner 2026-12-11)
     decide a name matches on a whole name token, or on a term of five letters or more, or in a script without spaces, anywhere in it
       because that "covers glued and compound names" without letting short terms match inside unrelated words, such as "tax" in "Taxonomy" or "port" in "report" (SearchService)
     decide up to 32 extra hits are fetched before boosting
@@ -47,11 +48,14 @@ node SearchRules : fn   level: system
     decide the explanation runs in one batch with query priority
       because "the user is waiting on this batch", so it preempts an indexing batch (SearchService)
     decide for the top two results only, four sentences each, preferring sentences with query words
-      because "unknown, confirm with the owner"
+      because the user is waiting on this pass, so it stays one short batch that answers quickly (SearchService
+        ExplainAsync comments ("keeps the batch small", "the user is waiting"); commit 5d6bf2b; inferred, approved by
+        the owner 2026-12-11)
     decide no highlight for results under 0.70 or sentences under 0.65, and none when the excerpt has one sentence
       because EmbeddingGemma 2 scores unrelated text at 0.50 to 0.67 and related text from 0.72 (PR #9), and with one sentence "the lexical highlights already say more than one sentence would" (SearchService)
     decide ties keep the order of the path, compared character by character
-      because "unknown, confirm with the owner"
+      because equal scores then always list in the same order, whatever the language settings
+        (SearchService ranking ThenBy Path ordinal; inferred, approved by the owner 2026-12-11)
   uses      TermMatching, SnippetRules, VectorSearch
   children  TermMatching, SnippetRules
   verify

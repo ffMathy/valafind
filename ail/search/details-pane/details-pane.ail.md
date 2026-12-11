@@ -4,7 +4,7 @@ Beside the list, the chosen result in full: where it is, what it is, how close i
 file itself, with buttons to open it, show it in Files or copy its path.
 
 ```ail
-node DetailsPane : view   level: experience
+node DetailsPane : view   level: 2-experience
   why   Before opening a file the user wants to be sure it is the right one, without leaving the launcher.   <- SearchFiles
   what
     Scenario: a document in the pane
@@ -29,11 +29,16 @@ node DetailsPane : view   level: experience
       Then there is no pane, and the list fills the width
   how
     decide the preview is the start of the file's text: at most 80 lines or 4,000 characters, read within 5 s
-      because "unknown, confirm with the owner" (PR #22 gives the limits, not the reason)
+      because the pane only has room for the start of a file, and a preview that takes longer than a few seconds is
+        not worth waiting for (FilePreviewService comments (MaxPreviewLines/Chars, per-file budget); PR #22; inferred,
+        approved by the owner 2026-12-11)
     decide code and data files are previewed in a fixed-width font
-      because "unknown, confirm with the owner"
+      because code and data read best in a fixed-width font (FilePreviewService.IsMonospace doc comment; PR #22;
+        inferred, approved by the owner 2026-12-11)
     decide audio, video and archives have no preview
-      because "unknown, confirm with the owner" (PR #22: "no preview, same as before")
+      because they have no text or picture to show; the pane shows a picture, the start of a file's text, or nothing
+        (FilePreviewService.LoadPreviewAsync, FilePreview doc; PR #22; inferred, approved by the owner
+        2026-12-11)
     decide a long name wraps after "_", "-" and "." over two lines at most
       because a long name then wraps at natural points instead of mid-word (ResultItemViewModel, PR #4)
     decide "Why it matched" is cut at four lines

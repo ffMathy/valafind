@@ -4,7 +4,7 @@ A question becomes one vector; every chunk in the index is scored against it in 
 files whose best chunk scored highest are scored again exactly from the stored float vectors.
 
 ```ail
-node VectorSearch : fn   level: specialist
+node VectorSearch : fn   level: 3-system
   why   A home folder can hold a million chunks, and the launcher must answer while the user types; an exact scan of
         float vectors is too slow and too big, an approximate one alone ranks close files wrongly.   <- ModelAndIndex
   what
@@ -51,7 +51,9 @@ node VectorSearch : fn   level: specialist
       because the matrix is 4 times smaller than float32 and fast with SIMD, and re-scoring makes the final order exact
       (PR #1, "SQLite plus an int8 vector matrix searched with SIMD, then exact re-scoring")
     decide brute force over every row, not an approximate nearest-neighbour index
-      because "unknown, confirm with the owner"
+      because an int8 scan with SIMD is fast enough for a home folder, finds every close file, and keeps the kind and
+        date filters and constant updates simple (QuantizedVectorIndex and SqliteIndexStore summaries (brute-force
+        SIMD); VectorSearch why; PR #1; inferred, approved by the owner 2026-12-11)
     decide four times topK candidates, at least 16
       because quantisation can swap files whose scores are close; the candidates cover them (recall at 10 ≥ 0.98)
     decide -128 is never a code

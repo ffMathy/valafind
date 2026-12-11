@@ -5,7 +5,7 @@ a macOS floating bar. They share LauncherState, the messages, the chips, the tim
 what differs. Read from the code and the README's screenshots.
 
 ```ail
-node PlatformLaunchers : view   level: system
+node PlatformLaunchers : view   level: 3-system
   why   On each system the launcher should look like part of it: Fluent on Windows, a Spotlight-like bar on macOS,
         GNOME on Linux (PR #1: "Each OS uses the design direction approved on the design canvas").   <- SearchFiles
   what
@@ -26,13 +26,17 @@ node PlatformLaunchers : view   level: system
     decide Windows: Mica first (the system's own, then Avalonia's), then acrylic, blur, transparency, then an opaque card; dark mode read from the registry
       because Mica is "the backdrop of Settings and other native windows" (LauncherWindow; PR #4, PR #5)
     decide macOS: a bar 800 wide; rows grouped under "Top Match" and kind headings, each captioned "{last two folders} · {date}"; a pane with "Semantic match", "Why it matched", the preview, and "Open", "Show in Finder", "Quick Look"; the footer "↑↓ Navigate", "↵ Open", "⌘↵ Reveal" and the shortcut
-      because "unknown, confirm with the owner"
+      because it is the approved Floating Bar mockup, made to feel like Spotlight (MacLauncherView.axaml header
+        (Mac-Spotlight mockup); PR #1; inferred, approved by the owner 2026-12-11)
     decide macOS: Quick Look shows the chosen file with the system's previewer (qlmanage -p)
-      because "unknown, confirm with the owner"
+      because Quick Look is how Mac users preview a file, and qlmanage -p opens it from another app
+        (AppHost LauncherActions.QuickLook; inferred, approved by the owner 2026-12-11)
     decide the yellow incomplete notice of LauncherLayout sits under the search box on Windows (under the blue line, rounded 6, text 12.5) and macOS (between the search field and the chips, rounded 8, text 12) too, and shows also while paused, since neither design has a paused banner
       because it should be read before the results, on every system (the owner, 2026-11-26)
     decide the time menu opens downwards from the top on Windows and macOS, upwards from the bottom on Linux
-      because "unknown, confirm with the owner"
+      because the menu opens into the launcher: its button is under the search field on Windows and macOS, and in the
+        bottom row on Linux (WindowsLauncherView/MacLauncherView/LinuxLauncherView.axaml chip placement and MenuFlyout
+        Placement; inferred, approved by the owner 2026-12-11)
   sources
     README.md, the table of screenshots; docs/screenshots/windows-launcher.png, macos-launcher.png
     PR #1, PR #3, PR #4, PR #5, PR #22

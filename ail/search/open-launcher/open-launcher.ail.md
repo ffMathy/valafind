@@ -4,7 +4,7 @@ Ctrl+Alt+Space brings the launcher up from anywhere, ready to type into; the sam
 what was asked, so the user can come back to the results.
 
 ```ail
-node OpenLauncher : flow   level: experience
+node OpenLauncher : flow   level: 2-experience
   why   The search must be one key press away from whatever the user is doing, and gone again just as fast.   <- SearchFiles
   what
     Scenario: Ctrl+Alt+Space opens the launcher, ready to type into
@@ -34,18 +34,24 @@ node OpenLauncher : flow   level: experience
       And its top is at about a fifth of the screen's height, or higher when it would not fit
   how
     decide the shortcut toggles the launcher
-      because "unknown, confirm with the owner"
+      because the search must be gone again as fast as it came, with the same keys (the README: "Open / close")
+        (README Keyboard table; AppHost.ToggleLauncher; inferred, approved by the owner 2026-12-11)
     decide opened by the shortcut, it stays above other windows and closes when another window is clicked; opened in any other way (at the first start, from the tray, by starting Valafind again) it is an ordinary window that stays open
       because a shortcut summons a quick popup, while a launcher opened at start or from the tray is an ordinary window
         that stays open until dismissed (LauncherWindow, ShowLauncher; PR #29, PR #32 say what, not why)
     decide a click elsewhere in the first 300 ms after opening does not close it
-      because "unknown, confirm with the owner"
+      because right after the launcher appears, the desktop may still move focus around, which would close it at once
+        (LauncherWindow DeactivateGrace; ShowLauncher comment on window managers and focus; inferred,
+        approved by the owner 2026-12-11)
     decide closing only hides the launcher: the question, the results, the chosen result and the filters stay
       because the window stays alive so it shows again at once (LauncherWindow, HideLauncher)
     decide on opening, the question is selected, so typing starts a new one
-      because "unknown, confirm with the owner"
+      because the old question stays visible, yet typing at once starts a new one (LauncherViewBase.FocusSearchBox
+        ("selects its text"); LauncherViewModel.OnShown; inferred, approved by the owner 2026-12-11)
     decide Alt+F4 hides the launcher instead of quitting
-      because "unknown, confirm with the owner: the code says only that it hides the window instead of destroying it"
+      because Valafind keeps running in the tray to index and to come back at once; Alt+F4 only closes the window, and
+        Quit is in the tray (LauncherWindow.OnClosing comment; PR #29; README ("stays in the tray");
+        inferred, approved by the owner 2026-12-11)
   uses      LauncherPlacement
   children  LauncherPlacement
   sources

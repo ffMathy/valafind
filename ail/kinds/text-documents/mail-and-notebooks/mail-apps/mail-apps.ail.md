@@ -4,7 +4,7 @@ The e-mail that mail apps keep on the computer is found by what it says, without
 Outlook on Windows, Apple Mail and Outlook on a Mac, Thunderbird on every platform, Evolution and KMail on Linux.
 
 ```ail
-node MailApps : flow   level: experience
+node MailApps : flow   level: 2-experience
   why   Most people never save an e-mail as a file: an agreement or an appointment lives only in their mail app.
         Valafind must find it there, the same way it finds a saved e-mail.   <- MailAndNotebooks
   what
@@ -62,19 +62,15 @@ node MailApps : flow   level: experience
       because the user asked for the mail of the mail apps to be found; the rest of an app's folder is settings and
         caches that would bury real results, which is why those folders are skipped
     decide one result for each Thunderbird folder, newest messages first, for now
-      because Thunderbird keeps a whole folder in one file; the owner chose to ship the stores that keep one file for
-        each message first (owner, 2026-11-30)
+      because Thunderbird keeps a whole folder in one file; the owner chose the stores with one file for each message
+        first, then the .pst/.ost reader (owner, 2026-11-30, 2026-12-10)
       rejected reading a Thunderbird folder from its start because its oldest mail comes first, and only its first
         part is searched
     decide the new Outlook is not read
       because its mail is reachable only through Microsoft's servers, and Valafind keeps everything on the computer
         (owner, 2026-11-30)
-    decide classic Outlook's .pst and .ost files are read with XstReader, one result for each message
-      because the owner accepted adding XstReader for them (owner, 2026-11-30) and asked for it (owner, 2026-12-10);
-        a data file holds all of a person's mail, so one result for it would find nothing useful (OutlookDataFiles)
-    decide Thunderbird stays one result for each folder in this change
-      because the owner asked for the .pst/.ost reader (owner, 2026-12-10); the index can now hold several entries for
-        one file, which is what a result of its own for each Thunderbird message needs
+    decide classic Outlook's .pst and .ost files are read with XstReader, one result for each message (OutlookDataFiles)
+      because the owner accepted XstReader (owner, 2026-11-30) and asked for the reader (owner, 2026-12-10)
     decide the stores are read only when they lie inside an indexed folder
       because the indexed folders are the user's choice of what Valafind reads
   uses      MailStores, OutlookDataFiles, MailAndNotebooks

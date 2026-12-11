@@ -3,7 +3,7 @@
 Indexing and searching share one model. Every model run goes through a scheduler that gives searches priority.
 
 ```ail
-node RunScheduler : fn   level: specialist
+node RunScheduler : fn   level: 3-system
   why   The launcher must answer within a fraction of a second even while indexing is busy; a document batch can take
         seconds on the CPU.   <- EmbeddingModel
   what

@@ -4,7 +4,7 @@ Release builds carry the model inside and unpack it on the first start. A build 
 without the model) shows the one command that installs it, and starts searching as soon as the model is there.
 
 ```ail
-node ModelSetup : flow   level: experience
+node ModelSetup : flow   level: 2-experience
   why   A smaller build without the model must still tell the user exactly how to get it, and must not ask for a
         restart once it is there.   <- AppShell
   what
@@ -54,7 +54,9 @@ node ModelSetup : flow   level: experience
     decide watch for the model every 5 seconds, with no restart
       because installing the model while the app runs must just work (PR #1)
     decide keep "Choose its folder in Settings" in the footers
-      because "unknown, confirm with the owner: keep this? PR #31 removed choosing a model folder, so Settings has no such control"
+      because likely an oversight; PR #31 removed only strings nothing used, and these footers were still in use, so
+        their outdated sentence stayed (PR #31 (removed unused strings); Strings.resx line 301 unchanged since PR #10;
+        inferred, approved by the owner 2026-12-11)
   uses      ModelInstallHelp, BundledModel, ModelFolder, UiFlavours
   children  ModelInstallHelp
   sources

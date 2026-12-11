@@ -4,7 +4,7 @@ From a watcher event to an index update: which watchers, debouncing, de-duplicat
 in, and what each kind of change does.
 
 ```ail
-node ChangeRules : fn   level: system
+node ChangeRules : fn   level: 3-system
   why   File events arrive in bursts, twice, out of order, or not at all; the index must still end up matching the disk,
         with as little work as possible.   <- WatchChanges
   what
@@ -48,7 +48,9 @@ node ChangeRules : fn   level: system
     decide a deleted root is not removed from the index
       because a root "deleted" is usually a drive going away (code comment)
     decide 2 seconds of quiet before a change is handled
-      because "unknown, confirm with the owner: why 2 seconds"
+      because saving a file raises several events in a row; waiting until they stop handles the file once, after the
+        write has finished (CoordinatorTuning.Default Debounce; PendingChanges.cs; README 'a few seconds
+        after'; inferred, approved by the owner 2026-12-11)
   sources
     src/Valafind.Core/Indexing/PendingChanges.cs
     src/Valafind.Core/Indexing/IndexingCoordinator.cs (StartWatchers, StartInotify, StartFileSystemWatcher, OnWatcherEvent, ScheduleRootRescan, DrainPending, HandleChange, RescanDirectory, Prepare, CoordinatorTuning.Default)

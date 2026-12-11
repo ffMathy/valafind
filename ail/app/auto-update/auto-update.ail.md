@@ -3,7 +3,7 @@
 Described from the code and PR #6; no real release was downloaded, and every driven run had VALAFIND_NO_UPDATE=1.
 
 ```ail
-node AutoUpdate : fn   level: system
+node AutoUpdate : fn   level: 3-system
   why   Most people never look for a new version; fixes only reach them if Valafind fetches them itself, safely, and
         restarts into them without interrupting a search.   <- AppShell
   what
@@ -50,15 +50,23 @@ node AutoUpdate : fn   level: system
       driven, a build folder => "Check for updates" opens https://github.com/ffMathy/valafind/releases
   how
     decide verify every download against a published SHA-256 and refuse a release without one
-      because "unknown, confirm with the owner: PR #6 states the rule, not the threat it guards against"
+      because a broken, cut-short or tampered download must never replace the app that reads all the user's files; no
+        checksum means it cannot be trusted (Updater.DownloadAsync (size and hash check); PR #6 tests 'good, tampered,
+        missing checksum'; inferred, approved by the owner 2026-12-11)
     decide restart only when the launcher and the settings window are closed
-      because "unknown, confirm with the owner: PR #6 says once the launcher and Settings are closed, not why"
+      because an update must not close the launcher or the settings while the user is searching or has unsaved
+        changes; it retries every 15 s (AppHost.RestartWhenIdle (what only); PR #6; inferred, approved by the owner
+        2026-12-11)
     decide check a minute after start and every 6 hours
-      because the first check must not compete with starting up (AppHost); "unknown, confirm with the owner: why 6 hours"
+      because a few checks a day bring a fix within hours while keeping requests to GitHub rare; the updater was
+        copied from Shapeshifter (AppHost.UpdateCheckInterval (no comment); PR #6 (code matches Shapeshifter);
+        inferred, approved by the owner 2026-12-11)
     decide store copies never update from GitHub
       because store policies forbid it (AppHost.StartUpdater, PR #19)
     decide a store copy's settings still say it checks GitHub
-      because "unknown, confirm with the owner: keep this? the store copy has no updater, so the text is not true"
+      because the line is only a fallback for when no updater exists, and since PR #48 a store copy hides the whole
+        update section, so it is never shown there (SettingsViewModel.UpdateStatus and ShowsUpdates;
+        SettingsWindow.axaml comment; PR #48; inferred, approved by the owner 2026-12-11)
   sources
     PR #6; PR #8 (no longer "no network requests"); PR #19 (stores); PR #30 ("Restart to update"); PR #36 (install lock)
     src/Valafind.App/Updates/Updater.cs, GitHubReleases.cs, FileSwap.cs, InstallLock.cs

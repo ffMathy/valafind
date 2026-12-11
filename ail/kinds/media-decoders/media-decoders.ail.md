@@ -4,7 +4,7 @@ The decoders each platform uses for sound and video, how they are found, and wha
 behind. Windows and macOS are described from the code; only Linux was driven.
 
 ```ail
-node MediaDecoders : fn   level: system
+node MediaDecoders : fn   level: 3-system
   why   Valafind ships no codecs: it reads media with what the computer already has, and must behave the same
         whichever decoder answers, never stopping indexing over a damaged file.   <- KindsOfFiles
   what
@@ -40,7 +40,9 @@ node MediaDecoders : fn   level: system
     decide never run a program from a relative folder in PATH
       because a program planted in the current folder must never run (FfmpegBackend.ExecutableFinder)
     decide a timeout of one minute per decode
-      because "unknown, confirm with the owner: why 60 s?"
+      because a broken or hostile media file must never stall indexing; a minute leaves room to seek through a long
+        video on a slow machine (inferred, number not explained) (MediaDecoder.DefaultTimeout 'wall-clock budget for
+        decoding one file'; PR #9; inferred, approved by the owner 2026-12-11)
   sources
     src/Valafind.Core/Extraction/Media/MediaDecoder.cs (DefaultBackends, Guard), IAvBackend.cs, FfmpegBackend.cs, MediaFoundationBackend.cs, AvFoundationBackend.cs
     tests/Valafind.Core.Tests/Extraction/MediaDecoderTests.cs, Ffprobe_output_is_parsed_with_rotation_and_cover_art

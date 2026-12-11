@@ -5,7 +5,7 @@ tokens", and the text model reads them in place of placeholder tokens, laid out 
 lays them out.
 
 ```ail
-node MediaInputs : fn   level: specialist
+node MediaInputs : fn   level: 3-system
   why   Only the reference layout puts a picture, a recording and a question into one space, so that "a red circle"
         finds the picture of one.   <- EmbeddingModel
   what

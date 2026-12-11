@@ -4,7 +4,7 @@ The task prompts from the model card, how a document's title is fitted in, and h
 budget.
 
 ```ail
-node EmbeddingInputs : fn   level: system
+node EmbeddingInputs : fn   level: 3-system
   why   EmbeddingGemma was trained with these exact prompts; a question and a document only land near each other
         when each is framed the way the model expects.   <- EmbeddingModel
   what

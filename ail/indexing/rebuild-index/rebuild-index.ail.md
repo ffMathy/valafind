@@ -1,7 +1,7 @@
 # Rebuilding the index
 
 ```ail
-node RebuildIndex : fn   level: system
+node RebuildIndex : fn   level: 3-system
   why   Users need one simple way to start over when the index seems wrong, and an index made by another model or
         another size of meanings cannot be searched at all.   <- Indexing
   what
@@ -21,7 +21,9 @@ node RebuildIndex : fn   level: system
       start after the folders changed in Settings => Phase 2 walks again, unchanged files are not read again
   how
     decide deleting the file is the way to rebuild
-      because "unknown, confirm with the owner: there is no Rebuild button"
+      because the index keeps itself current and starts over by itself when the model changes, so a manual rebuild is
+        rarely needed and deleting one file is simple (README 'Delete index.db to rebuild the index';
+        RebuildIndex spec; inferred, approved by the owner 2026-12-11)
     decide a different model or size empties the index
       because vectors from another model or size are meaningless for the new one (code comment; README on the move to EmbeddingGemma 2)
   uses      IndexDatabase

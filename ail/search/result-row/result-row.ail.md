@@ -4,7 +4,7 @@ A row of the list: what kind of file it is, its name, where it is and when it ch
 how close the match is.
 
 ```ail
-node ResultRow : view   level: experience
+node ResultRow : view   level: 2-experience
   why   The user must tell at a glance which result is the file they meant, from what it says, not only from its name.   <- SearchFiles
   what
     Scenario: a document's row
@@ -23,13 +23,17 @@ node ResultRow : view   level: experience
       Then its row shows a small cropped copy of the picture in place of the icon, and no excerpt
   how
     decide the excerpt is one line in the row; the details pane shows more of it
-      because "unknown, confirm with the owner"
+      because rows stay compact so more results fit, and the chosen file's pane has room for the rest (PR #3 ("results
+        compact on the left"); PR #22; inferred, approved by the owner 2026-12-11)
     decide the folder starts with "~" for the home folder on Linux and on a Mac, and is written in full on Windows
-      because "unknown, confirm with the owner"
+      because "~" is the usual short name of the home folder on Linux and the Mac, which Windows users do not use
+        (ResultItemViewModel DisplayDirectory; LauncherViewModel DisplayHome; inferred, approved by the
+        owner 2026-12-11)
     decide pictures, audio and video have no excerpt
       because they match by what they show or say, or by name, and have no passage to show (ResultItemViewModel)
     decide the score has two decimals, and its bar is the score itself, from 0 to 1
-      because "unknown, confirm with the owner"
+      because only: the designs show the score as "0.87" with a bar; nothing says why (DisplayFormat.Score;
+        ResultItemViewModel ScoreFraction; inferred, approved by the owner 2026-12-11)
   look
     a row is 16 from the card's sides and 11 from its top and bottom, with a hairline under it
     three columns: a 38 by 38 rounded square (radius 9) with the file kind's glyph in the kind's colour on its pale tint, or the picture itself; the text, filling the width; and the score, 96 wide, right-aligned

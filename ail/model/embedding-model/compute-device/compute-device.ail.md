@@ -4,7 +4,7 @@ The model runs on the GPU through ONNX Runtime's WebGPU provider when one is usa
 log's "Core services ready" line says which.
 
 ```ail
-node ComputeDevice : fn   level: system
+node ComputeDevice : fn   level: 3-system
   why   On a graphics card indexing is 10 to 20 times faster (about 70 ms instead of a second per text chunk), but no
         user should have to install CUDA or any other toolkit, and a broken driver must never stop the app.   <- EmbeddingModel
   what
@@ -49,7 +49,8 @@ node ComputeDevice : fn   level: system
     decide read node names from the graph with a small protobuf reader of our own
       because no ONNX library is needed for it, and the weights in .onnx_data are never read (OnnxGraph)
     decide the settings.json key UseGpu, with no switch in Settings
-      because "unknown, confirm with the owner: PR #17 says a switch would need 20 translations; keep it file-only?"
+      because a switch would need a text in every language, and forcing the CPU is a rare fallback for a graphics card
+        that misbehaves (PR #17 notes for reviewers; README (UseGpu); inferred, approved by the owner 2026-12-11)
   sources
     PR #17 "Index ~9x faster: GPU inference …"; README.md, "What gets indexed" (the GPU paragraph)
     src/Valafind.Core/Embedding/WebGpuDevice.cs, OnnxGraph.cs; EmbeddingGemmaModel.cs, GetSession, VerifyOnGpu, GetMediaSession
