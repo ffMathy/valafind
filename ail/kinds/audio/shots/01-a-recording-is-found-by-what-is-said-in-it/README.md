@@ -1,0 +1,64 @@
+# Audio · a recording is found by what is said in it
+
+✅ **Holds.** Searching for "a weather forecast" lists rec_8841.wav (the forecast) first with 0.76, above rec_2207.wav (the steady tone) with 0.58.
+
+_An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
+
+**The scenario**
+
+```gherkin
+Scenario: a recording is found by what is said in it
+Given a WAV recording in which a weather forecast is read out, and a WAV of a steady tone, with names that mean
+nothing
+When the user searches for "a weather forecast"
+Then the forecast is listed above the tone
+```
+
+**Test data**
+
+- chose “Make a recording” in “Tool to run”
+- typed “Music/rec_8841.wav” into “Path in the home folder, such as Music/…”
+- typed “the forecast” into “What it holds: a steady tone, the forec…”
+- typed “Music/rec_2207.wav” into “Path in the home folder, such as Music/…”
+- typed “a steady tone” into “What it holds: a steady tone, the forec…”
+- typed “a weather forecast” into “Search files by meaning”
+- ~/Music/rec_8841.wav: a WAV recording of the forecast being read out
+- ~/Music/rec_2207.wav: a WAV of 5 seconds of a steady 440 Hz tone
+
+**Steps** (10)
+
+_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+
+1. before: choose “Make a recording” in “Tool to run”<br>
+   <img src="step-01.png" width="320" alt="step 1: before: choose “Make a recording” in “Tool to run”">
+
+2. before: type “Music/rec_8841.wav” into “Path in the home folder, such as Music/…”<br>
+   <img src="step-02.png" width="320" alt="step 2: before: type “Music/rec_8841.wav” into “Path in the home folder, such as Music/…”">
+
+3. before: type “the forecast” into “What it holds: a steady tone, the forec…”<br>
+   <img src="step-03.png" width="320" alt="step 3: before: type “the forecast” into “What it holds: a steady tone, the forec…”">
+
+4. before: click “Run tool”<br>
+   <img src="step-04.png" width="320" alt="step 4: before: click “Run tool”">
+
+5. before: type “Music/rec_2207.wav” into “Path in the home folder, such as Music/…”<br>
+   <img src="step-05.png" width="320" alt="step 5: before: type “Music/rec_2207.wav” into “Path in the home folder, such as Music/…”">
+
+6. before: type “a steady tone” into “What it holds: a steady tone, the forec…”<br>
+   <img src="step-06.png" width="320" alt="step 6: before: type “a steady tone” into “What it holds: a steady tone, the forec…”">
+
+7. before: click “Run tool”<br>
+   <img src="step-07.png" width="320" alt="step 7: before: click “Run tool”">
+
+8. before: wait 3 s<br>
+   <img src="step-08.png" width="320" alt="step 8: before: wait 3 s">
+
+9. before: wait 5 s<br>
+   <img src="step-09.png" width="320" alt="step 9: before: wait 5 s">
+
+10. before: wait 2 s<br>
+   <img src="step-10.png" width="320" alt="step 10: before: wait 2 s">
+
+**The screen it ended on**
+
+<img src="final.png" width="480" alt="a recording is found by what is said in it: the final screen">
