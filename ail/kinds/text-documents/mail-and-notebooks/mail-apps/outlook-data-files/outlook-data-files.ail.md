@@ -4,7 +4,7 @@ How the e-mail inside classic Outlook's data files (.pst and .ost) becomes one r
 result is opened.
 
 ```ail
-node OutlookDataFiles : fn   level: system
+node OutlookDataFiles : fn   level: 3-system
   why   Classic Outlook on Windows keeps all of a person's mail in one or two data files of many GB. One result for
         the whole file would find nothing useful; each message must be a result of its own, kept up to date without
         reading the whole file again for every new message.   <- MailApps
