@@ -21,8 +21,10 @@
   #tools { width: 1024px; height: 64px; box-sizing: border-box; padding: 4px 8px; background: #e8e8e8; color: #222;
     border-top: 1px solid #999; display: grid; grid-template-rows: 28px 28px; gap: 2px; }
   #tools .row { display: flex; gap: 6px; align-items: center; white-space: nowrap; overflow: hidden; }
-  #tools input, #tools select, #tools button { font: inherit; height: 24px; box-sizing: border-box; }
+  #tools input, #tools select, #tools button, #tools textarea { font: inherit; height: 24px; box-sizing: border-box; }
   #tools input { width: 150px; }
+  /* A tool input is a textarea, so text with line breaks (a file's contents) keeps them. */
+  #tools textarea { width: 150px; resize: none; overflow: hidden; white-space: pre; vertical-align: middle; padding: 2px 4px; }
   #tools .note { color: #555; overflow: hidden; text-overflow: ellipsis; }
   #tools b { font-weight: 600; }
 </style>
@@ -68,12 +70,12 @@ for (const t of TOOLS) { const o = document.createElement("option"); o.value = o
 function showInputs() {
   toolInputs.textContent = "";
   const t = TOOLS.find((x) => x.name === toolSel.value);
-  for (const label of t?.inputs ?? []) { const i = document.createElement("input"); i.setAttribute("aria-label", label); i.placeholder = label; toolInputs.append(i); }
+  for (const label of t?.inputs ?? []) { const i = document.createElement("textarea"); i.rows = 1; i.setAttribute("aria-label", label); i.placeholder = label; toolInputs.append(i); }
   if (t?.help) toolSel.title = t.help;
 }
 toolSel.addEventListener("change", showInputs);
 showInputs();
-document.getElementById("runTool").addEventListener("click", () => send("/api/tool", { name: toolSel.value, inputs: [...toolInputs.querySelectorAll("input")].map((i) => i.value) }));
+document.getElementById("runTool").addEventListener("click", () => send("/api/tool", { name: toolSel.value, inputs: [...toolInputs.querySelectorAll("textarea")].map((i) => i.value) }));
 const keysInput = document.getElementById("keys");
 document.getElementById("holdDown").addEventListener("click", () => send("/api/hold", { keys: keysInput.value, action: "down" }));
 document.getElementById("letGo").addEventListener("click", () => send("/api/hold", { keys: keysInput.value, action: "up" }));
