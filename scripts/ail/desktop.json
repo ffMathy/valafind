@@ -164,7 +164,7 @@
       "help": "Runs Valafind with the options given, as from a terminal on this desktop (or, with Display \"none\", from a terminal with no graphical session and no copy running), and shows what it printed and its exit code"
     },
     {
-      "name": "Restart Valafind",
+      "name": "Restart Valafind (also without the model, or as on its first start with an empty data folder)",
       "inputs": [
         "How it starts: as normal, without the model, with the Windows (or Mac, or Linux) design, with the system language Arabic (or a code such as de-AT), and/or as on its first start"
       ],
