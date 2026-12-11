@@ -23,7 +23,7 @@
         "Contents"
       ],
       "run": "f=\"$AIL_STATE/home/$INPUT1\" && mkdir -p \"$(dirname \"$f\")\" && { [ -n \"$INPUT2\" ] && printf '%s\\n' \"$INPUT2\" || :; } >\"$f\" && echo \"saved ~/$INPUT1\"",
-      "help": "Saves a text file in the home folder, as an editor does (empty Contents leaves it empty). Valafind takes the change in within about a minute, but only while the launcher's search box is empty: while a question stands there, indexing holds back (up to two minutes), and the footer can still read \"Up to date\"."
+      "help": "Saves a text file in the home folder, as an editor does (empty Contents leaves it empty). Not for a mail app's folder: Thunderbird writes a summary file next to each folder, so use \"Make a document\" with mbox for one. Valafind takes the change in within about a minute, but only while the launcher's search box is empty: while a question stands there, indexing holds back (up to two minutes), and the footer can still read \"Up to date\"."
     },
     {
       "name": "Save a long text file",
