@@ -1,6 +1,6 @@
 # TrayMenu · Pause indexing pauses until Resume indexing
 
-✅ **Holds.** After choosing "Pause indexing" from the tray icon's menu, the launcher said "Indexing paused" and "Paused by you", with a "Resume" button. Opening the tray menu again showed "Resume indexing" where "Pause indexing" had been. After choosing it, the launcher no longer says "Indexing paused"; its status line reads "Up to date".
+✅ **Holds.** After "Pause indexing" in the tray menu, the launcher showed "Indexing paused" and "Paused by you" with a "Resume" button. The tray menu then offered "Resume indexing" where "Pause indexing" had been. After choosing it, the launcher no longer says "Indexing paused"; its status bar reads "Up to date".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ Then the launcher no longer says "Indexing paused"
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (10)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -29,30 +29,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click “Right-click the next click”<br>
    <img src="step-02.png" width="512" alt="step 2: after: click “Right-click the next click”">
 
-3. after: click “Window: xfce4-panel”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click “Window: xfce4-panel”">
+3. after: click “Tray icon”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Tray icon”">
 
-4. after: click “Tray icon”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click “Tray icon”">
+4. after: click “Pause indexing”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Pause indexing”">
 
-5. after: wait 1 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1 s">
+5. after: click “Right-click the next click”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Right-click the next click”">
 
-6. after: wait 1.5 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
+6. after: click “Tray icon”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Tray icon”">
 
-7. after: click “Right-click the next click”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Right-click the next click”">
-
-8. after: click “Tray icon”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “Tray icon”">
-
-9. after: wait 1 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 1 s">
-
-10. after: click “Resume indexing”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Resume indexing”">
-
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**, after: click “Resume indexing”
 
 <img src="final.png" width="512" alt="Pause indexing pauses until Resume indexing: the final screen">

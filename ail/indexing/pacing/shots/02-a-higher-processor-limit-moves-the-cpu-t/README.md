@@ -1,6 +1,6 @@
 # Pacing · a higher processor limit moves the CPU target
 
-❌ **Does not hold.** not decided after 30 actions
+✅ **Holds.** The index panel shows indexing under way (Phase 2, Documents 19 of 21, "Indexing now"). Pointing at the CPU progress bar shows a tooltip reading "Target 45%". That is the target for a 50 % limit (50 minus 5). Note: in Settings, "Maximum CPU" reached 50 % after three right-arrow presses, not four. One press seemed to move it 10 % (the screen and the accessibility tree disagreed about its value between presses), so the slider's 5 %-per-press step may be worth checking.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,10 +17,13 @@ Then a tooltip reads "Target 45%"
 
 **Test data**
 
-- chose “Restart Valafind (also without the mode…” in “Tool to run”
-- typed “as on its first start” into “How it starts: as normal, without the m…”
+- chose “Save many text files” in “Tool to run”
+- typed “PacingNotes” into “Folder in the home folder, such as Notes”
+- typed “300” into “How many, such as 200”
+- Settings: Maximum CPU saved at 50 % (was 30 %)
+- 300 new notes saved in ~/PacingNotes
 
-**Steps** (22)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -30,66 +33,36 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click “Index status and preferences”<br>
    <img src="step-02.png" width="512" alt="step 2: after: click “Index status and preferences”">
 
-3. after: click “Preferences”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click “Preferences”">
+3. after: click “Index status and preferences”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Index status and preferences”">
 
-4. after: click “Main menu”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click “Main menu”">
+4. after: press ArrowRight on “Maximum CPU”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: press ArrowRight on “Maximum CPU”">
 
-5. after: click “Tray icon”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click “Tray icon”">
+5. after: press ArrowRight on “Maximum CPU percent”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: press ArrowRight on “Maximum CPU percent”">
 
-6. after: click “Preferences”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click “Preferences”">
+6. after: press ArrowRight on “Maximum CPU percent”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: press ArrowRight on “Maximum CPU percent”">
 
-7. after: press ArrowRight on “Maximum CPU percent”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: press ArrowRight on “Maximum CPU percent”">
+7. after: click “Save”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Save”">
 
-8. after: press ArrowRight on “Maximum CPU percent”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: press ArrowRight on “Maximum CPU percent”">
+8. after: choose “Save many text files” in “Tool to run”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: choose “Save many text files” in “Tool to run”">
 
-9. after: press ArrowRight on “Maximum CPU percent”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: press ArrowRight on “Maximum CPU percent”">
+9. after: type “PacingNotes” into “Folder in the home folder, such as Notes”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “PacingNotes” into “Folder in the home folder, such as Notes”">
 
-10. after: press ArrowRight on “Maximum CPU percent”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: press ArrowRight on “Maximum CPU percent”">
+10. after: type “300” into “How many, such as 200”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “300” into “How many, such as 200”">
 
-11. after: click “Save”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Save”">
+11. after: click “Run tool”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
 
-12. after: press ArrowLeft on “Maximum CPU percent”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: press ArrowLeft on “Maximum CPU percent”">
+12. after: click “Tray icon”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Tray icon”">
 
-13. after: click “Tray icon”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Tray icon”">
-
-14. after: click “Index status and preferences”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click “Index status and preferences”">
-
-15. after: press ArrowLeft on “Maximum CPU percent”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: press ArrowLeft on “Maximum CPU percent”">
-
-16. after: click “Save”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click “Save”">
-
-17. after: press ArrowRight on “Maximum CPU percent”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: press ArrowRight on “Maximum CPU percent”">
-
-18. after: click “Tray icon”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click “Tray icon”">
-
-19. after: click “Tray icon”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click “Tray icon”">
-
-20. after: choose “Restart Valafind (also without the mode…” in “Tool to run”<br>
-   <img src="step-20.png" width="512" alt="step 20: after: choose “Restart Valafind (also without the mode…” in “Tool to run”">
-
-21. after: type “as on its first start” into “How it starts: as normal, without the m…”<br>
-   <img src="step-21.png" width="512" alt="step 21: after: type “as on its first start” into “How it starts: as normal, without the m…”">
-
-22. after: click “Run tool”<br>
-   <img src="step-22.png" width="512" alt="step 22: after: click “Run tool”">
-
-**The screen it ended on**, after: wait 3 s
+**The screen it ended on**, after: hover over “CPU”
 
 <img src="final.png" width="512" alt="a higher processor limit moves the CPU target: the final screen">

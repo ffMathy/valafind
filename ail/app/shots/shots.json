@@ -6,8 +6,8 @@
       "dir": "01-the-first-start-shows-the-launcher-then",
       "file": "01-the-first-start-shows-the-launcher-then/final.png",
       "doc": "01-the-first-start-shows-the-launcher-then/README.md",
-      "ok": true,
-      "why": "After a restart as on its first start, the launcher window showed with the textbox \"Search files by meaning\" and xfce4-panel held the \"Tray icon\" button. After the first Ctrl+Alt+Space tap the launcher was gone (the desktop was black) and the tray icon stayed. After the second tap the launcher window \"Valafind\" with the textbox \"Search files by meaning\" was shown again, from about 1.1 s after the tap.",
+      "ok": false,
+      "why": "The show and hide steps hold: the first start opened the launcher, the first Ctrl+Alt+Space hid it with the tray icon staying, and the second tap brought it back. But the search box doesn't read \"Search files by meaning\" as the first Then states. Its placeholder is \"Describe what you are looking for\", and the nearest text is the welcome heading \"Search your files by meaning\". Neither is the stated text, and the page's accessibility tree doesn't expose the box's accessible name to confirm otherwise.",
       "data": [
         "chose “Restart Valafind (also without the mode…” in “Tool to run”",
         "typed “as on its first start” into “How it starts: as normal, without the m…”",
@@ -31,49 +31,16 @@
           "file": "01-the-first-start-shows-the-launcher-then/step-04.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
           "file": "01-the-first-start-shows-the-launcher-then/step-05.png"
         },
         {
-          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "01-the-first-start-shows-the-launcher-then/step-06.png"
         },
         {
           "action": "click “Tap”",
           "file": "01-the-first-start-shows-the-launcher-then/step-07.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "01-the-first-start-shows-the-launcher-then/step-08.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then/step-09.png"
-        },
-        {
-          "action": "0.6 s after click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then/step-14.png",
-          "watched": true
         }
       ]
     }

@@ -1,6 +1,6 @@
 # CommandLine · --background leaves quietly when Valafind already runs
 
-✅ **Holds.** Valafind was running (its tray icon is in the panel) and I had closed its launcher. Running it with --background opened nothing in the 3 s I watched: only the panel with the tray icon stayed on the desktop. The status says "Run Valafind from a terminal: done (valafind --background: exit code 0)".
+✅ **Holds.** Valafind was running (I closed its open launcher first). After running it with --background, the status says "Run Valafind from a terminal: done (valafind --background: exit code 0)". The desktop stayed empty on all screens watched for 3 s, with no launcher or other window appearing.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ Then nothing opens, and the command ends with exit code 0
 - chose “Run Valafind from a terminal” in “Tool to run”
 - typed “--background” into “Options, such as --toggle”
 
-**Steps** (10)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -34,23 +34,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: type “--background” into “Options, such as --toggle”<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “--background” into “Options, such as --toggle”">
 
-5. 👁 watched, 0.6 s after click “Run tool”<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.6 s after click “Run tool”">
+5. 👁 watched, 1 s after click “Run tool”<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1 s after click “Run tool”">
 
-6. 👁 watched, 1.1 s after click “Run tool”<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after click “Run tool”">
+6. 👁 watched, 2 s after click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2 s after click “Run tool”">
 
-7. 👁 watched, 1.6 s after click “Run tool”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.6 s after click “Run tool”">
-
-8. 👁 watched, 2 s after click “Run tool”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Run tool”">
-
-9. 👁 watched, 2.6 s after click “Run tool”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.6 s after click “Run tool”">
-
-10. 👁 watched, 3 s after click “Run tool”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3 s after click “Run tool”">
+7. 👁 watched, 3 s after click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3 s after click “Run tool”">
 
 **The screen it ended on**, after: click “Run tool”
 

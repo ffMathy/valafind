@@ -1,6 +1,6 @@
 # Pacing · pausing from the launcher's menu holds new files back until the user resumes
 
-✅ **Holds.** After "Pause indexing" from the main menu, the banner "Indexing paused — … of your files are searchable" appeared with a "Resume" button, and the index panel read "Paused by you" (checked at step 4). I then saved ~/Paused/q7k3/held-q7k3.txt about an apple orchard. Searching "apple orchard" for about 30 s listed no held-q7k3.txt (0 results). After pressing Resume and clearing the search box, the footer read "Up to date". Searching "apple orchard" again now lists held-q7k3.txt (1 result, match 0.78).
+✅ **Holds.** While paused the banner read "Indexing paused — … of your files are searchable" with a "Resume" button, and the index panel's state read "Paused by you". I then saved ~/Paused/q7k2/held-q7k2.txt about an apple orchard. Searching "apple orchard" for 30 s did not list held-q7k2.txt. After I pressed Resume and cleared the search box, the footer read "Up to date". Searching "apple orchard" now lists held-q7k2.txt (1 result, match 0.77, ~/Paused/q7k2).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,12 +20,12 @@ Then searching for "apple orchard" lists "held-<id>.txt"
 
 **Test data**
 
-- typed “Paused/q7k3/held-q7k3.txt” into “Path in the home folder, such as Docume…”
-- typed “Notes on our orchard of apple trees: we…” into “Contents”
+- typed “Paused/q7k2/held-q7k2.txt” into “Path in the home folder, such as Docume…”
+- typed “Notes from our apple orchard: the rows …” into “Contents”
 - typed “apple orchard” into “Search files by meaning”
-- a text file ~/Paused/q7k3/held-q7k3.txt about an orchard of apple trees, saved while indexing was paused
+- a text file ~/Paused/q7k2/held-q7k2.txt about an apple orchard, saved while indexing was paused
 
-**Steps** (20)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -38,57 +38,39 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click “Pause indexing”<br>
    <img src="step-03.png" width="512" alt="step 3: after: click “Pause indexing”">
 
-4. after: type “Paused/q7k3/held-q7k3.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “Paused/q7k3/held-q7k3.txt” into “Path in the home folder, such as Docume…”">
+4. after: type “Paused/q7k2/held-q7k2.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “Paused/q7k2/held-q7k2.txt” into “Path in the home folder, such as Docume…”">
 
-5. after: type “Notes on our orchard of apple trees: we…” into “Contents”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Notes on our orchard of apple trees: we…” into “Contents”">
+5. after: type “Notes from our apple orchard: the rows …” into “Contents”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Notes from our apple orchard: the rows …” into “Contents”">
 
 6. after: click “Run tool”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. 👁 watched, 5.1 s after type “apple orchard” into “Search files by meaning”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 5.1 s after type “apple orchard” into “Search files by meaning”">
+7. after: type “apple orchard” into “Search files by meaning”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “apple orchard” into “Search files by meaning”">
 
-8. 👁 watched, wait 22 s<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, wait 22 s">
+8. after: wait 30 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 30 s">
 
-9. after: type “apple orchard” into “Search files by meaning”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “apple orchard” into “Search files by meaning”">
+9. after: click “Resume”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Resume”">
 
-10. after: click “Resume”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Resume”">
+10. after: type “” into “Search files by meaning”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “” into “Search files by meaning”">
 
-11. after: wait 2 s<br>
-   <img src="step-11.png" width="512" alt="step 11: after: wait 2 s">
+11. after: press Control+a on “Search files by meaning”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: press Control+a on “Search files by meaning”">
 
-12. after: type “” into “Search files by meaning”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “” into “Search files by meaning”">
+12. after: press Backspace on “Search files by meaning”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: press Backspace on “Search files by meaning”">
 
 13. after: press Backspace on “Search files by meaning”<br>
    <img src="step-13.png" width="512" alt="step 13: after: press Backspace on “Search files by meaning”">
 
-14. after: press Control+a on “Search files by meaning”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: press Control+a on “Search files by meaning”">
+14. after: type “apple orchard” into “Search files by meaning”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “apple orchard” into “Search files by meaning”">
 
-15. after: press Backspace on “Search files by meaning”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: press Backspace on “Search files by meaning”">
-
-16. after: press Delete on “Search files by meaning”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: press Delete on “Search files by meaning”">
-
-17. 👁 watched, 1.1 s after type “apple orchard” into “Search files by meaning”<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1.1 s after type “apple orchard” into “Search files by meaning”">
-
-18. 👁 watched, 2.1 s after type “apple orchard” into “Search files by meaning”<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 2.1 s after type “apple orchard” into “Search files by meaning”">
-
-19. 👁 watched, 3.1 s after type “apple orchard” into “Search files by meaning”<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 3.1 s after type “apple orchard” into “Search files by meaning”">
-
-20. 👁 watched, 4.1 s after type “apple orchard” into “Search files by meaning”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 4.1 s after type “apple orchard” into “Search files by meaning”">
-
-**The screen it ended on**, after: type “apple orchard” into “Search files by meaning”
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="pausing from the launcher's menu holds new files back until the user resumes: the final screen">

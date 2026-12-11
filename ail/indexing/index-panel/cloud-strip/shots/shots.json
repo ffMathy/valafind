@@ -7,14 +7,17 @@
       "file": "01-no-cloud-folder-no-cloud-strip/final.png",
       "doc": "01-no-cloud-folder-no-cloud-strip/README.md",
       "ok": true,
-      "why": "With the launcher open and nothing typed, Phase 2 shows \"57 of 59 · indexing\" and Documents shows \"Indexing now\". The panel holds only the phase tabs and four stage cards. There is no line saying \"… cloud files indexed\" and no stage says \"from the cloud\". The home folder listing showed only ~/Notes and no cloud folder. The Notes files were still arriving (totals went from 33 to 46 to 59), so not all 300 had joined the totals yet.",
+      "why": "With nothing typed, the launcher's index panel says \"Indexing in the background\" while Phase 2 walks the home folder (\"Checking for changes since last time · 300 of 0 files looked at\"). The stages read only Documents, Pictures, Audio and Video with \"Done\" and \"0 of 0\". No line mentions cloud files and no stage says \"from the cloud\", on this screen or the ones I watched. Settings lists no folder, and the home listing showed only the note folders, with no cloud folder.",
       "data": [
         "chose “List the home folder” in “Tool to run”",
         "chose “Save many text files” in “Tool to run”",
         "typed “Notes” into “Folder in the home folder, such as Notes”",
         "typed “300” into “How many, such as 200”",
-        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-        "300 text notes saved in ~/Notes with 'Save many text files'; the home folder has no cloud folder"
+        "chose “List folders in Valafind's settings” in “Tool to run”",
+        "typed “Notes more” into “Folder in the home folder, such as Notes”",
+        "300 notes saved in ~/Notes",
+        "300 more notes saved in ~/Notes more",
+        "home folder holds no cloud folder (no OneDrive, Dropbox or Google Drive)"
       ],
       "steps": [
         {
@@ -26,114 +29,147 @@
           "file": "01-no-cloud-folder-no-cloud-strip/step-02.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "choose “Save many text files” in “Tool to run”",
           "file": "01-no-cloud-folder-no-cloud-strip/step-03.png"
         },
         {
-          "action": "choose “Save many text files” in “Tool to run”",
+          "action": "type “Notes” into “Folder in the home folder, such as Notes”",
           "file": "01-no-cloud-folder-no-cloud-strip/step-04.png"
         },
         {
-          "action": "type “Notes” into “Folder in the home folder, such as Notes”",
+          "action": "type “300” into “How many, such as 200”",
           "file": "01-no-cloud-folder-no-cloud-strip/step-05.png"
         },
         {
-          "action": "type “300” into “How many, such as 200”",
+          "action": "click “Run tool”",
           "file": "01-no-cloud-folder-no-cloud-strip/step-06.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "wait 5 s",
           "file": "01-no-cloud-folder-no-cloud-strip/step-07.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "wait 15 s",
           "file": "01-no-cloud-folder-no-cloud-strip/step-08.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "wait 20 s",
           "file": "01-no-cloud-folder-no-cloud-strip/step-09.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "wait 30 s",
           "file": "01-no-cloud-folder-no-cloud-strip/step-10.png"
         },
         {
-          "action": "2.5 s after wait 5 s",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-11.png",
+          "action": "wait 30 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-11.png"
+        },
+        {
+          "action": "choose “List the home folder” in “Tool to run”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-12.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-13.png"
+        },
+        {
+          "action": "wait 30 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-14.png"
+        },
+        {
+          "action": "wait 30 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-15.png"
+        },
+        {
+          "action": "wait 60 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-16.png"
+        },
+        {
+          "action": "choose “List folders in Valafind's settings” in “Tool to run”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-17.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-18.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-19.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-20.png"
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-21.png"
+        },
+        {
+          "action": "click “Cancel”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-22.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-23.png"
+        },
+        {
+          "action": "click “Up to date”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-24.png"
+        },
+        {
+          "action": "choose “Save many text files” in “Tool to run”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-25.png"
+        },
+        {
+          "action": "type “Notes more” into “Folder in the home folder, such as Notes”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-26.png"
+        },
+        {
+          "action": "type “300” into “How many, such as 200”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-27.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-28.png"
+        },
+        {
+          "action": "1.6 s after click “Run tool”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-29.png",
           "watched": true
         },
         {
-          "action": "5.1 s after wait 5 s",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-12.png",
+          "action": "3.1 s after click “Run tool”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-30.png",
           "watched": true
         },
         {
-          "action": "7.6 s after wait 5 s",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-13.png",
+          "action": "4.6 s after click “Run tool”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click “Run tool”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-32.png",
           "watched": true
         },
         {
           "action": "wait 15 s",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-14.png",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-33.png"
+        },
+        {
+          "action": "3 s after wait 15 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-34.png",
           "watched": true
         },
         {
-          "action": "5.1 s after wait 15 s",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-15.png",
+          "action": "6.1 s after wait 15 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-35.png",
           "watched": true
         },
         {
-          "action": "wait 20 s",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-16.png",
+          "action": "9.1 s after wait 15 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-36.png",
           "watched": true
-        },
-        {
-          "action": "5 s after wait 20 s",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "choose “List the home folder” in “Tool to run”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-19.png"
-        },
-        {
-          "action": "wait 3 s",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-20.png"
-        },
-        {
-          "action": "wait 20 s",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-21.png"
-        },
-        {
-          "action": "5 s after wait 20 s",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "click “Close”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-24.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-25.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-26.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-27.png"
         }
       ]
     }

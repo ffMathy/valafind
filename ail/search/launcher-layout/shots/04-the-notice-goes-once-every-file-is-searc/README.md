@@ -1,6 +1,6 @@
 # LauncherLayout · the notice goes once every file is searchable
 
-✅ **Holds.** After asking "notes about the workshop" again, the heading row "Best matches by meaning" sits right under the header with no yellow "Indexing isn’t finished yet…" notice. The footer reads "✓ Up to date" on the left. Earlier, with the question standing while the 10 notes were indexed, the notice showed (33%).
+✅ **Holds.** While indexing ran, the yellow notice showed over the results for "notes about the garden" (66% searchable). I cleared the box and waited 5 s, then asked the same question again. Now "Best matches by meaning" sits right under the header with no yellow notice, 10 results show, and the footer reads "✓ Up to date" on the left.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,10 +20,10 @@ Then the notice is gone, and the footer reads "✓ Up to date"
 - chose “Save many text files” in “Tool to run”
 - typed “Notes” into “Folder in the home folder, such as Notes”
 - typed “10” into “How many, such as 200”
-- typed “notes about the workshop” into “Search files by meaning”
-- 10 new text notes saved in ~/Notes (note-1.txt … note-10.txt) with the desktop tool, indexed while a question stood in the box
+- typed “notes about the garden” into “Search files by meaning”
+- 10 notes (note-1.txt to note-10.txt, about the garden, the weather and the week ahead) saved in ~/Notes with the desktop tool, so indexing was running
 
-**Steps** (16)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -42,8 +42,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: type “notes about the workshop” into “Search files by meaning”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “notes about the workshop” into “Search files by meaning”">
+6. after: type “notes about the garden” into “Search files by meaning”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “notes about the garden” into “Search files by meaning”">
 
 7. after: wait 1.5 s<br>
    <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
@@ -51,30 +51,21 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: type “” into “Search files by meaning”<br>
    <img src="step-08.png" width="512" alt="step 8: after: type “” into “Search files by meaning”">
 
-9. after: press Control+a on “Search files by meaning”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: press Control+a on “Search files by meaning”">
+9. after: press Backspace on “Search files by meaning”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: press Backspace on “Search files by meaning”">
 
-10. after: press Backspace on “Search files by meaning”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: press Backspace on “Search files by meaning”">
+10. after: press Control+a on “Search files by meaning”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: press Control+a on “Search files by meaning”">
 
-11. after: press Delete on “Search files by meaning”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: press Delete on “Search files by meaning”">
+11. after: press Backspace on “Search files by meaning”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: press Backspace on “Search files by meaning”">
 
-12. after: wait 3 s<br>
-   <img src="step-12.png" width="512" alt="step 12: after: wait 3 s">
+12. after: wait 5 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 5 s">
 
-13. after: wait 5 s<br>
-   <img src="step-13.png" width="512" alt="step 13: after: wait 5 s">
+13. after: type “notes about the garden” into “Search files by meaning”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “notes about the garden” into “Search files by meaning”">
 
-14. after: wait 8 s<br>
-   <img src="step-14.png" width="512" alt="step 14: after: wait 8 s">
-
-15. after: wait 10 s<br>
-   <img src="step-15.png" width="512" alt="step 15: after: wait 10 s">
-
-16. after: type “notes about the workshop” into “Search files by meaning”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: type “notes about the workshop” into “Search files by meaning”">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: wait 2 s
 
 <img src="final.png" width="512" alt="the notice goes once every file is searchable: the final screen">

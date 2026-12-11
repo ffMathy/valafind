@@ -7,15 +7,15 @@
       "file": "01-a-kind-chip-keeps-only-files-of-that-kin/final.png",
       "doc": "01-a-kind-chip-keeps-only-files-of-that-kin/README.md",
       "ok": true,
-      "why": "After clicking \"Code\", that chip was highlighted and only pears.py was listed (1 result), with no pears.txt, as I noted at that step. After clicking \"All\", the All chip is highlighted again, the heading reads \"2 results · 3 ms\", and both pears.txt and pears.py are listed.",
+      "why": "After clicking \"Code\", the Code chip was shaded and only pears.py was listed (1 result); pears.txt was gone. After clicking \"All\", the All chip is shaded, the heading reads \"2 results · 1 ms\", and both pears.txt (~/Documents) and pears.py (~/Code) are listed again.",
       "data": [
         "typed “Documents/pears.txt” into “Path in the home folder, such as Docume…”",
-        "typed “A note about pears: ripe pears from the…” into “Contents”",
-        "typed “Documents/pears.py” into “Path in the home folder, such as Docume…”",
-        "typed “# pears.py: sort pears by ripeness\npear…” into “Contents”",
+        "typed “Notes about pears: ripe pears are sweet…” into “Contents”",
+        "typed “Code/pears.py” into “Path in the home folder, such as Docume…”",
+        "typed “# Script about pears: sort ripe pears b…” into “Contents”",
         "typed “pears” into “Search files by meaning”",
-        "~/Documents/pears.txt: a note about ripe pears from the orchard",
-        "~/Documents/pears.py: a Python script that sorts pears by ripeness"
+        "a note ~/Documents/pears.txt: \"Notes about pears: ripe pears are sweet and juicy, best picked in late summer.\"",
+        "a script ~/Code/pears.py about sorting ripe pears by sweetness"
       ],
       "steps": [
         {
@@ -23,7 +23,7 @@
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-01.png"
         },
         {
-          "action": "type “A note about pears: ripe pears from the…” into “Contents”",
+          "action": "type “Notes about pears: ripe pears are sweet…” into “Contents”",
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-02.png"
         },
         {
@@ -31,11 +31,11 @@
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-03.png"
         },
         {
-          "action": "type “Documents/pears.py” into “Path in the home folder, such as Docume…”",
+          "action": "type “Code/pears.py” into “Path in the home folder, such as Docume…”",
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-04.png"
         },
         {
-          "action": "type “# pears.py: sort pears by ripeness\npear…” into “Contents”",
+          "action": "type “# Script about pears: sort ripe pears b…” into “Contents”",
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-05.png"
         },
         {
@@ -43,28 +43,24 @@
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-06.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "wait 1.5 s",
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-07.png"
         },
         {
-          "action": "type “pears” into “Search files by meaning”",
+          "action": "wait 1.5 s",
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-08.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "click “Code”",
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-09.png"
         },
         {
-          "action": "click “Code”",
+          "action": "click “All”",
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-10.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 1 s",
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-11.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-12.png"
         }
       ]
     },
@@ -74,47 +70,18 @@
       "file": "02-a-kind-with-no-files-shows-no-matching-f/final.png",
       "doc": "02-a-kind-with-no-files-shows-no-matching-f/README.md",
       "ok": true,
-      "why": "With \"budget figures\" searched and the \"Spreadsheets\" chip chosen (it is highlighted), the list shows \"No matching files\" and the heading row reads \"0 results · 9 ms\". Earlier the home-folder listing showed no spreadsheet files, so none is indexed.",
+      "why": "After searching \"pears\" and clicking \"Spreadsheets\", the Spreadsheets chip is highlighted. The list shows \"No matching files\" and the heading row reads \"0 results · 6 ms\". I created no spreadsheet; the empty result is the only evidence that none is indexed.",
       "data": [
-        "chose “List the home folder” in “Tool to run”",
-        "typed “budget figures” into “Search files by meaning”"
+        "typed “pears” into “Search files by meaning”"
       ],
       "steps": [
         {
-          "action": "choose “List the home folder” in “Tool to run”",
+          "action": "type “pears” into “Search files by meaning”",
           "file": "02-a-kind-with-no-files-shows-no-matching-f/step-01.png"
         },
         {
-          "action": "click “Run tool”",
-          "file": "02-a-kind-with-no-files-shows-no-matching-f/step-02.png"
-        },
-        {
-          "action": "type “budget figures” into “Search files by meaning”",
-          "file": "02-a-kind-with-no-files-shows-no-matching-f/step-03.png"
-        },
-        {
           "action": "click “Spreadsheets”",
-          "file": "02-a-kind-with-no-files-shows-no-matching-f/step-04.png"
-        },
-        {
-          "action": "0.6 s after click “Spreadsheets”",
-          "file": "02-a-kind-with-no-files-shows-no-matching-f/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Spreadsheets”",
-          "file": "02-a-kind-with-no-files-shows-no-matching-f/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Spreadsheets”",
-          "file": "02-a-kind-with-no-files-shows-no-matching-f/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "2.2 s after click “Spreadsheets”",
-          "file": "02-a-kind-with-no-files-shows-no-matching-f/step-08.png",
-          "watched": true
+          "file": "02-a-kind-with-no-files-shows-no-matching-f/step-02.png"
         }
       ]
     },
@@ -123,8 +90,8 @@
       "dir": "03-the-time-menu-keeps-only-recent-files",
       "file": "03-the-time-menu-keeps-only-recent-files/final.png",
       "doc": "03-the-time-menu-keeps-only-recent-files/README.md",
-      "ok": false,
-      "why": "not decided after 30 actions",
+      "ok": true,
+      "why": "With \"Past week\" picked, the menu's button read \"Past week\" and the heading said 1 result: only new-notes.txt was listed, not old-notes.txt. After picking \"Any time\" the button reads \"Any time\" and the heading says \"2 results · 2 ms\". \"old-notes.txt\" is listed again with \"~/Documents · 3 Mar 2020\", alongside new-notes.txt.",
       "data": [
         "typed “Documents/old-notes.txt” into “Path in the home folder, such as Docume…”",
         "typed “Notes about plums: the plum tree in the…” into “Contents”",
@@ -132,9 +99,9 @@
         "chose “Change a file's date” in “Tool to run”",
         "typed “Documents/old-notes.txt” into “Path in the home folder”",
         "typed “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
-        "chose “Show a file of the home folder” in “Tool to run”",
-        "typed “Documents/new-notes.txt” into “Path in the home folder, such as .confi…”",
-        "typed “plums” into “Search files by meaning”"
+        "typed “plums” into “Search files by meaning”",
+        "~/Documents/old-notes.txt, a note about plums, its date set to 2020-03-03 10:00",
+        "~/Documents/new-notes.txt, a note about plums, saved today"
       ],
       "steps": [
         {
@@ -158,229 +125,44 @@
           "file": "03-the-time-menu-keeps-only-recent-files/step-05.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "choose “Change a file's date” in “Tool to run”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-06.png"
         },
         {
-          "action": "choose “Change a file's date” in “Tool to run”",
+          "action": "type “Documents/old-notes.txt” into “Path in the home folder”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-07.png"
         },
         {
-          "action": "type “Documents/old-notes.txt” into “Path in the home folder”",
+          "action": "type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-08.png"
         },
         {
-          "action": "type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
+          "action": "click “Run tool”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-09.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “plums” into “Search files by meaning”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-10.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 2 s",
           "file": "03-the-time-menu-keeps-only-recent-files/step-11.png"
         },
         {
-          "action": "choose “Show a file of the home folder” in “Tool to run”",
+          "action": "click “Any time”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-12.png"
         },
         {
-          "action": "type “Documents/new-notes.txt” into “Path in the home folder, such as .confi…”",
+          "action": "click “Past week”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-13.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Past week”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-14.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click “Any time”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-15.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-16.png"
-        },
-        {
-          "action": "click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-17.png"
-        },
-        {
-          "action": "click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-18.png"
-        },
-        {
-          "action": "0.6 s after click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "press Enter on “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-25.png"
-        },
-        {
-          "action": "0.4 s after press Enter on “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "0.9 s after press Enter on “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "1.3 s after press Enter on “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "1.7 s after press Enter on “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "press ArrowDown on “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "0.4 s after press ArrowDown on “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "0.7 s after press ArrowDown on “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after press ArrowDown on “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "1.3 s after press ArrowDown on “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after press ArrowDown on “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "0.3 s after click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-38.png",
-          "watched": true
-        },
-        {
-          "action": "0.8 s after click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-39.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-40.png",
-          "watched": true
-        },
-        {
-          "action": "1.3 s after click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-41.png",
-          "watched": true
-        },
-        {
-          "action": "click “Past week”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click “Past week”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Past week”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-44.png",
-          "watched": true
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-45.png",
-          "watched": true
-        },
-        {
-          "action": "click “Past week”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-46.png"
-        },
-        {
-          "action": "0.6 s after click “Past week”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-47.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Past week”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-48.png",
-          "watched": true
-        },
-        {
-          "action": "click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-49.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-50.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-51.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-52.png",
-          "watched": true
-        },
-        {
-          "action": "click “Any time”",
-          "file": "03-the-time-menu-keeps-only-recent-files/step-53.png",
-          "watched": true
         }
       ]
     },
@@ -390,24 +172,24 @@
       "file": "04-the-filters-are-kept-until-the-user-chan/final.png",
       "doc": "04-the-filters-are-kept-until-the-user-chan/README.md",
       "ok": true,
-      "why": "After closing the launcher, reopening it with Ctrl+Alt+Space and searching \"pears\" again, the \"Code\" chip is still the one shaded blue. The list shows \"1 result · 4 ms\" with only pears.py; pears.txt is not listed.",
+      "why": "I reopened the launcher with Ctrl+Alt+Space and searched \"pears\" again. The \"Code\" chip is still shaded as chosen, and the heading row reads \"1 result · 9 ms\". The only file listed is pears.py; pears.txt is not shown.",
       "data": [
-        "typed “Documents/pears.txt” into “Path in the home folder, such as Docume…”",
-        "typed “A note about pears: ripe pears, pear tr…” into “Contents”",
         "typed “Documents/pears.py” into “Path in the home folder, such as Docume…”",
-        "typed “# Sort pears by ripeness\ndef ripe_pears…” into “Contents”",
+        "typed “# Sort the pears from the orchard by ri…” into “Contents”",
+        "typed “Documents/pears.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Note to self: the pears in the orchard …” into “Contents”",
         "typed “pears” into “Search files by meaning”",
         "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-        "a note ~/Documents/pears.txt about pears",
-        "a Python script ~/Documents/pears.py that sorts pears by ripeness"
+        "~/Documents/pears.py, a Python script about sorting pears",
+        "~/Documents/pears.txt, a text note about the pears in the orchard"
       ],
       "steps": [
         {
-          "action": "type “Documents/pears.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/pears.py” into “Path in the home folder, such as Docume…”",
           "file": "04-the-filters-are-kept-until-the-user-chan/step-01.png"
         },
         {
-          "action": "type “A note about pears: ripe pears, pear tr…” into “Contents”",
+          "action": "type “# Sort the pears from the orchard by ri…” into “Contents”",
           "file": "04-the-filters-are-kept-until-the-user-chan/step-02.png"
         },
         {
@@ -415,11 +197,11 @@
           "file": "04-the-filters-are-kept-until-the-user-chan/step-03.png"
         },
         {
-          "action": "type “Documents/pears.py” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/pears.txt” into “Path in the home folder, such as Docume…”",
           "file": "04-the-filters-are-kept-until-the-user-chan/step-04.png"
         },
         {
-          "action": "type “# Sort pears by ripeness\ndef ripe_pears…” into “Contents”",
+          "action": "type “Note to self: the pears in the orchard …” into “Contents”",
           "file": "04-the-filters-are-kept-until-the-user-chan/step-05.png"
         },
         {
@@ -435,31 +217,34 @@
           "file": "04-the-filters-are-kept-until-the-user-chan/step-08.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click “Code”",
           "file": "04-the-filters-are-kept-until-the-user-chan/step-09.png"
         },
         {
-          "action": "click “Code”",
-          "file": "04-the-filters-are-kept-until-the-user-chan/step-10.png"
+          "action": "1.1 s after click “Code”",
+          "file": "04-the-filters-are-kept-until-the-user-chan/step-10.png",
+          "watched": true
         },
         {
-          "action": "wait 1.5 s",
-          "file": "04-the-filters-are-kept-until-the-user-chan/step-11.png"
+          "action": "2.1 s after click “Code”",
+          "file": "04-the-filters-are-kept-until-the-user-chan/step-11.png",
+          "watched": true
         },
         {
-          "action": "wait 1 s",
-          "file": "04-the-filters-are-kept-until-the-user-chan/step-12.png"
+          "action": "3.1 s after click “Code”",
+          "file": "04-the-filters-are-kept-until-the-user-chan/step-12.png",
+          "watched": true
         },
         {
-          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Close”",
           "file": "04-the-filters-are-kept-until-the-user-chan/step-13.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
           "file": "04-the-filters-are-kept-until-the-user-chan/step-14.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click “Tap”",
           "file": "04-the-filters-are-kept-until-the-user-chan/step-15.png"
         },
         {

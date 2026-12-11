@@ -1,6 +1,6 @@
 # SearchFiles · an English question finds a Danish document
 
-✅ **Holds.** With "how much was the deposit for the apartment" in the search box, the heading row reads "Best matches by meaning" and "1 result · 63 ms". The first result is "scan_0042.txt" (~/Documents, score 0.75), showing the Danish excerpt about the depositum.
+✅ **Holds.** Under the heading "Best matches by meaning" (right side: "1 result · 709 ms"), the first result is "scan_0042.txt" (~/Documents, score 0.75). Its excerpt is the Danish deposit sentence.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,9 @@ Then "scan_0042.txt" is the first result, under "Best matches by meaning"
 - typed “Documents/scan_0042.txt” into “Path in the home folder, such as Docume…”
 - typed “Lejer betaler et depositum svarende til…” into “Contents”
 - typed “how much was the deposit for the apartm…” into “Search files by meaning”
-- a text file ~/Documents/scan_0042.txt containing "Lejer betaler et depositum svarende til tre måneders husleje, i alt 36.000 kr."
+- ~/Documents/scan_0042.txt containing "Lejer betaler et depositum svarende til tre måneders husleje, i alt 36.000 kr."
 
-**Steps** (7)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,12 +39,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: type “how much was the deposit for the apartm…” into “Search files by meaning”<br>
    <img src="step-05.png" width="512" alt="step 5: after: type “how much was the deposit for the apartm…” into “Search files by meaning”">
 
-6. after: wait 2 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 2 s">
-
-7. after: wait 2 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 2 s">
-
-**The screen it ended on**, after: type “” into “Search files by meaning”
+**The screen it ended on**, after: wait 4 s
 
 <img src="final.png" width="512" alt="an English question finds a Danish document: the final screen">

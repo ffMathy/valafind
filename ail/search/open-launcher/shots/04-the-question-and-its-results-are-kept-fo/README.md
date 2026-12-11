@@ -1,6 +1,6 @@
 # OpenLauncher · the question and its results are kept for the next time
 
-✅ **Holds.** After Esc and Ctrl+Alt+Space the launcher showed the same question, selected, with the same 2 results and rental-notes.txt still chosen. Pressing 'w' replaced the question: the search box now reads "w".
+✅ **Holds.** After Esc and Ctrl+Alt+Space, the launcher came back with "list of tractor parts" selected in the search box. It showed the same 2 results (workshop-tractor-parts.txt, tractor-spares.txt) with tractor-spares.txt still chosen. Tapping "x" then replaced the question: the search box now reads only "x".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,16 +16,17 @@ And typing replaces the question
 
 **Test data**
 
-- typed “the lease where we negotiated the depos…” into “Search files by meaning”
-- typed “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”
-- typed “Lease agreement for the flat on Elm Str…” into “Contents”
-- typed “Documents/rental-notes.txt” into “Path in the home folder, such as Docume…”
+- typed “tractor parts for the workshop” into “Search files by meaning”
+- typed “Documents/workshop-tractor-parts.txt” into “Path in the home folder, such as Docume…”
+- typed “Line 1 lists tractor parts for the work…” into “Contents”
+- typed “Documents/tractor-spares.txt” into “Path in the home folder, such as Docume…”
+- typed “list of tractor parts” into “Search files by meaning”
 - typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
-- ~/Documents/lease-deposit.txt with a sentence about the Elm Street lease deposit
-- ~/Documents/rental-notes.txt with the same sentence
-- a search for 'the lease where we negotiated the deposit', with the second result, rental-notes.txt, chosen before pressing Esc
+- typed “x” into “Keys to hold, such as ctrl+v”
+- ~/Documents/workshop-tractor-parts.txt and ~/Documents/tractor-spares.txt, each with lines saying "Line N lists tractor parts for the workshop."
+- a search for "list of tractor parts" with the second result (tractor-spares.txt) chosen before closing with Esc
 
-**Steps** (27)
+**Steps** (20)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -35,81 +36,60 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: wait 2 s<br>
    <img src="step-02.png" width="512" alt="step 2: after: wait 2 s">
 
-3. after: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”">
+3. after: type “Documents/workshop-tractor-parts.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Documents/workshop-tractor-parts.txt” into “Path in the home folder, such as Docume…”">
 
-4. after: type “Lease agreement for the flat on Elm Str…” into “Contents”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “Lease agreement for the flat on Elm Str…” into “Contents”">
+4. after: type “Line 1 lists tractor parts for the work…” into “Contents”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “Line 1 lists tractor parts for the work…” into “Contents”">
 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: type “Documents/rental-notes.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “Documents/rental-notes.txt” into “Path in the home folder, such as Docume…”">
+6. after: type “Documents/tractor-spares.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Documents/tractor-spares.txt” into “Path in the home folder, such as Docume…”">
 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: wait 4 s<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 4 s">
+8. after: wait 5 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 5 s">
 
-9. after: wait 5 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 5 s">
+9. after: wait 8 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 8 s">
 
-10. after: wait 8 s<br>
-   <img src="step-10.png" width="512" alt="step 10: after: wait 8 s">
+10. after: wait 10 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 10 s">
 
-11. after: wait 10 s<br>
-   <img src="step-11.png" width="512" alt="step 11: after: wait 10 s">
+11. after: wait 15 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 15 s">
 
-12. after: wait 15 s<br>
-   <img src="step-12.png" width="512" alt="step 12: after: wait 15 s">
+12. after: wait 20 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 20 s">
 
-13. after: click “Index status and preferences”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Index status and preferences”">
+13. after: type “tractor parts for the workshop” into “Search files by meaning”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “tractor parts for the workshop” into “Search files by meaning”">
 
-14. after: wait 20 s<br>
-   <img src="step-14.png" width="512" alt="step 14: after: wait 20 s">
+14. after: type “list of tractor parts” into “Search files by meaning”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “list of tractor parts” into “Search files by meaning”">
 
-15. after: click “Cancel”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click “Cancel”">
+15. after: press ArrowDown on “Search files by meaning”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: press ArrowDown on “Search files by meaning”">
 
-16. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+16. after: press Escape on “Search files by meaning”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: press Escape on “Search files by meaning”">
 
-17. after: click “Tap”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click “Tap”">
+17. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
 
-18. after: wait 1.5 s<br>
-   <img src="step-18.png" width="512" alt="step 18: after: wait 1.5 s">
+18. after: click “Tap”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click “Tap”">
 
-19. after: click “Index status and preferences”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click “Index status and preferences”">
+19. after: type “x” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-19.png" width="512" alt="step 19: after: type “x” into “Keys to hold, such as ctrl+v”">
 
-20. after: press ArrowDown on “Search files by meaning”<br>
-   <img src="step-20.png" width="512" alt="step 20: after: press ArrowDown on “Search files by meaning”">
+20. after: click “Tap”<br>
+   <img src="step-20.png" width="512" alt="step 20: after: click “Tap”">
 
-21. after: click “Cancel”<br>
-   <img src="step-21.png" width="512" alt="step 21: after: click “Cancel”">
-
-22. after: click “Tap”<br>
-   <img src="step-22.png" width="512" alt="step 22: after: click “Tap”">
-
-23. after: wait 1.5 s<br>
-   <img src="step-23.png" width="512" alt="step 23: after: wait 1.5 s">
-
-24. after: click “rental-notes.txt”<br>
-   <img src="step-24.png" width="512" alt="step 24: after: click “rental-notes.txt”">
-
-25. after: press Escape on “Search files by meaning”<br>
-   <img src="step-25.png" width="512" alt="step 25: after: press Escape on “Search files by meaning”">
-
-26. after: click “Tap”<br>
-   <img src="step-26.png" width="512" alt="step 26: after: click “Tap”">
-
-27. after: wait 1.5 s<br>
-   <img src="step-27.png" width="512" alt="step 27: after: wait 1.5 s">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: wait 1 s
 
 <img src="final.png" width="512" alt="the question and its results are kept for the next time: the final screen">

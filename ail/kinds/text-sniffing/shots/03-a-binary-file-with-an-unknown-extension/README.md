@@ -1,6 +1,6 @@
 # TextSniffing · a binary file with an unknown extension is not indexed
 
-✅ **Holds.** With the index "Up to date", the search for "sailing logbook" shows "1 result": sailing-notes-k7q3.txt with its passage. sailing-logbook-k7q3.bin is not listed, even though its name matches the query and the home-folder listing shows it at ~/Documents/sailing-logbook-k7q3.bin.
+✅ **Holds.** After saving sailing-logbook-k7q2.bin (4096 random bytes) and then sailing-notes-k7q2.txt, searching "sailing logbook" shows "1 result": only sailing-notes-k7q2.txt with its passage "Sailing logbook notes: we sailed…". sailing-logbook-k7q2.bin is not listed, not even by its name.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,18 +16,17 @@ Then "sailing-logbook-<code>.bin" is not listed
 **Test data**
 
 - chose “Save an encoded or binary file” in “Tool to run”
-- typed “Documents/sailing-logbook-k7q3.bin” into “Path in the home folder, such as Logs/r…”
+- typed “sailing-logbook-k7q2.bin” into “Path in the home folder, such as Logs/r…”
 - typed “random bytes” into “Encoding: utf-16le, utf-16be, utf-16 wi…”
 - typed “4096” into “Text (for random bytes: how many, such …”
 - chose “Save a text file” in “Tool to run”
-- typed “Documents/sailing-notes-k7q3.txt” into “Path in the home folder, such as Docume…”
-- typed “Sailing notes k7q3: the sailing logbook…” into “Contents”
+- typed “sailing-notes-k7q2.txt” into “Path in the home folder, such as Docume…”
+- typed “Sailing logbook notes: we sailed from t…” into “Contents”
 - typed “sailing logbook” into “Search files by meaning”
-- chose “List the home folder” in “Tool to run”
-- ~/Documents/sailing-logbook-k7q3.bin: 4096 random bytes, saved first
-- ~/Documents/sailing-notes-k7q3.txt: "Sailing notes k7q3: the sailing logbook for the summer trip along the coast, with wind and tide notes for each day.", saved after the .bin
+- ~/sailing-logbook-k7q2.bin: 4096 random bytes, saved first
+- ~/sailing-notes-k7q2.txt: "Sailing logbook notes: we sailed from the harbour at dawn, wind from the west, and anchored in the bay by noon.", saved after it
 
-**Steps** (15)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -37,8 +36,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: choose “Save an encoded or binary file” in “Tool to run”<br>
    <img src="step-02.png" width="512" alt="step 2: after: choose “Save an encoded or binary file” in “Tool to run”">
 
-3. after: type “Documents/sailing-logbook-k7q3.bin” into “Path in the home folder, such as Logs/r…”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Documents/sailing-logbook-k7q3.bin” into “Path in the home folder, such as Logs/r…”">
+3. after: type “sailing-logbook-k7q2.bin” into “Path in the home folder, such as Logs/r…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “sailing-logbook-k7q2.bin” into “Path in the home folder, such as Logs/r…”">
 
 4. after: type “random bytes” into “Encoding: utf-16le, utf-16be, utf-16 wi…”<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “random bytes” into “Encoding: utf-16le, utf-16be, utf-16 wi…”">
@@ -52,30 +51,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: choose “Save a text file” in “Tool to run”<br>
    <img src="step-07.png" width="512" alt="step 7: after: choose “Save a text file” in “Tool to run”">
 
-8. after: type “Documents/sailing-notes-k7q3.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “Documents/sailing-notes-k7q3.txt” into “Path in the home folder, such as Docume…”">
+8. after: type “sailing-notes-k7q2.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “sailing-notes-k7q2.txt” into “Path in the home folder, such as Docume…”">
 
-9. after: type “Sailing notes k7q3: the sailing logbook…” into “Contents”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “Sailing notes k7q3: the sailing logbook…” into “Contents”">
+9. after: type “Sailing logbook notes: we sailed from t…” into “Contents”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “Sailing logbook notes: we sailed from t…” into “Contents”">
 
 10. after: click “Run tool”<br>
    <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
 
-11. after: wait 1.5 s<br>
-   <img src="step-11.png" width="512" alt="step 11: after: wait 1.5 s">
-
-12. after: type “sailing logbook” into “Search files by meaning”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “sailing logbook” into “Search files by meaning”">
-
-13. after: wait 2 s<br>
-   <img src="step-13.png" width="512" alt="step 13: after: wait 2 s">
-
-14. after: choose “List the home folder” in “Tool to run”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: choose “List the home folder” in “Tool to run”">
-
-15. after: click “Run tool”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click “Run tool”">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: type “sailing logbook” into “Search files by meaning”
 
 <img src="final.png" width="512" alt="a binary file with an unknown extension is not indexed: the final screen">

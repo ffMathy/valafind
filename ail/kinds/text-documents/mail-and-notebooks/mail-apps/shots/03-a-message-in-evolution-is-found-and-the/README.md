@@ -1,6 +1,6 @@
 # MailApps · a message in Evolution is found, and the rest of its folders are not read
 
-✅ **Holds.** Searching "who repairs the kitchen sink" lists 1 result: the Evolution message 1765400000.M1P1.host:2,S in ~/.local/share/evolution/mail/local/cur. Its passage, 'Why it matched' and preview read "Subject: Plumber visit … The plumber PLUMB-4821 comes on Friday to fix the sink.", so it holds the code. The settings file's code SINK-7395 (in ~/.local/share/evolution/mail/local/settings.ini, saved as the status confirms) is not shown anywhere in the list or the details, and the index says "Up to date".
+✅ **Holds.** Searching "who repairs the kitchen sink" lists 1 result, the Evolution message 1765400000.M1P1.host:2,S in ~/.local/share/evolution/mail/local/cur. Its passage reads "Subject: Sink repair From: Bob Plumbing … The plumber PLUMB-4827 comes on Friday to fix the sink.", so it holds the code. The settings file folders.ini, saved next to it with "Kitchen sink repair schedule SINK-9135", is not listed, and SINK-9135 appears nowhere in the Valafind window.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,16 +18,16 @@ And the other code is not shown anywhere
 **Test data**
 
 - typed “.local/share/evolution/mail/local/cur/1…” into “Path in the home folder, such as Docume…”
-- typed “From: Bob Pipes &lt;bob@plumbing.example&gt;
-…” into “Contents”
-- typed “.local/share/evolution/mail/local/setti…” into “Path in the home folder, such as Docume…”
+- typed “Subject: Sink repair
+From: Bob Plumbing…” into “Contents”
+- typed “.local/share/evolution/mail/local/folde…” into “Path in the home folder, such as Docume…”
 - typed “[Settings]
-note=Kitchen sink repair sch…” into “Contents”
+Note=Kitchen sink repair sch…” into “Contents”
 - typed “who repairs the kitchen sink” into “Search files by meaning”
-- an Evolution local Inbox message ~/.local/share/evolution/mail/local/cur/1765400000.M1P1.host:2,S, 'Plumber visit' from Bob Pipes, saying "The plumber PLUMB-4821 comes on Friday to fix the sink."
-- an Evolution settings file ~/.local/share/evolution/mail/local/settings.ini saying "Kitchen sink repair schedule SINK-7395"
+- an Evolution message ~/.local/share/evolution/mail/local/cur/1765400000.M1P1.host:2,S, "Sink repair" from Bob Plumbing, saying "The plumber PLUMB-4827 comes on Friday to fix the sink."
+- an Evolution settings file ~/.local/share/evolution/mail/local/folders.ini saying "Kitchen sink repair schedule SINK-9135"
 
-**Steps** (8)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -37,27 +37,30 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “.local/share/evolution/mail/local/cur/1…” into “Path in the home folder, such as Docume…”<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “.local/share/evolution/mail/local/cur/1…” into “Path in the home folder, such as Docume…”">
 
-3. after: type “From: Bob Pipes &lt;bob@plumbing.example&gt;
-…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “From: Bob Pipes &lt;bob@plumbing.example&gt;
-…” into “Contents”">
+3. after: type “Subject: Sink repair
+From: Bob Plumbing…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Subject: Sink repair
+From: Bob Plumbing…” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: type “.local/share/evolution/mail/local/setti…” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “.local/share/evolution/mail/local/setti…” into “Path in the home folder, such as Docume…”">
+5. after: type “.local/share/evolution/mail/local/folde…” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “.local/share/evolution/mail/local/folde…” into “Path in the home folder, such as Docume…”">
 
 6. after: type “[Settings]
-note=Kitchen sink repair sch…” into “Contents”<br>
+Note=Kitchen sink repair sch…” into “Contents”<br>
    <img src="step-06.png" width="512" alt="step 6: after: type “[Settings]
-note=Kitchen sink repair sch…” into “Contents”">
+Note=Kitchen sink repair sch…” into “Contents”">
 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: click “Run tool”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
+8. after: wait 1 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1 s">
+
+9. after: type “who repairs the kitchen sink” into “Search files by meaning”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “who repairs the kitchen sink” into “Search files by meaning”">
 
 **The screen it ended on**, after: wait 3 s
 

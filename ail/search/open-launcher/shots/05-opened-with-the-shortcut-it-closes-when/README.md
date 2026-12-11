@@ -1,6 +1,6 @@
 # OpenLauncher · opened with the shortcut, it closes when the user clicks another window
 
-✅ **Holds.** The launcher was reopened with Ctrl+Alt+Space while the Xmessage window was on screen, and I clicked that window. After a short wait the screen shows only "Another app: a window of another app" and the panel, with no "Valafind" window left, so the launcher closed.
+✅ **Holds.** The launcher was open after I tapped Ctrl+Alt+Space, and the Xmessage window was also on screen. I waited 0.8 s, past the 300 ms grace period, and clicked the Xmessage window. The Valafind window has disappeared and only "Another app: a window of another app" remains, so the launcher closed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,8 @@ Then the launcher closes
 
 - chose “Open another app's window” in “Tool to run”
 - typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
-- another app's window (Xmessage) opened on the desktop beside the launcher
 
-**Steps** (7)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -32,18 +31,21 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click “Run tool”<br>
    <img src="step-03.png" width="512" alt="step 3: after: click “Run tool”">
 
-4. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+4. after: press Escape on “Search files by meaning”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: press Escape on “Search files by meaning”">
 
-5. after: click “Tap”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click “Tap”">
+5. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
 
 6. after: click “Tap”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Tap”">
 
-7. after: click “Another app: a window of another app”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Another app: a window of another app”">
+7. after: wait 0.8 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 0.8 s">
 
-**The screen it ended on**, after: wait 1.5 s
+8. after: click “Tap”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Tap”">
+
+**The screen it ended on**, after: click “Another app: a window of another app”
 
 <img src="final.png" width="512" alt="opened with the shortcut, it closes when the user clicks another window: the final screen">

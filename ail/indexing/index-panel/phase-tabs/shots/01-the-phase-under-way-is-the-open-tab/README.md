@@ -1,6 +1,6 @@
 # PhaseTabs · the phase under way is the open tab
 
-✅ **Holds.** In the launcher's index panel (nothing typed), Phase 1's tab shows a green check, "Phase 1 · Frequently used" and "0 of 0 · done". Phase 2's tab is the open one, joined to the card, and reads "Phase 2 · Home folder" with a "Now" pill, "60%" and the caption "3 of 5 · indexing". The line above the stages reads "Everything else, in the same order."
+✅ **Holds.** With nothing typed, the launcher's index panel shows two tabs. "Phase 1 · Frequently used" has a green check and "0 of 0 · done". The open "Phase 2 · Home folder" tab has the blue "Now" pill, "71%" and "5 of 7 · indexing"; it is joined to the card below and its total kept growing as the notes were indexed. The line above the stages reads "Everything else, in the same order."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -23,7 +23,7 @@ And the line above the stages reads "Everything else, in the same order."
 - typed “300” into “How many, such as 200”
 - 300 new text notes saved in ~/Notes with the desktop tool "Save many text files"
 
-**Steps** (16)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,42 +39,21 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: type “300” into “How many, such as 200”<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “300” into “How many, such as 200”">
 
-5. 👁 watched, 1 s after click “Run tool”<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1 s after click “Run tool”">
+5. after: click “Run tool”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. 👁 watched, 2 s after click “Run tool”<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2 s after click “Run tool”">
+6. 👁 watched, 1.1 s after wait 1.5 s<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after wait 1.5 s">
 
-7. 👁 watched, 3.1 s after click “Run tool”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3.1 s after click “Run tool”">
+7. 👁 watched, 2 s after wait 1.5 s<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2 s after wait 1.5 s">
 
-8. 👁 watched, wait 1 s<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, wait 1 s">
+8. 👁 watched, 3.1 s after wait 1.5 s<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 3.1 s after wait 1.5 s">
 
-9. 👁 watched, 1.1 s after wait 1 s<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after wait 1 s">
+9. 👁 watched, 4.1 s after wait 1.5 s<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 4.1 s after wait 1.5 s">
 
-10. 👁 watched, 2.1 s after wait 1 s<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after wait 1 s">
-
-11. 👁 watched, 3.1 s after wait 1 s<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3.1 s after wait 1 s">
-
-12. 👁 watched, 4.1 s after wait 1 s<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 4.1 s after wait 1 s">
-
-13. 👁 watched, 5 s after wait 1 s<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 5 s after wait 1 s">
-
-14. 👁 watched, 6.1 s after wait 1 s<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 6.1 s after wait 1 s">
-
-15. 👁 watched, 7.1 s after wait 1 s<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 7.1 s after wait 1 s">
-
-16. 👁 watched, 8.1 s after wait 1 s<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 8.1 s after wait 1 s">
-
-**The screen it ended on**, after: click “Run tool”
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="the phase under way is the open tab: the final screen">

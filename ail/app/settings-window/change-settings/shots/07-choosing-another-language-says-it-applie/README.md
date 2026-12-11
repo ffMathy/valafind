@@ -1,0 +1,37 @@
+# ChangeSettings · choosing another language says it applies at the next start
+
+✅ **Holds.** After choosing Deutsch, the Language combobox reads "Deutsch". Directly under the "Language" label the paragraph "Takes effect the next time Valafind starts." is shown, still in English.
+
+_An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
+
+**The scenario**
+
+```gherkin
+Scenario: choosing another language says it applies at the next start
+When the user chooses "Deutsch" as the language
+Then "Takes effect the next time Valafind starts." appears under "Language", still in English
+```
+
+**Test data**
+
+- chose “Deutsch” in “Language”
+
+**Steps** (4)
+
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
+
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
+
+2. after: click “Index status and preferences”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click “Index status and preferences”">
+
+3. after: click “Page down”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Page down”">
+
+4. after: click “Language”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Language”">
+
+**The screen it ended on**, after: click “Deutsch”
+
+<img src="final.png" width="512" alt="choosing another language says it applies at the next start: the final screen">

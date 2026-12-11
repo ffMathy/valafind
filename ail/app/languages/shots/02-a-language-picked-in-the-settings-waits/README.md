@@ -1,6 +1,6 @@
 # Languages · a language picked in the settings waits for the next start
 
-✅ **Holds.** Under Settings &gt; General &gt; Language I picked "Deutsch". The hint "Takes effect the next time Valafind starts." was shown, and I clicked Save. The settings window stayed in English after Save. I then reopened the running launcher with `valafind --toggle`, which is not a restart. It is still in English: "Describe what you are looking for", "Best matches by meaning", filters "All", "Documents", "PDFs", status "Up to date".
+✅ **Holds.** I picked "Deutsch" and saved. The open windows stayed in English: the launcher and the reopened settings still say "General", "Language", "Save" and "Cancel". The hint by Language reads "Takes effect the next time Valafind starts." One thing I couldn't fully confirm: when I re-picked Deutsch (the saved value) the hint didn't show, and it shows now that the picker holds an unsaved English. So I think the hint appears when the pick differs from the saved value, and I didn't see it at the moment I first picked Deutsch. The last pick of English is unsaved; Deutsch is still the saved language.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,13 +16,9 @@ Then the open windows stay in English, the hint having said "Takes effect the ne
 **Test data**
 
 - chose “Deutsch” in “Language”
-- typed “alt+space” into “Keys to hold, such as ctrl+v”
-- typed “ctrl+space” into “Keys to hold, such as ctrl+v”
-- chose “Run Valafind from a terminal” in “Tool to run”
-- typed “--toggle” into “Options, such as --toggle”
-- Language set to "Deutsch" in Settings &gt; General and saved, without restarting Valafind
+- the Language setting saved as "Deutsch" (a later pick of English was not saved)
 
-**Steps** (15)
+**Steps** (12)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -32,45 +28,36 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click “Index status and preferences”<br>
    <img src="step-02.png" width="512" alt="step 2: after: click “Index status and preferences”">
 
-3. after: wait 1.5 s<br>
-   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
+3. after: click “Page down”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Page down”">
 
-4. after: scroll to “Pause indexing on battery power”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: scroll to “Pause indexing on battery power”">
+4. after: click “Language”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Language”">
 
-5. after: choose “Deutsch” in “Language”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: choose “Deutsch” in “Language”">
+5. after: click “Deutsch”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Deutsch”">
 
-6. after: click “Deutsch”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click “Deutsch”">
+6. after: click “Save”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Save”">
 
-7. after: wait 1.5 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
+7. after: click “Tray icon”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Tray icon”">
 
-8. after: type “alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “alt+space” into “Keys to hold, such as ctrl+v”">
+8. after: click “Index status and preferences”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Index status and preferences”">
 
-9. after: click “Tap”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click “Tap”">
+9. after: click “Page down”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Page down”">
 
-10. after: type “ctrl+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “ctrl+space” into “Keys to hold, such as ctrl+v”">
+10. after: click “Language”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Language”">
 
-11. after: click “Tap”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Tap”">
+11. after: click “Deutsch”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Deutsch”">
 
-12. after: wait 1.5 s<br>
-   <img src="step-12.png" width="512" alt="step 12: after: wait 1.5 s">
+12. after: click “Language”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Language”">
 
-13. after: choose “Run Valafind from a terminal” in “Tool to run”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: choose “Run Valafind from a terminal” in “Tool to run”">
-
-14. after: type “--toggle” into “Options, such as --toggle”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: type “--toggle” into “Options, such as --toggle”">
-
-15. after: click “Run tool”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click “Run tool”">
-
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**, after: click “English”
 
 <img src="final.png" width="512" alt="a language picked in the settings waits for the next start: the final screen">

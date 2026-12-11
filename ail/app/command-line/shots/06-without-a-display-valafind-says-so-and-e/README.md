@@ -1,6 +1,6 @@
 # CommandLine · without a display Valafind says so and ends
 
-✅ **Holds.** Run with display "none" (a terminal with no graphical session and no copy running there), Valafind ended with "exit code 1". It first logged "crit: Valafind.App.Program[16] Valafind could not start its user interface System.Exception: XOpenDisplay failed" with the full stack trace. After that it printed "Valafind could not start its user interface (no graphical session?): XOpenDisplay failed", which gives the reason. Then it printed "Details are in the log folder: /tmp/tmp.DAykgPrpUa/logs".
+✅ **Holds.** Started with display "none" (no graphical session, no copy running there), Valafind ended with "exit code 1". It first logged "crit: Valafind.App.Program[16] Valafind could not start its user interface System.Exception: XOpenDisplay failed at Avalonia.X11...", with the stack trace. Then it wrote "Valafind could not start its user interface (no graphical session?): XOpenDisplay failed" and "Details are in the log folder: /tmp/tmp.VX5LFQdKpq/logs".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

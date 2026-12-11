@@ -1,6 +1,6 @@
 # LauncherKeys · the footer shows the keys
 
-✅ **Holds.** With the launcher open, the footer reads "↑↓ navigate", "↵ open", "Ctrl+↵ show in Files" and "Tab preview" (bottom right of the window, next to "Up to date").
+✅ **Holds.** With the launcher open, the footer reads "↑↓ navigate", "↵ open", "Ctrl+↵ show in Files" and "Tab preview", both on screen and in the accessibility tree.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

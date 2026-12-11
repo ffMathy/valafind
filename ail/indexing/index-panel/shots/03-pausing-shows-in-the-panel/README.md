@@ -1,6 +1,6 @@
 # IndexPanel · pausing shows in the panel
 
-✅ **Holds.** After choosing "Pause indexing" in the Main menu, the Index panel's state reads "Paused by you" (amber dot) and the Phase 2 · Home folder tab's caption reads "2 of 4 · paused", ending "· paused".
+✅ **Holds.** After choosing "Pause indexing" in the Main menu, the Index panel's header state reads "Paused by you" with an amber dot. Phase 2 · Home folder's caption reads "0 of 0 · paused".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,12 +14,9 @@ Then the state reads "Paused by you" and Phase 2's caption ends "· paused"
 
 **Test data**
 
-- chose “Save many text files” in “Tool to run”
-- typed “Notes” into “Folder in the home folder, such as Notes”
-- typed “300” into “How many, such as 200”
-- 300 new notes saved in ~/Notes with the desktop tool so the Index panel shows while they are indexed
+- nothing typed or made beyond what the steps below show
 
-**Steps** (7)
+**Steps** (2)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -29,21 +26,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click “Main menu”<br>
    <img src="step-02.png" width="512" alt="step 2: after: click “Main menu”">
 
-3. after: choose “Save many text files” in “Tool to run”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: choose “Save many text files” in “Tool to run”">
-
-4. after: type “Notes” into “Folder in the home folder, such as Notes”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “Notes” into “Folder in the home folder, such as Notes”">
-
-5. after: type “300” into “How many, such as 200”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “300” into “How many, such as 200”">
-
-6. after: click “Run tool”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
-
-7. after: click “Pause indexing”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Pause indexing”">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click “Pause indexing”
 
 <img src="final.png" width="512" alt="pausing shows in the panel: the final screen">

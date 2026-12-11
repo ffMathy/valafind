@@ -1,6 +1,6 @@
 # SearchFiles · a one-letter question still searches
 
-✅ **Holds.** After typing "a" (footer read "Up to date" beforehand), the launcher lists three results, travel.txt 0.68, recipe.txt 0.66 and garden.txt 0.66, each with a score bar, under "Best matches by meaning" with "3 results · 1302 ms". No word in the excerpts or under "Why it matched" has a light-blue highlight behind semibold text.
+✅ **Holds.** After typing "a" the launcher lists 3 results under "Best matches by meaning" ("3 results · 922 ms"), each with a score: recipe.txt 0.67, garden.txt 0.67, notes.txt 0.66. None of the excerpts or the "Why it matched" text has a light-blue highlight behind semibold words. The footer reads "Up to date".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,17 +17,17 @@ semibold text; the coloured edges of smoothed text are not one)
 **Test data**
 
 - typed “Documents/garden.txt” into “Path in the home folder, such as Docume…”
-- typed “The tomato plants need water every morn…” into “Contents”
+- typed “The tomatoes in the garden need water e…” into “Contents”
 - typed “Documents/recipe.txt” into “Path in the home folder, such as Docume…”
 - typed “Bake the bread at two hundred degrees f…” into “Contents”
-- typed “Documents/travel.txt” into “Path in the home folder, such as Docume…”
-- typed “The flight to Lisbon leaves on Friday m…” into “Contents”
+- typed “Documents/notes.txt” into “Path in the home folder, such as Docume…”
+- typed “Call the plumber on Monday about the le…” into “Contents”
 - typed “a” into “Search files by meaning”
-- ~/Documents/garden.txt: "The tomato plants need water every morning during the summer."
-- ~/Documents/recipe.txt: "Bake the bread at two hundred degrees for forty minutes, then let it cool on a rack."
-- ~/Documents/travel.txt: "The flight to Lisbon leaves on Friday morning and we return the following Sunday."
+- ~/Documents/garden.txt: "The tomatoes in the garden need water every morning in summer."
+- ~/Documents/recipe.txt: "Bake the bread at two hundred degrees for forty minutes, then let it cool."
+- ~/Documents/notes.txt: "Call the plumber on Monday about the leaking kitchen sink."
 
-**Steps** (14)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -37,8 +37,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “Documents/garden.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “Documents/garden.txt” into “Path in the home folder, such as Docume…”">
 
-3. after: type “The tomato plants need water every morn…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “The tomato plants need water every morn…” into “Contents”">
+3. after: type “The tomatoes in the garden need water e…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “The tomatoes in the garden need water e…” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
@@ -52,11 +52,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: type “Documents/travel.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “Documents/travel.txt” into “Path in the home folder, such as Docume…”">
+8. after: type “Documents/notes.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “Documents/notes.txt” into “Path in the home folder, such as Docume…”">
 
-9. after: type “The flight to Lisbon leaves on Friday m…” into “Contents”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “The flight to Lisbon leaves on Friday m…” into “Contents”">
+9. after: type “Call the plumber on Monday about the le…” into “Contents”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “Call the plumber on Monday about the le…” into “Contents”">
 
 10. after: click “Run tool”<br>
    <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
@@ -64,15 +64,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. after: wait 2 s<br>
    <img src="step-11.png" width="512" alt="step 11: after: wait 2 s">
 
-12. 👁 watched, 1.1 s after type “a” into “Search files by meaning”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.1 s after type “a” into “Search files by meaning”">
-
-13. 👁 watched, 2.1 s after type “a” into “Search files by meaning”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.1 s after type “a” into “Search files by meaning”">
-
-14. 👁 watched, 3.1 s after type “a” into “Search files by meaning”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.1 s after type “a” into “Search files by meaning”">
-
-**The screen it ended on**, after: type “a” into “Search files by meaning”
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="a one-letter question still searches: the final screen">

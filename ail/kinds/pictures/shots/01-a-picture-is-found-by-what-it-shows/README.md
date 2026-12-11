@@ -1,6 +1,6 @@
 # Pictures · a picture is found by what it shows
 
-✅ **Holds.** Searching "a red circle" listed qx7k-2041.png (red circle, 0.76) above zb9m-5583.png (blue square, 0.65). Searching "a blue square" now lists zb9m-5583.png (blue square, 0.79) above qx7k-2041.png (red circle, 0.67).
+✅ **Holds.** Searching "a red circle" listed qzx-7341.png (red circle, 0.76) above wvb-2958.png (blue square, 0.66). Searching "a blue square" now lists wvb-2958.png (blue square, 0.79) above qzx-7341.png (red circle, 0.66). The screenshot and the accessibility tree agree.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,14 +18,14 @@ Then the blue square is listed above the red circle
 **Test data**
 
 - chose “Save a picture” in “Tool to run”
-- typed “Pictures/qx7k-2041.png” into “Path in the home folder, such as Pictur…”
+- typed “Pictures/qzx-7341.png” into “Path in the home folder, such as Pictur…”
 - typed “a red circle” into “What it shows: a red circle, a blue squ…”
-- typed “Pictures/zb9m-5583.png” into “Path in the home folder, such as Pictur…”
+- typed “Pictures/wvb-2958.png” into “Path in the home folder, such as Pictur…”
 - typed “a blue square” into “What it shows: a red circle, a blue squ…”
 - typed “a red circle” into “Search files by meaning”
 - typed “a blue square” into “Search files by meaning”
-- ~/Pictures/qx7k-2041.png: a picture of a red circle
-- ~/Pictures/zb9m-5583.png: a picture of a blue square
+- ~/Pictures/qzx-7341.png: a picture of a red circle
+- ~/Pictures/wvb-2958.png: a picture of a blue square
 
 **Steps** (13)
 
@@ -37,8 +37,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: choose “Save a picture” in “Tool to run”<br>
    <img src="step-02.png" width="512" alt="step 2: after: choose “Save a picture” in “Tool to run”">
 
-3. after: type “Pictures/qx7k-2041.png” into “Path in the home folder, such as Pictur…”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Pictures/qx7k-2041.png” into “Path in the home folder, such as Pictur…”">
+3. after: type “Pictures/qzx-7341.png” into “Path in the home folder, such as Pictur…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Pictures/qzx-7341.png” into “Path in the home folder, such as Pictur…”">
 
 4. after: type “a red circle” into “What it shows: a red circle, a blue squ…”<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “a red circle” into “What it shows: a red circle, a blue squ…”">
@@ -46,8 +46,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: type “Pictures/zb9m-5583.png” into “Path in the home folder, such as Pictur…”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “Pictures/zb9m-5583.png” into “Path in the home folder, such as Pictur…”">
+6. after: type “Pictures/wvb-2958.png” into “Path in the home folder, such as Pictur…”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Pictures/wvb-2958.png” into “Path in the home folder, such as Pictur…”">
 
 7. after: type “a blue square” into “What it shows: a red circle, a blue squ…”<br>
    <img src="step-07.png" width="512" alt="step 7: after: type “a blue square” into “What it shows: a red circle, a blue squ…”">
@@ -55,14 +55,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click “Run tool”<br>
    <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. after: wait 5 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 5 s">
+9. after: wait 3 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 3 s">
 
-10. after: wait 5 s<br>
-   <img src="step-10.png" width="512" alt="step 10: after: wait 5 s">
+10. after: wait 4 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 4 s">
 
-11. after: wait 8 s<br>
-   <img src="step-11.png" width="512" alt="step 11: after: wait 8 s">
+11. after: type “a red circle” into “Search files by meaning”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “a red circle” into “Search files by meaning”">
 
 12. after: wait 2 s<br>
    <img src="step-12.png" width="512" alt="step 12: after: wait 2 s">
@@ -70,6 +70,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 13. after: type “a blue square” into “Search files by meaning”<br>
    <img src="step-13.png" width="512" alt="step 13: after: type “a blue square” into “Search files by meaning”">
 
-**The screen it ended on**, after: wait 2.5 s
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="a picture is found by what it shows: the final screen">

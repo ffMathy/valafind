@@ -1,6 +1,6 @@
 # CommandLine · --show opens the launcher
 
-✅ **Holds.** With the launcher closed (only the xfce4-panel window left after clicking Close), running Valafind with --show opened the launcher: the 'Window: Valafind' region appeared with the 'Search files by meaning' box and the 'Search your files by meaning' intro, and the tool reported 'valafind --show: exit code 0'.
+✅ **Holds.** After I closed the launcher, the desktop was empty. I ran 'valafind --show' and the status said 'exit code 0'. About 1.6 s later the Valafind launcher window opened, showing the search box 'Search files by meaning' and 'Search your files by meaning'.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -52,8 +52,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. 👁 watched, 2.6 s after click “Run tool”<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.6 s after click “Run tool”">
 
-11. 👁 watched, 3.1 s after click “Run tool”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3.1 s after click “Run tool”">
+11. 👁 watched, 3 s after click “Run tool”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3 s after click “Run tool”">
 
 **The screen it ended on**, after: click “Run tool”
 

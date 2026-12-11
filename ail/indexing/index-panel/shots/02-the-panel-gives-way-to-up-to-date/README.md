@@ -1,6 +1,6 @@
 # IndexPanel · the panel gives way to "Up to date"
 
-✅ **Holds.** After saving 5 notes, the Index panel showed (Phase 2 · Home folder 4 of 5, 80%, "Indexing in the background"). About 10 s later the panel was gone and the footer read "Up to date", with the search box empty.
+✅ **Holds.** After 5 notes were saved in ~/Notes, the Index panel showed while they were indexed. With the search box kept empty, the panel is now gone: between the results and the filter chips there is only the empty results card and the chips. The footer at the bottom left reads "Up to date" with a check mark.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,9 @@ Then the panel is gone and the footer reads "Up to date"
 - chose “Save many text files” in “Tool to run”
 - typed “Notes” into “Folder in the home folder, such as Notes”
 - typed “5” into “How many, such as 200”
-- 5 new text notes saved in ~/Notes
+- 5 new text notes saved in ~/Notes with the desktop tool "Save many text files"
 
-**Steps** (14)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -42,30 +42,27 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. 👁 watched, 2.1 s after click “Run tool”<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2.1 s after click “Run tool”">
 
-7. 👁 watched, 3 s after click “Run tool”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3 s after click “Run tool”">
+7. 👁 watched, 3.1 s after click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3.1 s after click “Run tool”">
 
-8. 👁 watched, 4.1 s after click “Run tool”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 4.1 s after click “Run tool”">
+8. 👁 watched, 4 s after click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 4 s after click “Run tool”">
 
 9. 👁 watched, 5.1 s after click “Run tool”<br>
    <img src="step-09.png" width="512" alt="step 9: 👁 watched, 5.1 s after click “Run tool”">
 
-10. 👁 watched, 6 s after click “Run tool”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 6 s after click “Run tool”">
+10. 👁 watched, 6.1 s after click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 6.1 s after click “Run tool”">
 
-11. 👁 watched, 7.1 s after click “Run tool”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 7.1 s after click “Run tool”">
+11. after: click “Run tool”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
 
-12. 👁 watched, wait 1 s<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, wait 1 s">
+12. 👁 watched, 5.1 s after wait 5 s<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 5.1 s after wait 5 s">
 
-13. 👁 watched, 5.1 s after wait 1 s<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 5.1 s after wait 1 s">
+13. 👁 watched, 10 s after wait 5 s<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 10 s after wait 5 s">
 
-14. 👁 watched, 10 s after wait 1 s<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 10 s after wait 1 s">
-
-**The screen it ended on**, after: click “Run tool”
+**The screen it ended on**, after: wait 5 s
 
 <img src="final.png" width="512" alt="the panel gives way to &quot;Up to date&quot;: the final screen">

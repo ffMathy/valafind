@@ -1,6 +1,6 @@
 # SearchFiles · the results come best first, with their count and the time the search took
 
-✅ **Holds.** The heading row reads "Best matches by meaning" on the left and "2 results · 800 ms" on the right. Each result shows its match score, and the scores go down the list: recipe.txt 0.79, then lease.txt 0.50.
+✅ **Holds.** The heading row reads "Best matches by meaning" on the left and "2 results · 575 ms" on the right. Each result shows its match score: lease.txt 0.76 first, then sort.py 0.52, so the scores go down the list.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,15 +17,15 @@ And each result shows its match score, and the scores go down the list
 **Test data**
 
 - typed “Documents/lease.txt” into “Path in the home folder, such as Docume…”
-- typed “The tenant pays a deposit equal to thre…” into “Contents”
-- typed “Documents/recipe.txt” into “Path in the home folder, such as Docume…”
-- typed “Pancakes: whisk two eggs with 300 ml of…” into “Contents”
+- typed “Lease agreement. The tenant pays a depo…” into “Contents”
+- typed “Documents/sort.py” into “Path in the home folder, such as Docume…”
+- typed “def bubble_sort(items):
+    n = len(ite…” into “Contents”
 - typed “how much was the deposit for the apartm…” into “Search files by meaning”
-- typed “how do I make pancakes” into “Search files by meaning”
-- ~/Documents/lease.txt: a lease saying the tenant pays a deposit of three months' rent, 36,000 kr
-- ~/Documents/recipe.txt: a pancake recipe
+- ~/Documents/lease.txt: a lease where the tenant pays a 36,000 kr deposit
+- ~/Documents/sort.py: a bubble sort function
 
-**Steps** (10)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -35,29 +35,28 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”">
 
-3. after: type “The tenant pays a deposit equal to thre…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “The tenant pays a deposit equal to thre…” into “Contents”">
+3. after: type “Lease agreement. The tenant pays a depo…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Lease agreement. The tenant pays a depo…” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: type “Documents/recipe.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/recipe.txt” into “Path in the home folder, such as Docume…”">
+5. after: type “Documents/sort.py” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/sort.py” into “Path in the home folder, such as Docume…”">
 
-6. after: type “Pancakes: whisk two eggs with 300 ml of…” into “Contents”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “Pancakes: whisk two eggs with 300 ml of…” into “Contents”">
+6. after: type “def bubble_sort(items):
+    n = len(ite…” into “Contents”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “def bubble_sort(items):
+    n = len(ite…” into “Contents”">
 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: type “how much was the deposit for the apartm…” into “Search files by meaning”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “how much was the deposit for the apartm…” into “Search files by meaning”">
+8. after: wait 1.5 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1.5 s">
 
-9. after: wait 3 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 3 s">
-
-10. after: type “how do I make pancakes” into “Search files by meaning”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “how do I make pancakes” into “Search files by meaning”">
+9. after: type “how much was the deposit for the apartm…” into “Search files by meaning”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “how much was the deposit for the apartm…” into “Search files by meaning”">
 
 **The screen it ended on**, after: wait 2 s
 

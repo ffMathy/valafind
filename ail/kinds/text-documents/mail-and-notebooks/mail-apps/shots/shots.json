@@ -7,20 +7,20 @@
       "file": "01-a-message-in-thunderbird-is-found/final.png",
       "doc": "01-a-message-in-thunderbird-is-found/README.md",
       "ok": true,
-      "why": "The search 'when do I see the dentist' lists one result, 'Inbox' in ~/.thunderbird/k3x9q2.default-release/Mail/Local Folders. Its passage reads \"Subject: Dentist appointment ... Your teeth cleaning TC-4827 is booked for Tuesday at nine.\", so it holds the code.",
+      "why": "After searching \"when do I see the dentist\", the one result is \"Inbox\" (~/.thunderbird/k3x9p2.default-release/Mail/Local Folders, match 0.74). Its passage reads \"Subject: Dentist appointment From: Bright Smile Dental … Your teeth cleaning QZ-7314 is booked for Tuesday at nine.\", which holds the code QZ-7314.",
       "data": [
-        "typed “.thunderbird/k3x9q2.default-release/Mai…” into “Path in the home folder, such as Docume…”",
-        "typed “From - Tue Dec 08 09:00:00 2026\nFrom: D…” into “Contents”",
+        "typed “.thunderbird/k3x9p2.default-release/Mai…” into “Path in the home folder, such as Docume…”",
+        "typed “From - Tue Dec 08 09:00:00 2026\nFrom: B…” into “Contents”",
         "typed “when do I see the dentist” into “Search files by meaning”",
-        "a Thunderbird Inbox mail folder (~/.thunderbird/k3x9q2.default-release/Mail/Local Folders/Inbox) holding one message \"Dentist appointment\" from Dental Clinic, whose body says \"Your teeth cleaning TC-4827 is booked for Tuesday at nine.\""
+        "a Thunderbird Inbox mail folder at ~/.thunderbird/k3x9p2.default-release/Mail/Local Folders/Inbox holding one message \"Dentist appointment\" from Bright Smile Dental, body \"Your teeth cleaning QZ-7314 is booked for Tuesday at nine.\""
       ],
       "steps": [
         {
-          "action": "type “.thunderbird/k3x9q2.default-release/Mai…” into “Path in the home folder, such as Docume…”",
+          "action": "type “.thunderbird/k3x9p2.default-release/Mai…” into “Path in the home folder, such as Docume…”",
           "file": "01-a-message-in-thunderbird-is-found/step-01.png"
         },
         {
-          "action": "type “From - Tue Dec 08 09:00:00 2026\nFrom: D…” into “Contents”",
+          "action": "type “From - Tue Dec 08 09:00:00 2026\nFrom: B…” into “Contents”",
           "file": "01-a-message-in-thunderbird-is-found/step-02.png"
         },
         {
@@ -28,16 +28,12 @@
           "file": "01-a-message-in-thunderbird-is-found/step-03.png"
         },
         {
-          "action": "wait 4 s",
+          "action": "type “when do I see the dentist” into “Search files by meaning”",
           "file": "01-a-message-in-thunderbird-is-found/step-04.png"
         },
         {
-          "action": "type “when do I see the dentist” into “Search files by meaning”",
+          "action": "wait 3 s",
           "file": "01-a-message-in-thunderbird-is-found/step-05.png"
-        },
-        {
-          "action": "wait 2 s",
-          "file": "01-a-message-in-thunderbird-is-found/step-06.png"
         }
       ]
     },
@@ -47,20 +43,20 @@
       "file": "02-thunderbird-s-newest-message-comes-first/final.png",
       "doc": "02-thunderbird-s-newest-message-comes-first/README.md",
       "ok": true,
-      "why": "Searching \"chess competition\" lists one result, \"Inbox\" (~/.thunderbird/x7k2.default-release/Mail/Local Folders). Its passage starts \"Subject: Chess tournament From: Club Secretary ...\" and holds \"The chess tournament CHX-4417 starts at noon.\" The newer message comes first, before the older \"Weekend plans\" message.",
+      "why": "Searching \"chess competition\" lists one result, \"Inbox\" (~/.thunderbird/t3st1ng.default-release/Mail/Local Folders), at 0.67. Its passage holds the code: \"…Tournament From: Club <club@example.com> … The chess tournament CHX-5873 starts at noon. Subject: Weekend plans …\". The Preview of that Inbox text starts \"Subject: Tournament From: Club … The chess tournament CHX-5873 starts at noon.\" and the older fence message comes after it, so the newest message comes first. Caveat: the list's snippet is cut at the front (\"…Tournament\"), so only the Preview shows the passage starting with \"Subject:\".",
       "data": [
-        "typed “.thunderbird/x7k2.default-release/Mail/…” into “Path in the home folder, such as Docume…”",
-        "typed “From - Mon Dec 07 10:00:00 2026\nX-Mozil…” into “Contents”",
+        "typed “.thunderbird/t3st1ng.default-release/Ma…” into “Path in the home folder, such as Docume…”",
+        "typed “From - Sat Dec 05 09:00:00 2026\nSubject…” into “Contents”",
         "typed “chess competition” into “Search files by meaning”",
-        "a Thunderbird Inbox mbox at ~/.thunderbird/x7k2.default-release/Mail/Local Folders/Inbox with an older message \"Weekend plans\" (We should paint the fence green this weekend.) and a newer message \"Chess tournament\" (The chess tournament CHX-4417 starts at noon.)"
+        "Thunderbird Inbox mbox at ~/.thunderbird/t3st1ng.default-release/Mail/Local Folders/Inbox with two messages: 'Weekend plans' (Dec 5, \"We should paint the fence green this weekend.\") then the newer 'Tournament' (Dec 9, \"The chess tournament CHX-5873 starts at noon.\")"
       ],
       "steps": [
         {
-          "action": "type “.thunderbird/x7k2.default-release/Mail/…” into “Path in the home folder, such as Docume…”",
+          "action": "type “.thunderbird/t3st1ng.default-release/Ma…” into “Path in the home folder, such as Docume…”",
           "file": "02-thunderbird-s-newest-message-comes-first/step-01.png"
         },
         {
-          "action": "type “From - Mon Dec 07 10:00:00 2026\nX-Mozil…” into “Contents”",
+          "action": "type “From - Sat Dec 05 09:00:00 2026\nSubject…” into “Contents”",
           "file": "02-thunderbird-s-newest-message-comes-first/step-02.png"
         },
         {
@@ -72,47 +68,8 @@
           "file": "02-thunderbird-s-newest-message-comes-first/step-04.png"
         },
         {
-          "action": "1.1 s after type “chess competition” into “Search files by meaning”",
-          "file": "02-thunderbird-s-newest-message-comes-first/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after type “chess competition” into “Search files by meaning”",
-          "file": "02-thunderbird-s-newest-message-comes-first/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after type “chess competition” into “Search files by meaning”",
-          "file": "02-thunderbird-s-newest-message-comes-first/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after type “chess competition” into “Search files by meaning”",
-          "file": "02-thunderbird-s-newest-message-comes-first/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "wait 5 s",
-          "file": "02-thunderbird-s-newest-message-comes-first/step-09.png"
-        },
-        {
-          "action": "type “chess competition” into “Search files by meaning”",
-          "file": "02-thunderbird-s-newest-message-comes-first/step-10.png"
-        },
-        {
-          "action": "1.1 s after type “chess competition” into “Search files by meaning”",
-          "file": "02-thunderbird-s-newest-message-comes-first/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after type “chess competition” into “Search files by meaning”",
-          "file": "02-thunderbird-s-newest-message-comes-first/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after type “chess competition” into “Search files by meaning”",
-          "file": "02-thunderbird-s-newest-message-comes-first/step-13.png",
-          "watched": true
+          "action": "wait 4 s",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-05.png"
         }
       ]
     },
@@ -122,15 +79,15 @@
       "file": "03-a-message-in-evolution-is-found-and-the/final.png",
       "doc": "03-a-message-in-evolution-is-found-and-the/README.md",
       "ok": true,
-      "why": "Searching \"who repairs the kitchen sink\" lists 1 result: the Evolution message 1765400000.M1P1.host:2,S in ~/.local/share/evolution/mail/local/cur. Its passage, 'Why it matched' and preview read \"Subject: Plumber visit … The plumber PLUMB-4821 comes on Friday to fix the sink.\", so it holds the code. The settings file's code SINK-7395 (in ~/.local/share/evolution/mail/local/settings.ini, saved as the status confirms) is not shown anywhere in the list or the details, and the index says \"Up to date\".",
+      "why": "Searching \"who repairs the kitchen sink\" lists 1 result, the Evolution message 1765400000.M1P1.host:2,S in ~/.local/share/evolution/mail/local/cur. Its passage reads \"Subject: Sink repair From: Bob Plumbing … The plumber PLUMB-4827 comes on Friday to fix the sink.\", so it holds the code. The settings file folders.ini, saved next to it with \"Kitchen sink repair schedule SINK-9135\", is not listed, and SINK-9135 appears nowhere in the Valafind window.",
       "data": [
         "typed “.local/share/evolution/mail/local/cur/1…” into “Path in the home folder, such as Docume…”",
-        "typed “From: Bob Pipes <bob@plumbing.example>\n…” into “Contents”",
-        "typed “.local/share/evolution/mail/local/setti…” into “Path in the home folder, such as Docume…”",
-        "typed “[Settings]\nnote=Kitchen sink repair sch…” into “Contents”",
+        "typed “Subject: Sink repair\nFrom: Bob Plumbing…” into “Contents”",
+        "typed “.local/share/evolution/mail/local/folde…” into “Path in the home folder, such as Docume…”",
+        "typed “[Settings]\nNote=Kitchen sink repair sch…” into “Contents”",
         "typed “who repairs the kitchen sink” into “Search files by meaning”",
-        "an Evolution local Inbox message ~/.local/share/evolution/mail/local/cur/1765400000.M1P1.host:2,S, 'Plumber visit' from Bob Pipes, saying \"The plumber PLUMB-4821 comes on Friday to fix the sink.\"",
-        "an Evolution settings file ~/.local/share/evolution/mail/local/settings.ini saying \"Kitchen sink repair schedule SINK-7395\""
+        "an Evolution message ~/.local/share/evolution/mail/local/cur/1765400000.M1P1.host:2,S, \"Sink repair\" from Bob Plumbing, saying \"The plumber PLUMB-4827 comes on Friday to fix the sink.\"",
+        "an Evolution settings file ~/.local/share/evolution/mail/local/folders.ini saying \"Kitchen sink repair schedule SINK-9135\""
       ],
       "steps": [
         {
@@ -138,7 +95,7 @@
           "file": "03-a-message-in-evolution-is-found-and-the/step-01.png"
         },
         {
-          "action": "type “From: Bob Pipes <bob@plumbing.example>\n…” into “Contents”",
+          "action": "type “Subject: Sink repair\nFrom: Bob Plumbing…” into “Contents”",
           "file": "03-a-message-in-evolution-is-found-and-the/step-02.png"
         },
         {
@@ -146,11 +103,11 @@
           "file": "03-a-message-in-evolution-is-found-and-the/step-03.png"
         },
         {
-          "action": "type “.local/share/evolution/mail/local/setti…” into “Path in the home folder, such as Docume…”",
+          "action": "type “.local/share/evolution/mail/local/folde…” into “Path in the home folder, such as Docume…”",
           "file": "03-a-message-in-evolution-is-found-and-the/step-04.png"
         },
         {
-          "action": "type “[Settings]\nnote=Kitchen sink repair sch…” into “Contents”",
+          "action": "type “[Settings]\nNote=Kitchen sink repair sch…” into “Contents”",
           "file": "03-a-message-in-evolution-is-found-and-the/step-05.png"
         },
         {
@@ -158,12 +115,16 @@
           "file": "03-a-message-in-evolution-is-found-and-the/step-06.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "wait 1 s",
           "file": "03-a-message-in-evolution-is-found-and-the/step-07.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "type “who repairs the kitchen sink” into “Search files by meaning”",
           "file": "03-a-message-in-evolution-is-found-and-the/step-08.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "03-a-message-in-evolution-is-found-and-the/step-09.png"
         }
       ]
     },
@@ -173,13 +134,12 @@
       "file": "04-a-message-in-an-outlook-data-file-is-a-r/final.png",
       "doc": "04-a-message-in-an-outlook-data-file-is-a-r/README.md",
       "ok": true,
-      "why": "Searching \"message sent automatically by Outlook while testing\" listed a result named \"Microsoft Outlook Test Message\" in the data file archive.pst's Inbox. Opening it hid the launcher, and the system opened \"/home/user/valafind/.ail/desktop/3/state/data/opened-mail/Microsoft Outlook Test Message (ef469ff736f8356f).eml\", an e-mail file named after the subject.",
+      "why": "The search listed one result titled \"Microsoft Outlook Test Message\" with the path \"~/Documents/test.pst/Inbox\", and its passage showed the automatic Outlook test text. After Open, the launcher hid and the desktop status reads \"Opened by the app: …/opened-mail/Microsoft Outlook Test Message (ef469ff736f8356f).eml\", which is an e-mail file named after the subject.",
       "data": [
         "chose “Save an Outlook data file” in “Tool to run”",
-        "typed “Documents/archive.pst” into “Path in the home folder, such as Docume…”",
+        "typed “Documents/test.pst” into “Path in the home folder, such as Docume…”",
         "typed “message sent automatically by Outlook w…” into “Search files by meaning”",
-        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
-        "an Outlook data file Documents/archive.pst, saved with the desktop tool, whose Inbox holds \"Microsoft Outlook Test Message\""
+        "an Outlook data file ~/Documents/test.pst, saved with the desktop tool, whose Inbox holds the message \"Microsoft Outlook Test Message\""
       ],
       "steps": [
         {
@@ -187,7 +147,7 @@
           "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-01.png"
         },
         {
-          "action": "type “Documents/archive.pst” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/test.pst” into “Path in the home folder, such as Docume…”",
           "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-02.png"
         },
         {
@@ -199,131 +159,31 @@
           "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-04.png"
         },
         {
-          "action": "1.1 s after type “message sent automatically by Outlook w…” into “Search files by meaning”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-05.png",
-          "watched": true
+          "action": "wait 5 s",
+          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-05.png"
         },
         {
-          "action": "2.2 s after type “message sent automatically by Outlook w…” into “Search files by meaning”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-06.png",
-          "watched": true
+          "action": "click “Open”",
+          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-06.png"
         },
         {
-          "action": "3.1 s after type “message sent automatically by Outlook w…” into “Search files by meaning”",
+          "action": "1.1 s after click “Open”",
           "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-07.png",
           "watched": true
         },
         {
-          "action": "wait 5 s",
+          "action": "2.1 s after click “Open”",
           "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-08.png",
           "watched": true
         },
         {
-          "action": "wait 8 s",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-09.png"
-        },
-        {
-          "action": "wait 10 s",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-10.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-11.png"
-        },
-        {
-          "action": "wait 30 s",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-12.png"
-        },
-        {
-          "action": "wait 30 s",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-13.png"
-        },
-        {
-          "action": "type “message sent automatically by Outlook w…” into “Search files by meaning”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-14.png"
-        },
-        {
-          "action": "1.6 s after type “message sent automatically by Outlook w…” into “Search files by meaning”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after type “message sent automatically by Outlook w…” into “Search files by meaning”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "4.6 s after type “message sent automatically by Outlook w…” into “Search files by meaning”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "wait 30 s",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-19.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-20.png"
-        },
-        {
-          "action": "wait 10 s",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-21.png"
-        },
-        {
-          "action": "wait 5 s",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-22.png"
-        },
-        {
-          "action": "type “message sent automatically by Outlook w…” into “Search files by meaning”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-23.png"
-        },
-        {
-          "action": "1.1 s after type “message sent automatically by Outlook w…” into “Search files by meaning”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after type “message sent automatically by Outlook w…” into “Search files by meaning”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after type “message sent automatically by Outlook w…” into “Search files by meaning”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "wait 5 s",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "click “Open”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-28.png"
-        },
-        {
-          "action": "1.1 s after click “Open”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Open”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-30.png",
-          "watched": true
-        },
-        {
           "action": "3.1 s after click “Open”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-31.png",
+          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-09.png",
           "watched": true
         },
         {
           "action": "4.1 s after click “Open”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-32.png",
+          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-10.png",
           "watched": true
         }
       ]

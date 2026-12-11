@@ -7,16 +7,16 @@
       "file": "01-a-video-is-found-by-what-its-pictures-sh/final.png",
       "doc": "01-a-video-is-found-by-what-its-pictures-sh/README.md",
       "ok": true,
-      "why": "After searching \"a red circle\", the results list shows clip_k7.mp4 (the silent red-circle video) first with match 0.74, above clip_q2.mp4 (the blue-square video) with 0.66.",
+      "why": "Searching \"a red circle\" lists clip_7341.mp4 (the red circle video) first with match 0.74, above clip_9082.mp4 (the blue square video) at 0.66.",
       "data": [
         "chose “Make a video” in “Tool to run”",
-        "typed “Videos/clip_k7.mp4” into “Path in the home folder, such as Videos…”",
+        "typed “Videos/clip_7341.mp4” into “Path in the home folder, such as Videos…”",
         "typed “a red circle” into “What it holds: a red circle, a blue squ…”",
-        "typed “Videos/clip_q2.mp4” into “Path in the home folder, such as Videos…”",
+        "typed “Videos/clip_9082.mp4” into “Path in the home folder, such as Videos…”",
         "typed “a blue square” into “What it holds: a red circle, a blue squ…”",
         "typed “a red circle” into “Search files by meaning”",
-        "~/Videos/clip_k7.mp4: a 3-second silent video of a red circle",
-        "~/Videos/clip_q2.mp4: a 3-second silent video of a blue square"
+        "~/Videos/clip_7341.mp4: a silent 3-second video of a red circle",
+        "~/Videos/clip_9082.mp4: a silent 3-second video of a blue square"
       ],
       "steps": [
         {
@@ -24,7 +24,7 @@
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-01.png"
         },
         {
-          "action": "type “Videos/clip_k7.mp4” into “Path in the home folder, such as Videos…”",
+          "action": "type “Videos/clip_7341.mp4” into “Path in the home folder, such as Videos…”",
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-02.png"
         },
         {
@@ -36,7 +36,7 @@
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-04.png"
         },
         {
-          "action": "type “Videos/clip_q2.mp4” into “Path in the home folder, such as Videos…”",
+          "action": "type “Videos/clip_9082.mp4” into “Path in the home folder, such as Videos…”",
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-05.png"
         },
         {
@@ -48,24 +48,28 @@
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-07.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "wait 3 s",
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-08.png"
         },
         {
-          "action": "wait 10 s",
+          "action": "wait 5 s",
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-09.png"
         },
         {
-          "action": "wait 15 s",
+          "action": "wait 5 s",
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-10.png"
         },
         {
-          "action": "wait 20 s",
+          "action": "wait 10 s",
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-11.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "type “a red circle” into “Search files by meaning”",
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-12.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "01-a-video-is-found-by-what-its-pictures-sh/step-13.png"
         }
       ]
     },
@@ -75,16 +79,16 @@
       "file": "02-a-video-is-found-by-what-is-said-in-it/final.png",
       "doc": "02-a-video-is-found-by-what-is-said-in-it/README.md",
       "ok": true,
-      "why": "Searching \"a weather forecast\" lists 2 results: VID_20240612.mp4 (black, forecast read out) first with 0.77, and VID_20240613.mp4 (black, steady tone) second with 0.63. The video with the forecast is listed above the other.",
+      "why": "After searching \"a weather forecast\", the results list clip_a1.mp4 (black video with the forecast read out) first with 0.77, above clip_b2.mp4 (black video with a steady tone) at 0.63.",
       "data": [
         "chose “Make a video” in “Tool to run”",
-        "typed “Videos/VID_20240612.mp4” into “Path in the home folder, such as Videos…”",
+        "typed “Videos/clip_a1.mp4” into “Path in the home folder, such as Videos…”",
         "typed “black with the forecast read out” into “What it holds: a red circle, a blue squ…”",
-        "typed “Videos/VID_20240613.mp4” into “Path in the home folder, such as Videos…”",
+        "typed “Videos/clip_b2.mp4” into “Path in the home folder, such as Videos…”",
         "typed “black with a steady tone” into “What it holds: a red circle, a blue squ…”",
         "typed “a weather forecast” into “Search files by meaning”",
-        "~/Videos/VID_20240612.mp4: a black video in which a weather forecast is read out",
-        "~/Videos/VID_20240613.mp4: a black video with a steady 440 Hz tone"
+        "~/Videos/clip_a1.mp4: a black video with a weather forecast read out",
+        "~/Videos/clip_b2.mp4: a black video with a steady 440 Hz tone"
       ],
       "steps": [
         {
@@ -92,7 +96,7 @@
           "file": "02-a-video-is-found-by-what-is-said-in-it/step-01.png"
         },
         {
-          "action": "type “Videos/VID_20240612.mp4” into “Path in the home folder, such as Videos…”",
+          "action": "type “Videos/clip_a1.mp4” into “Path in the home folder, such as Videos…”",
           "file": "02-a-video-is-found-by-what-is-said-in-it/step-02.png"
         },
         {
@@ -104,7 +108,7 @@
           "file": "02-a-video-is-found-by-what-is-said-in-it/step-04.png"
         },
         {
-          "action": "type “Videos/VID_20240613.mp4” into “Path in the home folder, such as Videos…”",
+          "action": "type “Videos/clip_b2.mp4” into “Path in the home folder, such as Videos…”",
           "file": "02-a-video-is-found-by-what-is-said-in-it/step-05.png"
         },
         {
@@ -116,36 +120,24 @@
           "file": "02-a-video-is-found-by-what-is-said-in-it/step-07.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "wait 5 s",
           "file": "02-a-video-is-found-by-what-is-said-in-it/step-08.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "wait 10 s",
           "file": "02-a-video-is-found-by-what-is-said-in-it/step-09.png"
         },
         {
-          "action": "wait 10 s",
+          "action": "wait 15 s",
           "file": "02-a-video-is-found-by-what-is-said-in-it/step-10.png"
         },
         {
-          "action": "wait 15 s",
+          "action": "type “a weather forecast” into “Search files by meaning”",
           "file": "02-a-video-is-found-by-what-is-said-in-it/step-11.png"
         },
         {
-          "action": "wait 20 s",
+          "action": "wait 3 s",
           "file": "02-a-video-is-found-by-what-is-said-in-it/step-12.png"
-        },
-        {
-          "action": "wait 30 s",
-          "file": "02-a-video-is-found-by-what-is-said-in-it/step-13.png"
-        },
-        {
-          "action": "type “a weather forecast” into “Search files by meaning”",
-          "file": "02-a-video-is-found-by-what-is-said-in-it/step-14.png"
-        },
-        {
-          "action": "wait 2 s",
-          "file": "02-a-video-is-found-by-what-is-said-in-it/step-15.png"
         }
       ]
     }

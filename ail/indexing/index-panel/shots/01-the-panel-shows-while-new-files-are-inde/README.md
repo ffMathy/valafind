@@ -1,6 +1,6 @@
 # IndexPanel · the panel shows while new files are indexed
 
-✅ **Holds.** After saving 300 notes in ~/Notes, the launcher with an empty search box shows the "Index" panel. It has the tabs "Phase 1 · Frequently used" (0 of 0 · done) and "Phase 2 · Home folder" (2 of 4 · indexing) with "50%". The state reads "Indexing in the background" next to a green dot. The CPU meter (93%) and the Disk meter (0.4 MB/s) are shown as progress bars.
+✅ **Holds.** With nothing typed, the launcher shows the "Index" panel. It has the tabs "Phase 1 · Frequently used" (0 of 0 · done) and "Phase 2 · Home folder" with "83%", the green-dot state "Indexing in the background", and the CPU meter (71%) and Disk meter (0.6 MB/s). I did not check that Valafind was up to date before saving the notes. Phase 2's Documents stage counts "10 of 12", which looks low for 300 new notes, but the scenario states no counts.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,9 +19,10 @@ the state "Indexing in the background" with the CPU and Disk meters
 - chose “Save many text files” in “Tool to run”
 - typed “Notes” into “Folder in the home folder, such as Notes”
 - typed “300” into “How many, such as 200”
-- 300 new text notes saved in ~/Notes with the desktop tool "Save many text files"
+- typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
+- 300 new text notes saved in ~/Notes with the "Save many text files" tool
 
-**Steps** (9)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -40,18 +41,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. 👁 watched, 1.1 s after wait 3 s<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after wait 3 s">
+6. after: click “Close”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Close”">
 
-7. 👁 watched, 2.1 s after wait 3 s<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.1 s after wait 3 s">
+7. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
 
-8. 👁 watched, 3.1 s after wait 3 s<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 3.1 s after wait 3 s">
-
-9. 👁 watched, 4.1 s after wait 3 s<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 4.1 s after wait 3 s">
-
-**The screen it ended on**, after: wait 3 s
+**The screen it ended on**, after: click “Tap”
 
 <img src="final.png" width="512" alt="the panel shows while new files are indexed: the final screen">

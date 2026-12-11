@@ -1,6 +1,6 @@
 # Languages · Arabic reads from right to left
 
-✅ **Holds.** After restarting with LANG=ar, the launcher showed Arabic texts laid out right to left: close and menu buttons on the left, the settings button on the right, and the filters starting from the right with "الكل". The settings window it opened is titled "إعدادات Valafind". Its labels (اختصار عام, المجلدات المفهرسة, الحد الأقصى للمعالج…) sit on the right, and its controls (إعادة تعيين, إزالة, إضافة مجلد…, the slider values) sit on the left.
+✅ **Holds.** After restarting with LANG=ar_SA, the launcher's texts were in Arabic and mirrored. The close ("إغلاق") and menu ("القائمة الرئيسية") buttons sat on the left and the settings button ("حالة الفهرس والتفضيلات") on the right. The filters ran from the right starting with "الكل". The settings window it opened is titled "إعدادات Valafind". Its labels ("اختصار عام", "المجلدات المفهرسة", "الحد الأقصى للمعالج" …) are on the right, and its controls ("إعادة تعيين", "إزالة", "إضافة مجلد…", the slider values) are on the left.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,9 +19,8 @@ And the settings window is titled "إعدادات Valafind", its labels on the r
 
 - chose “Restart Valafind (also without the mode…” in “Tool to run”
 - typed “with the system language Arabic” into “How it starts: as normal, without the m…”
-- Valafind restarted with the system language Arabic (LANG=ar_SA.UTF-8, LANGUAGE=ar)
 
-**Steps** (6)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -37,12 +36,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: wait 3 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 3 s">
+5. after: click “Tray icon”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Tray icon”">
 
-6. after: wait 3 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 3 s">
-
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**, after: click “حالة الفهرس والتفضيلات”
 
 <img src="final.png" width="512" alt="Arabic reads from right to left: the final screen">
