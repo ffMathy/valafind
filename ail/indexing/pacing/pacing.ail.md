@@ -17,9 +17,10 @@ node Pacing : flow   level: 2-experience
       When the user points at the Disk meter
       Then a tooltip reads "Target 22%"
     Scenario: a higher processor limit moves the CPU target
-      Given indexing is under way
-      When the user opens Settings, moves "Maximum CPU" from 30 % to 50 % (the arrow keys move it 5 % a press, so four presses) and presses Save
-      And points at the CPU meter in the launcher's index panel (the progress bar "CPU", beside its label)
+      Given the user opened Settings, moved "Maximum CPU" from 30 % to 50 % (the arrow keys move it 5 % a press, so
+        four presses of the right arrow, and no more) and pressed Save
+      When the user then saves 300 new notes, so indexing is under way and the launcher shows the index panel
+      And, while they are indexed, points at the CPU meter in the index panel (the progress bar "CPU", beside its label)
       Then a tooltip reads "Target 45%"
     Scenario: pausing from the launcher's menu holds new files back until the user resumes
       Given the user chose "Pause indexing" in the launcher's menu
