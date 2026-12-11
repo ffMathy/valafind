@@ -16,11 +16,11 @@
       "spec": "18cba6cc865396c5acd6ab9bd280dcec473b53c75755bfc7c45f3e6b6fef0557"
     },
     "AppShell": {
-      "hash": "a885ed9149259ac7e24feed5fb33493b1befc03a5c532ebf3fbd13e97653da63",
+      "hash": "fb29290e4eb39ebe1aef2754463424225168ba2a788f04f81e38cb2e97302c81",
+      "spec": "348c37149578c3d38c35e90e80087f6d020bf57e32ad61781eccce9a09bf5468",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "spec": "dd05cf9e4ffd6de6bf4eeb6c97154c2c97e02b3844aa19e9c911dc33389dd421"
+      "adopted": true
     },
     "Audio": {
       "hash": "6a107a04cb0d83c9c0b31d9ae66ccb491cb57031ccbc8a65f58e0498ee1500d6",
@@ -37,11 +37,11 @@
       "spec": "0b07d9037726202571533e89af02b48ac94c84cd6b246804941fc42b901dd275"
     },
     "AudioFeatures": {
-      "hash": "bd459884422fe6b7512fce1f55c8fd9d29ef6b228cab6061141145e1170df5c1",
+      "hash": "6ca1ac72d6c5deffa1cd9cd06db7cda091c80acfe4fcb87a5b9fe5009199192a",
+      "spec": "92d1a8be4c7fcdb1d7a334caf90c550a96891f0da9a85291029e731d480d3276",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "spec": "1b866c51f0a680d293359bcfded3f44bfd73ce6bc087b2913b40fd3bac700f0c"
+      "adopted": true
     },
     "AutoUpdate": {
       "hash": "c6597af69999b28ec04dd35f9d318cf9c3d08f5b0b18de5a5450f479b30a6096",
@@ -80,6 +80,13 @@
       "adopted": true,
       "intent": "f23cb24e254bec994806e6086480fbb5f1d58ec6bd9b050a72b03834c88ff2b2"
     },
+    "CloudStrip": {
+      "hash": "eb3fcefe62f1a5db85fd0cd87cf1199867abab75fc6b884f1831386bea5da72d",
+      "spec": "55be3df605e7f65df4c273e9d1f9618bfb7824eea00aefc347f263e5372bcb22",
+      "files": {},
+      "by": "adopted",
+      "adopted": true
+    },
     "CommandLine": {
       "hash": "629c4afd9123037b099fe448d7de393b969350aa148fb83ed9fa3db5ac77edba",
       "files": {},
@@ -102,12 +109,11 @@
       "spec": "b1ab245470c68861a0686e4d7064ef199fb4a723039ab7e80edbe19b398202ba"
     },
     "DetailsPane": {
-      "hash": "a95b40e21d643f2f82cbfdad55a5d64021d5fe4ee9992c1586083155cc3fa15f",
-      "spec": "4760bf4b8f548da712e5371ed346bd1f3b564c1be2e849a0313df9d41cd0d519",
+      "hash": "2b74db7cb38158f3b7d3a69c8844c6b1efa3d66838349a599b859ad2a4e0ac89",
+      "spec": "b7705087248fc4d98ff3f18c4de1a9acbac3767845130dfad9683d2ac5790ed6",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "intent": "cf60a74590b7399a49a3311def2401df4a103fbd3ec133021e5fa9da72876561"
+      "adopted": true
     },
     "DocumentReading": {
       "hash": "17ae17e67a8ac7066003bc186c3a89c60970bef3a372ef1185780ac24d0c3284",
@@ -131,12 +137,11 @@
       "spec": "fb5611858756468a3274dbfb756536085a0f8bb1a6aba7a1a0dcc9e4b70911e0"
     },
     "ExclusionRules": {
-      "hash": "7b00627b0546d5174946f7fc70d864848900087778e88f4acd648dd7f7d89744",
-      "spec": "1048b51af512d94b067e8a833ce28c7eef9a44cf46d634635861f2eb9389bdbc",
+      "hash": "ba370682b2756038614af156ae307029ecb91176550eae972a33048def59f9ba",
+      "spec": "59a5fa19c82d8750109b086909e9e3df955fc1c16351a0830fe23505685d7acc",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "intent": "0b0c3f4614b95027951e85e153ad03f0d6fb061a2cf8104e8edff6c17d577cf7"
+      "adopted": true
     },
     "FileDiscovery": {
       "hash": "07f47dc79f307b4a8c4aaa8ad44cdf1606da36ee8d0443aedddd1723affaa916",
@@ -167,11 +172,11 @@
       "spec": "72cace04bba59f73ed8dd0b4efa840962ba3ae2104146eccad89cd8469493a7a"
     },
     "Indexing": {
-      "hash": "afcb082871fadbeb2cb90d01f6cd7ca5e6ed12218ce8bb65dba8d704224898a4",
+      "hash": "e102484b85c9876120a65bc4c848b835be592a0f59d6778e12a888588217e3c4",
+      "spec": "7664022b1cae002ff16bca9dee54a27a34771d3ef87eb9d9e22327715d38b25a",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "spec": "1b254728ec545649dafc391e319edd8fde4064c1aef3f1e37597c07692a51454"
+      "adopted": true
     },
     "IndexOrder": {
       "hash": "4cf0f7baf33959bfb3908811d59c0de510812f9f687e5dc820aac4ee2559f2f0",
@@ -182,20 +187,18 @@
       "intent": "d2b28acb728bb87870c08b7d55502b9aab706d2c4f6e057e1d8eb3cae8946d91"
     },
     "IndexPanel": {
-      "hash": "796042c7e6fa6a6ef827fff4e7a93cabe4e20052a1c5379aceb83ef2d6bd1734",
-      "spec": "38f64d512b7c887822c891a03e830b77a7c7080dd44e6dffa8a57eef5b42b144",
+      "hash": "d56774ccbb03d41585a1ccb32e37d32ac3a6cc4d91bc0359f578d5ab8088cf8c",
+      "spec": "e208f58c017b30d233113f825e67021014e4e73fa357560247918003acd78cca",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "intent": "19742892fbdb78a0c3df2cbdf38903035951fad82fc6d59fcdc84f59e023c59b"
+      "adopted": true
     },
     "IndexStatusText": {
-      "hash": "06c243043c2175f0dba71bb9f3f2bf7db92a77d870c5b7aa4cd459625a948473",
-      "spec": "7ead3c0f72863006446ef4daba2bf3f76b28de17ed1fa8afef563bf7b343aa4a",
+      "hash": "52496c24ca78b2f071cbef108adc5d862e2cfa5a9a2a7d8bf44c46391c88d02e",
+      "spec": "adb6bd2d97c32bc97f4c064eed762e32ea65d2b8bd78502c62f2f0ad92643652",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "intent": "a421f5d826d803270a5eaaabb3ca12abf78a05ba6a34a3cd1a1d6cfa80e177a2"
+      "adopted": true
     },
     "KindsOfFiles": {
       "hash": "a3f01f026cbe3cffe4f43d45cea3b59886c9cad46b181d3f3f0d612a270550fc",
@@ -236,19 +239,18 @@
       "spec": "cf54a37fa3c3e0ecafde963066fec6f94f61f2a2568d415f41a949e97a6cfcc0"
     },
     "LauncherLayout": {
-      "hash": "0ba0b40b19a27851fc71a1d4d8cb5512b5106eae365fcd7affee54b1aceb4d57",
-      "spec": "12fe032bafbc6d52d464bfd5914363f516808f256f7a1c3948e7c5af9a3ad03e",
+      "hash": "a40e6a0ce4f30805368cae209d2c60568288d1e58d36fbde9ec88d7b4a623afb",
+      "spec": "147ddb908d40283f08caa0160897a649dceaa6604fbefdeaab48327e5a4fd977",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "intent": "d647ae85252f3d44c268decbd096c4719a0cbb837a07d4518eedb6b59f54ea8d"
+      "adopted": true
     },
     "LauncherMessages": {
-      "hash": "62fa9a847f0d8ccde0c6ccf813cabfab65b456baf19905793d3768721487fddb",
+      "hash": "a698ed78a70f5a92bf64f3024ffe4d7263149a4a8dd247262cd8e7cb4f5823be",
+      "spec": "7703ac80acc0d2a0cb9b101c333188b7a0852eed664c9f8ea85213fb0e4de51f",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "spec": "a79f7b6fa88ca26b7e71a0a14c9e78a055ad76bd6ae6422fcbcd28043c2cee3c"
+      "adopted": true
     },
     "LauncherPlacement": {
       "hash": "405883d6e464081a592e3269f8f8b1d9bbebe398690fb633be0a4dca9d6b3c30",
@@ -280,6 +282,13 @@
       "adopted": true,
       "intent": "31e71b548d90c8a513da90023341a939fbf47951bc0c978d1ccfdf5c1aa09169"
     },
+    "MailStoreRules": {
+      "hash": "4885ca4a9812c19ed04c3a06e3f9e7c1ded8924c56be7b02604edc3f831b500f",
+      "spec": "2e8f1b3925582db3850b05c7373bd2ee8b186d8b3e6734336e429749b67b688c",
+      "files": {},
+      "by": "adopted",
+      "adopted": true
+    },
     "MailStores": {
       "hash": "9182a5ee3bcfcbf587e9650e7eb64ae72721ff711e5364f81f2ec2f9e70d329c",
       "spec": "30eb66a8c6dc6f02ff30429df1099bd8e86f296d52803a09692bc60c8077c2d3",
@@ -296,11 +305,11 @@
       "spec": "f91583880757cc6f6c5009ed70d0169f5fc98391f7bca28d12ebab58e36b9157"
     },
     "MediaInputs": {
-      "hash": "6029d6c84708528aa3df45157b738162ee6e63229da62db18e850e62b86837d8",
+      "hash": "9cd3db53130350d64878561ee9e5ad54a696641a32f181b94a387b7497a2376f",
+      "spec": "610230ee3e24fee23e6b56c84be586c426e031cdec94854cbd2bb9b35521ace4",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "spec": "153b39770d75af3d83e7198819fea86af609a300ecd0357b3fd8792ee935a57d"
+      "adopted": true
     },
     "ModelFolder": {
       "hash": "30dd09271f91ffd4fc49e63a5e05d3db9262ded9ec58121b36848b6efa027dc6",
@@ -367,11 +376,11 @@
       "spec": "68ce60c29b8a7d579b6c59d95be83bb395762455ddeacd310f292837228db118"
     },
     "Pacing": {
-      "hash": "090b7583d845ac715f90181d415654a4e1ad47f27341cbe9b428d9abd60f7203",
+      "hash": "1a30aef9b349ddf35ffadfd0f3f7b8925045f3cd8674afab166fcf4e0d9ee0cc",
+      "spec": "5095ae22f628f597a8c9c1d10dcb30b867c2cc62981c778105907eb4c0de62ff",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "spec": "c2659ca5cca86aee0a201465c07d9e5cc01ff7254b18f90759a1acd2faa8edb7"
+      "adopted": true
     },
     "PathKeys": {
       "hash": "1e6a84a3bd0e727cc4f12ef0230cb9839f2519fa2571ae4713065091799a90bf",
@@ -379,6 +388,13 @@
       "by": "adopted",
       "adopted": true,
       "spec": "658fa43990e0432e5251786da67127d13fee958ceabfe98490aaea5dd26f4173"
+    },
+    "PhaseTabs": {
+      "hash": "04e16dc43a4e57611dea90b0e3b5ef0c6f3baab15bdc58b0ff25ded640039f85",
+      "spec": "d0ad39508a346f4dbf66d84df3c66a5e6a230f2d6afae4226a430fe9065cc48d",
+      "files": {},
+      "by": "adopted",
+      "adopted": true
     },
     "PictureDecoding": {
       "hash": "e59eb2d8ca4c2df9c0998506c66ebf6b8a25f0d5377ba69342a648c946bd117a",
@@ -409,11 +425,11 @@
       "spec": "c90565e72f02c855fd9f02d0cccf0f31d3ecfe55335f3c6be2adab208470907f"
     },
     "ReferenceParity": {
-      "hash": "3ae080c674dcdcddaa213573be08f107edc4bf312442e345b6caa5c67469eba2",
+      "hash": "7476a71ab2576f4ab1287029a8195b5a70ca26bee1830f53b804dbe1ce0dd1af",
+      "spec": "a8e2b5e1e1d1207dd56b0d9e42fbbd3c301479426c8093d8e83da95bdfeb9f35",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "spec": "137adcffc8201400b7e4f9e432513f5f16eafc4a2f792c6d1c17bbfd358554ac"
+      "adopted": true
     },
     "ResultFormat": {
       "hash": "e3763c2fb25794064ac2782a896a1ddd8bf32234ea249d8e84743aa10dbe448c",
@@ -423,33 +439,32 @@
       "spec": "61e4b2745f5f51ca06a4b95d5f08d49a9317dc72403d8ea88fd021107a4cdb44"
     },
     "ResultRow": {
-      "hash": "d99eec447206abdd9750a8bae6dc903af83801402411574a7050050430f4672f",
-      "spec": "ce0c87043bb9fa157df945a6497553e7f8d470ea878c96270fe0a6e482a5fcfd",
+      "hash": "10f6e3edff664f3a5c9f1f064e0736046b43f557480ea91b2ab1197a92538dee",
+      "spec": "9f550c4e768edc56ad239b50a5888f44987f832be602cef0ec6b03154dee456a",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "intent": "830cdb5e453aabea44738945358c8bd077085262033e0ab6cc73a932f3c9e699"
+      "adopted": true
     },
     "RunScheduler": {
-      "hash": "3fa1b0fa1fcf681a7594c4258dbaac311f57491182b5d26e4fdb9670aa2c3a06",
+      "hash": "12ed4fb1b59bd3fc96d1e908f67d7eb63d86ea4df8682e72d38f3d88ce8b7ec4",
+      "spec": "ced45701313541069f200125702fe65553f5747c708ddee5bf169b8c27282f92",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "spec": "a4243eaab904d0a8f8c688b0ad6335ee7d1da75ae17259caf05c30700b649fec"
+      "adopted": true
     },
     "SearchFiles": {
-      "hash": "c1def756e98762d71221856665cd12d8b154b8b24ad8fa5122c22eaad3496f37",
+      "hash": "076d49a039755d715463495aed47dbabcbd1d73aa61114aab1c7a29036eb7000",
+      "spec": "0f9f8c774e864cb2573fb7eb53cb7dd6ca5c36b341d5ef824b0ba844ef6886be",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "spec": "b2b301bfd6210d9b860bd6937399e326272e5afa604ad3f5a8d26087ca359edc"
+      "adopted": true
     },
     "SearchRules": {
-      "hash": "ff3b5d0651239616ee5cbf83cfafed94f90e439b9c6b5b9be5673228c0083d62",
+      "hash": "d8abfa6c3efdc1b7b26c4d9648598ec662654ceb8998cfa56878870e614cffc9",
+      "spec": "5ef3a6fc69c660e0ab8f3b8ee8264744b855691741ceafc5641ab5c7c555cd91",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "spec": "456c086dd3f32550c33b9171e2afe7b1b931749fc5e6b3475f93fc45d7db3c0f"
+      "adopted": true
     },
     "SelfInstall": {
       "hash": "8b13931d07864dcbde10765ff5e8d1ae9fdb82a804bc68bcbef31468ef0cd8c9",
@@ -502,6 +517,20 @@
       "adopted": true,
       "spec": "2e1dad64e8741b54bda7e5828ea096f8ff8bc6a946c0d4b8e33425d6c92dd1b9"
     },
+    "StageCards": {
+      "hash": "d4c1e680caa12992e25e192e777a9904ba84a50d684a5a991e27f8432784a939",
+      "spec": "dbfd3b05e5141edbb44dc3d073b4498041b091425debf28e407989b47fc05491",
+      "files": {},
+      "by": "adopted",
+      "adopted": true
+    },
+    "StageTexts": {
+      "hash": "a311d872f34dbcb69f5970a806e59862221612d29c4f4d26fc383334532e3c74",
+      "spec": "cf00a6b4596366f6d17c2e966dd29bf4fd0f7ee634ba8c5013392f787615745e",
+      "files": {},
+      "by": "adopted",
+      "adopted": true
+    },
     "StartAtLogin": {
       "hash": "acb2686f208381ada7ba2d3a0a65c470a11b0ad6f6131a22b485540ed8241d27",
       "files": {},
@@ -524,18 +553,18 @@
       "spec": "7ebaf7e1f170d733a30130123bb0b6c9d5ee0ca87fa26ca69aedcdc7365fe175"
     },
     "TextChunking": {
-      "hash": "9c2dd18e43d440c2f0c321a636f1d063dd301b55500f8722c6345fe2106bdeaa",
+      "hash": "79ce922a72700155ffb586144777e4812bc790f15a57b38877757a019d9ab5ab",
+      "spec": "c728268a575cbdc6c9e6175d662f296cec2247ef23f12b8d10088514e4457f50",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "spec": "a932eb1445ad5446441677f8389372127344978d9f4a536b02f2c9a003e73938"
+      "adopted": true
     },
     "TextDocuments": {
-      "hash": "f237385a8c38f45a4c15ccb93d56fc3b3db1cb69993f5c7af28bafb972fe3aa2",
+      "hash": "ccf71c6fc1881a94c70cac06019fb318afe7f32e5739c294d7816f27c964a35e",
+      "spec": "f6a05bfd5f8f544d69568244cd60df3945cb36ded38579d1c40563a37434443d",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "spec": "0a7b374dcf25b3d0bbc80c4033fbafa3944a1fa6672b5bef34e1a990915cc619"
+      "adopted": true
     },
     "TextSniffing": {
       "hash": "2b40e0f5f9e73fa656884d476dbf24dd81c76ba3b66d0b16724a59f0151ca810",
@@ -552,11 +581,11 @@
       "spec": "42e31010ac6e091f1f80c875ddc63a9b3ade12c849a7251a7ba82512a4a8c38a"
     },
     "Tokenizer": {
-      "hash": "e1e2709c850995cd8874b2353eda6d2dc434dca50fb5724a3d71dc8b1cd69267",
+      "hash": "80c7b02da081d420f66c5bdbf7a70929604ae65d21578d0979e4f915641058d4",
+      "spec": "2ccd1369da7795f9490f226973e577c01f46784e47ad5c9fab2be7dd0950fc07",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "spec": "c05677afdfbd737e7c460a46bfc2665b79f79eaabafdc59b6c3634fa83bbba30"
+      "adopted": true
     },
     "TrayMenu": {
       "hash": "a21caeb0dcc964a43ccd3d35102cd53e396ebd50a872c605011a708968da02fd",
@@ -574,19 +603,18 @@
       "spec": "5a9ab2c382f82ab10dece2c2627455136a410784f1d6d211944fcb8464addab4"
     },
     "Valafind": {
-      "hash": "2662d81678f237515250cca4a360f27700d6cde2cb5528a063ef277164dc82a7",
-      "spec": "66cb819a0aeb1fc0c0f576f9f5d40b02910b2aaa373cc837b142b4b643f4fa03",
+      "hash": "0205207815aae6dfeec381d8ababf77389828ddf75020f2687299d821808aab3",
+      "spec": "e47b59edfa9e10c3a5bca627293a1ff0e179b47bd73b19dc6f4c50e0f433ca70",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "intent": "64813cf88fc992694e2cc195570160f247d8aed03602236c4d91169008641740"
+      "adopted": true
     },
     "VectorSearch": {
-      "hash": "91b3507bc8053e1b953fe397c7714a3ac7efb1e97dabb45f4163ac4652762e15",
+      "hash": "60666dc0b28008cd42ecb3110493cf0b8e466e089394ddde096d043871707041",
+      "spec": "a8a72786243783dc078ec8fb10736d44f2724f530629c0b5941ca3a2799bcd28",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "spec": "462d636487b710bd38ac523405b91f91b7294e1fc96591c75fbc1a03c9214bf7"
+      "adopted": true
     },
     "Video": {
       "hash": "58e0de6243105dadf92ea221fc743c3626cedccd55f8d2467401726157ef3748",
@@ -603,11 +631,11 @@
       "spec": "ab2c043bf414345bfd41414ddfcad7172371f2f4a9df53f93ad95f9189e24015"
     },
     "VisionPreprocessing": {
-      "hash": "2491d6fdddc28aca44fff0a93df82475c1295c6fb3b4b2a3092942fe233c413c",
+      "hash": "c235be1660c7f9db7e5b6149b40b8f9a72230234bfe0f98420a47a6ddffddeba",
+      "spec": "c47b1160d0c91fff23552a7c98a009e57a0e1106c35d14a84767ee78761c9b55",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "spec": "579ed3068e64f1298f571ea33991cf6f0ccf4acec9da309c53b1f714d1b60de0"
+      "adopted": true
     },
     "WatchChanges": {
       "hash": "113c36b6e9c2677fe651d6bc5abb2c28103279464b46430b52981490974ce11d",
@@ -617,77 +645,14 @@
       "spec": "8eb31b3a549828e5b943c6ddea3b023e3a001e8bd5378216584e322f1f15f7e6"
     },
     "WhatGetsIndexed": {
-      "hash": "9c7184ab6d8c49516ebcfc4e7a872de78482b2879cbd21f109c89ed8c04c852e",
-      "spec": "71c8cf9f02c2c0c2f8bb52311ccbe6df11a588904933bbefb4f2d9b55cfccbb0",
+      "hash": "513390528707c41185d7a1b5519cedd15ad27bf017fc0f3204aeabceb0091065",
+      "spec": "e02d9fb995a51f784c2d27947cde93a96590db76d24f8030f0dab20d9a80a4ca",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "intent": "aa8f69fa20657c9e1af0b4a60c5ddac0333c35d80e23e03604f60342b9873b2e"
+      "adopted": true
     }
   },
   "glue": {},
-  "hand": {
-    "Audio": {
-      "shots": "a36f769b51c4a86d",
-      "look": "e3ed689eeb9c1b1ae485e4068898e94cb7c8f4246508172f4055fa63b6abfad1"
-    },
-    "DetailsPane": {
-      "shots": "d76b137f340a14a3",
-      "look": "5cc1db21d442dc4ee6b0b20c573773ba690fbcf8e30dd958b56abbe2a5f10bca"
-    },
-    "IndexPanel": {
-      "shots": "3b0edab56c87d9be",
-      "look": "7ca45690faba0103b3d2114415b39d4ef1f119257f26fce06cee0e41825d0dfe"
-    },
-    "Languages": {
-      "shots": "2e9621cd94ac9311",
-      "look": "52645fb8096433d0c03b0f26cda4aa64f9711595e28a710a8c3e4370c12e740a"
-    },
-    "LauncherLayout": {
-      "shots": "bf066247093bdbcc",
-      "look": "82444ffcb1f7af30bc938fcafb3bdfed9c5610f31892b26ab936010c42c2a190"
-    },
-    "LauncherMessages": {
-      "shots": "a8e280d5d3ce5002",
-      "look": "46d3b17a1ea3c8f195d8566a8e59bf3c6feaf3b838f680a46d6281dd53ce7b4f"
-    },
-    "ModelSetup": {
-      "shots": "0a39980cee3a6a8b",
-      "look": "8d2e9147ebf021c5b18f6dc444b5adf12a5b570214e70e1bb94778bbefc4d196"
-    },
-    "NameOnly": {
-      "shots": "2c6aad5ae09adfbb",
-      "look": "8b5a9c3b3bac031328b3b27ab7cb8f2c0591fe7ea2fb0fe2cb698c4decb6409f"
-    },
-    "NarrowResults": {
-      "shots": "3e03f81817a9d529",
-      "look": "259cd5c4b7123ca134a86c157b670e7e8f9a99a226f262d99a59d6bfc33fb654"
-    },
-    "Pictures": {
-      "shots": "47a3987c5577b814",
-      "look": "14a0a15ecc287300877789183418a285eefbe4253d3c664d3438ccc267a79ee2"
-    },
-    "ResultRow": {
-      "shots": "41d01da04459338d",
-      "look": "147cac8def025f5b1da7190c72c853c14f33f519429e50ad04a390414ba8dee8"
-    },
-    "SettingsWindow": {
-      "shots": "febaec82405e4b04",
-      "look": "ad2b750bd903d1239d9ddd5e07eafee3e65b199194fc5b71cada943ba360bc68"
-    },
-    "TextSniffing": {
-      "shots": "9e6c9f9936d358b8",
-      "look": "021557381409b855e5b087ff80a7051453c76f98d575f46d175fe38de2e9beab"
-    },
-    "UiFlavours": {
-      "shots": "7f4ee6082d774ca1",
-      "look": "79cc2478c171a0ea81da9a7fee250058b348a7182111eb682e237b530d12ece9"
-    },
-    "Video": {
-      "shots": "d38351e57209fb68",
-      "look": "eadc0194e04cdd1256e25968541d3a8b7878fadd5e5fa8ec00208a767ebccf02"
-    }
-  },
   "checked": {
     "ActOnResult": {
       "key": "4e2714bc2c47b58b26b5edb5eba603eb9de82fe2c0e712eee59b89e1a45e61d1",
