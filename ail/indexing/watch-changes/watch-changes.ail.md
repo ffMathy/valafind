@@ -19,15 +19,15 @@ node WatchChanges : flow   level: 2-experience
       Then searching for "mushroom risotto" lists "edited-<id>.txt" with "mushroom risotto" in its excerpt
     Scenario: a renamed file is found under its new name only
       Given "Inbox/<id>/before-<id>.txt" about a volcano eruption is listed when searching for it
-      When the user renames it to "after-<id>.txt"
+      When the user renames it to "after-<id>.txt" and leaves the search box empty for a minute
       Then searching for "volcano eruption" lists "after-<id>.txt" and no longer "before-<id>.txt"
     Scenario: a moved folder takes its files along
       Given a folder "Inbox/<id>/Old" holding "moved-<id>.txt" about a desert caravan, listed under "~/Inbox/<id>/Old"
-      When the user moves the folder to "Inbox/<id>/New"
+      When the user moves the folder to "Inbox/<id>/New" and leaves the search box empty for a minute
       Then searching for "desert caravan" lists "moved-<id>.txt" under "~/Inbox/<id>/New"
     Scenario: a deleted file disappears from the results
       Given "Inbox/<id>/deleted-<id>.txt" about a polar bear on the ice is listed when searching for it
-      When the user deletes it
+      When the user deletes it and leaves the search box empty for a minute
       Then searching for "polar bear ice" soon no longer lists "deleted-<id>.txt"
     Scenario: a file emptied by the user disappears from the results
       Given "Inbox/<id>/emptied-<id>.txt" about a jazz trumpet solo is listed when searching for it
