@@ -24,7 +24,8 @@ node WhatGetsIndexed : flow   level: 2-experience
       Then "built-<id>.txt" is not listed
     Scenario: a folder added in Settings is indexed along with the home folder
       Given a folder "Shelf-<id>" next to the home folder (outside it) holding "shelf-<id>.txt" about a lighthouse
-      When the user opens Settings, adds the home folder and "Shelf-<id>" with "Add folder…", and presses Save
+      When the user opens Settings, adds "Shelf-<id>" with "Add folder…" (in the folder chooser: Home, then Ctrl+L, the
+        path "~/../Shelf-<id>/" and Enter), so the home folder and "Shelf-<id>" are listed, and presses Save
       Then once the footer reads "Up to date", searching for the lighthouse lists "shelf-<id>.txt"
       When the user removes both folders again and presses Save
       Then "shelf-<id>.txt" is no longer listed
