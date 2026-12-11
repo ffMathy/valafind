@@ -353,6 +353,12 @@ async function serve(req: Request): Promise<Response> {
       return json({ ok: true });
     }
     case "/api/key": {
+      // A character typed without Ctrl, Alt or Super is typed as itself: by its key alone, "S" and "~" lost their Shift.
+      const shortcut = body.ctrl || body.alt || body.meta || [...slot.held].some((h) => /^(ctrl|control|alt|super|meta)/i.test(h));
+      if (typeof body.key === "string" && [...body.key].length === 1 && !shortcut) {
+        if (body.type === "down") xdo(slot, ["type", "--delay", "0", "--", body.key]);
+        return json({ ok: true });
+      }
       const k = keysym(String(body.code ?? ""), String(body.key ?? ""));
       if (!k) {
         if (body.type === "down" && typeof body.key === "string" && body.key.length === 1) xdo(slot, ["type", "--delay", "0", body.key]);
