@@ -150,7 +150,10 @@ function render(elements) {
       el = document.createElement(e.states.includes("multiline") ? "textarea" : "input");
       if (e.role === "password text") el.type = "password";
       el.value = e.text ?? "";
-      if (e.name) el.setAttribute("aria-label", e.name);
+      // A field named by punctuation alone (GTK's folder chooser names its location field ".") would match, by part
+      // of its name, the first field whose name holds that punctuation, such as a desktop tool's.
+      if (e.name && /[\p{L}\p{N}]/u.test(e.name)) el.setAttribute("aria-label", e.name);
+      else el.setAttribute("aria-label", `Text field of ${e.app || "the window"}`);
       el.addEventListener("input", () => send("/api/fill", { x: e.x + Math.min(e.w / 2, 40), y: e.y + e.h / 2, value: el.value }));
     } else if (e.role === "slider" && e.value) {
       el = document.createElement("input");

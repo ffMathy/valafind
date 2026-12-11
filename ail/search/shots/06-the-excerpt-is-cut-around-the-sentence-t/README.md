@@ -1,6 +1,6 @@
 # SearchFiles · the excerpt is cut around the sentence that matches
 
-✅ **Holds.** farm.txt's excerpt (in the result row and under "Why it matched") reads "…Sentence number 8 talks about the weather in the north of the country and nothing else. The pineapple harvest failed in June because of the frost. Line 1 lists tractor parts for the workshop. Line 2 lists tractor parts for the workshop.…". It starts with "…Sentence number 8" and goes on through the pineapple sentence to "Line 2 lists tractor parts".
+✅ **Holds.** The farm.txt result's excerpt (in the list and under "Why it matched") reads "…Sentence number 8 talks about the weather in the north of the country and nothing else. The pineapple harvest failed in June because of the frost. Line 1 lists tractor parts for the workshop. Line 2 lists tractor parts for the workshop.…": it starts with "…Sentence number 8" and goes on to the pineapple sentence and "Line 2 lists tractor parts".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,9 +20,9 @@ Then its excerpt starts with "…Sentence number 8" and goes on to the pineapple
 - typed “Documents/farm.txt” into “Path in the home folder, such as Docume…”
 - typed “Sentence number 1 talks about the weath…” into “Contents”
 - typed “pineapple” into “Search files by meaning”
-- ~/Documents/farm.txt holding sentences 1–8 about the weather, the pineapple sentence, and Lines 1–4 about tractor parts, all on one line
+- ~/Documents/farm.txt: sentences 1–8 about the weather, the pineapple sentence, then Lines 1–4 about tractor parts, all on one line
 
-**Steps** (6)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -38,12 +38,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: wait 3 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 3 s">
+5. after: type “pineapple” into “Search files by meaning”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “pineapple” into “Search files by meaning”">
 
-6. after: type “pineapple” into “Search files by meaning”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “pineapple” into “Search files by meaning”">
-
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**, after: wait 3 s
 
 <img src="final.png" width="512" alt="the excerpt is cut around the sentence that matches: the final screen">
