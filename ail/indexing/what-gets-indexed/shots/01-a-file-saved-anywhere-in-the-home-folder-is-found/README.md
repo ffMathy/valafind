@@ -1,6 +1,6 @@
 # WhatGetsIndexed · a file saved anywhere in the home folder is found
 
-✅ **Holds.** After searching "blueberry pancakes recipe", the launcher lists "pancakes-k7q2.txt" with location "~/Recipes/k7q2 · Today 05:18" (match 0.85).
+✅ **Holds.** After searching "blueberry pancakes recipe", the launcher's list shows "pancakes-k7q2.txt" with "~/Recipes/k7q2 · Today 06:44" under it (1 result, match 0.85).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,9 @@ Then the launcher lists "pancakes-<id>.txt" under "~/Recipes/<id>"
 - typed “Recipes/k7q2/pancakes-k7q2.txt” into “Path in the home folder, such as Docume…”
 - typed “a recipe for blueberry pancakes” into “Contents”
 - typed “blueberry pancakes recipe” into “Search files by meaning”
-- a text file ~/Recipes/k7q2/pancakes-k7q2.txt saying "a recipe for blueberry pancakes"
+- a text file ~/Recipes/k7q2/pancakes-k7q2.txt saying "a recipe for blueberry pancakes", saved with the desktop tool
 
-**Steps** (5)
+**Steps** (8)
 
 _Each screen is the app just before the agent's action, or what it showed while the agent watched._
 
@@ -36,8 +36,17 @@ _Each screen is the app just before the agent's action, or what it showed while 
 4. before: type “blueberry pancakes recipe” into “Search files by meaning”<br>
    <img src="step-04.png" width="320" alt="step 4: before: type “blueberry pancakes recipe” into “Search files by meaning”">
 
-5. before: wait 2 s<br>
-   <img src="step-05.png" width="320" alt="step 5: before: wait 2 s">
+5. before: type “blueberry pancakes recipe” into “Search files by meaning”<br>
+   <img src="step-05.png" width="320" alt="step 5: before: type “blueberry pancakes recipe” into “Search files by meaning”">
+
+6. 👁 watched, 1 s after type “blueberry pancakes recipe” into “Search files by meaning”<br>
+   <img src="step-06.png" width="320" alt="step 6: 👁 watched, 1 s after type “blueberry pancakes recipe” into “Search files by meaning”">
+
+7. 👁 watched, 2 s after type “blueberry pancakes recipe” into “Search files by meaning”<br>
+   <img src="step-07.png" width="320" alt="step 7: 👁 watched, 2 s after type “blueberry pancakes recipe” into “Search files by meaning”">
+
+8. 👁 watched, 3 s after type “blueberry pancakes recipe” into “Search files by meaning”<br>
+   <img src="step-08.png" width="320" alt="step 8: 👁 watched, 3 s after type “blueberry pancakes recipe” into “Search files by meaning”">
 
 **The screen it ended on**
 

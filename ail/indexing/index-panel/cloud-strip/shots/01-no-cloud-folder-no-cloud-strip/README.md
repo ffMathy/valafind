@@ -1,6 +1,6 @@
 # CloudStrip · no cloud folder, no cloud strip
 
-❌ **Does not hold.** not decided after 30 actions
+✅ **Holds.** The launcher opened with Ctrl+Alt+Space and nothing typed while indexing was running ("Indexing in the background", Phase 2 at "16 of 18 · indexing"). The Index panel shows only the phase tabs and the four stage cards: Documents "Indexing now", Pictures "Up next", Audio and Video "Queued". There is no line under the stages saying "… cloud files indexed", no on-device pill, and no stage says "from the cloud". The home folder listing's output was not visible, so I did not see for myself that there is no cloud folder.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -8,7 +8,7 @@ _An agent performed this in the running app: it read the spec, set the scenario 
 
 ```gherkin
 Scenario: no cloud folder, no cloud strip
-Given the home folder holds no cloud folder, and the user saved 25 new notes in it
+Given the home folder holds no cloud folder, and the user saved 300 new notes in it
 When the user opens the launcher with nothing typed while they are indexed
 Then the panel shows no line about cloud files, and no stage says "from the cloud"
 ```
@@ -16,23 +16,13 @@ Then the panel shows no line about cloud files, and no stage says "from the clou
 **Test data**
 
 - chose “List the home folder” in “Tool to run”
-- chose “Save a text file” in “Tool to run”
-- typed “Notes/note01.txt” into “Path in the home folder, such as Docume…”
-- typed “Note 1: grocery list and weekend plans” into “Contents”
-- typed “Notes/note02.txt” into “Path in the home folder, such as Docume…”
-- typed “Note 2: call the plumber about the kitc…” into “Contents”
-- typed “Notes/note03.txt” into “Path in the home folder, such as Docume…”
-- typed “Note 3: book the dentist for next Tuesd…” into “Contents”
-- typed “Notes/note04.txt” into “Path in the home folder, such as Docume…”
-- typed “Note 4: renew the library books before …” into “Contents”
-- typed “Notes/note05.txt” into “Path in the home folder, such as Docume…”
-- typed “Note 5: water the plants and feed the c…” into “Contents”
-- typed “Notes/note06.txt” into “Path in the home folder, such as Docume…”
-- typed “Note 6: pick up the dry cleaning on Fri…” into “Contents”
-- typed “Notes/note07.txt” into “Path in the home folder, such as Docume…”
-- typed “Note 7: return the borrowed ladder to t…” into “Contents”
+- chose “Save many text files” in “Tool to run”
+- typed “Notes” into “Folder in the home folder, such as Notes”
+- typed “300” into “How many, such as 200”
+- typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
+- 300 text notes saved in the Notes folder in the home folder
 
-**Steps** (30)
+**Steps** (15)
 
 _Each screen is the app just before the agent's action, or what it showed while the agent watched._
 
@@ -42,89 +32,44 @@ _Each screen is the app just before the agent's action, or what it showed while 
 2. before: click “Run tool”<br>
    <img src="step-02.png" width="320" alt="step 2: before: click “Run tool”">
 
-3. before: wait 1.5 s<br>
-   <img src="step-03.png" width="320" alt="step 3: before: wait 1.5 s">
+3. before: choose “Save many text files” in “Tool to run”<br>
+   <img src="step-03.png" width="320" alt="step 3: before: choose “Save many text files” in “Tool to run”">
 
-4. before: choose “Save a text file” in “Tool to run”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: choose “Save a text file” in “Tool to run”">
+4. before: type “Notes” into “Folder in the home folder, such as Notes”<br>
+   <img src="step-04.png" width="320" alt="step 4: before: type “Notes” into “Folder in the home folder, such as Notes”">
 
-5. before: type “Notes/note01.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “Notes/note01.txt” into “Path in the home folder, such as Docume…”">
+5. before: type “300” into “How many, such as 200”<br>
+   <img src="step-05.png" width="320" alt="step 5: before: type “300” into “How many, such as 200”">
 
-6. before: type “Note 1: grocery list and weekend plans” into “Contents”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “Note 1: grocery list and weekend plans” into “Contents”">
+6. before: click “Run tool”<br>
+   <img src="step-06.png" width="320" alt="step 6: before: click “Run tool”">
 
-7. before: click “Run tool”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Run tool”">
+7. before: click “Index status and preferences”<br>
+   <img src="step-07.png" width="320" alt="step 7: before: click “Index status and preferences”">
 
-8. before: type “Notes/note02.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: type “Notes/note02.txt” into “Path in the home folder, such as Docume…”">
+8. before: wait 5 s<br>
+   <img src="step-08.png" width="320" alt="step 8: before: wait 5 s">
 
-9. before: type “Note 2: call the plumber about the kitc…” into “Contents”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: type “Note 2: call the plumber about the kitc…” into “Contents”">
+9. 👁 watched, 1 s after wait 5 s<br>
+   <img src="step-09.png" width="320" alt="step 9: 👁 watched, 1 s after wait 5 s">
 
-10. before: click “Run tool”<br>
-   <img src="step-10.png" width="320" alt="step 10: before: click “Run tool”">
+10. 👁 watched, 2.1 s after wait 5 s<br>
+   <img src="step-10.png" width="320" alt="step 10: 👁 watched, 2.1 s after wait 5 s">
 
-11. before: wait 1 s<br>
-   <img src="step-11.png" width="320" alt="step 11: before: wait 1 s">
+11. 👁 watched, 3.1 s after wait 5 s<br>
+   <img src="step-11.png" width="320" alt="step 11: 👁 watched, 3.1 s after wait 5 s">
 
-12. before: type “Notes/note03.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-12.png" width="320" alt="step 12: before: type “Notes/note03.txt” into “Path in the home folder, such as Docume…”">
+12. 👁 watched, 4 s after wait 5 s<br>
+   <img src="step-12.png" width="320" alt="step 12: 👁 watched, 4 s after wait 5 s">
 
-13. before: type “Note 3: book the dentist for next Tuesd…” into “Contents”<br>
-   <img src="step-13.png" width="320" alt="step 13: before: type “Note 3: book the dentist for next Tuesd…” into “Contents”">
+13. 👁 watched, type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-13.png" width="320" alt="step 13: 👁 watched, type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
 
-14. before: click “Run tool”<br>
-   <img src="step-14.png" width="320" alt="step 14: before: click “Run tool”">
+14. before: click “Tap”<br>
+   <img src="step-14.png" width="320" alt="step 14: before: click “Tap”">
 
-15. before: wait 1 s<br>
-   <img src="step-15.png" width="320" alt="step 15: before: wait 1 s">
-
-16. before: type “Notes/note04.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-16.png" width="320" alt="step 16: before: type “Notes/note04.txt” into “Path in the home folder, such as Docume…”">
-
-17. before: type “Note 4: renew the library books before …” into “Contents”<br>
-   <img src="step-17.png" width="320" alt="step 17: before: type “Note 4: renew the library books before …” into “Contents”">
-
-18. before: click “Run tool”<br>
-   <img src="step-18.png" width="320" alt="step 18: before: click “Run tool”">
-
-19. before: wait 1 s<br>
-   <img src="step-19.png" width="320" alt="step 19: before: wait 1 s">
-
-20. before: type “Notes/note05.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-20.png" width="320" alt="step 20: before: type “Notes/note05.txt” into “Path in the home folder, such as Docume…”">
-
-21. before: type “Note 5: water the plants and feed the c…” into “Contents”<br>
-   <img src="step-21.png" width="320" alt="step 21: before: type “Note 5: water the plants and feed the c…” into “Contents”">
-
-22. before: click “Run tool”<br>
-   <img src="step-22.png" width="320" alt="step 22: before: click “Run tool”">
-
-23. before: wait 1 s<br>
-   <img src="step-23.png" width="320" alt="step 23: before: wait 1 s">
-
-24. before: type “Notes/note06.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-24.png" width="320" alt="step 24: before: type “Notes/note06.txt” into “Path in the home folder, such as Docume…”">
-
-25. before: type “Note 6: pick up the dry cleaning on Fri…” into “Contents”<br>
-   <img src="step-25.png" width="320" alt="step 25: before: type “Note 6: pick up the dry cleaning on Fri…” into “Contents”">
-
-26. before: click “Run tool”<br>
-   <img src="step-26.png" width="320" alt="step 26: before: click “Run tool”">
-
-27. before: wait 1 s<br>
-   <img src="step-27.png" width="320" alt="step 27: before: wait 1 s">
-
-28. before: type “Notes/note07.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-28.png" width="320" alt="step 28: before: type “Notes/note07.txt” into “Path in the home folder, such as Docume…”">
-
-29. before: type “Note 7: return the borrowed ladder to t…” into “Contents”<br>
-   <img src="step-29.png" width="320" alt="step 29: before: type “Note 7: return the borrowed ladder to t…” into “Contents”">
-
-30. before: click “Run tool”<br>
-   <img src="step-30.png" width="320" alt="step 30: before: click “Run tool”">
+15. before: wait 1.5 s<br>
+   <img src="step-15.png" width="320" alt="step 15: before: wait 1.5 s">
 
 **The screen it ended on**
 

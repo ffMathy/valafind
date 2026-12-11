@@ -6,8 +6,8 @@
       "dir": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a",
       "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/final.png",
       "doc": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/README.md",
-      "ok": true,
-      "why": "1. At the first start, with no settings saved, the launcher was shown with the search box \"Search files by meaning\", and the tray (xfce4-panel) held Valafind's icon.\n2. After the first Ctrl+Alt+Space the launcher was gone and the icon stayed in the tray.\n3. After the second Ctrl+Alt+Space the launcher is shown again: the window \"Valafind\" has the textbox \"Search files by meaning\" and the welcome text. It appeared a little more than 2 s after the press; the scenario sets no time limit.",
+      "ok": false,
+      "why": "After the second tap of ctrl+alt+space (the status says \"Tapped ctrl+alt+space\"), the screen stayed an empty black desktop with no launcher, at 0.5, 1, 1.5 and 2.1 s after the tap and on the screen now. The scenario says \"the launcher is shown again\". The desktop never showed a tray either, so \"the tray holds Valafind's icon\" and \"the icon stays in the tray\" could not be confirmed.",
       "data": [
         "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”"
       ],
@@ -21,43 +21,27 @@
           "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/step-02.png"
         },
         {
-          "action": "0.5 s after click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/step-03.png",
-          "watched": true
+          "action": "click “Tap”",
+          "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/step-03.png"
         },
         {
-          "action": "1 s after click “Tap”",
+          "action": "0.5 s after click “Tap”",
           "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/step-04.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Tap”",
+          "action": "1 s after click “Tap”",
           "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/step-05.png",
           "watched": true
         },
         {
-          "action": "click “Tap”",
+          "action": "1.5 s after click “Tap”",
           "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/step-06.png",
           "watched": true
         },
         {
-          "action": "0.5 s after click “Tap”",
+          "action": "2.1 s after click “Tap”",
           "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "wait 2 s",
-          "file": "01-the-first-start-shows-the-launcher-then-the-shortcut-hides-a/step-10.png",
           "watched": true
         }
       ]

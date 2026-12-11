@@ -7,13 +7,12 @@
       "file": "01-the-phase-under-way-is-the-open-tab/final.png",
       "doc": "01-the-phase-under-way-is-the-open-tab/README.md",
       "ok": true,
-      "why": "In the launcher's index panel, with nothing typed, the first tab reads \"Phase 1 · Frequently used\" with a green check and \"0 of 0 · done\". The open second tab reads \"Phase 2 · Home folder\" with a \"Now\" pill, \"87%\" and the caption \"14 of 16 · indexing\". The line above the stages reads \"Everything else, in the same order.\"",
+      "why": "With the launcher open and nothing typed, the index panel shows these tabs. \"Phase 1 · Frequently used\" has a green check and the caption \"0 of 0 · done\". \"Phase 2 · Home folder\" is the open tab, joined to the card, with a blue \"Now\" pill, \"77%\" and the caption \"7 of 9 · indexing\". The line above the four stages reads \"Everything else, in the same order.\" Over the watched screens Phase 2's count and total rose as the notes were picked up (5 of 7, 6 of 7, 6 of 8, 7 of 9).",
       "data": [
         "chose “Save many text files” in “Tool to run”",
         "typed “Notes” into “Folder in the home folder, such as Notes”",
         "typed “300” into “How many, such as 200”",
-        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-        "300 new text notes saved in ~/Notes through the desktop tool \"Save many text files\""
+        "300 new text notes saved in ~/Notes with the desktop tool, while no file had been used recently"
       ],
       "steps": [
         {
@@ -33,66 +32,31 @@
           "file": "01-the-phase-under-way-is-the-open-tab/step-04.png"
         },
         {
-          "action": "click “Index status and preferences”",
+          "action": "click “Up to date”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-05.png"
         },
         {
-          "action": "0.6 s after click “Index status and preferences”",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-06.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-06.png"
         },
         {
-          "action": "1.1 s after click “Index status and preferences”",
+          "action": "1.1 s after wait 1.5 s",
           "file": "01-the-phase-under-way-is-the-open-tab/step-07.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Index status and preferences”",
+          "action": "2 s after wait 1.5 s",
           "file": "01-the-phase-under-way-is-the-open-tab/step-08.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Index status and preferences”",
+          "action": "3.1 s after wait 1.5 s",
           "file": "01-the-phase-under-way-is-the-open-tab/step-09.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click “Index status and preferences”",
+          "action": "4.1 s after wait 1.5 s",
           "file": "01-the-phase-under-way-is-the-open-tab/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "click “Tap”",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-12.png"
-        },
-        {
-          "action": "0.8 s after click “Tap”",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Tap”",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Tap”",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "3.2 s after click “Tap”",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "4 s after click “Tap”",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-17.png",
           "watched": true
         }
       ]

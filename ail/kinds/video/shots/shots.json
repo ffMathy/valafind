@@ -3,11 +3,19 @@
   "shots": [
     {
       "test": "a video is found by what its pictures show",
-      "file": "01-a-video-is-found-by-what-its-pictures-show.png"
+      "dir": "01-a-video-is-found-by-what-its-pictures-show",
+      "file": "01-a-video-is-found-by-what-its-pictures-show/final.png",
+      "doc": "01-a-video-is-found-by-what-its-pictures-show/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a video is found by what is said in it",
-      "file": "02-a-video-is-found-by-what-is-said-in-it.png"
+      "dir": "02-a-video-is-found-by-what-is-said-in-it",
+      "file": "02-a-video-is-found-by-what-is-said-in-it/final.png",
+      "doc": "02-a-video-is-found-by-what-is-said-in-it/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

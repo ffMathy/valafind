@@ -1,0 +1,64 @@
+# SearchFiles · the excerpt is cut around the sentence that matches
+
+✅ **Holds.** The farm.txt result and the "Why it matched" pane both show the excerpt "…Sentence number 8 talks about the weather in the north of the country and nothing else. The pineapple harvest failed in June because of the frost. Line 1 lists tractor parts for the workshop. Line 2 lists tractor parts for the workshop.…": it starts with "…Sentence number 8" and goes on to the pineapple sentence and "Line 2 lists tractor parts".
+
+_An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
+
+**The scenario**
+
+```gherkin
+Scenario: the excerpt is cut around the sentence that matches
+Given the same "farm.txt": eight sentences "Sentence number N talks about the weather in the north of the country
+and nothing else." (N from 1 to 8), then the pineapple sentence, then four "Line N lists tractor parts for the
+workshop." (N from 1 to 4), all on one line, separated by single spaces
+When the user searches for "pineapple"
+Then its excerpt starts with "…Sentence number 8" and goes on to the pineapple sentence and "Line 2 lists tractor parts"
+```
+
+**Test data**
+
+- typed “Documents/farm.txt” into “Path in the home folder, such as Docume…”
+- typed “Sentence number 1 talks about the weath…” into “Contents”
+- typed “pineapple” into “Search files by meaning”
+- ~/Documents/farm.txt: eight 'Sentence number N talks about the weather…' sentences, the pineapple sentence, then four 'Line N lists tractor parts for the workshop.' lines, all on one line
+
+**Steps** (11)
+
+_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+
+1. before: type “Documents/farm.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/farm.txt” into “Path in the home folder, such as Docume…”">
+
+2. before: type “Sentence number 1 talks about the weath…” into “Contents”<br>
+   <img src="step-02.png" width="320" alt="step 2: before: type “Sentence number 1 talks about the weath…” into “Contents”">
+
+3. before: click “Run tool”<br>
+   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+
+4. before: type “pineapple” into “Search files by meaning”<br>
+   <img src="step-04.png" width="320" alt="step 4: before: type “pineapple” into “Search files by meaning”">
+
+5. 👁 watched, 1.1 s after type “pineapple” into “Search files by meaning”<br>
+   <img src="step-05.png" width="320" alt="step 5: 👁 watched, 1.1 s after type “pineapple” into “Search files by meaning”">
+
+6. 👁 watched, 2 s after type “pineapple” into “Search files by meaning”<br>
+   <img src="step-06.png" width="320" alt="step 6: 👁 watched, 2 s after type “pineapple” into “Search files by meaning”">
+
+7. 👁 watched, wait 5 s<br>
+   <img src="step-07.png" width="320" alt="step 7: 👁 watched, wait 5 s">
+
+8. before: type “pineapple” into “Search files by meaning”<br>
+   <img src="step-08.png" width="320" alt="step 8: before: type “pineapple” into “Search files by meaning”">
+
+9. 👁 watched, 1.1 s after type “pineapple” into “Search files by meaning”<br>
+   <img src="step-09.png" width="320" alt="step 9: 👁 watched, 1.1 s after type “pineapple” into “Search files by meaning”">
+
+10. 👁 watched, 2 s after type “pineapple” into “Search files by meaning”<br>
+   <img src="step-10.png" width="320" alt="step 10: 👁 watched, 2 s after type “pineapple” into “Search files by meaning”">
+
+11. 👁 watched, 3 s after type “pineapple” into “Search files by meaning”<br>
+   <img src="step-11.png" width="320" alt="step 11: 👁 watched, 3 s after type “pineapple” into “Search files by meaning”">
+
+**The screen it ended on**
+
+<img src="final.png" width="480" alt="the excerpt is cut around the sentence that matches: the final screen">

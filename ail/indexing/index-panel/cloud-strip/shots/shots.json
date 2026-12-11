@@ -6,25 +6,15 @@
       "dir": "01-no-cloud-folder-no-cloud-strip",
       "file": "01-no-cloud-folder-no-cloud-strip/final.png",
       "doc": "01-no-cloud-folder-no-cloud-strip/README.md",
-      "ok": false,
-      "why": "not decided after 30 actions",
+      "ok": true,
+      "why": "The launcher opened with Ctrl+Alt+Space and nothing typed while indexing was running (\"Indexing in the background\", Phase 2 at \"16 of 18 · indexing\"). The Index panel shows only the phase tabs and the four stage cards: Documents \"Indexing now\", Pictures \"Up next\", Audio and Video \"Queued\". There is no line under the stages saying \"… cloud files indexed\", no on-device pill, and no stage says \"from the cloud\". The home folder listing's output was not visible, so I did not see for myself that there is no cloud folder.",
       "data": [
         "chose “List the home folder” in “Tool to run”",
-        "chose “Save a text file” in “Tool to run”",
-        "typed “Notes/note01.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 1: grocery list and weekend plans” into “Contents”",
-        "typed “Notes/note02.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 2: call the plumber about the kitc…” into “Contents”",
-        "typed “Notes/note03.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 3: book the dentist for next Tuesd…” into “Contents”",
-        "typed “Notes/note04.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 4: renew the library books before …” into “Contents”",
-        "typed “Notes/note05.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 5: water the plants and feed the c…” into “Contents”",
-        "typed “Notes/note06.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 6: pick up the dry cleaning on Fri…” into “Contents”",
-        "typed “Notes/note07.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 7: return the borrowed ladder to t…” into “Contents”"
+        "chose “Save many text files” in “Tool to run”",
+        "typed “Notes” into “Folder in the home folder, such as Notes”",
+        "typed “300” into “How many, such as 200”",
+        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+        "300 text notes saved in the Notes folder in the home folder"
       ],
       "steps": [
         {
@@ -36,116 +26,61 @@
           "file": "01-no-cloud-folder-no-cloud-strip/step-02.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "choose “Save many text files” in “Tool to run”",
           "file": "01-no-cloud-folder-no-cloud-strip/step-03.png"
         },
         {
-          "action": "choose “Save a text file” in “Tool to run”",
+          "action": "type “Notes” into “Folder in the home folder, such as Notes”",
           "file": "01-no-cloud-folder-no-cloud-strip/step-04.png"
         },
         {
-          "action": "type “Notes/note01.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “300” into “How many, such as 200”",
           "file": "01-no-cloud-folder-no-cloud-strip/step-05.png"
         },
         {
-          "action": "type “Note 1: grocery list and weekend plans” into “Contents”",
+          "action": "click “Run tool”",
           "file": "01-no-cloud-folder-no-cloud-strip/step-06.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Index status and preferences”",
           "file": "01-no-cloud-folder-no-cloud-strip/step-07.png"
         },
         {
-          "action": "type “Notes/note02.txt” into “Path in the home folder, such as Docume…”",
+          "action": "wait 5 s",
           "file": "01-no-cloud-folder-no-cloud-strip/step-08.png"
         },
         {
-          "action": "type “Note 2: call the plumber about the kitc…” into “Contents”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-09.png"
+          "action": "1 s after wait 5 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-09.png",
+          "watched": true
         },
         {
-          "action": "click “Run tool”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-10.png"
+          "action": "2.1 s after wait 5 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-10.png",
+          "watched": true
         },
         {
-          "action": "wait 1 s",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-11.png"
+          "action": "3.1 s after wait 5 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-11.png",
+          "watched": true
         },
         {
-          "action": "type “Notes/note03.txt” into “Path in the home folder, such as Docume…”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-12.png"
+          "action": "4 s after wait 5 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-12.png",
+          "watched": true
         },
         {
-          "action": "type “Note 3: book the dentist for next Tuesd…” into “Contents”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-13.png"
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-13.png",
+          "watched": true
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Tap”",
           "file": "01-no-cloud-folder-no-cloud-strip/step-14.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "wait 1.5 s",
           "file": "01-no-cloud-folder-no-cloud-strip/step-15.png"
-        },
-        {
-          "action": "type “Notes/note04.txt” into “Path in the home folder, such as Docume…”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-16.png"
-        },
-        {
-          "action": "type “Note 4: renew the library books before …” into “Contents”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-17.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-18.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-19.png"
-        },
-        {
-          "action": "type “Notes/note05.txt” into “Path in the home folder, such as Docume…”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-20.png"
-        },
-        {
-          "action": "type “Note 5: water the plants and feed the c…” into “Contents”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-21.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-22.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-23.png"
-        },
-        {
-          "action": "type “Notes/note06.txt” into “Path in the home folder, such as Docume…”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-24.png"
-        },
-        {
-          "action": "type “Note 6: pick up the dry cleaning on Fri…” into “Contents”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-25.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-26.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-27.png"
-        },
-        {
-          "action": "type “Notes/note07.txt” into “Path in the home folder, such as Docume…”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-28.png"
-        },
-        {
-          "action": "type “Note 7: return the borrowed ladder to t…” into “Contents”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-29.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-30.png"
         }
       ]
     }

@@ -1,8 +1,6 @@
 # AppShell · the first start shows the launcher, then the shortcut hides and shows it
 
-✅ **Holds.** 1. At the first start, with no settings saved, the launcher was shown with the search box "Search files by meaning", and the tray (xfce4-panel) held Valafind's icon.
-2. After the first Ctrl+Alt+Space the launcher was gone and the icon stayed in the tray.
-3. After the second Ctrl+Alt+Space the launcher is shown again: the window "Valafind" has the textbox "Search files by meaning" and the welcome text. It appeared a little more than 2 s after the press; the scenario sets no time limit.
+❌ **Does not hold.** After the second tap of ctrl+alt+space (the status says "Tapped ctrl+alt+space"), the screen stayed an empty black desktop with no launcher, at 0.5, 1, 1.5 and 2.1 s after the tap and on the screen now. The scenario says "the launcher is shown again". The desktop never showed a tray either, so "the tray holds Valafind's icon" and "the icon stays in the tray" could not be confirmed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,7 +20,7 @@ Then the launcher is shown again
 
 - typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
 
-**Steps** (10)
+**Steps** (7)
 
 _Each screen is the app just before the agent's action, or what it showed while the agent watched._
 
@@ -32,29 +30,20 @@ _Each screen is the app just before the agent's action, or what it showed while 
 2. before: click “Tap”<br>
    <img src="step-02.png" width="320" alt="step 2: before: click “Tap”">
 
-3. 👁 watched, 0.5 s after click “Tap”<br>
-   <img src="step-03.png" width="320" alt="step 3: 👁 watched, 0.5 s after click “Tap”">
+3. before: click “Tap”<br>
+   <img src="step-03.png" width="320" alt="step 3: before: click “Tap”">
 
-4. 👁 watched, 1 s after click “Tap”<br>
-   <img src="step-04.png" width="320" alt="step 4: 👁 watched, 1 s after click “Tap”">
+4. 👁 watched, 0.5 s after click “Tap”<br>
+   <img src="step-04.png" width="320" alt="step 4: 👁 watched, 0.5 s after click “Tap”">
 
-5. 👁 watched, 1.5 s after click “Tap”<br>
-   <img src="step-05.png" width="320" alt="step 5: 👁 watched, 1.5 s after click “Tap”">
+5. 👁 watched, 1 s after click “Tap”<br>
+   <img src="step-05.png" width="320" alt="step 5: 👁 watched, 1 s after click “Tap”">
 
-6. 👁 watched, click “Tap”<br>
-   <img src="step-06.png" width="320" alt="step 6: 👁 watched, click “Tap”">
+6. 👁 watched, 1.5 s after click “Tap”<br>
+   <img src="step-06.png" width="320" alt="step 6: 👁 watched, 1.5 s after click “Tap”">
 
-7. 👁 watched, 0.5 s after click “Tap”<br>
-   <img src="step-07.png" width="320" alt="step 7: 👁 watched, 0.5 s after click “Tap”">
-
-8. 👁 watched, 1 s after click “Tap”<br>
-   <img src="step-08.png" width="320" alt="step 8: 👁 watched, 1 s after click “Tap”">
-
-9. 👁 watched, 1.5 s after click “Tap”<br>
-   <img src="step-09.png" width="320" alt="step 9: 👁 watched, 1.5 s after click “Tap”">
-
-10. 👁 watched, wait 2 s<br>
-   <img src="step-10.png" width="320" alt="step 10: 👁 watched, wait 2 s">
+7. 👁 watched, 2.1 s after click “Tap”<br>
+   <img src="step-07.png" width="320" alt="step 7: 👁 watched, 2.1 s after click “Tap”">
 
 **The screen it ended on**
 

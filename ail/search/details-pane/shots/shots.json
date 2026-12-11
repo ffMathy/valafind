@@ -3,23 +3,325 @@
   "shots": [
     {
       "test": "a document in the pane",
-      "file": "01-a-document-in-the-pane.png"
+      "dir": "01-a-document-in-the-pane",
+      "file": "01-a-document-in-the-pane/final.png",
+      "doc": "01-a-document-in-the-pane/README.md",
+      "ok": true,
+      "why": "With scan_0042.txt chosen (the only result) and the footer reading \"Up to date\", the pane shows:\n- the TXT glyph icon, \"scan_0042.txt\" in bold, \"~/Documents/Bolig\" and \"TXT · 230 B · Modified Today 20:30\";\n- \"Match\" with a blue bar filled about 81 % beside \"0.81\";\n- \"Why it matched\" over four lines of excerpt, with \"The lease where we negotiated the deposit down to three months of rent.\" highlighted in light blue;\n- \"Preview\" over the file's text as written, on a grey rounded panel filling the rest of the height;\n- the buttons \"Open\" (dark blue), \"Show in Files\" and \"Copy Path\" in one row at the bottom.",
+      "data": [
+        "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Lejekontrakt for lejligheden på Nørrebr…” into “Contents”",
+        "chose “Change a file's date” in “Tool to run”",
+        "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder”",
+        "typed “today 20:30” into “Date and time, such as 2020-03-03 10:00…”",
+        "typed “the lease where we negotiated the depos…” into “Search files by meaning”",
+        "a text file ~/Documents/Bolig/scan_0042.txt (230 B) about a lease on Nørrebrogade 12, its date set to today 20:30, indexed before the search"
+      ],
+      "steps": [
+        {
+          "action": "type “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-a-document-in-the-pane/step-01.png"
+        },
+        {
+          "action": "type “Lejekontrakt for lejligheden på Nørrebr…” into “Contents”",
+          "file": "01-a-document-in-the-pane/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-a-document-in-the-pane/step-03.png"
+        },
+        {
+          "action": "choose “Change a file's date” in “Tool to run”",
+          "file": "01-a-document-in-the-pane/step-04.png"
+        },
+        {
+          "action": "type “Documents/Bolig/scan_0042.txt” into “Path in the home folder”",
+          "file": "01-a-document-in-the-pane/step-05.png"
+        },
+        {
+          "action": "type “today 20:30” into “Date and time, such as 2020-03-03 10:00…”",
+          "file": "01-a-document-in-the-pane/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-a-document-in-the-pane/step-07.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "01-a-document-in-the-pane/step-08.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "01-a-document-in-the-pane/step-09.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "01-a-document-in-the-pane/step-10.png"
+        }
+      ]
     },
     {
       "test": "code in the pane",
-      "file": "02-code-in-the-pane.png"
+      "dir": "02-code-in-the-pane",
+      "file": "02-code-in-the-pane/final.png",
+      "doc": "02-code-in-the-pane/README.md",
+      "ok": true,
+      "why": "sort.py is the only result and is highlighted; the pane shows \"PY · 271 B · Modified Today 06:31\". Its Preview panel shows the code in a fixed-width font, indented as saved: the docstring and \"for i\" under \"def\", \"for j\" deeper, \"if\" deeper, the swap line deepest, and \"return items\" back at the \"for i\" level.",
+      "data": [
+        "chose “Copy a sample file” in “Tool to run”",
+        "chose “Save a text file” in “Tool to run”",
+        "typed “Code/sort.py” into “Path in the home folder, such as Docume…”",
+        "typed “def sort_list(items):\n    \"\"\"Sort a lis…” into “Contents”",
+        "typed “bubble sort a list of numbers” into “Search files by meaning”",
+        "a Python file ~/Code/sort.py (271 B) with an indented bubble-sort function sort_list, saved and indexed before searching \"bubble sort a list of numbers\""
+      ],
+      "steps": [
+        {
+          "action": "choose “Copy a sample file” in “Tool to run”",
+          "file": "02-code-in-the-pane/step-01.png"
+        },
+        {
+          "action": "choose “Save a text file” in “Tool to run”",
+          "file": "02-code-in-the-pane/step-02.png"
+        },
+        {
+          "action": "type “Code/sort.py” into “Path in the home folder, such as Docume…”",
+          "file": "02-code-in-the-pane/step-03.png"
+        },
+        {
+          "action": "type “def sort_list(items):\n    \"\"\"Sort a lis…” into “Contents”",
+          "file": "02-code-in-the-pane/step-04.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-code-in-the-pane/step-05.png"
+        },
+        {
+          "action": "type “bubble sort a list of numbers” into “Search files by meaning”",
+          "file": "02-code-in-the-pane/step-06.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "02-code-in-the-pane/step-07.png"
+        }
+      ]
     },
     {
       "test": "a picture in the pane",
-      "file": "03-a-picture-in-the-pane.png"
+      "dir": "03-a-picture-in-the-pane",
+      "file": "03-a-picture-in-the-pane/final.png",
+      "doc": "03-a-picture-in-the-pane/README.md",
+      "ok": true,
+      "why": "sunset_beach.png (PNG · 7.3 KB · Modified Today 06:31) is the chosen result. The pane shows the picture (a large red circle) filling the space between the Match row and the Open / Show in Files / Copy Path buttons. Neither \"Why it matched\" nor \"Preview\" appears anywhere in the pane.",
+      "data": [
+        "chose “Save a picture” in “Tool to run”",
+        "typed “Pictures/sunset_beach.png” into “Path in the home folder, such as Pictur…”",
+        "typed “a red circle” into “What it shows: a red circle, a blue squ…”",
+        "typed “a red circle” into “Search files by meaning”",
+        "typed “red circle” into “Search files by meaning”",
+        "a picture ~/Pictures/sunset_beach.png showing a red circle, saved with the desktop tool and indexed, found by searching \"red circle\""
+      ],
+      "steps": [
+        {
+          "action": "choose “Save a picture” in “Tool to run”",
+          "file": "03-a-picture-in-the-pane/step-01.png"
+        },
+        {
+          "action": "type “Pictures/sunset_beach.png” into “Path in the home folder, such as Pictur…”",
+          "file": "03-a-picture-in-the-pane/step-02.png"
+        },
+        {
+          "action": "type “a red circle” into “What it shows: a red circle, a blue squ…”",
+          "file": "03-a-picture-in-the-pane/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-a-picture-in-the-pane/step-04.png"
+        },
+        {
+          "action": "type “a red circle” into “Search files by meaning”",
+          "file": "03-a-picture-in-the-pane/step-05.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "03-a-picture-in-the-pane/step-06.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "03-a-picture-in-the-pane/step-07.png"
+        },
+        {
+          "action": "click “Images”",
+          "file": "03-a-picture-in-the-pane/step-08.png"
+        }
+      ]
     },
     {
       "test": "the pane follows the choice",
-      "file": "04-the-pane-follows-the-choice.png"
+      "dir": "04-the-pane-follows-the-choice",
+      "file": "04-the-pane-follows-the-choice/final.png",
+      "doc": "04-the-pane-follows-the-choice/README.md",
+      "ok": false,
+      "why": "not decided after 30 actions",
+      "data": [
+        "typed “Documents/lease_deposit.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Lease agreement for the flat on Elm Str…” into “Contents”",
+        "chose “Save a long text file” in “Tool to run”",
+        "typed “Documents/rental_deposit_notes.txt” into “Path in the home folder, such as Docume…”",
+        "typed “6000” into “Characters of filler before the ending,…”",
+        "typed “Notes about the rental deposit we negot…” into “The ending, a sentence”",
+        "typed “the lease where we negotiated the depos…” into “Search files by meaning”",
+        "typed “the deposit we negotiated with the land…” into “Search files by meaning”",
+        "chose “Save a text file” in “Tool to run”",
+        "typed “Documents/deposit_receipt.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Receipt for the rental deposit paid to …” into “Contents”",
+        "chose “Delete a file” in “Tool to run”",
+        "typed “Documents/rental_deposit_notes.txt” into “Path in the home folder”",
+        "chose “List the home folder” in “Tool to run”"
+      ],
+      "steps": [
+        {
+          "action": "type “Documents/lease_deposit.txt” into “Path in the home folder, such as Docume…”",
+          "file": "04-the-pane-follows-the-choice/step-01.png"
+        },
+        {
+          "action": "type “Lease agreement for the flat on Elm Str…” into “Contents”",
+          "file": "04-the-pane-follows-the-choice/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-the-pane-follows-the-choice/step-03.png"
+        },
+        {
+          "action": "choose “Save a long text file” in “Tool to run”",
+          "file": "04-the-pane-follows-the-choice/step-04.png"
+        },
+        {
+          "action": "type “Documents/rental_deposit_notes.txt” into “Path in the home folder, such as Docume…”",
+          "file": "04-the-pane-follows-the-choice/step-05.png"
+        },
+        {
+          "action": "type “6000” into “Characters of filler before the ending,…”",
+          "file": "04-the-pane-follows-the-choice/step-06.png"
+        },
+        {
+          "action": "type “Notes about the rental deposit we negot…” into “The ending, a sentence”",
+          "file": "04-the-pane-follows-the-choice/step-07.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-the-pane-follows-the-choice/step-08.png"
+        },
+        {
+          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "04-the-pane-follows-the-choice/step-09.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "04-the-pane-follows-the-choice/step-10.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "04-the-pane-follows-the-choice/step-11.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "04-the-pane-follows-the-choice/step-12.png"
+        },
+        {
+          "action": "wait 8 s",
+          "file": "04-the-pane-follows-the-choice/step-13.png"
+        },
+        {
+          "action": "wait 10 s",
+          "file": "04-the-pane-follows-the-choice/step-14.png"
+        },
+        {
+          "action": "wait 15 s",
+          "file": "04-the-pane-follows-the-choice/step-15.png"
+        },
+        {
+          "action": "type “the deposit we negotiated with the land…” into “Search files by meaning”",
+          "file": "04-the-pane-follows-the-choice/step-16.png"
+        },
+        {
+          "action": "wait 20 s",
+          "file": "04-the-pane-follows-the-choice/step-17.png"
+        },
+        {
+          "action": "choose “Save a text file” in “Tool to run”",
+          "file": "04-the-pane-follows-the-choice/step-18.png"
+        },
+        {
+          "action": "type “Documents/deposit_receipt.txt” into “Path in the home folder, such as Docume…”",
+          "file": "04-the-pane-follows-the-choice/step-19.png"
+        },
+        {
+          "action": "type “Receipt for the rental deposit paid to …” into “Contents”",
+          "file": "04-the-pane-follows-the-choice/step-20.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-the-pane-follows-the-choice/step-21.png"
+        },
+        {
+          "action": "wait 8 s",
+          "file": "04-the-pane-follows-the-choice/step-22.png"
+        },
+        {
+          "action": "wait 10 s",
+          "file": "04-the-pane-follows-the-choice/step-23.png"
+        },
+        {
+          "action": "choose “Delete a file” in “Tool to run”",
+          "file": "04-the-pane-follows-the-choice/step-24.png"
+        },
+        {
+          "action": "type “Documents/rental_deposit_notes.txt” into “Path in the home folder”",
+          "file": "04-the-pane-follows-the-choice/step-25.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-the-pane-follows-the-choice/step-26.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "04-the-pane-follows-the-choice/step-27.png"
+        },
+        {
+          "action": "wait 8 s",
+          "file": "04-the-pane-follows-the-choice/step-28.png"
+        },
+        {
+          "action": "choose “List the home folder” in “Tool to run”",
+          "file": "04-the-pane-follows-the-choice/step-29.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-the-pane-follows-the-choice/step-30.png"
+        }
+      ]
     },
     {
       "test": "no pane without results",
-      "file": "05-no-pane-without-results.png"
+      "dir": "05-no-pane-without-results",
+      "file": "05-no-pane-without-results/final.png",
+      "doc": "05-no-pane-without-results/README.md",
+      "ok": true,
+      "why": "With the hint (empty query) and now with \"No matching files\" (query \"zqxjv wkfpt glorbnax\", \"0 results\"), there is no details pane: no \"Match\", \"Why it matched\", \"Preview\", \"Open\", \"Show in Files\" or \"Copy Path\" anywhere. The list card stretches the full width of the window (x 38 to 986).",
+      "data": [
+        "typed “zqxjv wkfpt glorbnax” into “Search files by meaning”"
+      ],
+      "steps": [
+        {
+          "action": "type “zqxjv wkfpt glorbnax” into “Search files by meaning”",
+          "file": "05-no-pane-without-results/step-01.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "05-no-pane-without-results/step-02.png"
+        }
+      ]
     }
   ]
 }

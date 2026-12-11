@@ -3,15 +3,27 @@
   "shots": [
     {
       "test": "an archive is found by its name, not by what is in it",
-      "file": "01-an-archive-is-found-by-its-name-not-by-what-is-in-it.png"
+      "dir": "01-an-archive-is-found-by-its-name-not-by-what-is-in-it",
+      "file": "01-an-archive-is-found-by-its-name-not-by-what-is-in-it/final.png",
+      "doc": "01-an-archive-is-found-by-its-name-not-by-what-is-in-it/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "an old Word file is found by its name only",
-      "file": "02-an-old-word-file-is-found-by-its-name-only.png"
+      "dir": "02-an-old-word-file-is-found-by-its-name-only",
+      "file": "02-an-old-word-file-is-found-by-its-name-only/final.png",
+      "doc": "02-an-old-word-file-is-found-by-its-name-only/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a video no decoder can read is still found by its name",
-      "file": "03-a-video-no-decoder-can-read-is-still-found-by-its-name.png"
+      "dir": "03-a-video-no-decoder-can-read-is-still-found-by-its-name",
+      "file": "03-a-video-no-decoder-can-read-is-still-found-by-its-name/final.png",
+      "doc": "03-a-video-no-decoder-can-read-is-still-found-by-its-name/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

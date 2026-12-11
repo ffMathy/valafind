@@ -1,6 +1,6 @@
 # PhaseTabs · the phase under way is the open tab
 
-✅ **Holds.** In the launcher's index panel, with nothing typed, the first tab reads "Phase 1 · Frequently used" with a green check and "0 of 0 · done". The open second tab reads "Phase 2 · Home folder" with a "Now" pill, "87%" and the caption "14 of 16 · indexing". The line above the stages reads "Everything else, in the same order."
+✅ **Holds.** With the launcher open and nothing typed, the index panel shows these tabs. "Phase 1 · Frequently used" has a green check and the caption "0 of 0 · done". "Phase 2 · Home folder" is the open tab, joined to the card, with a blue "Now" pill, "77%" and the caption "7 of 9 · indexing". The line above the four stages reads "Everything else, in the same order." Over the watched screens Phase 2's count and total rose as the notes were picked up (5 of 7, 6 of 7, 6 of 8, 7 of 9).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,10 +21,9 @@ And the line above the stages reads "Everything else, in the same order."
 - chose “Save many text files” in “Tool to run”
 - typed “Notes” into “Folder in the home folder, such as Notes”
 - typed “300” into “How many, such as 200”
-- typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
-- 300 new text notes saved in ~/Notes through the desktop tool "Save many text files"
+- 300 new text notes saved in ~/Notes with the desktop tool, while no file had been used recently
 
-**Steps** (17)
+**Steps** (10)
 
 _Each screen is the app just before the agent's action, or what it showed while the agent watched._
 
@@ -40,44 +39,23 @@ _Each screen is the app just before the agent's action, or what it showed while 
 4. before: click “Run tool”<br>
    <img src="step-04.png" width="320" alt="step 4: before: click “Run tool”">
 
-5. before: click “Index status and preferences”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: click “Index status and preferences”">
+5. before: click “Up to date”<br>
+   <img src="step-05.png" width="320" alt="step 5: before: click “Up to date”">
 
-6. 👁 watched, 0.6 s after click “Index status and preferences”<br>
-   <img src="step-06.png" width="320" alt="step 6: 👁 watched, 0.6 s after click “Index status and preferences”">
+6. before: wait 1.5 s<br>
+   <img src="step-06.png" width="320" alt="step 6: before: wait 1.5 s">
 
-7. 👁 watched, 1.1 s after click “Index status and preferences”<br>
-   <img src="step-07.png" width="320" alt="step 7: 👁 watched, 1.1 s after click “Index status and preferences”">
+7. 👁 watched, 1.1 s after wait 1.5 s<br>
+   <img src="step-07.png" width="320" alt="step 7: 👁 watched, 1.1 s after wait 1.5 s">
 
-8. 👁 watched, 1.5 s after click “Index status and preferences”<br>
-   <img src="step-08.png" width="320" alt="step 8: 👁 watched, 1.5 s after click “Index status and preferences”">
+8. 👁 watched, 2 s after wait 1.5 s<br>
+   <img src="step-08.png" width="320" alt="step 8: 👁 watched, 2 s after wait 1.5 s">
 
-9. 👁 watched, 2 s after click “Index status and preferences”<br>
-   <img src="step-09.png" width="320" alt="step 9: 👁 watched, 2 s after click “Index status and preferences”">
+9. 👁 watched, 3.1 s after wait 1.5 s<br>
+   <img src="step-09.png" width="320" alt="step 9: 👁 watched, 3.1 s after wait 1.5 s">
 
-10. 👁 watched, 2.5 s after click “Index status and preferences”<br>
-   <img src="step-10.png" width="320" alt="step 10: 👁 watched, 2.5 s after click “Index status and preferences”">
-
-11. 👁 watched, type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-11.png" width="320" alt="step 11: 👁 watched, type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
-
-12. before: click “Tap”<br>
-   <img src="step-12.png" width="320" alt="step 12: before: click “Tap”">
-
-13. 👁 watched, 0.8 s after click “Tap”<br>
-   <img src="step-13.png" width="320" alt="step 13: 👁 watched, 0.8 s after click “Tap”">
-
-14. 👁 watched, 1.6 s after click “Tap”<br>
-   <img src="step-14.png" width="320" alt="step 14: 👁 watched, 1.6 s after click “Tap”">
-
-15. 👁 watched, 2.5 s after click “Tap”<br>
-   <img src="step-15.png" width="320" alt="step 15: 👁 watched, 2.5 s after click “Tap”">
-
-16. 👁 watched, 3.2 s after click “Tap”<br>
-   <img src="step-16.png" width="320" alt="step 16: 👁 watched, 3.2 s after click “Tap”">
-
-17. 👁 watched, 4 s after click “Tap”<br>
-   <img src="step-17.png" width="320" alt="step 17: 👁 watched, 4 s after click “Tap”">
+10. 👁 watched, 4.1 s after wait 1.5 s<br>
+   <img src="step-10.png" width="320" alt="step 10: 👁 watched, 4.1 s after wait 1.5 s">
 
 **The screen it ended on**
 

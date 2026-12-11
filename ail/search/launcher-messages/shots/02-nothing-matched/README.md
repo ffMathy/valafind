@@ -1,6 +1,6 @@
 # LauncherMessages · nothing matched
 
-✅ **Holds.** With the Images filter chosen and the query "the lease where we negotiated the deposit" searched, the list shows "No matching files" and "Try describing it differently, pick another filter, or wait for indexing to cover more of your files." The heading row above still reads "0 results · 1055 ms", which fits the scenario's "0 results · 1 ms or so" because the timing varies.
+✅ **Holds.** With the Images filter chosen, searching "the lease where we negotiated the deposit" returned nothing that passes the filter. The list shows "No matching files" and "Try describing it differently, pick another filter, or wait for indexing to cover more of your files." The heading row above still reads "0 results · 450 ms".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -25,8 +25,8 @@ _Each screen is the app just before the agent's action, or what it showed while 
 1. before: type “the lease where we negotiated the depos…” into “Search files by meaning”<br>
    <img src="step-01.png" width="320" alt="step 1: before: type “the lease where we negotiated the depos…” into “Search files by meaning”">
 
-2. before: wait 1.5 s<br>
-   <img src="step-02.png" width="320" alt="step 2: before: wait 1.5 s">
+2. before: wait 2 s<br>
+   <img src="step-02.png" width="320" alt="step 2: before: wait 2 s">
 
 **The screen it ended on**
 

@@ -3,11 +3,19 @@
   "shots": [
     {
       "test": "without the model the launcher shows the command that installs it",
-      "file": "01-without-the-model-the-launcher-shows-the-command-that-instal.png"
+      "dir": "01-without-the-model-the-launcher-shows-the-command-that-instal",
+      "file": "01-without-the-model-the-launcher-shows-the-command-that-instal/final.png",
+      "doc": "01-without-the-model-the-launcher-shows-the-command-that-instal/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the model is noticed without a restart",
-      "file": "02-the-model-is-noticed-without-a-restart.png"
+      "dir": "02-the-model-is-noticed-without-a-restart",
+      "file": "02-the-model-is-noticed-without-a-restart/final.png",
+      "doc": "02-the-model-is-noticed-without-a-restart/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

@@ -1,0 +1,113 @@
+{
+  "node": "MailAndNotebooks",
+  "shots": [
+    {
+      "test": "an e-mail is found by its subject and body",
+      "dir": "01-an-e-mail-is-found-by-its-subject-and-body",
+      "file": "01-an-e-mail-is-found-by-its-subject-and-body/final.png",
+      "doc": "01-an-e-mail-is-found-by-its-subject-and-body/README.md",
+      "ok": true,
+      "why": "Searching \"when do I see the dentist\" lists dentist.eml (0.77). Its passage, in the list and under \"Why it matched\", starts \"Subject: Dentist appointment\" and goes on with From, To, Date and the body \"Your teeth cleaning VX-4821 is booked for Tuesday at nine.\", so it holds the code.",
+      "data": [
+        "typed “Documents/dentist.eml” into “Path in the home folder, such as Docume…”",
+        "typed “Subject: Dentist appointment\nFrom: clin…” into “Contents”",
+        "typed “when do I see the dentist” into “Search files by meaning”",
+        "~/Documents/dentist.eml: an e-mail with subject \"Dentist appointment\" from clinic@smile-dental.example, body \"Your teeth cleaning VX-4821 is booked for Tuesday at nine.\""
+      ],
+      "steps": [
+        {
+          "action": "type “Documents/dentist.eml” into “Path in the home folder, such as Docume…”",
+          "file": "01-an-e-mail-is-found-by-its-subject-and-body/step-01.png"
+        },
+        {
+          "action": "type “Subject: Dentist appointment\nFrom: clin…” into “Contents”",
+          "file": "01-an-e-mail-is-found-by-its-subject-and-body/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-an-e-mail-is-found-by-its-subject-and-body/step-03.png"
+        },
+        {
+          "action": "type “when do I see the dentist” into “Search files by meaning”",
+          "file": "01-an-e-mail-is-found-by-its-subject-and-body/step-04.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "01-an-e-mail-is-found-by-its-subject-and-body/step-05.png"
+        }
+      ]
+    },
+    {
+      "test": "every message in a mailbox file is searched",
+      "dir": "02-every-message-in-a-mailbox-file-is-searched",
+      "file": "02-every-message-in-a-mailbox-file-is-searched/final.png",
+      "doc": "02-every-message-in-a-mailbox-file-is-searched/README.md",
+      "ok": true,
+      "why": "Searching \"chess competition\" lists club.mbox (1 result, match 0.61). Its passage in the list and in \"Why it matched\" holds the second message: \"Subject: Club news From: bob@example.com … The chess tournament ZK-7342 starts at noon.\"",
+      "data": [
+        "typed “Mail/club.mbox” into “Path in the home folder, such as Docume…”",
+        "typed “From alice@example.com Mon Dec  7 10:00…” into “Contents”",
+        "typed “chess competition” into “Search files by meaning”",
+        "a mailbox ~/Mail/club.mbox with two messages: \"Weekend plans\" from alice@example.com saying \"We should paint the fence green this weekend.\" and \"Club news\" from bob@example.com saying \"The chess tournament ZK-7342 starts at noon.\""
+      ],
+      "steps": [
+        {
+          "action": "type “Mail/club.mbox” into “Path in the home folder, such as Docume…”",
+          "file": "02-every-message-in-a-mailbox-file-is-searched/step-01.png"
+        },
+        {
+          "action": "type “From alice@example.com Mon Dec  7 10:00…” into “Contents”",
+          "file": "02-every-message-in-a-mailbox-file-is-searched/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-every-message-in-a-mailbox-file-is-searched/step-03.png"
+        },
+        {
+          "action": "type “chess competition” into “Search files by meaning”",
+          "file": "02-every-message-in-a-mailbox-file-is-searched/step-04.png"
+        },
+        {
+          "action": "wait 4 s",
+          "file": "02-every-message-in-a-mailbox-file-is-searched/step-05.png"
+        }
+      ]
+    },
+    {
+      "test": "a notebook is searched by its cells, not their output",
+      "dir": "03-a-notebook-is-searched-by-its-cells-not-their-output",
+      "file": "03-a-notebook-is-searched-by-its-cells-not-their-output/final.png",
+      "doc": "03-a-notebook-is-searched-by-its-cells-not-their-output/README.md",
+      "ok": true,
+      "why": "Searching \"teaching a computer to recognise cats\" lists cat-training.ipynb (0.81). Its passage reads \"# Training TRN-4821: a neural network that recognises cats model.fit(images, labels)\". The same text appears in \"Why it matched\" and the Preview. The output's code \"OUT-9375\" (\"accuracy report OUT-9375\") is not shown anywhere in the launcher.",
+      "data": [
+        "typed “Documents/cat-training.ipynb” into “Path in the home folder, such as Docume…”",
+        "typed “{\"cells\":[{\"cell_type\":\"markdown\",\"meta…” into “Contents”",
+        "typed “teaching a computer to recognise cats” into “Search files by meaning”",
+        "a notebook ~/Documents/cat-training.ipynb with a Markdown cell \"# Training TRN-4821: a neural network that recognises cats\" and a code cell \"model.fit(images, labels)\" whose stdout output is \"accuracy report OUT-9375\""
+      ],
+      "steps": [
+        {
+          "action": "type “Documents/cat-training.ipynb” into “Path in the home folder, such as Docume…”",
+          "file": "03-a-notebook-is-searched-by-its-cells-not-their-output/step-01.png"
+        },
+        {
+          "action": "type “{\"cells\":[{\"cell_type\":\"markdown\",\"meta…” into “Contents”",
+          "file": "03-a-notebook-is-searched-by-its-cells-not-their-output/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-a-notebook-is-searched-by-its-cells-not-their-output/step-03.png"
+        },
+        {
+          "action": "type “teaching a computer to recognise cats” into “Search files by meaning”",
+          "file": "03-a-notebook-is-searched-by-its-cells-not-their-output/step-04.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "03-a-notebook-is-searched-by-its-cells-not-their-output/step-05.png"
+        }
+      ]
+    }
+  ]
+}

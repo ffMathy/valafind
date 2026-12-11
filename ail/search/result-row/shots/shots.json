@@ -7,15 +7,15 @@
       "file": "01-a-document-s-row/final.png",
       "doc": "01-a-document-s-row/README.md",
       "ok": true,
-      "why": "The result row shows a grey text-document icon and \"scan_0042.txt\" in bold. Under it is \"~/Documents/Bolig · Today 20:30\". Under that, the excerpt starts \"…husleje, og udlejer accepterede at depositum betales tilbage senest fire uger efter frafl…\" and is cut with \"…\" at the row's end. On the right the match is \"0.83\" in bold, above a blue bar filled about 83 % of its grey track. The match comes from the model, so 0.83 stands in for the scenario's example of 0.77.",
+      "why": "The scan_0042.txt row shows a document icon, \"scan_0042.txt\" in bold, \"~/Documents/Bolig · Today 20:30\" under it, and the excerpt \"Lease agreement for the flat in Vesterbro: the tenant and the landlord negotiated the de…\" cut with … at the row's end. At the right is the match \"0.80\" in bold (the model's match, close to 0.77) above a bar filled to about 80 % of its track.",
       "data": [
         "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Lejekontrakt for lejligheden på Bolig v…” into “Contents”",
+        "typed “Lease agreement for the flat in Vesterb…” into “Contents”",
         "chose “Change a file's date” in “Tool to run”",
         "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder”",
         "typed “today 20:30” into “Date and time, such as 2020-03-03 10:00…”",
         "typed “the lease where we negotiated the depos…” into “Search files by meaning”",
-        "a text file ~/Documents/Bolig/scan_0042.txt with a Danish lease text about negotiating the deposit, its date set to today 20:30",
+        "a text file ~/Documents/Bolig/scan_0042.txt holding a lease agreement about negotiating the deposit, dated today at 20:30",
         "the search \"the lease where we negotiated the deposit\""
       ],
       "steps": [
@@ -24,7 +24,7 @@
           "file": "01-a-document-s-row/step-01.png"
         },
         {
-          "action": "type “Lejekontrakt for lejligheden på Bolig v…” into “Contents”",
+          "action": "type “Lease agreement for the flat in Vesterb…” into “Contents”",
           "file": "01-a-document-s-row/step-02.png"
         },
         {
@@ -52,23 +52,8 @@
           "file": "01-a-document-s-row/step-08.png"
         },
         {
-          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "wait 2 s",
           "file": "01-a-document-s-row/step-09.png"
-        },
-        {
-          "action": "1.2 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
-          "file": "01-a-document-s-row/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
-          "file": "01-a-document-s-row/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "wait 5 s",
-          "file": "01-a-document-s-row/step-12.png",
-          "watched": true
         }
       ]
     },
@@ -78,31 +63,32 @@
       "file": "02-the-dates/final.png",
       "doc": "02-the-dates/README.md",
       "ok": true,
-      "why": "The rows read \"~/Documents/Datetest · Today 09:12\" (lighthouse_today.txt), \"~/Documents/Datetest · Yesterday\" (lighthouse_yesterday.txt) and \"~/Documents/Datetest · 3 Mar 2020\" (lighthouse_2020.txt), matching \"Today 09:12\", \"Yesterday\" and \"3 Mar 2020\".",
+      "why": "The three result rows read \"~/Documents · Today 09:12\" (lighthouse_today.txt), \"~/Documents · Yesterday\" (lighthouse_yesterday.txt) and \"~/Documents · 3 Mar 2020\" (lighthouse_2020.txt), as the scenario says.",
       "data": [
-        "typed “Documents/Datetest/lighthouse_today.txt” into “Path in the home folder, such as Docume…”",
-        "typed “The lighthouse keeper's logbook: lamp l…” into “Contents”",
-        "typed “Documents/Datetest/lighthouse_yesterday…” into “Path in the home folder, such as Docume…”",
-        "typed “Documents/Datetest/lighthouse_2020.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Documents/lighthouse_today.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Lighthouse maintenance log: the lamp wa…” into “Contents”",
+        "typed “Documents/lighthouse_yesterday.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Documents/lighthouse_2020.txt” into “Path in the home folder, such as Docume…”",
         "chose “Change a file's date” in “Tool to run”",
-        "typed “Documents/Datetest/lighthouse_today.txt” into “Path in the home folder”",
+        "typed “Documents/lighthouse_today.txt” into “Path in the home folder”",
         "typed “today 09:12” into “Date and time, such as 2020-03-03 10:00…”",
-        "typed “Documents/Datetest/lighthouse_yesterday…” into “Path in the home folder”",
+        "typed “Documents/lighthouse_yesterday.txt” into “Path in the home folder”",
         "typed “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”",
-        "typed “Documents/Datetest/lighthouse_2020.txt” into “Path in the home folder”",
+        "typed “Documents/lighthouse_2020.txt” into “Path in the home folder”",
         "typed “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
-        "typed “lighthouse keeper logbook” into “Search files by meaning”",
-        "~/Documents/Datetest/lighthouse_today.txt, changed today at 09:12",
-        "~/Documents/Datetest/lighthouse_yesterday.txt, changed yesterday at 14:00",
-        "~/Documents/Datetest/lighthouse_2020.txt, changed 2020-03-03 10:00"
+        "typed “lighthouse maintenance log” into “Search files by meaning”",
+        "~/Documents/lighthouse_today.txt, changed today at 09:12",
+        "~/Documents/lighthouse_yesterday.txt, changed yesterday at 14:00",
+        "~/Documents/lighthouse_2020.txt, changed 2020-03-03 10:00",
+        "each holds \"Lighthouse maintenance log: the lamp was cleaned and the lens polished this morning.\""
       ],
       "steps": [
         {
-          "action": "type “Documents/Datetest/lighthouse_today.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/lighthouse_today.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-the-dates/step-01.png"
         },
         {
-          "action": "type “The lighthouse keeper's logbook: lamp l…” into “Contents”",
+          "action": "type “Lighthouse maintenance log: the lamp wa…” into “Contents”",
           "file": "02-the-dates/step-02.png"
         },
         {
@@ -110,7 +96,7 @@
           "file": "02-the-dates/step-03.png"
         },
         {
-          "action": "type “Documents/Datetest/lighthouse_yesterday…” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/lighthouse_yesterday.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-the-dates/step-04.png"
         },
         {
@@ -118,11 +104,11 @@
           "file": "02-the-dates/step-05.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click “Run tool”",
           "file": "02-the-dates/step-06.png"
         },
         {
-          "action": "type “Documents/Datetest/lighthouse_2020.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/lighthouse_2020.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-the-dates/step-07.png"
         },
         {
@@ -130,64 +116,68 @@
           "file": "02-the-dates/step-08.png"
         },
         {
-          "action": "choose “Change a file's date” in “Tool to run”",
+          "action": "wait 1 s",
           "file": "02-the-dates/step-09.png"
         },
         {
-          "action": "type “Documents/Datetest/lighthouse_today.txt” into “Path in the home folder”",
+          "action": "choose “Change a file's date” in “Tool to run”",
           "file": "02-the-dates/step-10.png"
         },
         {
-          "action": "type “today 09:12” into “Date and time, such as 2020-03-03 10:00…”",
+          "action": "type “Documents/lighthouse_today.txt” into “Path in the home folder”",
           "file": "02-the-dates/step-11.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “today 09:12” into “Date and time, such as 2020-03-03 10:00…”",
           "file": "02-the-dates/step-12.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click “Run tool”",
           "file": "02-the-dates/step-13.png"
         },
         {
-          "action": "type “Documents/Datetest/lighthouse_yesterday…” into “Path in the home folder”",
+          "action": "wait 1 s",
           "file": "02-the-dates/step-14.png"
         },
         {
-          "action": "type “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”",
+          "action": "type “Documents/lighthouse_yesterday.txt” into “Path in the home folder”",
           "file": "02-the-dates/step-15.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”",
           "file": "02-the-dates/step-16.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click “Run tool”",
           "file": "02-the-dates/step-17.png"
         },
         {
-          "action": "type “Documents/Datetest/lighthouse_2020.txt” into “Path in the home folder”",
+          "action": "wait 1 s",
           "file": "02-the-dates/step-18.png"
         },
         {
-          "action": "type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
+          "action": "type “Documents/lighthouse_2020.txt” into “Path in the home folder”",
           "file": "02-the-dates/step-19.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
           "file": "02-the-dates/step-20.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click “Run tool”",
           "file": "02-the-dates/step-21.png"
         },
         {
-          "action": "type “lighthouse keeper logbook” into “Search files by meaning”",
+          "action": "wait 1 s",
           "file": "02-the-dates/step-22.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "type “lighthouse maintenance log” into “Search files by meaning”",
           "file": "02-the-dates/step-23.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "02-the-dates/step-24.png"
         }
       ]
     },
@@ -197,117 +187,37 @@
       "file": "03-the-chosen-row/final.png",
       "doc": "03-the-chosen-row/README.md",
       "ok": true,
-      "why": "The clicked row \"meeting_notes.txt\" (~/Documents · Today 00:47, 0.60) has a light blue background. The details pane beside the list shows the same file: \"meeting_notes.txt\", \"~/Documents\", \"TXT · 82 B · Modified Today 00:47\", Match 0.60, and its excerpt.",
+      "why": "After clicking the only result, its row (lease_notes.txt, \"~/Documents/Bolig · Today 06:30\") has a light blue background. The details pane beside the list shows that same file: \"lease_notes.txt\", \"~/Documents/Bolig\", \"TXT · 87 B · Modified Today 06:30\", match 0.89, and its preview.",
       "data": [
-        "typed “notes” into “Search files by meaning”",
-        "typed “Documents/meeting_notes.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Meeting notes: we agreed on the project…” into “Contents”",
-        "typed “meeting notes project budget” into “Search files by meaning”",
-        "typed “meeting notes” into “Search files by meaning”",
-        "chose “Copy a sample file” in “Tool to run”",
-        "typed “invoice.png” into “Sample: speech.wav or speech.mp3 (a wea…”",
-        "typed “Pictures/invoice.png” into “Path in the home folder”",
-        "typed “invoice” into “Search files by meaning”",
-        "a text file ~/Documents/meeting_notes.txt saved through the desktop tools, with the contents \"Meeting notes: we agreed on the project budget and the next steps for the launch.\"",
-        "a sample picture copied to ~/Pictures/invoice.png (not indexed yet, not used)"
+        "typed “Documents/Bolig/lease_notes.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Notes on the lease for the flat: we neg…” into “Contents”",
+        "typed “the lease where we negotiated the depos…” into “Search files by meaning”",
+        "a text file ~/Documents/Bolig/lease_notes.txt reading \"Notes on the lease for the flat: we negotiated the deposit down to two months of rent.\", found by searching \"the lease where we negotiated the deposit\""
       ],
       "steps": [
         {
-          "action": "type “notes” into “Search files by meaning”",
+          "action": "type “Documents/Bolig/lease_notes.txt” into “Path in the home folder, such as Docume…”",
           "file": "03-the-chosen-row/step-01.png"
         },
         {
-          "action": "type “Documents/meeting_notes.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Notes on the lease for the flat: we neg…” into “Contents”",
           "file": "03-the-chosen-row/step-02.png"
         },
         {
-          "action": "type “Meeting notes: we agreed on the project…” into “Contents”",
+          "action": "click “Run tool”",
           "file": "03-the-chosen-row/step-03.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-the-chosen-row/step-04.png"
         },
         {
-          "action": "type “meeting notes project budget” into “Search files by meaning”",
+          "action": "wait 2 s",
           "file": "03-the-chosen-row/step-05.png"
         },
         {
-          "action": "1.1 s after type “meeting notes project budget” into “Search files by meaning”",
-          "file": "03-the-chosen-row/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after type “meeting notes project budget” into “Search files by meaning”",
-          "file": "03-the-chosen-row/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "wait 5 s",
-          "file": "03-the-chosen-row/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "wait 8 s",
-          "file": "03-the-chosen-row/step-09.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "03-the-chosen-row/step-10.png"
-        },
-        {
-          "action": "type “meeting notes” into “Search files by meaning”",
-          "file": "03-the-chosen-row/step-11.png"
-        },
-        {
-          "action": "2.1 s after type “meeting notes” into “Search files by meaning”",
-          "file": "03-the-chosen-row/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after type “meeting notes” into “Search files by meaning”",
-          "file": "03-the-chosen-row/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "wait 20 s",
-          "file": "03-the-chosen-row/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "choose “Copy a sample file” in “Tool to run”",
-          "file": "03-the-chosen-row/step-15.png"
-        },
-        {
-          "action": "type “invoice.png” into “Sample: speech.wav or speech.mp3 (a wea…”",
-          "file": "03-the-chosen-row/step-16.png"
-        },
-        {
-          "action": "type “Pictures/invoice.png” into “Path in the home folder”",
-          "file": "03-the-chosen-row/step-17.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "03-the-chosen-row/step-18.png"
-        },
-        {
-          "action": "type “invoice” into “Search files by meaning”",
-          "file": "03-the-chosen-row/step-19.png"
-        },
-        {
-          "action": "1.1 s after type “invoice” into “Search files by meaning”",
-          "file": "03-the-chosen-row/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after type “invoice” into “Search files by meaning”",
-          "file": "03-the-chosen-row/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "click “meeting_notes.txt”",
-          "file": "03-the-chosen-row/step-22.png",
-          "watched": true
+          "action": "click “~/Documents/Bolig · Today 06:30”",
+          "file": "03-the-chosen-row/step-06.png"
         }
       ]
     },
@@ -317,14 +227,14 @@
       "file": "04-a-picture-s-row/final.png",
       "doc": "04-a-picture-s-row/README.md",
       "ok": true,
-      "why": "The row for red_circle.png shows a small copy of the picture (the red circle on its rounded square) where a kind icon would be. Under the bold name \"red_circle.png\" there is only \"~/Pictures · Today 00:49\", with no excerpt line, and the match \"0.81\" is at the right. The tree names an empty HighlightedTextBlock, but it shows no text on screen.",
+      "why": "The row for the picture red_barn.png shows a small copy of the picture (the red circle) in its rounded square where a kind's icon would be. Under it are only \"red_barn.png\" and \"~/Pictures · Today 06:30\", with no excerpt line. The accessibility tree does list an empty \"HighlightedTextBlock\" paragraph there, but it shows no text.",
       "data": [
         "chose “Save a picture” in “Tool to run”",
-        "typed “Pictures/red_circle.png” into “Path in the home folder, such as Pictur…”",
+        "typed “Pictures/red_barn.png” into “Path in the home folder, such as Pictur…”",
         "typed “a red circle” into “What it shows: a red circle, a blue squ…”",
         "typed “a red circle” into “Search files by meaning”",
         "typed “red circle” into “Search files by meaning”",
-        "a picture ~/Pictures/red_circle.png showing a red circle, saved with the desktop tool and found by searching \"red circle\""
+        "a picture ~/Pictures/red_barn.png showing a red circle, saved with the desktop tool and found by searching \"red circle\""
       ],
       "steps": [
         {
@@ -332,7 +242,7 @@
           "file": "04-a-picture-s-row/step-01.png"
         },
         {
-          "action": "type “Pictures/red_circle.png” into “Path in the home folder, such as Pictur…”",
+          "action": "type “Pictures/red_barn.png” into “Path in the home folder, such as Pictur…”",
           "file": "04-a-picture-s-row/step-02.png"
         },
         {
@@ -352,44 +262,27 @@
           "file": "04-a-picture-s-row/step-06.png"
         },
         {
-          "action": "wait 10 s",
+          "action": "wait 1 s",
           "file": "04-a-picture-s-row/step-07.png"
         },
         {
-          "action": "wait 15 s",
-          "file": "04-a-picture-s-row/step-08.png"
+          "action": "3 s after wait 1 s",
+          "file": "04-a-picture-s-row/step-08.png",
+          "watched": true
         },
         {
-          "action": "wait 20 s",
-          "file": "04-a-picture-s-row/step-09.png"
+          "action": "6 s after wait 1 s",
+          "file": "04-a-picture-s-row/step-09.png",
+          "watched": true
         },
         {
-          "action": "wait 30 s",
-          "file": "04-a-picture-s-row/step-10.png"
-        },
-        {
-          "action": "click “Index status and preferences”",
-          "file": "04-a-picture-s-row/step-11.png"
-        },
-        {
-          "action": "wait 30 s",
-          "file": "04-a-picture-s-row/step-12.png"
-        },
-        {
-          "action": "click “Cancel”",
-          "file": "04-a-picture-s-row/step-13.png"
-        },
-        {
-          "action": "click “Cancel”",
-          "file": "04-a-picture-s-row/step-14.png"
-        },
-        {
-          "action": "wait 2 s",
-          "file": "04-a-picture-s-row/step-15.png"
+          "action": "9 s after wait 1 s",
+          "file": "04-a-picture-s-row/step-10.png",
+          "watched": true
         },
         {
           "action": "click “Images”",
-          "file": "04-a-picture-s-row/step-16.png"
+          "file": "04-a-picture-s-row/step-11.png"
         }
       ]
     }

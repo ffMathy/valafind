@@ -3,15 +3,27 @@
   "shots": [
     {
       "test": "the Windows design",
-      "file": "01-the-windows-design.png"
+      "dir": "01-the-windows-design",
+      "file": "01-the-windows-design/final.png",
+      "doc": "01-the-windows-design/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the Mac design",
-      "file": "02-the-mac-design.png"
+      "dir": "02-the-mac-design",
+      "file": "02-the-mac-design/final.png",
+      "doc": "02-the-mac-design/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "the Linux design",
-      "file": "03-the-linux-design.png"
+      "dir": "03-the-linux-design",
+      "file": "03-the-linux-design/final.png",
+      "doc": "03-the-linux-design/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

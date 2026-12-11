@@ -3,15 +3,27 @@
   "shots": [
     {
       "test": "a text file without an extension is read",
-      "file": "01-a-text-file-without-an-extension-is-read.png"
+      "dir": "01-a-text-file-without-an-extension-is-read",
+      "file": "01-a-text-file-without-an-extension-is-read/final.png",
+      "doc": "01-a-text-file-without-an-extension-is-read/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a UTF-16 text file without a byte order mark is read",
-      "file": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read.png"
+      "dir": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read",
+      "file": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read/final.png",
+      "doc": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a binary file with an unknown extension is not indexed",
-      "file": "03-a-binary-file-with-an-unknown-extension-is-not-indexed.png"
+      "dir": "03-a-binary-file-with-an-unknown-extension-is-not-indexed",
+      "file": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/final.png",
+      "doc": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

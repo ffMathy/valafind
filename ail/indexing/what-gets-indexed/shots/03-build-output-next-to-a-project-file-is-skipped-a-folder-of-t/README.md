@@ -1,6 +1,6 @@
 # WhatGetsIndexed · build output next to a project file is skipped, a folder of the same name elsewhere is not
 
-✅ **Holds.** Searching "blueberry pancakes recipe" lists "notes-k7q2.txt" under "~/Notes-k7q2/dist" (0.81), and the footer reads "Up to date". The only other result is ~/Web-k7q2/package.json. "built-k7q2.txt" (in Web-k7q2/dist, next to package.json) is not listed.
+✅ **Holds.** After searching "blueberry pancakes recipe", the launcher lists "notes-k7q2.txt" under "~/Notes-k7q2/dist" (0.81) and "package.json" under "~/Web-k7q2" (0.52), with the footer reading "Up to date". "built-k7q2.txt" from ~/Web-k7q2/dist is not listed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -48,8 +48,8 @@ _Each screen is the app just before the agent's action, or what it showed while 
 6. before: click “Run tool”<br>
    <img src="step-06.png" width="320" alt="step 6: before: click “Run tool”">
 
-7. before: wait 1.5 s<br>
-   <img src="step-07.png" width="320" alt="step 7: before: wait 1.5 s">
+7. before: wait 1 s<br>
+   <img src="step-07.png" width="320" alt="step 7: before: wait 1 s">
 
 8. before: type “Notes-k7q2/dist/notes-k7q2.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-08.png" width="320" alt="step 8: before: type “Notes-k7q2/dist/notes-k7q2.txt” into “Path in the home folder, such as Docume…”">
@@ -57,11 +57,11 @@ _Each screen is the app just before the agent's action, or what it showed while 
 9. before: click “Run tool”<br>
    <img src="step-09.png" width="320" alt="step 9: before: click “Run tool”">
 
-10. before: wait 1.5 s<br>
-   <img src="step-10.png" width="320" alt="step 10: before: wait 1.5 s">
+10. before: wait 1 s<br>
+   <img src="step-10.png" width="320" alt="step 10: before: wait 1 s">
 
-11. before: wait 2 s<br>
-   <img src="step-11.png" width="320" alt="step 11: before: wait 2 s">
+11. before: wait 3 s<br>
+   <img src="step-11.png" width="320" alt="step 11: before: wait 3 s">
 
 **The screen it ended on**
 

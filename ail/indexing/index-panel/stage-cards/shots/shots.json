@@ -6,146 +6,93 @@
       "dir": "01-the-stages-count-the-files-of-the-phase-under-way",
       "file": "01-the-stages-count-the-files-of-the-phase-under-way/final.png",
       "doc": "01-the-stages-count-the-files-of-the-phase-under-way/README.md",
-      "ok": false,
-      "why": "not decided after 30 actions",
+      "ok": true,
+      "why": "With nothing typed, the launcher shows the open 'Phase 2 · Home folder' tab (Now). Under it are the stages 'Stage 1 of 4' Documents (Indexing now), 'Stage 2 of 4' Pictures (Up next), 'Stage 3 of 4' Audio and 'Stage 4 of 4' Video (Queued). Each shows done of total: Documents grew from '12 of 14' (85%) to '13 of 15' (86%) as files were indexed, and the others show '0 of 0'.",
       "data": [
-        "typed “Documents/note01.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 1: groceries and errands for the w…” into “Contents”",
-        "typed “Documents/note02.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 2: ideas for the garden in spring.” into “Contents”",
-        "typed “Documents/note03.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 3: books to read this winter.” into “Contents”",
-        "typed “Documents/note04.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 4: plans for the weekend trip.” into “Contents”",
-        "typed “Documents/note05.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 5: recipes to try for dinner.” into “Contents”",
-        "typed “Documents/note06.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 6: questions for the next doctor v…” into “Contents”",
-        "typed “Documents/note07.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 7: gift ideas for the family.” into “Contents”",
-        "typed “Documents/note08.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note 8: things to fix around the house.” into “Contents”"
+        "chose “Save many text files” in “Tool to run”",
+        "typed “Notes” into “Folder in the home folder, such as Notes”",
+        "typed “300” into “How many, such as 200”",
+        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+        "300 text notes saved in ~/Notes with the desktop tool 'Save many text files'"
       ],
       "steps": [
         {
-          "action": "type “Documents/note01.txt” into “Path in the home folder, such as Docume…”",
+          "action": "choose “Save many text files” in “Tool to run”",
           "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-01.png"
         },
         {
-          "action": "type “Note 1: groceries and errands for the w…” into “Contents”",
+          "action": "type “Notes” into “Folder in the home folder, such as Notes”",
           "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-02.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “300” into “How many, such as 200”",
           "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-03.png"
         },
         {
-          "action": "type “Documents/note02.txt” into “Path in the home folder, such as Docume…”",
+          "action": "click “Run tool”",
           "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-04.png"
         },
         {
-          "action": "type “Note 2: ideas for the garden in spring.” into “Contents”",
+          "action": "click “Index status and preferences”",
           "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-05.png"
         },
         {
-          "action": "click “Run tool”",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-06.png"
+          "action": "0.9 s after click “Index status and preferences”",
+          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-06.png",
+          "watched": true
         },
         {
-          "action": "wait 1 s",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-07.png"
+          "action": "1.7 s after click “Index status and preferences”",
+          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-07.png",
+          "watched": true
         },
         {
-          "action": "type “Documents/note03.txt” into “Path in the home folder, such as Docume…”",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-08.png"
+          "action": "2.4 s after click “Index status and preferences”",
+          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-08.png",
+          "watched": true
         },
         {
-          "action": "type “Note 3: books to read this winter.” into “Contents”",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-09.png"
+          "action": "3.2 s after click “Index status and preferences”",
+          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-09.png",
+          "watched": true
         },
         {
-          "action": "click “Run tool”",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-10.png"
+          "action": "click “Cancel”",
+          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-10.png",
+          "watched": true
         },
         {
-          "action": "type “Documents/note04.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
           "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-11.png"
         },
         {
-          "action": "type “Note 4: plans for the weekend trip.” into “Contents”",
+          "action": "click “Tap”",
           "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-12.png"
         },
         {
-          "action": "click “Run tool”",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-13.png"
+          "action": "0.8 s after click “Tap”",
+          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-13.png",
+          "watched": true
         },
         {
-          "action": "wait 1 s",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-14.png"
+          "action": "1.6 s after click “Tap”",
+          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-14.png",
+          "watched": true
         },
         {
-          "action": "type “Documents/note05.txt” into “Path in the home folder, such as Docume…”",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-15.png"
+          "action": "2.5 s after click “Tap”",
+          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-15.png",
+          "watched": true
         },
         {
-          "action": "type “Note 5: recipes to try for dinner.” into “Contents”",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-16.png"
+          "action": "3.2 s after click “Tap”",
+          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-16.png",
+          "watched": true
         },
         {
-          "action": "click “Run tool”",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-17.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-18.png"
-        },
-        {
-          "action": "type “Documents/note06.txt” into “Path in the home folder, such as Docume…”",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-19.png"
-        },
-        {
-          "action": "type “Note 6: questions for the next doctor v…” into “Contents”",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-20.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-21.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-22.png"
-        },
-        {
-          "action": "type “Documents/note07.txt” into “Path in the home folder, such as Docume…”",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-23.png"
-        },
-        {
-          "action": "type “Note 7: gift ideas for the family.” into “Contents”",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-24.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-25.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-26.png"
-        },
-        {
-          "action": "type “Documents/note08.txt” into “Path in the home folder, such as Docume…”",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-27.png"
-        },
-        {
-          "action": "type “Note 8: things to fix around the house.” into “Contents”",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-28.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-29.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-30.png"
+          "action": "4 s after click “Tap”",
+          "file": "01-the-stages-count-the-files-of-the-phase-under-way/step-17.png",
+          "watched": true
         }
       ]
     }

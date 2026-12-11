@@ -7,14 +7,15 @@
       "file": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/final.png",
       "doc": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/README.md",
       "ok": true,
-      "why": "After both files were saved and the footer read \"Up to date\", searching \"breakfast with syrup\" shows \"1 result · 813 ms\". The only result is pancakes.txt in ~/Recipes (match 0.72). The copy in ~/code/app/node_modules is not listed.",
+      "why": "With the footer reading \"Up to date\", searching \"breakfast with syrup\" shows \"1 result · 390 ms\". The single entry is pancakes.txt in ~/Recipes (score 0.72). The ~/code/app/node_modules/pancakes.txt copy is not among the results.",
       "data": [
         "typed “Recipes/pancakes.txt” into “Path in the home folder, such as Docume…”",
         "typed “Pancakes: mix flour, eggs and milk, the…” into “Contents”",
         "typed “code/app/node_modules/pancakes.txt” into “Path in the home folder, such as Docume…”",
+        "chose “List the home folder” in “Tool to run”",
         "typed “breakfast with syrup” into “Search files by meaning”",
         "~/Recipes/pancakes.txt reading \"Pancakes: mix flour, eggs and milk, then fry them in butter and serve with maple syrup.\"",
-        "~/code/app/node_modules/pancakes.txt with the same contents"
+        "~/code/app/node_modules/pancakes.txt with the same text"
       ],
       "steps": [
         {
@@ -38,12 +39,31 @@
           "file": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/step-05.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "choose “List the home folder” in “Tool to run”",
           "file": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/step-06.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "click “Run tool”",
           "file": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/step-07.png"
+        },
+        {
+          "action": "type “breakfast with syrup” into “Search files by meaning”",
+          "file": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/step-08.png"
+        },
+        {
+          "action": "1 s after type “breakfast with syrup” into “Search files by meaning”",
+          "file": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after type “breakfast with syrup” into “Search files by meaning”",
+          "file": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after type “breakfast with syrup” into “Search files by meaning”",
+          "file": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/step-11.png",
+          "watched": true
         }
       ]
     }

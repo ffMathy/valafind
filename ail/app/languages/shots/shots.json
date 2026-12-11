@@ -3,15 +3,27 @@
   "shots": [
     {
       "test": "Arabic reads from right to left",
-      "file": "01-arabic-reads-from-right-to-left.png"
+      "dir": "01-arabic-reads-from-right-to-left",
+      "file": "01-arabic-reads-from-right-to-left/final.png",
+      "doc": "01-arabic-reads-from-right-to-left/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a language picked in the settings waits for the next start",
-      "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start.png"
+      "dir": "02-a-language-picked-in-the-settings-waits-for-the-next-start",
+      "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/final.png",
+      "doc": "02-a-language-picked-in-the-settings-waits-for-the-next-start/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     },
     {
       "test": "a parent language stands in for the system's own",
-      "file": "03-a-parent-language-stands-in-for-the-system-s-own.png"
+      "dir": "03-a-parent-language-stands-in-for-the-system-s-own",
+      "file": "03-a-parent-language-stands-in-for-the-system-s-own/final.png",
+      "doc": "03-a-parent-language-stands-in-for-the-system-s-own/README.md",
+      "ok": true,
+      "why": "it held when it was last performed"
     }
   ]
 }

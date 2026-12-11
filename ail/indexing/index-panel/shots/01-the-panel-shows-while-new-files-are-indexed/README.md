@@ -1,6 +1,6 @@
 # IndexPanel · the panel shows while new files are indexed
 
-✅ **Holds.** With nothing typed, the launcher shows the "Index" panel. It has the tabs "Phase 1 · Frequently used" and "Phase 2 · Home folder", with Phase 2 marked "Now" at "90%". The state reads "Indexing in the background" next to a green dot, followed by the CPU meter (63%) and the Disk meter (0.4 MB/s).
+✅ **Holds.** With the search box empty, the launcher shows the "Index" panel. It has the tabs "Phase 1 · Frequently used" (0 of 0 · done) and "Phase 2 · Home folder" (11 of 13 · indexing, "Now", 84%). The state reads "Indexing in the background" with a green dot, followed by the CPU meter (65%) and the Disk meter (0.6 MB/s).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,7 +22,7 @@ the state "Indexing in the background" with the CPU and Disk meters
 - typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
 - 300 new text notes saved in ~/Notes with the 'Save many text files' desktop tool
 
-**Steps** (9)
+**Steps** (8)
 
 _Each screen is the app just before the agent's action, or what it showed while the agent watched._
 
@@ -47,11 +47,8 @@ _Each screen is the app just before the agent's action, or what it showed while 
 7. before: click “Tap”<br>
    <img src="step-07.png" width="320" alt="step 7: before: click “Tap”">
 
-8. before: click “Tap”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: click “Tap”">
-
-9. before: wait 1.5 s<br>
-   <img src="step-09.png" width="320" alt="step 9: before: wait 1.5 s">
+8. before: wait 1.5 s<br>
+   <img src="step-08.png" width="320" alt="step 8: before: wait 1.5 s">
 
 **The screen it ended on**
 
