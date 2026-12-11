@@ -1,6 +1,6 @@
 # Writes a small document of one kind, the way the app that makes such files would save it, for the end-to-end checks
 # of what Valafind indexes. Usage: python3 -I make-file.py <format> <output path> <json: list of paragraphs>
-# Formats: docx, xlsx, pptx, odt, epub, rtf, pdf, eml, mbox, ipynb. It uses only Python's standard library.
+# Formats: zip, docx, xlsx, pptx, odt, epub, rtf, pdf, eml, mbox, ipynb. It uses only Python's standard library.
 import json
 import sys
 import zipfile
@@ -128,10 +128,15 @@ def eml():
 
 
 def mbox():
-    # One message per paragraph, each with its paragraph as the body.
+    # One message per paragraph, oldest first, each with its paragraph as the body; a paragraph "Subject :: body"
+    # names its subject. A mailbox without an extension is a Thunderbird folder: it gets the .msf summary Thunderbird
+    # keeps next to each folder, as Thunderbird would.
     with open(out, "w", encoding="utf-8") as f:
         for n, p in enumerate(paragraphs, 1):
-            f.write("From alice@example.com Fri May  1 10:30:00 2026\n" + message(f"Message {n}", p) + "\n")
+            subject, body = p.split("::", 1) if "::" in p else (f"Message {n}", p)
+            f.write(f"From alice@example.com Fri May  {n} 10:30:00 2026\n" + message(subject.strip(), body.strip()) + "\n")
+    if "." not in out.rsplit("/", 1)[-1]:
+        open(out + ".msf", "w", encoding="utf-8").write("// <!-- <mdb:mork:z v=\"1.4\"/> -->\n")
 
 
 def ipynb():
@@ -144,5 +149,10 @@ def ipynb():
     json.dump({"cells": cells, "metadata": {}, "nbformat": 4, "nbformat_minor": 5}, open(out, "w", encoding="utf-8"))
 
 
-{"docx": docx, "xlsx": xlsx, "pptx": pptx, "odt": odt, "epub": epub, "rtf": rtf, "pdf": pdf,
+def zip_():
+    # An archive holding one text file, "note.txt", with the paragraphs as its lines.
+    write_zip([("note.txt", "\n".join(paragraphs) + "\n")])
+
+
+{"zip": zip_, "docx": docx, "xlsx": xlsx, "pptx": pptx, "odt": odt, "epub": epub, "rtf": rtf, "pdf": pdf,
  "eml": eml, "mbox": mbox, "ipynb": ipynb}[fmt]()

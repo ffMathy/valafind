@@ -57,6 +57,7 @@
     <button id="letGo">Let go</button>
     <button id="tap">Tap</button>
     <label><input type="checkbox" id="rightNext" style="width:auto;height:auto"> Right-click the next click</label>
+    <label><input type="checkbox" id="doubleNext" style="width:auto;height:auto"> Double-click the next click</label>
     <span id="held" class="note"></span>
     <span id="opened" class="note"></span>
   </div>
@@ -234,15 +235,15 @@ function updateInPlace(elements) {
 const SCALE = __SCALE__;
 const at = (ev) => { const r = overlay.getBoundingClientRect(); return { x: Math.round((ev.clientX - r.left) / SCALE), y: Math.round((ev.clientY - r.top) / SCALE) }; };
 const desktop = document.getElementById("desktop");
-const rightNext = document.getElementById("rightNext");
+const rightNext = document.getElementById("rightNext"), doubleNext = document.getElementById("doubleNext");
 let keyed = null; // the slider the last key went to; a click anywhere else takes the keyboard from it
 desktop.addEventListener("click", (ev) => {
   keyed = null;
   if (ev.detail > 1) return;
   ev.preventDefault();
-  const right = rightNext.checked;
-  rightNext.checked = false;
-  send("/api/mouse", { action: right ? "right" : "click", ...at(ev) });
+  const right = rightNext.checked, double = doubleNext.checked;
+  rightNext.checked = doubleNext.checked = false;
+  send("/api/mouse", { action: right ? "right" : double ? "dblclick" : "click", ...at(ev) });
 });
 desktop.addEventListener("dblclick", (ev) => { ev.preventDefault(); send("/api/mouse", { action: "dblclick", ...at(ev) }); });
 desktop.addEventListener("contextmenu", (ev) => { ev.preventDefault(); send("/api/mouse", { action: "right", ...at(ev) }); });

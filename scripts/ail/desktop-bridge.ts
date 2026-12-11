@@ -22,7 +22,9 @@ import { spawn, spawnSync, type ChildProcess } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, rmSync } from "node:fs";
 import { join, resolve } from "node:path";
 
-interface Tool { name: string; inputs?: string[]; run: string; help?: string }
+/** A tool with restart: true starts the app again once it has run, keeping the desktop's files (its run may have
+ *  written settings for the app's next start into $AIL_STATE). */
+interface Tool { name: string; inputs?: string[]; run: string; help?: string; restart?: boolean }
 interface Config {
   port: number;
   slots?: number;
@@ -35,6 +37,8 @@ interface Config {
   tools?: Tool[];
   /** Window classes whose windows publish no accessibility tree (the tray's menus): their text is read with OCR. */
   ocrWindows?: string[];
+  /** Other apps' windows that publish no accessibility tree (a tool's message window), read the same way as text. */
+  ocrOtherWindows?: string[];
 }
 
 const root = resolve(import.meta.dir, "../..");
@@ -131,12 +135,14 @@ const ocrCache = new Map<string, unknown[]>();
  */
 function ocrElements(slot: Slot): unknown[] {
   const out: unknown[] = [];
-  for (const cls of config.ocrWindows ?? []) {
+  const classes = [...(config.ocrWindows ?? []).map((c) => [c, true] as const), ...(config.ocrOtherWindows ?? []).map((c) => [c, false] as const)];
+  for (const [cls, menu] of classes) {
     const ids = sh(`xdotool search --onlyvisible --class ${JSON.stringify(cls)}`, { DISPLAY: slot.display }, 5000).out.split("\n").filter((l) => /^\d+$/.test(l));
     for (const id of ids) {
-      const g = sh(`xdotool getwindowgeometry --shell ${id}`, { DISPLAY: slot.display }, 5000).out;
-      const v = (k: string) => Number(new RegExp(`${k}=(-?\\d+)`).exec(g)?.[1] ?? NaN);
-      const [x, y, w, h] = [v("X"), v("Y"), v("WIDTH"), v("HEIGHT")];
+      // xwininfo, not xdotool: xdotool's position of a framed window is off by the frame's title bar.
+      const g = sh(`xwininfo -id ${id}`, { DISPLAY: slot.display }, 5000).out;
+      const v = (k: string) => Number(new RegExp(`${k}:\\s*(-?\\d+)`).exec(g)?.[1] ?? NaN);
+      const [x, y, w, h] = [v("Absolute upper-left X"), v("Absolute upper-left Y"), v("Width"), v("Height")];
       if (!(w > 40 && h > 20) || x < 0 || y < 0 || x + w > W || y + h > H) continue;
       const png = Bun.spawnSync(["import", "-display", slot.display, "-window", "root", "-crop", `${w}x${h}+${x}+${y}`, "png:-"], { stdout: "pipe" }).stdout;
       const key = `${x},${y},${w},${h}:${Bun.hash(png)}`;
@@ -154,11 +160,11 @@ function ocrElements(slot: Slot): unknown[] {
           byLine.set(k, e);
         }
         // A line is as wide as its window, as a menu's item is, so a click anywhere on it chooses it.
-        lines = [...byLine.values()].map((e) => ({ role: "menu item", name: e.words.join(" "), x, y: Math.round(y + e.t - 4), w, h: Math.round(e.b - e.t + 8), app: cls, depth: 1, win: 1000 + Number(id) % 1000, states: ["sensitive"] }));
+        lines = [...byLine.values()].map((e) => ({ role: menu ? "menu item" : "label", name: e.words.join(" "), x, y: Math.round(y + e.t - 4), w, h: Math.round(e.b - e.t + 8), app: cls, depth: 1, win: 1000 + Number(id) % 1000, states: ["sensitive"] }));
         ocrCache.set(key, lines);
         if (ocrCache.size > 200) ocrCache.delete(ocrCache.keys().next().value!);
       }
-      out.push({ role: "window", name: `${cls}: a menu, read from the screen`, x, y, w, h, app: cls, depth: 0, win: 1000 + Number(id) % 1000, states: ["sensitive"] }, ...lines);
+      out.push({ role: "window", name: menu ? `${cls}: a menu, read from the screen` : `${cls}: another app's window, read from the screen`, x, y, w, h, app: cls, depth: 0, win: 1000 + Number(id) % 1000, states: ["sensitive"] }, ...lines);
     }
   }
   return out;
@@ -177,13 +183,15 @@ async function readTree(slot: Slot): Promise<unknown[]> {
   return next;
 }
 
-/** Stop the app, empty its state, start it again and wait until it is ready. */
-async function resetApp(slot: Slot) {
+/** Stop the app, empty its state (unless keep), start it again and wait until it is ready. */
+async function resetApp(slot: Slot, keep = false) {
   slot.state = "starting";
   slot.detail = "starting the app";
   for (const k of slot.held) sh(`xdotool keyup ${k}`, slot.env);
   slot.held.clear();
   sh("xdotool mouseup 1 mouseup 3 key Escape mousemove 512 300; true", { DISPLAY: slot.display });
+  // Other apps' windows a tool opened go with the session.
+  for (const cls of config.ocrOtherWindows ?? []) sh(`for w in $(xdotool search --class ${JSON.stringify(cls)}); do xdotool windowkill $w; done; true`, { DISPLAY: slot.display });
   slot.pointer = undefined;
   kill(slot.app);
   slot.app = null;
@@ -191,7 +199,7 @@ async function resetApp(slot: Slot) {
   // Everything else the last session may have left on the desktop (an open menu of the panel, a tooltip) goes too.
   startTray(slot);
   const state = join(slot.dir, "state");
-  rmSync(state, { recursive: true, force: true });
+  if (!keep) rmSync(state, { recursive: true, force: true });
   mkdirSync(state, { recursive: true });
   const env = { ...slot.env, AIL_STATE: state, AIL_OPENED: join(state, "opened.txt"), AIL_DISPLAY: slot.display, PATH: `${join(import.meta.dir, "bin")}:${process.env.PATH}` };
   slot.app = bg("sh", ["-c", config.app.start], env, join(slot.dir, "app.log"));
@@ -407,6 +415,10 @@ async function serve(req: Request): Promise<Response> {
       const env: Record<string, string> = { ...slot.env, AIL_STATE: join(slot.dir, "state"), AIL_ROOT: root };
       inputs.forEach((v, i) => { env[`INPUT${i + 1}`] = v; });
       const r = sh(tool.run, env, 60000);
+      if (r.ok && tool.restart) {
+        slot.resetting = resetApp(slot, true).finally(() => { slot.resetting = null; });
+        await slot.resetting;
+      }
       // All of what the tool said, line after line: what it found out is often several lines (the clipboard's files).
       const said = r.out.split("\n").map((l) => l.trim()).filter(Boolean).join(" · ");
       slot.status = `${tool.name}: ${r.ok ? "done" : "failed"}${said ? ` (${said.length > 1200 ? `${said.slice(0, 1200)}…` : said})` : ""}`;
