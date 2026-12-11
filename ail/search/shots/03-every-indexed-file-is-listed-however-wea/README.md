@@ -1,6 +1,6 @@
 # SearchFiles · every indexed file is listed, however weak the match
 
-✅ **Holds.** Under "Best matches by meaning" (2 results · 538 ms) lease.txt is listed first with 0.79. sort.py, the bubble sort, is listed below it with 0.52, a lower score.
+✅ **Holds.** Under "Best matches by meaning" (2 results · 463 ms), lease.txt is first with score 0.78 and sort.py is listed below it with a lower score of 0.52.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,10 +19,10 @@ Then "sort.py" is listed too, below the lease, with a lower score
 - typed “def bubble_sort(items):
     n = len(ite…” into “Contents”
 - typed “Documents/lease.txt” into “Path in the home folder, such as Docume…”
-- typed “Apartment lease. The tenant pays a depo…” into “Contents”
+- typed “Lease agreement for the apartment at El…” into “Contents”
 - typed “how much was the deposit for the apartm…” into “Search files by meaning”
-- ~/Documents/sort.py containing a Python bubble_sort function
-- ~/Documents/lease.txt: "Apartment lease. The tenant pays a deposit equal to three months' rent, 36,000 kr in total, which we negotiated down from four months."
+- ~/Documents/sort.py containing a bubble_sort function
+- ~/Documents/lease.txt: a lease for an apartment at Elm Street 12 with a deposit of three months' rent, 36,000 kr
 
 **Steps** (8)
 
@@ -45,8 +45,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-05.png" width="512" alt="step 5: after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”">
 
-6. after: type “Apartment lease. The tenant pays a depo…” into “Contents”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “Apartment lease. The tenant pays a depo…” into “Contents”">
+6. after: type “Lease agreement for the apartment at El…” into “Contents”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Lease agreement for the apartment at El…” into “Contents”">
 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
@@ -54,6 +54,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: wait 1.5 s<br>
    <img src="step-08.png" width="512" alt="step 8: after: wait 1.5 s">
 
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: wait 2 s
 
 <img src="final.png" width="512" alt="every indexed file is listed, however weak the match: the final screen">

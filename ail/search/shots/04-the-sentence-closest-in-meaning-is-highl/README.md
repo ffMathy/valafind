@@ -1,6 +1,6 @@
 # SearchFiles · the sentence closest in meaning is highlighted
 
-✅ **Holds.** Under "Why it matched" in the details pane for budget.md (score 0.83), the whole sentence "We agreed to cut the travel budget by twenty percent next quarter." is highlighted light blue, from "We" to "quarter.". "# Quarterly budget meeting" and "Marketing keeps its spend, but the conference booth is cancelled." are plain.
+✅ **Holds.** Under "Why it matched" the whole sentence "We agreed to cut the travel budget by twenty percent next quarter." is highlighted in light blue and semibold. The heading "# Quarterly budget meeting" and "Marketing keeps its spend, but the conference booth is cancelled." are plain, not highlighted.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,7 +21,7 @@ And neither the heading nor the sentence about marketing is
 
 We agreed t…” into “Contents”
 - typed “the travel budget was cut” into “Search files by meaning”
-- a file ~/Documents/budget.md with the heading "# Quarterly budget meeting", the travel budget sentence and the marketing sentence
+- ~/Documents/budget.md with the heading "# Quarterly budget meeting", the travel-budget sentence and the marketing sentence
 
 **Steps** (5)
 

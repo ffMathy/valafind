@@ -1,6 +1,6 @@
 # WhatGetsIndexed · build output next to a project file is skipped, a folder of the same name elsewhere is not
 
-✅ **Holds.** Searching "blueberry pancakes recipe" lists 2 results: "notes-k7q2.txt" under ~/Notes-k7q2/dist (0.81) and "package.json" under ~/Web-k7q2 (0.56). "built-k7q2.txt" (~/Web-k7q2/dist) is not listed, and the footer reads "Up to date".
+✅ **Holds.** Searching "blueberry pancakes recipe" lists notes-k7q2.txt under ~/Notes-k7q2/dist (0.81) and package.json under ~/Web-k7q2; built-k7q2.txt from ~/Web-k7q2/dist is not listed (2 results), footer reads "Up to date".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,16 +17,16 @@ Then "built-<id>.txt" is not listed
 **Test data**
 
 - typed “Web-k7q2/package.json” into “Path in the home folder, such as Docume…”
-- typed “{"name":"web"}” into “Contents”
+- typed “{"name": "web-k7q2", "version": "1.0.0"}” into “Contents”
 - typed “Web-k7q2/dist/built-k7q2.txt” into “Path in the home folder, such as Docume…”
 - typed “a recipe for blueberry pancakes” into “Contents”
 - typed “Notes-k7q2/dist/notes-k7q2.txt” into “Path in the home folder, such as Docume…”
 - typed “blueberry pancakes recipe” into “Search files by meaning”
-- ~/Web-k7q2/package.json containing {"name":"web"}
+- ~/Web-k7q2/package.json with {"name": "web-k7q2", "version": "1.0.0"}
 - ~/Web-k7q2/dist/built-k7q2.txt saying "a recipe for blueberry pancakes"
 - ~/Notes-k7q2/dist/notes-k7q2.txt saying "a recipe for blueberry pancakes" (no project file in Notes-k7q2)
 
-**Steps** (12)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -36,8 +36,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “Web-k7q2/package.json” into “Path in the home folder, such as Docume…”<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “Web-k7q2/package.json” into “Path in the home folder, such as Docume…”">
 
-3. after: type “{"name":"web"}” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “{&quot;name&quot;:&quot;web&quot;}” into “Contents”">
+3. after: type “{"name": "web-k7q2", "version": "1.0.0"}” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “{&quot;name&quot;: &quot;web-k7q2&quot;, &quot;version&quot;: &quot;1.0.0&quot;}” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
@@ -51,8 +51,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: wait 1 s<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 1 s">
+8. after: wait 1.5 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1.5 s">
 
 9. after: type “Notes-k7q2/dist/notes-k7q2.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-09.png" width="512" alt="step 9: after: type “Notes-k7q2/dist/notes-k7q2.txt” into “Path in the home folder, such as Docume…”">
@@ -60,11 +60,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: click “Run tool”<br>
    <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
 
-11. after: wait 1 s<br>
-   <img src="step-11.png" width="512" alt="step 11: after: wait 1 s">
-
-12. after: type “blueberry pancakes recipe” into “Search files by meaning”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “blueberry pancakes recipe” into “Search files by meaning”">
+11. after: wait 1.5 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 1.5 s">
 
 **The screen it ended on**, after: wait 2 s
 
