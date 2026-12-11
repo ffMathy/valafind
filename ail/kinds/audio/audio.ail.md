@@ -27,7 +27,8 @@ node Audio : flow   level: 2-experience
       When the user searches for "a weather forecast"
       Then both forecasts are listed above the tone
     Scenario: a long recording is heard to its end
-      Given a WAV recording of 150 seconds of silence followed by the forecast, and a WAV of a steady tone
+      Given a WAV recording of 150 seconds of silence followed by the forecast, and a WAV of a steady tone, both
+        indexed (the footer reads "Up to date") before anything is typed in the search box
       When the user searches for "a weather forecast"
       Then the long recording is listed above the tone
   how
