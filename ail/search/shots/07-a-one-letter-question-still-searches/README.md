@@ -1,6 +1,6 @@
 # SearchFiles · a one-letter question still searches
 
-✅ **Holds.** With the footer reading "Up to date" and the search box empty, typing "a" lists "3 results · 473 ms": recipe.txt 0.67, garden.txt 0.66 and lease.txt 0.65, each with its score. The excerpts and the "Why it matched" text are plain, with no light-blue highlight or semibold word.
+✅ **Holds.** With the three text files saved and the footer reading "Up to date", typing "a" searched. The launcher lists lease.txt (0.64), recipe.txt (0.64) and notes.txt (0.63) under "Best matches by meaning", with "3 results · 517 ms". No word in the excerpts or under "Why it matched" has a light blue highlight behind semibold text; the text is plain.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,16 +16,16 @@ semibold text; the coloured edges of smoothed text are not one)
 
 **Test data**
 
-- typed “Documents/garden.txt” into “Path in the home folder, such as Docume…”
-- typed “Tomatoes grow best in full sun. Water t…” into “Contents”
 - typed “Documents/lease.txt” into “Path in the home folder, such as Docume…”
-- typed “The tenant pays a deposit of three mont…” into “Contents”
+- typed “The lease for the apartment says the te…” into “Contents”
+- typed “Documents/notes.txt” into “Path in the home folder, such as Docume…”
+- typed “Meeting notes: we agreed to move the te…” into “Contents”
 - typed “Documents/recipe.txt” into “Path in the home folder, such as Docume…”
-- typed “Bake the bread at two hundred degrees f…” into “Contents”
+- typed “Tomato soup recipe: roast the tomatoes …” into “Contents”
 - typed “a” into “Search files by meaning”
-- ~/Documents/garden.txt: "Tomatoes grow best in full sun. Water the beans every morning in summer."
-- ~/Documents/lease.txt: "The tenant pays a deposit of three months' rent. The lease runs for two years."
-- ~/Documents/recipe.txt: "Bake the bread at two hundred degrees for forty minutes. Let it cool before slicing."
+- ~/Documents/lease.txt: "The lease for the apartment says the tenant pays a deposit of three months' rent."
+- ~/Documents/notes.txt: "Meeting notes: we agreed to move the team offsite to March and book the train tickets early."
+- ~/Documents/recipe.txt: "Tomato soup recipe: roast the tomatoes with garlic, then blend with basil and a little cream."
 
 **Steps** (15)
 
@@ -34,38 +34,38 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Documents/garden.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/garden.txt” into “Path in the home folder, such as Docume…”">
+2. after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”">
 
-3. after: type “Tomatoes grow best in full sun. Water t…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Tomatoes grow best in full sun. Water t…” into “Contents”">
+3. after: type “The lease for the apartment says the te…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “The lease for the apartment says the te…” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”">
+5. after: type “Documents/notes.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/notes.txt” into “Path in the home folder, such as Docume…”">
 
-6. after: type “The tenant pays a deposit of three mont…” into “Contents”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “The tenant pays a deposit of three mont…” into “Contents”">
+6. after: type “Meeting notes: we agreed to move the te…” into “Contents”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Meeting notes: we agreed to move the te…” into “Contents”">
 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: type “Documents/recipe.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “Documents/recipe.txt” into “Path in the home folder, such as Docume…”">
+8. after: wait 1.5 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1.5 s">
 
-9. after: type “Bake the bread at two hundred degrees f…” into “Contents”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “Bake the bread at two hundred degrees f…” into “Contents”">
+9. after: type “Documents/recipe.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “Documents/recipe.txt” into “Path in the home folder, such as Docume…”">
 
-10. after: click “Run tool”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
+10. after: type “Tomato soup recipe: roast the tomatoes …” into “Contents”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “Tomato soup recipe: roast the tomatoes …” into “Contents”">
 
-11. after: wait 2 s<br>
-   <img src="step-11.png" width="512" alt="step 11: after: wait 2 s">
+11. after: click “Run tool”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
 
-12. after: wait 3 s<br>
-   <img src="step-12.png" width="512" alt="step 12: after: wait 3 s">
+12. after: wait 2 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 2 s">
 
 13. 👁 watched, 1.1 s after type “a” into “Search files by meaning”<br>
    <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after type “a” into “Search files by meaning”">

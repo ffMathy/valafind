@@ -1,6 +1,6 @@
 # WhatGetsIndexed · a folder added in Settings is indexed along with the home folder
 
-✅ **Holds.** After adding Shelf-k7q2 next to the home folder in Settings and saving, the footer reads "Up to date". Searching "lighthouse keeper's log" lists "shelf-k7q2.txt" under /home/user/valafind/.ail/desktop/2/state/Shelf-k7q2, with match 0.82.
+✅ **Holds.** Settings was saved with the home folder and Shelf-7k3q listed. With the footer reading "Up to date", searching "notes about the lighthouse keeper" lists "shelf-7k3q.txt" in /home/user/valafind/.ail/desktop/0/state/Shelf-7k3q (1 result, match 0.82).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,14 +16,15 @@ Then once the footer reads "Up to date", searching for the lighthouse lists "she
 
 **Test data**
 
-- typed “../Shelf-k7q2/shelf-k7q2.txt” into “Path in the home folder, such as Docume…”
+- typed “../Shelf-7k3q/shelf-7k3q.txt” into “Path in the home folder, such as Docume…”
 - typed “Notes on the old lighthouse keeper's lo…” into “Contents”
 - typed “ctrl+l” into “Keys to hold, such as ctrl+v”
-- typed “~/../Shelf-k7q2/” into “Text field of dotnet”
-- typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
-- typed “lighthouse keeper's log” into “Search files by meaning”
-- a file ../Shelf-k7q2/shelf-k7q2.txt next to the home folder (outside it), about an old lighthouse keeper's log
-- Settings saved with the home folder and Shelf-k7q2 listed
+- typed “~/../Shelf-7k3q/” into “Text field of dotnet”
+- typed “~/../Shelf-7k3q/”
+- typed “enter” into “Keys to hold, such as ctrl+v”
+- typed “notes about the lighthouse keeper” into “Search files by meaning”
+- a file "Shelf-7k3q/shelf-7k3q.txt" next to the home folder (saved as ../Shelf-7k3q/shelf-7k3q.txt) about the old lighthouse keeper's log
+- Settings folders: the home folder and Shelf-7k3q
 
 **Steps** (18)
 
@@ -32,8 +33,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “../Shelf-k7q2/shelf-k7q2.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “../Shelf-k7q2/shelf-k7q2.txt” into “Path in the home folder, such as Docume…”">
+2. after: type “../Shelf-7k3q/shelf-7k3q.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “../Shelf-7k3q/shelf-7k3q.txt” into “Path in the home folder, such as Docume…”">
 
 3. after: type “Notes on the old lighthouse keeper's lo…” into “Contents”<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “Notes on the old lighthouse keeper's lo…” into “Contents”">
@@ -56,32 +57,32 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: click “Tap”<br>
    <img src="step-09.png" width="512" alt="step 9: after: click “Tap”">
 
-10. after: click “home”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “home”">
+10. after: click “Files”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Files”">
 
-11. after: press Enter on “Text field of dotnet”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: press Enter on “Text field of dotnet”">
+11. after: type “~/../Shelf-7k3q/” into “Text field of dotnet”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “~/../Shelf-7k3q/” into “Text field of dotnet”">
 
-12. after: click “Select”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click “Select”">
+12. after: type “~/../Shelf-7k3q/” into “Text field of dotnet”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: type “~/../Shelf-7k3q/” into “Text field of dotnet”">
 
-13. after: click “Save”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Save”">
+13. after: type “enter” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “enter” into “Keys to hold, such as ctrl+v”">
 
-14. after: wait 1.5 s<br>
-   <img src="step-14.png" width="512" alt="step 14: after: wait 1.5 s">
+14. after: click “Tap”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Tap”">
 
-15. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+15. after: click “Select”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Select”">
 
-16. after: click “Tap”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click “Tap”">
+16. after: click “Save”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Save”">
 
-17. after: click “Tray icon”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click “Tray icon”">
+17. after: wait 2 s<br>
+   <img src="step-17.png" width="512" alt="step 17: after: wait 2 s">
 
-18. after: type “lighthouse keeper's log” into “Search files by meaning”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: type “lighthouse keeper's log” into “Search files by meaning”">
+18. after: wait 1.5 s<br>
+   <img src="step-18.png" width="512" alt="step 18: after: wait 1.5 s">
 
 **The screen it ended on**, after: wait 2 s
 

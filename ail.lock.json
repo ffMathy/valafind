@@ -142,12 +142,11 @@
       "spec": "fb5611858756468a3274dbfb756536085a0f8bb1a6aba7a1a0dcc9e4b70911e0"
     },
     "ExclusionRules": {
-      "hash": "ba370682b2756038614af156ae307029ecb91176550eae972a33048def59f9ba",
-      "spec": "59a5fa19c82d8750109b086909e9e3df955fc1c16351a0830fe23505685d7acc",
+      "hash": "d8c088bd0353440ae2cb3b5efeaf7fcb4a3ba5c5fd0a4f71b99138a001cfcce4",
+      "spec": "07bf90d9899dfc33378a2d26b1f01dcba6b89b4e7a756ac2c07e78af76800dc6",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "intent": "0b0c3f4614b95027951e85e153ad03f0d6fb061a2cf8104e8edff6c17d577cf7"
+      "adopted": true
     },
     "FileDiscovery": {
       "hash": "07f47dc79f307b4a8c4aaa8ad44cdf1606da36ee8d0443aedddd1723affaa916",
@@ -295,12 +294,11 @@
       "intent": "31e71b548d90c8a513da90023341a939fbf47951bc0c978d1ccfdf5c1aa09169"
     },
     "MailStoreRules": {
-      "hash": "4885ca4a9812c19ed04c3a06e3f9e7c1ded8924c56be7b02604edc3f831b500f",
-      "spec": "2e8f1b3925582db3850b05c7373bd2ee8b186d8b3e6734336e429749b67b688c",
+      "hash": "2affddef51797c6b7475a5fc9d01cc37a7b9ec9a8fd964c82185ee4adec269dc",
+      "spec": "5c66b2c77b86a549438ba9bc3a4121358aca4972e37408aec98cb0027d7aed2b",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "intent": "f58ad3feedccf4e083d55c3cf2453437f987bc68978a9c2cbdb94c145f489449"
+      "adopted": true
     },
     "MailStores": {
       "hash": "efd3abdb75d8354cfb54418f75dedcf0e2d76c7cce8d6f12c6bdc4f5511ae845",
@@ -481,20 +479,18 @@
       "intent": "1b68149ccf5b0c8acb2fc2ca5a8839056388302f3c8d410f184ddcde554c58fd"
     },
     "SearchFiles": {
-      "hash": "076d49a039755d715463495aed47dbabcbd1d73aa61114aab1c7a29036eb7000",
-      "spec": "0f9f8c774e864cb2573fb7eb53cb7dd6ca5c36b341d5ef824b0ba844ef6886be",
+      "hash": "ffecfc6315978979abaac0c7b1536faed593a62e961e9dc055a6a782829cea7f",
+      "spec": "b1b5a71eb99aca31fc0d1b4cdcf732218789130ce7a97d299afd8b373452019c",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "intent": "f066331aed676ee34e827993e764dd9239586f5663e97a9341dc9ece1f9e1729"
+      "adopted": true
     },
     "SearchRules": {
-      "hash": "d8abfa6c3efdc1b7b26c4d9648598ec662654ceb8998cfa56878870e614cffc9",
-      "spec": "5ef3a6fc69c660e0ab8f3b8ee8264744b855691741ceafc5641ab5c7c555cd91",
+      "hash": "ba051bd80c273280063189d3abf07c38257e8bb23e7ea14e771e3d021ddf8403",
+      "spec": "87034e5f0fd1f1afcaf142bfdfd7d65031d4dd93002e176e0f28ff0657fdd2ce",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "intent": "4df3d866e1cb6be26ea34dacb0986c3e762c81a9b2c34e3af602c42e62199e5e"
+      "adopted": true
     },
     "SelfInstall": {
       "hash": "8b13931d07864dcbde10765ff5e8d1ae9fdb82a804bc68bcbef31468ef0cd8c9",
@@ -638,12 +634,11 @@
       "spec": "5a9ab2c382f82ab10dece2c2627455136a410784f1d6d211944fcb8464addab4"
     },
     "Valafind": {
-      "hash": "0205207815aae6dfeec381d8ababf77389828ddf75020f2687299d821808aab3",
-      "spec": "e47b59edfa9e10c3a5bca627293a1ff0e179b47bd73b19dc6f4c50e0f433ca70",
+      "hash": "e5e6e290a1b0da575b95329f2861068b1e0293c8e906885a615271df789a7341",
+      "spec": "fbe683bd86153522b437941a42b6126821d373d09ef12a5fbc7e01dde4d1cd0d",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "intent": "64813cf88fc992694e2cc195570160f247d8aed03602236c4d91169008641740"
+      "adopted": true
     },
     "VectorSearch": {
       "hash": "60666dc0b28008cd42ecb3110493cf0b8e466e089394ddde096d043871707041",
@@ -684,12 +679,11 @@
       "intent": "2b24a8dbf7613b9b60f7659cf18e61ed2a4bd6970f7d5ea417b63977553ccde3"
     },
     "WhatGetsIndexed": {
-      "hash": "f97d53c19c0a468247d701cf1adb7205dde86353be73fed3de9d9fe55a0275e9",
-      "spec": "c11871003fd0b206c4bf6c5805e1b2f15de1cbcc35edaea03ff991e99cc3c963",
+      "hash": "2c7f79faaa23cf76fa4d5999f7ff12b4fa8ee380c533f5948c65a5d6b714ee56",
+      "spec": "53d32b01bee5f7e11fc073484a7ddc70e4088fb996b21e7c50c033faa9592c8c",
       "files": {},
       "by": "adopted",
-      "adopted": true,
-      "intent": "aa8f69fa20657c9e1af0b4a60c5ddac0333c35d80e23e03604f60342b9873b2e"
+      "adopted": true
     }
   },
   "glue": {},
