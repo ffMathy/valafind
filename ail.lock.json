@@ -764,7 +764,7 @@
       ]
     },
     "CommandLine": {
-      "key": "3055d9c43fc4655938b6a73056deeb74e3f80a82905523b9d73ba14561d6d960",
+      "key": "a40e75f53c5a6ed3c1ddc05b9d70382d488ab045694ce7bfc6accf34feffff59",
       "tests": [
         "--toggle opens the launcher and closes it again",
         "--show opens the launcher",
