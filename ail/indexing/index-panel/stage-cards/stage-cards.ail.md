@@ -9,7 +9,7 @@ node StageCards : view   level: 2-experience
         is being worked on and what comes next.   <- IndexPanel
   what
     Scenario: the stages count the files of the phase under way
-      Given the user saved 25 new notes in the home folder
+      Given the user saved 300 new notes in the home folder
       When the user opens the launcher with nothing typed while they are indexed
       Then under the tab of the phase under way are the stages "Documents", "Pictures", "Audio" and "Video", each "Stage 1
         of 4" to "Stage 4 of 4", with how many of its files are done, such as "16 of 26", growing as files are done

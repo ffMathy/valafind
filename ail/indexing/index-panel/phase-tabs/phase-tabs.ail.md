@@ -9,7 +9,7 @@ node PhaseTabs : view   level: 2-experience
         user must see which one runs and how far it is.   <- IndexPanel
   what
     Scenario: the phase under way is the open tab
-      Given Valafind indexes the home folder, no file was used recently, and the user saved 25 new notes in it
+      Given Valafind indexes the home folder, no file was used recently, and the user saved 300 new notes in it
       When the user opens the launcher with nothing typed while they are indexed
       Then the tabs read "Phase 1 · Frequently used" with a check and "0 of 0 · done", and "Phase 2 · Home folder" with
         "Now", a percentage and a caption such as "16 of 26 · indexing"

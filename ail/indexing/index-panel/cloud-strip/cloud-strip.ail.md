@@ -9,7 +9,7 @@ node CloudStrip : view   level: 2-experience
         that indexing does not leave online-only files on the disk.   <- IndexPanel
   what
     Scenario: no cloud folder, no cloud strip
-      Given the home folder holds no cloud folder, and the user saved 25 new notes in it
+      Given the home folder holds no cloud folder, and the user saved 300 new notes in it
       When the user opens the launcher with nothing typed while they are indexed
       Then the panel shows no line about cloud files, and no stage says "from the cloud"
     When the open phase has files in cloud folders, a strip under the stages says "3 of 12 cloud files indexed" with a

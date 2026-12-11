@@ -11,7 +11,7 @@ node IndexPanel : view   level: 2-experience
         the disk, without it cluttering the launcher once it is done.   <- Indexing
   what
     Scenario: the panel shows while new files are indexed
-      Given Valafind was up to date and the user saved 25 new notes in the home folder
+      Given Valafind was up to date and the user saved 300 new notes in the home folder
       When the user opens the launcher with nothing typed
       Then the "Index" panel shows the tabs "Phase 1 · Frequently used" and "Phase 2 · Home folder" with a percentage,
         the state "Indexing in the background" with the CPU and Disk meters
