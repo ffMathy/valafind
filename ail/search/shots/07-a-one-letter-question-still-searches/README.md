@@ -1,6 +1,6 @@
 # SearchFiles · a one-letter question still searches
 
-✅ **Holds.** Before typing, the footer read "Up to date" and the hint "Search your files by meaning" was shown. After typing "a" once, "Searching…" appeared, then three results each with a score: lease.txt 0.65, recipe.txt 0.64 and notes.txt 0.64, under "Best matches by meaning" with "3 results · 373 ms". No word or sentence is highlighted in the result excerpts or under "Why it matched"; the selected first row is only shaded as the current selection.
+❌ **Does not hold.** After typing "a" the launcher lists 3 results with scores (shopping.txt 0.68, notes.txt 0.64, lease.txt 0.62) and the footer reads "Up to date". But under "Why it matched" in "Shopping list: apples, bread, milk, coffee and a bag of rice.", the word "milk" is shown in a distinct tint, so it is highlighted. The scenario says "nothing is highlighted". The screen is small and zooming did not enlarge it, so this rests on the colour difference alone.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,15 +18,15 @@ Then the launcher lists results with their scores, and nothing is highlighted
 - typed “Documents/lease.txt” into “Path in the home folder, such as Docume…”
 - typed “The tenant pays a deposit equal to thre…” into “Contents”
 - typed “Documents/notes.txt” into “Path in the home folder, such as Docume…”
-- typed “Meeting notes: we agreed to cut the tra…” into “Contents”
-- typed “Documents/recipe.txt” into “Path in the home folder, such as Docume…”
-- typed “Pancake recipe: whisk two eggs with mil…” into “Contents”
+- typed “Remember to water the plants and call t…” into “Contents”
+- typed “Documents/shopping.txt” into “Path in the home folder, such as Docume…”
+- typed “Shopping list: apples, bread, milk, cof…” into “Contents”
 - typed “a” into “Search files by meaning”
-- ~/Documents/lease.txt: "The tenant pays a deposit equal to three months of rent. We negotiated the deposit down from four months."
-- ~/Documents/notes.txt: "Meeting notes: we agreed to cut the travel budget next quarter and move the team offsite to spring."
-- ~/Documents/recipe.txt: "Pancake recipe: whisk two eggs with milk and flour, then fry in butter until golden."
+- ~/Documents/lease.txt: "The tenant pays a deposit equal to three months of rent, 36,000 kr in total."
+- ~/Documents/notes.txt: "Remember to water the plants and call the plumber about the kitchen sink."
+- ~/Documents/shopping.txt: "Shopping list: apples, bread, milk, coffee and a bag of rice."
 
-**Steps** (15)
+**Steps** (17)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -45,8 +45,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: type “Documents/notes.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-05.png" width="512" alt="step 5: after: type “Documents/notes.txt” into “Path in the home folder, such as Docume…”">
 
-6. after: type “Meeting notes: we agreed to cut the tra…” into “Contents”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “Meeting notes: we agreed to cut the tra…” into “Contents”">
+6. after: type “Remember to water the plants and call t…” into “Contents”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Remember to water the plants and call t…” into “Contents”">
 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
@@ -54,27 +54,33 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: wait 1.5 s<br>
    <img src="step-08.png" width="512" alt="step 8: after: wait 1.5 s">
 
-9. after: type “Documents/recipe.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “Documents/recipe.txt” into “Path in the home folder, such as Docume…”">
+9. after: type “Documents/shopping.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “Documents/shopping.txt” into “Path in the home folder, such as Docume…”">
 
-10. after: type “Pancake recipe: whisk two eggs with mil…” into “Contents”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “Pancake recipe: whisk two eggs with mil…” into “Contents”">
+10. after: type “Shopping list: apples, bread, milk, cof…” into “Contents”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “Shopping list: apples, bread, milk, cof…” into “Contents”">
 
 11. after: click “Run tool”<br>
    <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
 
-12. after: wait 1.5 s<br>
-   <img src="step-12.png" width="512" alt="step 12: after: wait 1.5 s">
+12. after: wait 2 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 2 s">
 
-13. 👁 watched, 1.1 s after type “a” into “Search files by meaning”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after type “a” into “Search files by meaning”">
+13. after: wait 3 s<br>
+   <img src="step-13.png" width="512" alt="step 13: after: wait 3 s">
 
-14. 👁 watched, 2 s after type “a” into “Search files by meaning”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2 s after type “a” into “Search files by meaning”">
+14. 👁 watched, 1.1 s after type “a” into “Search files by meaning”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1.1 s after type “a” into “Search files by meaning”">
 
-15. 👁 watched, 3 s after type “a” into “Search files by meaning”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 3 s after type “a” into “Search files by meaning”">
+15. 👁 watched, 2.1 s after type “a” into “Search files by meaning”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.1 s after type “a” into “Search files by meaning”">
 
-**The screen it ended on**, after: type “a” into “Search files by meaning”
+16. 👁 watched, make the window 1600 × 1200<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, make the window 1600 × 1200">
 
-<img src="final.png" width="512" alt="a one-letter question still searches: the final screen">
+17. after: type “a” into “Search files by meaning”<br>
+   <img src="step-17.png" width="800" alt="step 17: after: type “a” into “Search files by meaning”">
+
+**The screen it ended on**, after: press Control+Equal on “Main menu”
+
+<img src="final.png" width="800" alt="a one-letter question still searches: the final screen">
