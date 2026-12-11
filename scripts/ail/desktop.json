@@ -182,6 +182,12 @@
       "help": "Sets the folders Valafind indexes, as \"Add folder…\", \"Remove\" and Save in Settings would, then restarts Valafind keeping its index and the home folder; the screen says \"Starting the app…\" until it is up. For a scenario whose Given has folders listed already; to test Settings itself, use Settings"
     },
     {
+      "name": "Install the model while Valafind runs",
+      "inputs": [],
+      "run": "scripts/ail/install-model.sh",
+      "help": "Puts the EmbeddingGemma 2 model into the folder Valafind names when the model is missing (models/embeddinggemma-2 in its data folder), as the command it shows would, and does not restart Valafind. For a Valafind restarted \"without the model\""
+    },
+    {
       "name": "Save an Outlook data file",
       "inputs": [
         "Path in the home folder, such as Documents/Outlook Files/archive.pst"
