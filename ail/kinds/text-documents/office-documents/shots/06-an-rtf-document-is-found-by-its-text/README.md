@@ -1,6 +1,6 @@
 # OfficeDocuments · an RTF document is found by its text
 
-✅ **Holds.** After searching "knitting a scarf", the list shows one result, "Pattern K7Q2.rtf" (~/Documents, match 0.76), with its passage "How to knit a wool scarf for the winter.", which also appears under "Why it matched".
+✅ **Holds.** After searching "knitting a scarf", the list shows "Pattern K7Q3.rtf" (~/Documents, match 0.76) with the passage "How to knit a wool scarf for the winter.", and "Why it matched" shows the same passage.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,12 +17,12 @@ Then the document is listed with its passage
 
 - chose “Make a document” in “Tool to run”
 - typed “rtf” into “Format: docx, xlsx, pptx, odt, epub, rt…”
-- typed “Documents/Pattern K7Q2.rtf” into “Path in the home folder”
+- typed “Documents/Pattern K7Q3.rtf” into “Path in the home folder”
 - typed “How to knit a wool scarf for the winter.” into “Paragraphs, separated by |”
 - typed “knitting a scarf” into “Search files by meaning”
-- an RTF document ~/Documents/Pattern K7Q2.rtf that says "How to knit a wool scarf for the winter."
+- an RTF document ~/Documents/Pattern K7Q3.rtf saying "How to knit a wool scarf for the winter."
 
-**Steps** (7)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -35,8 +35,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: type “rtf” into “Format: docx, xlsx, pptx, odt, epub, rt…”<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “rtf” into “Format: docx, xlsx, pptx, odt, epub, rt…”">
 
-4. after: type “Documents/Pattern K7Q2.rtf” into “Path in the home folder”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “Documents/Pattern K7Q2.rtf” into “Path in the home folder”">
+4. after: type “Documents/Pattern K7Q3.rtf” into “Path in the home folder”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “Documents/Pattern K7Q3.rtf” into “Path in the home folder”">
 
 5. after: type “How to knit a wool scarf for the winter.” into “Paragraphs, separated by |”<br>
    <img src="step-05.png" width="512" alt="step 5: after: type “How to knit a wool scarf for the winter.” into “Paragraphs, separated by |”">
@@ -47,6 +47,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: type “knitting a scarf” into “Search files by meaning”<br>
    <img src="step-07.png" width="512" alt="step 7: after: type “knitting a scarf” into “Search files by meaning”">
 
-**The screen it ended on**, after: wait 2 s
+8. 👁 watched, 2.6 s after wait 3 s<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2.6 s after wait 3 s">
+
+9. 👁 watched, 5.1 s after wait 3 s<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 5.1 s after wait 3 s">
+
+10. 👁 watched, 7.6 s after wait 3 s<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 7.6 s after wait 3 s">
+
+11. 👁 watched, 10.1 s after wait 3 s<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 10.1 s after wait 3 s">
+
+**The screen it ended on**, after: wait 3 s
 
 <img src="final.png" width="512" alt="an RTF document is found by its text: the final screen">

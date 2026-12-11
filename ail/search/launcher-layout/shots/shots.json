@@ -7,671 +7,592 @@
       "file": "01-the-launcher-at-rest/final.png",
       "doc": "01-the-launcher-at-rest/README.md",
       "ok": true,
-      "why": "With nothing typed, the search box shows the placeholder \"Describe what you are looking for\" with \"Ctrl+Alt+Space\" in a grey pill at its right end. Under the header, \"Best matches by meaning\" heads the hint card. The chips \"All\", \"Documents\", \"PDFs\", \"Spreadsheets\", \"Slides\", \"Mail\", \"Code\", \"Images\" sit at the bottom left, with \"All\" chosen (dark blue, white text), and \"Any time\" with a chevron is at the bottom right. The footer shows a green tick and \"Up to date\" on the left, and \"↑↓ navigate  ↵ open  Ctrl+↵ show in Files  Tab preview\" on the right."
+      "why": "Every Then holds on the launcher as it opened, with nothing typed: the search box shows the placeholder \"Describe what you are looking for\" with a grey \"Ctrl+Alt+Space\" pill at its right end. Under the header, \"Best matches by meaning\" heads the hint card (\"Search your files by meaning\"). The chips All, Documents, PDFs, Spreadsheets, Slides, Mail, Code, Images sit at the bottom left, with \"All\" dark blue (chosen), and \"Any time\" with a chevron is at the bottom right. The footer shows a green tick and \"Up to date\" on the left, and \"↑↓ navigate  ↵ open  Ctrl+↵ show in Files  Tab preview\" on the right."
     },
     {
       "test": "while indexing, the index panel takes the place of \"Up to date\"",
-      "dir": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date",
-      "file": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/final.png",
-      "doc": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/README.md",
+      "dir": "02-while-indexing-the-index-panel-takes-the",
+      "file": "02-while-indexing-the-index-panel-takes-the/final.png",
+      "doc": "02-while-indexing-the-index-panel-takes-the/README.md",
       "ok": true,
-      "why": "While the 300 new notes are indexed, the \"Index\" panel (\"Indexing in the background\", Phase 2 · Home folder 66%, the Documents/Pictures/Audio/Video stages) shows between the hint card and the kind chips. The footer's left side is empty and has no \"Up to date\"; only the key hints remain on the right.",
+      "why": "Files are being indexed (\"Indexing in the background\", \"Phase 2 · Home folder 0 of 2 · indexing\", Documents \"Indexing now\"). The Index panel sits between the list card and the chips row (\"All\" … \"Images\", \"Any time\"). The footer shows only \"↑↓ navigate ↵ open Ctrl+↵ show in Files Tab preview\", with no \"Up to date\"; that text was there before indexing began.",
       "data": [
         "chose “Save many text files” in “Tool to run”",
         "typed “Notes” into “Folder in the home folder, such as Notes”",
-        "typed “300” into “How many, such as 200”",
-        "300 text notes saved in ~/Notes with the desktop tool, to start indexing"
+        "typed “200” into “How many, such as 200”",
+        "200 text notes saved in ~/Notes so indexing runs"
       ],
       "steps": [
         {
           "action": "choose “Save many text files” in “Tool to run”",
-          "file": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/step-01.png"
+          "file": "02-while-indexing-the-index-panel-takes-the/step-01.png"
         },
         {
           "action": "type “Notes” into “Folder in the home folder, such as Notes”",
-          "file": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/step-02.png"
+          "file": "02-while-indexing-the-index-panel-takes-the/step-02.png"
         },
         {
-          "action": "type “300” into “How many, such as 200”",
-          "file": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/step-03.png"
+          "action": "type “200” into “How many, such as 200”",
+          "file": "02-while-indexing-the-index-panel-takes-the/step-03.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/step-04.png"
+          "file": "02-while-indexing-the-index-panel-takes-the/step-04.png"
         },
         {
-          "action": "0.5 s after click “Run tool”",
-          "file": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/step-05.png",
+          "action": "1 s after click “Run tool”",
+          "file": "02-while-indexing-the-index-panel-takes-the/step-05.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Run tool”",
-          "file": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/step-06.png",
+          "action": "2.1 s after click “Run tool”",
+          "file": "02-while-indexing-the-index-panel-takes-the/step-06.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Run tool”",
-          "file": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/step-07.png",
+          "action": "3.1 s after click “Run tool”",
+          "file": "02-while-indexing-the-index-panel-takes-the/step-07.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Run tool”",
-          "file": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Run tool”",
-          "file": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Run tool”",
-          "file": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "3.5 s after click “Run tool”",
-          "file": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "4 s after click “Run tool”",
-          "file": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "4.5 s after click “Run tool”",
-          "file": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/step-13.png",
+          "action": "4.1 s after click “Run tool”",
+          "file": "02-while-indexing-the-index-panel-takes-the/step-08.png",
           "watched": true
         },
         {
           "action": "5 s after click “Run tool”",
-          "file": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/step-14.png",
+          "file": "02-while-indexing-the-index-panel-takes-the/step-09.png",
           "watched": true
         },
         {
-          "action": "5.5 s after click “Run tool”",
-          "file": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "6 s after click “Run tool”",
-          "file": "02-while-indexing-the-index-panel-takes-the-place-of-up-to-date/step-16.png",
+          "action": "6.1 s after click “Run tool”",
+          "file": "02-while-indexing-the-index-panel-takes-the/step-10.png",
           "watched": true
         }
       ]
     },
     {
       "test": "while indexing, a yellow notice under the search box says the results may be incomplete",
-      "dir": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the",
-      "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/final.png",
-      "doc": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/README.md",
+      "dir": "03-while-indexing-a-yellow-notice-under-the",
+      "file": "03-while-indexing-a-yellow-notice-under-the/final.png",
+      "doc": "03-while-indexing-a-yellow-notice-under-the/README.md",
       "ok": true,
-      "why": "While indexing ran, three things held. First, with results shown, a yellow notice right under the header reads \"Indexing isn’t finished yet, so results may be incomplete · 90% of your files are searchable\", and the index panel shows 90% at that moment. Second, after choosing the \"Slides\" chip (no files of that kind), the same notice appeared above \"No matching files\", at 71% then. Third, with the box emptied, the hint showed no notice while the panel still said indexing.",
+      "why": "While indexing ran (index panel: Phase 2 'Now', 33%), the search showed a yellow strip right under the header reading \"Indexing isn’t finished yet, so results may be incomplete · 33% of your files are searchable\", matching the panel's 33% share at that moment. With the 'Images' chip chosen, the same notice shows above \"No matching files\". The hint shown before anything was typed had no notice.",
       "data": [
         "chose “Save many text files” in “Tool to run”",
-        "typed “Notes” into “Folder in the home folder, such as Notes”",
-        "typed “300” into “How many, such as 200”",
-        "typed “notes about the garden” into “Search files by meaning”",
-        "300 text notes saved in ~/Notes with the desktop tool, to make the app index them"
+        "typed “Bulk” into “Folder in the home folder, such as Notes”",
+        "typed “400” into “How many, such as 200”",
+        "typed “tractor parts for the workshop” into “Search files by meaning”",
+        "400 text notes saved in ~/Bulk so indexing was running during the search"
       ],
       "steps": [
         {
           "action": "choose “Save many text files” in “Tool to run”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-01.png"
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-01.png"
         },
         {
-          "action": "type “Notes” into “Folder in the home folder, such as Notes”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-02.png"
+          "action": "type “Bulk” into “Folder in the home folder, such as Notes”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-02.png"
         },
         {
-          "action": "type “300” into “How many, such as 200”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-03.png"
+          "action": "type “400” into “How many, such as 200”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-03.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-04.png"
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-04.png"
         },
         {
-          "action": "1 s after click “Run tool”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-05.png",
+          "action": "type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-05.png"
+        },
+        {
+          "action": "0.6 s after type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-06.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Run tool”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-06.png",
+          "action": "1.1 s after type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-07.png",
           "watched": true
         },
         {
-          "action": "type “notes about the garden” into “Search files by meaning”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-07.png",
+          "action": "1.6 s after type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-08.png",
           "watched": true
         },
         {
-          "action": "0.5 s after type “notes about the garden” into “Search files by meaning”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-08.png",
+          "action": "2.1 s after type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-09.png",
           "watched": true
         },
         {
-          "action": "1 s after type “notes about the garden” into “Search files by meaning”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-09.png",
+          "action": "2.6 s after type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-10.png",
           "watched": true
         },
         {
-          "action": "1.5 s after type “notes about the garden” into “Search files by meaning”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-10.png",
+          "action": "3.1 s after type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-11.png",
           "watched": true
         },
         {
-          "action": "wait 2 s",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-11.png",
+          "action": "3.6 s after type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-12.png",
           "watched": true
         },
         {
-          "action": "click “Slides”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-12.png"
-        },
-        {
-          "action": "click “Slides”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-13.png"
-        },
-        {
-          "action": "type “” into “Search files by meaning”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-14.png"
-        },
-        {
-          "action": "press Control+a on “Search files by meaning”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-15.png"
-        },
-        {
-          "action": "press Backspace on “Search files by meaning”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-16.png"
-        },
-        {
-          "action": "click “Search files by meaning”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-17.png"
-        },
-        {
-          "action": "click “All”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-18.png"
-        },
-        {
-          "action": "type “notes about the garden” into “Search files by meaning”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-19.png"
-        },
-        {
-          "action": "1 s after type “notes about the garden” into “Search files by meaning”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-20.png",
+          "action": "4.1 s after type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-13.png",
           "watched": true
         },
         {
-          "action": "2 s after type “notes about the garden” into “Search files by meaning”",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-21.png",
+          "action": "click “Images”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-14.png"
+        },
+        {
+          "action": "click “Images”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-15.png"
+        },
+        {
+          "action": "0.6 s after click “Images”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-16.png",
           "watched": true
         },
         {
-          "action": "wait 3 s",
-          "file": "03-while-indexing-a-yellow-notice-under-the-search-box-says-the/step-22.png",
+          "action": "1.1 s after click “Images”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Images”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Images”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-19.png",
           "watched": true
         }
       ]
     },
     {
       "test": "the notice goes once every file is searchable",
-      "dir": "04-the-notice-goes-once-every-file-is-searchable",
-      "file": "04-the-notice-goes-once-every-file-is-searchable/final.png",
-      "doc": "04-the-notice-goes-once-every-file-is-searchable/README.md",
+      "dir": "04-the-notice-goes-once-every-file-is-searc",
+      "file": "04-the-notice-goes-once-every-file-is-searc/final.png",
+      "doc": "04-the-notice-goes-once-every-file-is-searc/README.md",
       "ok": true,
-      "why": "After the box was cleared, indexing finished, and \"notes about the workshop\" was asked again, the results show with no yellow \"Indexing isn’t finished yet…\" notice under the header. The footer shows the green tick and \"Up to date\" on the left. The new ~/Notes2 notes (Today 08:24) are now in the results. The notice had been shown at 88% over this question's results while those notes were being indexed.",
+      "why": "After 10 new notes in ~/Notes2 were being indexed, the yellow notice showed over the results for \"notes\" (step 14). I cleared the box and waited until the footer showed \"Up to date\", then asked \"notes\" again. The results list (20 results, including the ~/Notes2 files) now shows with no yellow \"Indexing isn’t finished yet…\" notice under the header, and the footer reads \"✓ Up to date\" at the left.",
       "data": [
         "chose “Save many text files” in “Tool to run”",
         "typed “Notes” into “Folder in the home folder, such as Notes”",
         "typed “10” into “How many, such as 200”",
-        "typed “notes about the workshop” into “Search files by meaning”",
+        "typed “notes” into “Search files by meaning”",
         "typed “Notes2” into “Folder in the home folder, such as Notes”",
-        "10 notes saved in ~/Notes2 (note-1.txt to note-10.txt) with the desktop tool, so they were being indexed during the first search",
-        "10 notes saved earlier in ~/Notes from a first attempt"
+        "10 notes saved in ~/Notes (note-1.txt … note-10.txt)",
+        "10 more notes saved in ~/Notes2, indexed while the question \"notes\" was shown"
       ],
       "steps": [
         {
           "action": "choose “Save many text files” in “Tool to run”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-01.png"
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-01.png"
         },
         {
           "action": "type “Notes” into “Folder in the home folder, such as Notes”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-02.png"
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-02.png"
         },
         {
           "action": "type “10” into “How many, such as 200”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-03.png"
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-03.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-04.png"
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-04.png"
         },
         {
-          "action": "type “notes about the workshop” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-05.png"
+          "action": "type “notes” into “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-05.png"
         },
         {
-          "action": "0.5 s after type “notes about the workshop” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-06.png",
+          "action": "0.6 s after type “notes” into “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-06.png",
           "watched": true
         },
         {
-          "action": "1 s after type “notes about the workshop” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-07.png",
+          "action": "1.1 s after type “notes” into “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-07.png",
           "watched": true
         },
         {
-          "action": "1.5 s after type “notes about the workshop” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-08.png",
+          "action": "1.6 s after type “notes” into “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-08.png",
           "watched": true
         },
         {
-          "action": "2.1 s after type “notes about the workshop” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-09.png",
+          "action": "2.1 s after type “notes” into “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-09.png",
           "watched": true
         },
         {
-          "action": "2.5 s after type “notes about the workshop” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-10.png",
+          "action": "2.6 s after type “notes” into “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-10.png",
           "watched": true
         },
         {
           "action": "type “” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-11.png",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-11.png",
           "watched": true
         },
         {
-          "action": "1 s after type “” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-12.png",
+          "action": "1.1 s after type “” into “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-12.png",
           "watched": true
         },
         {
           "action": "2.1 s after type “” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-13.png",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-13.png",
           "watched": true
         },
         {
-          "action": "3 s after type “” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-14.png",
+          "action": "3.1 s after type “” into “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-14.png",
           "watched": true
         },
         {
           "action": "4.1 s after type “” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-15.png",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-15.png",
           "watched": true
         },
         {
-          "action": "5.1 s after type “” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-16.png",
+          "action": "5 s after type “” into “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-16.png",
           "watched": true
         },
         {
-          "action": "press Control+a on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-17.png",
+          "action": "press Control+A on “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-17.png",
           "watched": true
         },
         {
           "action": "press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-18.png"
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-18.png"
         },
         {
-          "action": "1 s after press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-19.png",
+          "action": "press Delete on “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-19.png"
+        },
+        {
+          "action": "1.1 s after press Delete on “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-20.png",
           "watched": true
         },
         {
-          "action": "2 s after press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-20.png",
+          "action": "2.1 s after press Delete on “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-21.png",
           "watched": true
         },
         {
-          "action": "3 s after press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-21.png",
+          "action": "wait 3 s",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-22.png",
           "watched": true
         },
         {
-          "action": "4 s after press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-22.png",
+          "action": "2 s after wait 3 s",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-23.png",
           "watched": true
         },
         {
-          "action": "5 s after press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-23.png",
+          "action": "4 s after wait 3 s",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-24.png",
           "watched": true
         },
         {
-          "action": "wait 5 s",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-24.png",
+          "action": "6 s after wait 3 s",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-25.png",
           "watched": true
         },
         {
-          "action": "2 s after wait 5 s",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-25.png",
+          "action": "8.1 s after wait 3 s",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-26.png",
           "watched": true
         },
         {
-          "action": "4 s after wait 5 s",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-26.png",
+          "action": "wait 3 s",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-27.png",
           "watched": true
         },
         {
-          "action": "6 s after wait 5 s",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-27.png",
+          "action": "3.1 s after wait 3 s",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-28.png",
           "watched": true
         },
         {
-          "action": "8 s after wait 5 s",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-28.png",
+          "action": "6.1 s after wait 3 s",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-29.png",
           "watched": true
         },
         {
-          "action": "type “notes about the workshop” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-29.png",
+          "action": "type “notes” into “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-30.png",
           "watched": true
         },
         {
-          "action": "1 s after type “notes about the workshop” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-30.png",
+          "action": "1.1 s after type “notes” into “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-31.png",
           "watched": true
         },
         {
-          "action": "2.1 s after type “notes about the workshop” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after type “notes about the workshop” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "type “” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-33.png",
+          "action": "2.1 s after type “notes” into “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-32.png",
           "watched": true
         },
         {
           "action": "type “Notes2” into “Folder in the home folder, such as Notes”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-34.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-35.png"
-        },
-        {
-          "action": "0.5 s after click “Run tool”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-36.png",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-33.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Run tool”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-37.png",
+          "action": "click “Run tool”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-34.png"
+        },
+        {
+          "action": "0.6 s after click “Run tool”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Run tool”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-36.png",
           "watched": true
         },
         {
           "action": "1.6 s after click “Run tool”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-38.png",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-37.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Run tool”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-39.png",
+          "action": "2.1 s after click “Run tool”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-38.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click “Run tool”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-40.png",
+          "action": "2.6 s after click “Run tool”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-39.png",
           "watched": true
         },
         {
-          "action": "press Control+a on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-41.png",
-          "watched": true
-        },
-        {
-          "action": "press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-42.png"
-        },
-        {
-          "action": "1 s after press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-44.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-45.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-46.png",
-          "watched": true
-        },
-        {
-          "action": "5 s after press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-47.png",
-          "watched": true
-        },
-        {
-          "action": "type “notes about the workshop” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-48.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after type “notes about the workshop” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-49.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after type “notes about the workshop” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-50.png",
-          "watched": true
-        },
-        {
-          "action": "press Control+a on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-51.png",
+          "action": "press Control+A on “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-40.png",
           "watched": true
         },
         {
           "action": "press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-52.png"
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-41.png"
         },
         {
-          "action": "1 s after press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-53.png",
+          "action": "press Delete on “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-42.png"
+        },
+        {
+          "action": "1.1 s after press Delete on “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-43.png",
           "watched": true
         },
         {
-          "action": "2.1 s after press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-54.png",
+          "action": "2.1 s after press Delete on “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-44.png",
           "watched": true
         },
         {
-          "action": "3 s after press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-55.png",
+          "action": "3.1 s after press Delete on “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-45.png",
           "watched": true
         },
         {
-          "action": "4 s after press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-56.png",
+          "action": "wait 3 s",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-46.png"
+        },
+        {
+          "action": "1.6 s after wait 3 s",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-47.png",
           "watched": true
         },
         {
-          "action": "5 s after press Backspace on “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-57.png",
+          "action": "3.1 s after wait 3 s",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-48.png",
+          "watched": true
+        },
+        {
+          "action": "4.6 s after wait 3 s",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-49.png",
           "watched": true
         },
         {
           "action": "wait 5 s",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-58.png",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-50.png",
           "watched": true
         },
         {
-          "action": "type “notes about the workshop” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-59.png"
-        },
-        {
-          "action": "1 s after type “notes about the workshop” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-60.png",
+          "action": "1.7 s after wait 5 s",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-51.png",
           "watched": true
         },
         {
-          "action": "2 s after type “notes about the workshop” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-61.png",
+          "action": "3.1 s after wait 5 s",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-52.png",
           "watched": true
         },
         {
-          "action": "3 s after type “notes about the workshop” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searchable/step-62.png",
+          "action": "4.5 s after wait 5 s",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-53.png",
+          "watched": true
+        },
+        {
+          "action": "type “notes” into “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-54.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after type “notes” into “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-55.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after type “notes” into “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-56.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after type “notes” into “Search files by meaning”",
+          "file": "04-the-notice-goes-once-every-file-is-searc/step-57.png",
           "watched": true
         }
       ]
     },
     {
       "test": "while paused, the paused banner takes the notice's place",
-      "dir": "05-while-paused-the-paused-banner-takes-the-notice-s-place",
-      "file": "05-while-paused-the-paused-banner-takes-the-notice-s-place/final.png",
-      "doc": "05-while-paused-the-paused-banner-takes-the-notice-s-place/README.md",
+      "dir": "05-while-paused-the-paused-banner-takes-the",
+      "file": "05-while-paused-the-paused-banner-takes-the/final.png",
+      "doc": "05-while-paused-the-paused-banner-takes-the/README.md",
       "ok": true,
-      "why": "After searching \"notes\" with indexing paused, the banner under the header reads \"Indexing paused — 86% of your files are searchable\" with a Resume button, and 13 results are listed. No yellow \"Indexing isn’t finished yet, so results may be incomplete\" notice appears anywhere.",
+      "why": "Indexing was paused at 77% and the user searched 'notes', which gave 7 results. Under the header the paused banner reads \"Indexing paused — 77% of your files are searchable\" (with Resume). No yellow \"Indexing isn’t finished yet, so results may be incomplete\" notice is shown.",
       "data": [
         "chose “Save many text files” in “Tool to run”",
-        "typed “Notes” into “Folder in the home folder, such as Notes”",
+        "typed “PauseNotes” into “Folder in the home folder, such as Notes”",
         "typed “300” into “How many, such as 200”",
         "typed “notes” into “Search files by meaning”",
-        "300 text notes saved in ~/Notes with the desktop tool",
-        "indexing paused from Main menu › Pause indexing at 86% searchable (Phase 2, Documents 13 of 15)"
+        "300 text notes saved in ~/PauseNotes, so there was work to index",
+        "indexing paused from Main menu > Pause indexing while 77% of files were searchable"
       ],
       "steps": [
         {
           "action": "choose “Save many text files” in “Tool to run”",
-          "file": "05-while-paused-the-paused-banner-takes-the-notice-s-place/step-01.png"
+          "file": "05-while-paused-the-paused-banner-takes-the/step-01.png"
         },
         {
-          "action": "type “Notes” into “Folder in the home folder, such as Notes”",
-          "file": "05-while-paused-the-paused-banner-takes-the-notice-s-place/step-02.png"
+          "action": "type “PauseNotes” into “Folder in the home folder, such as Notes”",
+          "file": "05-while-paused-the-paused-banner-takes-the/step-02.png"
         },
         {
           "action": "type “300” into “How many, such as 200”",
-          "file": "05-while-paused-the-paused-banner-takes-the-notice-s-place/step-03.png"
+          "file": "05-while-paused-the-paused-banner-takes-the/step-03.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "05-while-paused-the-paused-banner-takes-the-notice-s-place/step-04.png"
+          "file": "05-while-paused-the-paused-banner-takes-the/step-04.png"
         },
         {
           "action": "click “Main menu”",
-          "file": "05-while-paused-the-paused-banner-takes-the-notice-s-place/step-05.png"
+          "file": "05-while-paused-the-paused-banner-takes-the/step-05.png"
         },
         {
           "action": "click “Main menu”",
-          "file": "05-while-paused-the-paused-banner-takes-the-notice-s-place/step-06.png"
+          "file": "05-while-paused-the-paused-banner-takes-the/step-06.png"
         },
         {
           "action": "click “Pause indexing”",
-          "file": "05-while-paused-the-paused-banner-takes-the-notice-s-place/step-07.png"
+          "file": "05-while-paused-the-paused-banner-takes-the/step-07.png"
         },
         {
           "action": "click “Main menu”",
-          "file": "05-while-paused-the-paused-banner-takes-the-notice-s-place/step-08.png"
+          "file": "05-while-paused-the-paused-banner-takes-the/step-08.png"
         },
         {
-          "action": "wait 1 s",
-          "file": "05-while-paused-the-paused-banner-takes-the-notice-s-place/step-09.png"
-        },
-        {
-          "action": "click “Pause indexing”",
-          "file": "05-while-paused-the-paused-banner-takes-the-notice-s-place/step-10.png"
+          "action": "wait 0.7 s",
+          "file": "05-while-paused-the-paused-banner-takes-the/step-09.png"
         },
         {
           "action": "click “Pause indexing”",
-          "file": "05-while-paused-the-paused-banner-takes-the-notice-s-place/step-11.png"
+          "file": "05-while-paused-the-paused-banner-takes-the/step-10.png"
+        },
+        {
+          "action": "click “Pause indexing”",
+          "file": "05-while-paused-the-paused-banner-takes-the/step-11.png"
         },
         {
           "action": "type “notes” into “Search files by meaning”",
-          "file": "05-while-paused-the-paused-banner-takes-the-notice-s-place/step-12.png"
+          "file": "05-while-paused-the-paused-banner-takes-the/step-12.png"
         },
         {
           "action": "wait 1.5 s",
-          "file": "05-while-paused-the-paused-banner-takes-the-notice-s-place/step-13.png"
+          "file": "05-while-paused-the-paused-banner-takes-the/step-13.png"
         }
       ]
     },
     {
       "test": "a tip on \"Up to date\" says how many files can be found",
-      "dir": "06-a-tip-on-up-to-date-says-how-many-files-can-be-found",
-      "file": "06-a-tip-on-up-to-date-says-how-many-files-can-be-found/final.png",
-      "doc": "06-a-tip-on-up-to-date-says-how-many-files-can-be-found/README.md",
+      "dir": "06-a-tip-on-up-to-date-says-how-many-files",
+      "file": "06-a-tip-on-up-to-date-says-how-many-files/final.png",
+      "doc": "06-a-tip-on-up-to-date-says-how-many-files/README.md",
       "ok": true,
-      "why": "With the pointer resting on \"Up to date\", a tooltip shows \"Index up to date · 1 files searchable\" and under it the per-kind count \"Documents 1\", one file of the Documents kind.",
+      "why": "With the pointer on \"✓ Up to date\" in the footer, a tip reads \"Index up to date · 1 files searchable\" with \"Documents 1\" on the line under it.",
       "data": [
-        "typed “Documents/notes.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Meeting notes about the garden fence an…” into “Contents”",
-        "typed “Documents/plan.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Plan for the spring: paint the shed, fi…” into “Contents”",
-        "a text file ~/Documents/notes.txt (meeting notes about the garden fence), indexed as the one searchable document"
+        "typed “Documents/garden-notes.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Garden notes: plant tomatoes in May, wa…” into “Contents”",
+        "typed “Projects/hello.py” into “Path in the home folder, such as Docume…”",
+        "typed “def hello():\n    print('Hello, world')\n…” into “Contents”",
+        "a text file ~/Documents/garden-notes.txt with a few lines of garden notes"
       ],
       "steps": [
         {
           "action": "hover over “Up to date”",
-          "file": "06-a-tip-on-up-to-date-says-how-many-files-can-be-found/step-01.png"
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-01.png"
         },
         {
-          "action": "hover over “Up to date”",
-          "file": "06-a-tip-on-up-to-date-says-how-many-files-can-be-found/step-02.png"
-        },
-        {
-          "action": "0.5 s after hover over “Up to date”",
-          "file": "06-a-tip-on-up-to-date-says-how-many-files-can-be-found/step-03.png",
+          "action": "0.6 s after hover over “Up to date”",
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-02.png",
           "watched": true
         },
         {
-          "action": "1 s after hover over “Up to date”",
-          "file": "06-a-tip-on-up-to-date-says-how-many-files-can-be-found/step-04.png",
+          "action": "1.1 s after hover over “Up to date”",
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-03.png",
           "watched": true
         },
         {
-          "action": "1.5 s after hover over “Up to date”",
-          "file": "06-a-tip-on-up-to-date-says-how-many-files-can-be-found/step-05.png",
+          "action": "1.6 s after hover over “Up to date”",
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-04.png",
           "watched": true
         },
         {
-          "action": "2 s after hover over “Up to date”",
-          "file": "06-a-tip-on-up-to-date-says-how-many-files-can-be-found/step-06.png",
+          "action": "type “Documents/garden-notes.txt” into “Path in the home folder, such as Docume…”",
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-05.png",
           "watched": true
         },
         {
-          "action": "2.5 s after hover over “Up to date”",
-          "file": "06-a-tip-on-up-to-date-says-how-many-files-can-be-found/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "type “Documents/notes.txt” into “Path in the home folder, such as Docume…”",
-          "file": "06-a-tip-on-up-to-date-says-how-many-files-can-be-found/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "type “Meeting notes about the garden fence an…” into “Contents”",
-          "file": "06-a-tip-on-up-to-date-says-how-many-files-can-be-found/step-09.png"
+          "action": "type “Garden notes: plant tomatoes in May, wa…” into “Contents”",
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-06.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "06-a-tip-on-up-to-date-says-how-many-files-can-be-found/step-10.png"
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-07.png"
         },
         {
-          "action": "type “Documents/plan.txt” into “Path in the home folder, such as Docume…”",
-          "file": "06-a-tip-on-up-to-date-says-how-many-files-can-be-found/step-11.png"
+          "action": "type “Projects/hello.py” into “Path in the home folder, such as Docume…”",
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-08.png"
         },
         {
-          "action": "type “Plan for the spring: paint the shed, fi…” into “Contents”",
-          "file": "06-a-tip-on-up-to-date-says-how-many-files-can-be-found/step-12.png"
+          "action": "type “def hello():\n    print('Hello, world')\n…” into “Contents”",
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-09.png"
         }
       ]
     }

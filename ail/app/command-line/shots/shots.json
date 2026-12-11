@@ -1,0 +1,357 @@
+{
+  "node": "CommandLine",
+  "shots": [
+    {
+      "test": "--toggle opens the launcher and closes it again",
+      "dir": "01-toggle-opens-the-launcher-and-closes-it",
+      "file": "01-toggle-opens-the-launcher-and-closes-it/final.png",
+      "doc": "01-toggle-opens-the-launcher-and-closes-it/README.md",
+      "ok": true,
+      "why": "Launcher was closed first. The first `valafind --toggle` opened it and ended at once with exit code 0; I only ran the second one after seeing that. After the second --toggle, the launcher is gone from 0.6 s on in every watched screen, and the status reads \"Run Valafind from a terminal: done (valafind --toggle: exit code 0)\".",
+      "data": [
+        "chose “Run Valafind from a terminal” in “Tool to run”",
+        "typed “--toggle” into “Options, such as --toggle”"
+      ],
+      "steps": [
+        {
+          "action": "click “Close”",
+          "file": "01-toggle-opens-the-launcher-and-closes-it/step-01.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-toggle-opens-the-launcher-and-closes-it/step-02.png"
+        },
+        {
+          "action": "choose “Run Valafind from a terminal” in “Tool to run”",
+          "file": "01-toggle-opens-the-launcher-and-closes-it/step-03.png"
+        },
+        {
+          "action": "type “--toggle” into “Options, such as --toggle”",
+          "file": "01-toggle-opens-the-launcher-and-closes-it/step-04.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-toggle-opens-the-launcher-and-closes-it/step-05.png"
+        },
+        {
+          "action": "0.6 s after click “Run tool”",
+          "file": "01-toggle-opens-the-launcher-and-closes-it/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Run tool”",
+          "file": "01-toggle-opens-the-launcher-and-closes-it/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Run tool”",
+          "file": "01-toggle-opens-the-launcher-and-closes-it/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Run tool”",
+          "file": "01-toggle-opens-the-launcher-and-closes-it/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Run tool”",
+          "file": "01-toggle-opens-the-launcher-and-closes-it/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-toggle-opens-the-launcher-and-closes-it/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after click “Run tool”",
+          "file": "01-toggle-opens-the-launcher-and-closes-it/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Run tool”",
+          "file": "01-toggle-opens-the-launcher-and-closes-it/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Run tool”",
+          "file": "01-toggle-opens-the-launcher-and-closes-it/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Run tool”",
+          "file": "01-toggle-opens-the-launcher-and-closes-it/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Run tool”",
+          "file": "01-toggle-opens-the-launcher-and-closes-it/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Run tool”",
+          "file": "01-toggle-opens-the-launcher-and-closes-it/step-17.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "--show opens the launcher",
+      "dir": "02-show-opens-the-launcher",
+      "file": "02-show-opens-the-launcher/final.png",
+      "doc": "02-show-opens-the-launcher/README.md",
+      "ok": true,
+      "why": "With the launcher closed (only the xfce4-panel window left after clicking Close), running Valafind with --show opened the launcher: the 'Window: Valafind' region appeared with the 'Search files by meaning' box and the 'Search your files by meaning' intro, and the tool reported 'valafind --show: exit code 0'.",
+      "data": [
+        "chose “Run Valafind from a terminal” in “Tool to run”",
+        "typed “--show” into “Options, such as --toggle”"
+      ],
+      "steps": [
+        {
+          "action": "click “Close”",
+          "file": "02-show-opens-the-launcher/step-01.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "02-show-opens-the-launcher/step-02.png"
+        },
+        {
+          "action": "choose “Run Valafind from a terminal” in “Tool to run”",
+          "file": "02-show-opens-the-launcher/step-03.png"
+        },
+        {
+          "action": "type “--show” into “Options, such as --toggle”",
+          "file": "02-show-opens-the-launcher/step-04.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-show-opens-the-launcher/step-05.png"
+        },
+        {
+          "action": "0.6 s after click “Run tool”",
+          "file": "02-show-opens-the-launcher/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Run tool”",
+          "file": "02-show-opens-the-launcher/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Run tool”",
+          "file": "02-show-opens-the-launcher/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Run tool”",
+          "file": "02-show-opens-the-launcher/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click “Run tool”",
+          "file": "02-show-opens-the-launcher/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Run tool”",
+          "file": "02-show-opens-the-launcher/step-11.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "starting Valafind again shows the launcher of the copy that runs",
+      "dir": "03-starting-valafind-again-shows-the-launch",
+      "file": "03-starting-valafind-again-shows-the-launch/final.png",
+      "doc": "03-starting-valafind-again-shows-the-launch/README.md",
+      "ok": true,
+      "why": "With the launcher closed (the desktop was empty 1.1 s after the click), running Valafind from a terminal with no options opened the launcher window \"Valafind\" with its search box, a single window. The tool status reads \"Run Valafind from a terminal: done (valafind : exit code 0)\".",
+      "data": [
+        "chose “Run Valafind from a terminal” in “Tool to run”"
+      ],
+      "steps": [
+        {
+          "action": "click “Close”",
+          "file": "03-starting-valafind-again-shows-the-launch/step-01.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-starting-valafind-again-shows-the-launch/step-02.png"
+        },
+        {
+          "action": "choose “Run Valafind from a terminal” in “Tool to run”",
+          "file": "03-starting-valafind-again-shows-the-launch/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-starting-valafind-again-shows-the-launch/step-04.png"
+        },
+        {
+          "action": "1.1 s after click “Run tool”",
+          "file": "03-starting-valafind-again-shows-the-launch/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Run tool”",
+          "file": "03-starting-valafind-again-shows-the-launch/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Run tool”",
+          "file": "03-starting-valafind-again-shows-the-launch/step-07.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "--background leaves quietly when Valafind already runs",
+      "dir": "04-background-leaves-quietly-when-valafind",
+      "file": "04-background-leaves-quietly-when-valafind/final.png",
+      "doc": "04-background-leaves-quietly-when-valafind/README.md",
+      "ok": true,
+      "why": "Valafind was running (its tray icon is in the panel) and I had closed its launcher. Running it with --background opened nothing in the 3 s I watched: only the panel with the tray icon stayed on the desktop. The status says \"Run Valafind from a terminal: done (valafind --background: exit code 0)\".",
+      "data": [
+        "chose “Run Valafind from a terminal” in “Tool to run”",
+        "typed “--background” into “Options, such as --toggle”"
+      ],
+      "steps": [
+        {
+          "action": "click “Close”",
+          "file": "04-background-leaves-quietly-when-valafind/step-01.png"
+        },
+        {
+          "action": "choose “Run Valafind from a terminal” in “Tool to run”",
+          "file": "04-background-leaves-quietly-when-valafind/step-02.png"
+        },
+        {
+          "action": "type “--background” into “Options, such as --toggle”",
+          "file": "04-background-leaves-quietly-when-valafind/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-background-leaves-quietly-when-valafind/step-04.png"
+        },
+        {
+          "action": "0.6 s after click “Run tool”",
+          "file": "04-background-leaves-quietly-when-valafind/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Run tool”",
+          "file": "04-background-leaves-quietly-when-valafind/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Run tool”",
+          "file": "04-background-leaves-quietly-when-valafind/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Run tool”",
+          "file": "04-background-leaves-quietly-when-valafind/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click “Run tool”",
+          "file": "04-background-leaves-quietly-when-valafind/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Run tool”",
+          "file": "04-background-leaves-quietly-when-valafind/step-10.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "--quit ends the copy that runs",
+      "dir": "05-quit-ends-the-copy-that-runs",
+      "file": "05-quit-ends-the-copy-that-runs/final.png",
+      "doc": "05-quit-ends-the-copy-that-runs/README.md",
+      "ok": true,
+      "why": "Valafind ran in the background, with its launcher closed and no window open. Running \"valafind --quit\" from a terminal ended with status \"Run Valafind from a terminal: done (valafind --quit: exit code 0)\". On the screens watched over the next 6 s and on the screen now, no Valafind window remains; only the xfce4-panel window is on the desktop. The screenshot does not show the tray area, so the tray icon's disappearance itself could not be seen.",
+      "data": [
+        "chose “Run Valafind from a terminal” in “Tool to run”",
+        "typed “--quit” into “Options, such as --toggle”"
+      ],
+      "steps": [
+        {
+          "action": "wait 1 s",
+          "file": "05-quit-ends-the-copy-that-runs/step-01.png"
+        },
+        {
+          "action": "choose “Run Valafind from a terminal” in “Tool to run”",
+          "file": "05-quit-ends-the-copy-that-runs/step-02.png"
+        },
+        {
+          "action": "type “--quit” into “Options, such as --toggle”",
+          "file": "05-quit-ends-the-copy-that-runs/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "05-quit-ends-the-copy-that-runs/step-04.png"
+        },
+        {
+          "action": "1.1 s after click “Run tool”",
+          "file": "05-quit-ends-the-copy-that-runs/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Run tool”",
+          "file": "05-quit-ends-the-copy-that-runs/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Run tool”",
+          "file": "05-quit-ends-the-copy-that-runs/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click “Run tool”",
+          "file": "05-quit-ends-the-copy-that-runs/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after click “Run tool”",
+          "file": "05-quit-ends-the-copy-that-runs/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after click “Run tool”",
+          "file": "05-quit-ends-the-copy-that-runs/step-10.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "without a display Valafind says so and ends",
+      "dir": "06-without-a-display-valafind-says-so-and-e",
+      "file": "06-without-a-display-valafind-says-so-and-e/final.png",
+      "doc": "06-without-a-display-valafind-says-so-and-e/README.md",
+      "ok": true,
+      "why": "Run with display \"none\" (a terminal with no graphical session and no copy running there), Valafind ended with \"exit code 1\". It first logged \"crit: Valafind.App.Program[16] Valafind could not start its user interface System.Exception: XOpenDisplay failed\" with the full stack trace. After that it printed \"Valafind could not start its user interface (no graphical session?): XOpenDisplay failed\", which gives the reason. Then it printed \"Details are in the log folder: /tmp/tmp.DAykgPrpUa/logs\".",
+      "data": [
+        "chose “Run Valafind from a terminal” in “Tool to run”",
+        "typed “none” into “Display: leave empty for this desktop, …”"
+      ],
+      "steps": [
+        {
+          "action": "choose “Run Valafind from a terminal” in “Tool to run”",
+          "file": "06-without-a-display-valafind-says-so-and-e/step-01.png"
+        },
+        {
+          "action": "type “none” into “Display: leave empty for this desktop, …”",
+          "file": "06-without-a-display-valafind-says-so-and-e/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "06-without-a-display-valafind-says-so-and-e/step-03.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "06-without-a-display-valafind-says-so-and-e/step-04.png"
+        }
+      ]
+    }
+  ]
+}

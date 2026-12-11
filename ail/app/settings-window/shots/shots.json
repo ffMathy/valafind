@@ -7,27 +7,43 @@
       "file": "01-the-settings-window-shows-every-setting/final.png",
       "doc": "01-the-settings-window-shows-every-setting/README.md",
       "ok": true,
-      "why": "Shortcut, folders and limits were checked on earlier screens: the shortcut reads Ctrl+Alt+Space with \"Default: Ctrl+Alt+Space\" under it; \"Your home folder\" is listed with its path and Remove; Maximum CPU 30%, Maximum disk busy 25%, Maximum GPU 30%; pause on battery is pressed. Now on screen: Dimensions reads 768; the model row says \"Detected: /home/user/valafind/.ail/desktop/0/state/data/models/embeddinggemma-2\"; Language reads \"System default\"; \"Start Valafind when I log in\" is off; \"Install new versions automatically\" is on; Version 1.0.0 and \"Logs: /home/user/valafind/.ail/desktop/0/state/data/logs\" with \"Open log folder\" are shown at the end.",
+      "why": "After a fresh first-start restart, Settings opened from the launcher. Before scrolling it showed the shortcut \"Ctrl+Alt+Space\" with \"Default: Ctrl+Alt+Space\", the \"Your home folder (path)\" row with Remove, Maximum CPU 30, disk busy 25 and GPU 30, and \"Pause indexing on battery power\" pressed. Now it shows Dimensions \"768\" and \"Detected: /home/user/valafind/.ail/desktop/0/state/data/models/embeddinggemma-2\". Language reads \"System default\", \"Start Valafind when I log in\" is not pressed and \"Install new versions automatically\" is pressed. At the end it shows Version 1.0.0 and \"Logs: /home/user/valafind/.ail/desktop/0/state/data/logs\" with \"Open log folder\".",
+      "data": [
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
+        "typed “as on its first start” into “How it starts: as normal, without the m…”"
+      ],
       "steps": [
         {
-          "action": "click “Tray icon”",
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
           "file": "01-the-settings-window-shows-every-setting/step-01.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "type “as on its first start” into “How it starts: as normal, without the m…”",
           "file": "01-the-settings-window-shows-every-setting/step-02.png"
         },
         {
-          "action": "click “Index status and preferences”",
+          "action": "click “Run tool”",
           "file": "01-the-settings-window-shows-every-setting/step-03.png"
         },
         {
-          "action": "click “Main menu”",
+          "action": "click “Index status and preferences”",
           "file": "01-the-settings-window-shows-every-setting/step-04.png"
         },
         {
-          "action": "click “Line down”",
+          "action": "wait 3 s",
           "file": "01-the-settings-window-shows-every-setting/step-05.png"
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "01-the-settings-window-shows-every-setting/step-06.png"
+        },
+        {
+          "action": "click “Main menu”",
+          "file": "01-the-settings-window-shows-every-setting/step-07.png"
+        },
+        {
+          "action": "click “Page down”",
+          "file": "01-the-settings-window-shows-every-setting/step-08.png"
         }
       ]
     }

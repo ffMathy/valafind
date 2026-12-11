@@ -3,37 +3,41 @@
   "shots": [
     {
       "test": "a text file is found by what it says, with the passage that matched",
-      "dir": "01-a-text-file-is-found-by-what-it-says-with-the-passage-that-m",
-      "file": "01-a-text-file-is-found-by-what-it-says-with-the-passage-that-m/final.png",
-      "doc": "01-a-text-file-is-found-by-what-it-says-with-the-passage-that-m/README.md",
+      "dir": "01-a-text-file-is-found-by-what-it-says-wit",
+      "file": "01-a-text-file-is-found-by-what-it-says-wit/final.png",
+      "doc": "01-a-text-file-is-found-by-what-it-says-wit/README.md",
       "ok": true,
-      "why": "After searching \"who looks after the lighthouse\", the list shows the meaningless-named qx7f2b.txt (score 0.73) with the passage \"Logbook LH-4821: the lighthouse keeper repaired the foghorn before the winter storm arrived.\" under its name. That passage includes the code LH-4821, and it appears again under \"Why it matched\".",
+      "why": "Searching \"who looks after the lighthouse\" lists qzx7f.txt (1 result, match 0.73) with the passage \"Logbook ZK4471: the lighthouse keeper repaired the foghorn before the winter storm arrived.\" under its name, code ZK4471 included; the details repeat it under \"Why it matched\".",
       "data": [
-        "typed “Documents/qx7f2b.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Logbook LH-4821: the lighthouse keeper …” into “Contents”",
+        "typed “Documents/qzx7f.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Logbook ZK4471: the lighthouse keeper r…” into “Contents”",
         "typed “who looks after the lighthouse” into “Search files by meaning”",
-        "a text file ~/Documents/qx7f2b.txt saying \"Logbook LH-4821: the lighthouse keeper repaired the foghorn before the winter storm arrived.\""
+        "a text file ~/Documents/qzx7f.txt saying \"Logbook ZK4471: the lighthouse keeper repaired the foghorn before the winter storm arrived.\""
       ],
       "steps": [
         {
-          "action": "type “Documents/qx7f2b.txt” into “Path in the home folder, such as Docume…”",
-          "file": "01-a-text-file-is-found-by-what-it-says-with-the-passage-that-m/step-01.png"
+          "action": "type “Documents/qzx7f.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-a-text-file-is-found-by-what-it-says-wit/step-01.png"
         },
         {
-          "action": "type “Logbook LH-4821: the lighthouse keeper …” into “Contents”",
-          "file": "01-a-text-file-is-found-by-what-it-says-with-the-passage-that-m/step-02.png"
+          "action": "type “Logbook ZK4471: the lighthouse keeper r…” into “Contents”",
+          "file": "01-a-text-file-is-found-by-what-it-says-wit/step-02.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "01-a-text-file-is-found-by-what-it-says-with-the-passage-that-m/step-03.png"
+          "file": "01-a-text-file-is-found-by-what-it-says-wit/step-03.png"
         },
         {
           "action": "type “who looks after the lighthouse” into “Search files by meaning”",
-          "file": "01-a-text-file-is-found-by-what-it-says-with-the-passage-that-m/step-04.png"
+          "file": "01-a-text-file-is-found-by-what-it-says-wit/step-04.png"
         },
         {
           "action": "wait 5 s",
-          "file": "01-a-text-file-is-found-by-what-it-says-with-the-passage-that-m/step-05.png"
+          "file": "01-a-text-file-is-found-by-what-it-says-wit/step-05.png"
+        },
+        {
+          "action": "wait 8 s",
+          "file": "01-a-text-file-is-found-by-what-it-says-wit/step-06.png"
         }
       ]
     },
@@ -43,16 +47,16 @@
       "file": "02-markdown-and-code-are-read-as-text/final.png",
       "doc": "02-markdown-and-code-are-read-as-text/README.md",
       "ok": true,
-      "why": "Searching \"what to bring when camping\" listed zq81.md with \"# Packing list PK4471 - tent - sleeping bag - a torch for the camping trip\". Searching \"temperature conversion\" now lists kv37.py first (0.77) with \"# Convert a temperature from Fahrenheit to Celsius TC9052 def f_to_c(f)...\" under its name, and the same passage appears under \"Why it matched\".",
+      "why": "Searching \"what to bring when camping\" listed zq81.md with its passage \"# Packing list K7Q4 - tent - sleeping bag - a torch for the camping trip\". Searching \"temperature conversion\" now lists xv52.py first with \"# Convert a temperature from Fahrenheit to Celsius P3M9 def f_to_c(f): ...\", shown again under \"Why it matched\".",
       "data": [
         "typed “Documents/zq81.md” into “Path in the home folder, such as Docume…”",
-        "typed “# Packing list PK4471\n\n- tent\n- sleepin…” into “Contents”",
-        "typed “Documents/kv37.py” into “Path in the home folder, such as Docume…”",
+        "typed “# Packing list K7Q4\n- tent\n- sleeping b…” into “Contents”",
+        "typed “Documents/xv52.py” into “Path in the home folder, such as Docume…”",
         "typed “# Convert a temperature from Fahrenheit…” into “Contents”",
         "typed “what to bring when camping” into “Search files by meaning”",
         "typed “temperature conversion” into “Search files by meaning”",
-        "~/Documents/zq81.md, a Markdown packing list with code PK4471",
-        "~/Documents/kv37.py, a Python file whose comment converts Fahrenheit to Celsius, code TC9052"
+        "Markdown file ~/Documents/zq81.md: \"# Packing list K7Q4 - tent - sleeping bag - a torch for the camping trip\"",
+        "Python file ~/Documents/xv52.py with comment \"# Convert a temperature from Fahrenheit to Celsius P3M9\" and a f_to_c function"
       ],
       "steps": [
         {
@@ -60,7 +64,7 @@
           "file": "02-markdown-and-code-are-read-as-text/step-01.png"
         },
         {
-          "action": "type “# Packing list PK4471\n\n- tent\n- sleepin…” into “Contents”",
+          "action": "type “# Packing list K7Q4\n- tent\n- sleeping b…” into “Contents”",
           "file": "02-markdown-and-code-are-read-as-text/step-02.png"
         },
         {
@@ -68,7 +72,7 @@
           "file": "02-markdown-and-code-are-read-as-text/step-03.png"
         },
         {
-          "action": "type “Documents/kv37.py” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/xv52.py” into “Path in the home folder, such as Docume…”",
           "file": "02-markdown-and-code-are-read-as-text/step-04.png"
         },
         {
@@ -80,24 +84,20 @@
           "file": "02-markdown-and-code-are-read-as-text/step-06.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "wait 1.5 s",
           "file": "02-markdown-and-code-are-read-as-text/step-07.png"
         },
         {
-          "action": "wait 4 s",
+          "action": "wait 5 s",
           "file": "02-markdown-and-code-are-read-as-text/step-08.png"
         },
         {
-          "action": "type “what to bring when camping” into “Search files by meaning”",
+          "action": "wait 2 s",
           "file": "02-markdown-and-code-are-read-as-text/step-09.png"
         },
         {
-          "action": "type “temperature conversion” into “Search files by meaning”",
+          "action": "wait 2 s",
           "file": "02-markdown-and-code-are-read-as-text/step-10.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "02-markdown-and-code-are-read-as-text/step-11.png"
         }
       ]
     },
@@ -107,20 +107,20 @@
       "file": "03-a-web-page-is-read-without-its-markup/final.png",
       "doc": "03-a-web-page-is-read-without-its-markup/README.md",
       "ok": true,
-      "why": "Searching \"jellyfish at the aquarium\" lists zx41.html (1 result, 0.79) with the passage \"Aquarium visit AQV-5813 The jellyfish tank glows blue in the dark.\" under its name. The same text appears under \"Why it matched\" and in the Preview. Neither \"crimson\" nor \"trackingPixel\" appears anywhere in the Valafind window: not in the list, the details or the preview. They appear only in the desktop tool's Contents box, outside the app, where the file was written.",
+      "why": "After the search \"jellyfish at the aquarium\", the launcher lists page-x91.html (1 result) with the passage \"Visit Aquarium visit QZ47 The jellyfish tank glows blue in the dark.\" The same text appears under \"Why it matched\" and in the Preview. Neither \"crimson\" nor \"trackingPixel\" appears anywhere in the Valafind window. The style, script and comment are left out.",
       "data": [
-        "typed “Documents/zx41.html” into “Path in the home folder, such as Docume…”",
-        "typed “<html><head><style>body { color: crimso…” into “Contents”",
+        "typed “Documents/page-x91.html” into “Path in the home folder, such as Docume…”",
+        "typed “<!DOCTYPE html><html><head><title>Visit…” into “Contents”",
         "typed “jellyfish at the aquarium” into “Search files by meaning”",
-        "a web page ~/Documents/zx41.html with a style \"body { color: crimson; }\", a script \"var trackingPixel = 1;\", the heading \"Aquarium visit AQV-5813\" and the paragraph \"The jellyfish tank glows blue in the dark.\""
+        "~/Documents/page-x91.html: a web page with the title \"Visit\", a style \"color: crimson\", a script \"var trackingPixel = 1;\", a comment, the heading \"Aquarium visit QZ47\" and the paragraph \"The jellyfish tank glows blue in the dark.\""
       ],
       "steps": [
         {
-          "action": "type “Documents/zx41.html” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/page-x91.html” into “Path in the home folder, such as Docume…”",
           "file": "03-a-web-page-is-read-without-its-markup/step-01.png"
         },
         {
-          "action": "type “<html><head><style>body { color: crimso…” into “Contents”",
+          "action": "type “<!DOCTYPE html><html><head><title>Visit…” into “Contents”",
           "file": "03-a-web-page-is-read-without-its-markup/step-02.png"
         },
         {
@@ -132,112 +132,90 @@
           "file": "03-a-web-page-is-read-without-its-markup/step-04.png"
         },
         {
-          "action": "1 s after type “jellyfish at the aquarium” into “Search files by meaning”",
-          "file": "03-a-web-page-is-read-without-its-markup/step-05.png",
-          "watched": true
+          "action": "wait 5 s",
+          "file": "03-a-web-page-is-read-without-its-markup/step-05.png"
         },
         {
-          "action": "2 s after type “jellyfish at the aquarium” into “Search files by meaning”",
-          "file": "03-a-web-page-is-read-without-its-markup/step-06.png",
-          "watched": true
+          "action": "type “jellyfish at the aquarium” into “Search files by meaning”",
+          "file": "03-a-web-page-is-read-without-its-markup/step-06.png"
         },
         {
-          "action": "3.1 s after type “jellyfish at the aquarium” into “Search files by meaning”",
-          "file": "03-a-web-page-is-read-without-its-markup/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after type “jellyfish at the aquarium” into “Search files by meaning”",
-          "file": "03-a-web-page-is-read-without-its-markup/step-08.png",
-          "watched": true
+          "action": "wait 10 s",
+          "file": "03-a-web-page-is-read-without-its-markup/step-07.png"
         }
       ]
     },
     {
       "test": "only the first part of a long document is searched",
-      "dir": "04-only-the-first-part-of-a-long-document-is-searched",
-      "file": "04-only-the-first-part-of-a-long-document-is-searched/final.png",
-      "doc": "04-only-the-first-part-of-a-long-document-is-searched/README.md",
+      "dir": "04-only-the-first-part-of-a-long-document-i",
+      "file": "04-only-the-first-part-of-a-long-document-i/final.png",
+      "doc": "04-only-the-first-part-of-a-long-document-i/README.md",
       "ok": true,
-      "why": "After indexing finished (footer \"Up to date\"), searching \"an astronaut repairing a solar panel\" lists qrv-0193.txt (0.56). Its passage in the list and under \"Why it matched\" is only \"Plain filler words follow here…\", and the preview is filler cut off with \"…\". The ending's code ZX4471 appears nowhere in the launcher.",
+      "why": "I saved ~/Documents/zq-77k.txt: 40,000 characters of filler, then the ending sentence with mission code ZX4471. The footer read \"Up to date\" before I searched \"an astronaut repairing a solar panel\". The search found zq-77k.txt (score 0.54). The list's passage and \"Why it matched\" show only \"Plain filler words follow here…\". The preview is also filler and ends cut off with \"…\". \"ZX4471\" is not shown anywhere on screen or in the page's text.",
       "data": [
         "chose “Save a long text file” in “Tool to run”",
-        "typed “Documents/qrv-0193.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Documents/zq-77k.txt” into “Path in the home folder, such as Docume…”",
         "typed “40000” into “Characters of filler before the ending,…”",
         "typed “The astronaut floated outside the space…” into “The ending, a sentence”",
         "typed “an astronaut repairing a solar panel” into “Search files by meaning”",
-        "~/Documents/qrv-0193.txt: 40,000 characters of filler ending \"The astronaut floated outside the space station to repair a solar panel, mission ZX4471.\" (40,090 characters)"
+        "~/Documents/zq-77k.txt: 40,000 characters of filler ending \"The astronaut floated outside the space station to repair a solar panel, mission ZX4471.\""
       ],
       "steps": [
         {
           "action": "choose “Save a long text file” in “Tool to run”",
-          "file": "04-only-the-first-part-of-a-long-document-is-searched/step-01.png"
+          "file": "04-only-the-first-part-of-a-long-document-i/step-01.png"
         },
         {
-          "action": "type “Documents/qrv-0193.txt” into “Path in the home folder, such as Docume…”",
-          "file": "04-only-the-first-part-of-a-long-document-is-searched/step-02.png"
+          "action": "type “Documents/zq-77k.txt” into “Path in the home folder, such as Docume…”",
+          "file": "04-only-the-first-part-of-a-long-document-i/step-02.png"
         },
         {
           "action": "type “40000” into “Characters of filler before the ending,…”",
-          "file": "04-only-the-first-part-of-a-long-document-is-searched/step-03.png"
+          "file": "04-only-the-first-part-of-a-long-document-i/step-03.png"
         },
         {
           "action": "type “The astronaut floated outside the space…” into “The ending, a sentence”",
-          "file": "04-only-the-first-part-of-a-long-document-is-searched/step-04.png"
+          "file": "04-only-the-first-part-of-a-long-document-i/step-04.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "04-only-the-first-part-of-a-long-document-is-searched/step-05.png"
+          "file": "04-only-the-first-part-of-a-long-document-i/step-05.png"
         },
         {
-          "action": "1 s after click “Run tool”",
-          "file": "04-only-the-first-part-of-a-long-document-is-searched/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Run tool”",
-          "file": "04-only-the-first-part-of-a-long-document-is-searched/step-07.png",
-          "watched": true
+          "action": "wait 3 s",
+          "file": "04-only-the-first-part-of-a-long-document-i/step-06.png"
         },
         {
           "action": "wait 5 s",
-          "file": "04-only-the-first-part-of-a-long-document-is-searched/step-08.png",
-          "watched": true
+          "file": "04-only-the-first-part-of-a-long-document-i/step-07.png"
         },
         {
           "action": "wait 5 s",
-          "file": "04-only-the-first-part-of-a-long-document-is-searched/step-09.png"
+          "file": "04-only-the-first-part-of-a-long-document-i/step-08.png"
         },
         {
-          "action": "wait 5 s",
-          "file": "04-only-the-first-part-of-a-long-document-is-searched/step-10.png"
+          "action": "wait 8 s",
+          "file": "04-only-the-first-part-of-a-long-document-i/step-09.png"
         },
         {
           "action": "wait 10 s",
-          "file": "04-only-the-first-part-of-a-long-document-is-searched/step-11.png"
+          "file": "04-only-the-first-part-of-a-long-document-i/step-10.png"
         },
         {
           "action": "wait 15 s",
-          "file": "04-only-the-first-part-of-a-long-document-is-searched/step-12.png"
+          "file": "04-only-the-first-part-of-a-long-document-i/step-11.png"
         },
         {
           "action": "type “an astronaut repairing a solar panel” into “Search files by meaning”",
-          "file": "04-only-the-first-part-of-a-long-document-is-searched/step-13.png"
+          "file": "04-only-the-first-part-of-a-long-document-i/step-12.png"
         },
         {
-          "action": "1 s after type “an astronaut repairing a solar panel” into “Search files by meaning”",
-          "file": "04-only-the-first-part-of-a-long-document-is-searched/step-14.png",
-          "watched": true
+          "action": "wait 3 s",
+          "file": "04-only-the-first-part-of-a-long-document-i/step-13.png"
         },
         {
-          "action": "2 s after type “an astronaut repairing a solar panel” into “Search files by meaning”",
-          "file": "04-only-the-first-part-of-a-long-document-is-searched/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "press End",
-          "file": "04-only-the-first-part-of-a-long-document-is-searched/step-16.png",
-          "watched": true
+          "action": "press Tab on “Search files by meaning”",
+          "file": "04-only-the-first-part-of-a-long-document-i/step-14.png"
         }
       ]
     }

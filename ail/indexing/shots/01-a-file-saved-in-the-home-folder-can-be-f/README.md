@@ -1,6 +1,6 @@
 # Indexing · a file saved in the home folder can be found by meaning, one in a skipped folder cannot
 
-✅ **Holds.** With the footer reading "Up to date" and "breakfast with syrup" in the search box, the launcher shows "1 result · 634 ms". The only result is pancakes.txt in "~/Recipes · Today 11:14" (match 0.72). The copy in code/app/node_modules does not appear.
+✅ **Holds.** With the footer reading "Up to date", the search "breakfast with syrup" shows "1 result · 1088 ms". The only match is pancakes.txt in ~/Recipes (match 0.72); the copy in code/app/node_modules does not appear.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,7 +21,8 @@ Then there is "1 result", pancakes.txt in ~/Recipes
 - typed “Pancakes: mix flour, eggs and milk, the…” into “Contents”
 - typed “code/app/node_modules/pancakes.txt” into “Path in the home folder, such as Docume…”
 - typed “breakfast with syrup” into “Search files by meaning”
-- ~/Recipes/pancakes.txt and ~/code/app/node_modules/pancakes.txt, both reading "Pancakes: mix flour, eggs and milk, then fry them in butter and serve with maple syrup."
+- ~/Recipes/pancakes.txt saved, reading "Pancakes: mix flour, eggs and milk, then fry them in butter and serve with maple syrup."
+- ~/code/app/node_modules/pancakes.txt saved with the same contents
 
 **Steps** (7)
 

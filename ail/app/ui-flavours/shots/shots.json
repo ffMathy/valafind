@@ -7,10 +7,10 @@
       "file": "01-the-windows-design/final.png",
       "doc": "01-the-windows-design/README.md",
       "ok": true,
-      "why": "After restarting Valafind with VALAFIND_UI=windows, opening the launcher from the tray shows a wide bar in the upper part of the screen. It has a blue tile with the magnifier, the placeholder \"Search files by meaning\" and a gear (\"Valafind settings\"). Under the search line's blue underline sit the filter chips (All, Documents, PDFs, Spreadsheets, Slides, Mail, Code, Images) and \"Any time\". The foot shows keycaps for ↑↓ \"Navigate\", ↵ \"Open\", Ctrl ↵ \"Show in folder\" and Tab \"Preview\", and \"Up to date\" on the right.",
+      "why": "After restarting Valafind with VALAFIND_UI=windows (status: \"restarting Valafind VALAFIND_UI=windows\"), I clicked the tray icon to open the launcher for the first time. A wide bar sits in the upper part of the screen. On its search line are a blue tile with the magnifier, the \"Search files by meaning\" placeholder and a gear (\"Valafind settings\"). Under the search line are the filter chips (All, Documents, PDFs, Spreadsheets, Slides, Mail, Code, Images) and \"Any time\". The foot shows keycaps ↑ ↓ \"Navigate\", ↵ \"Open\", Ctrl ↵ \"Show in folder\" and Tab \"Preview\", with \"Up to date\" on the right.",
       "data": [
         "chose “Run Valafind from a terminal” in “Tool to run”",
-        "chose “Restart Valafind” in “Tool to run”",
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
         "typed “with the Windows design” into “How it starts: as normal, without the m…”"
       ],
       "steps": [
@@ -19,7 +19,7 @@
           "file": "01-the-windows-design/step-01.png"
         },
         {
-          "action": "choose “Restart Valafind” in “Tool to run”",
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
           "file": "01-the-windows-design/step-02.png"
         },
         {
@@ -35,12 +35,8 @@
           "file": "01-the-windows-design/step-05.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "wait 1.5 s",
           "file": "01-the-windows-design/step-06.png"
-        },
-        {
-          "action": "wait 2 s",
-          "file": "01-the-windows-design/step-07.png"
         }
       ]
     },
@@ -50,10 +46,10 @@
       "file": "02-the-mac-design/final.png",
       "doc": "02-the-mac-design/README.md",
       "ok": true,
-      "why": "After restarting Valafind with the Mac design, the shortcut opened the launcher. It is a rounded floating panel near the top of the screen. It shows a large \"Describe what you are looking for\" search line with the filter chips under it: All in blue, then Documents, PDFs, Spreadsheets, Slides, Mail, Code, Images, plus \"Any time\". The welcome reads \"Summon Valafind from anywhere with ⌃⌥Space.\" and the foot shows a \"⌃⌥Space\" keycap. The foot has \"Up to date\" on the left and \"↑↓ Navigate\", \"↵ Open\" and \"⌘↵ Reveal\" on the right.",
+      "why": "After restarting with the Mac design and tapping Ctrl+Alt+Space, the launcher opened as a rounded floating panel near the top. It shows a large \"Describe what you are looking for\" with the filter chips (All in blue, Documents, PDFs… Images) and \"Any time\" under it. The welcome reads \"Summon Valafind from anywhere with ⌃⌥Space.\" and the foot has a \"⌃⌥Space\" keycap. The foot shows \"Up to date\" on the left and \"↑↓ Navigate\", \"↵ Open\", \"⌘↵ Reveal\" on the right.",
       "data": [
         "chose “Run Valafind from a terminal” in “Tool to run”",
-        "chose “Restart Valafind” in “Tool to run”",
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
         "typed “with the Mac design” into “How it starts: as normal, without the m…”",
         "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”"
       ],
@@ -63,7 +59,7 @@
           "file": "02-the-mac-design/step-01.png"
         },
         {
-          "action": "choose “Restart Valafind” in “Tool to run”",
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
           "file": "02-the-mac-design/step-02.png"
         },
         {
@@ -87,8 +83,24 @@
           "file": "02-the-mac-design/step-07.png"
         },
         {
-          "action": "wait 2 s",
-          "file": "02-the-mac-design/step-08.png"
+          "action": "0.5 s after click “Tap”",
+          "file": "02-the-mac-design/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Tap”",
+          "file": "02-the-mac-design/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Tap”",
+          "file": "02-the-mac-design/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Tap”",
+          "file": "02-the-mac-design/step-11.png",
+          "watched": true
         }
       ]
     },
@@ -98,7 +110,25 @@
       "file": "03-the-linux-design/final.png",
       "doc": "03-the-linux-design/README.md",
       "ok": true,
-      "why": "The launcher opened at start in the GNOME-style design, filling most of the desktop. Its grey header bar holds a settings button (\"Index status and preferences\"), the search entry in the middle with a \"Ctrl+Alt+Space\" badge, a menu button (\"Main menu\") and a round \"Close\" button. \"Best matches by meaning\" heads the white results card. The filter pills (All … Images) and \"Any time\" sit at the bottom. The foot shows \"Up to date\", \"↑↓ navigate\", \"↵ open\", \"Ctrl+↵ show in Files\" and \"Tab preview\", all in lower case."
+      "why": "After restarting without VALAFIND_UI, the launcher shows a GNOME-style window filling most of the desktop. Its grey header bar has a settings button (\"Index status and preferences\") on the left. The search entry sits in the middle with a \"Ctrl+Alt+Space\" badge, followed by a menu button (\"Main menu\") and a round close button. \"Best matches by meaning\" heads the results card, and the filter pills (All…Images, \"Any time\") sit at the bottom. The foot shows \"Up to date\" and \"↑↓ navigate\", \"↵ open\", \"Ctrl+↵ show in Files\", \"Tab preview\", all in lower case.",
+      "data": [
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
+        "typed “as normal” into “How it starts: as normal, without the m…”"
+      ],
+      "steps": [
+        {
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
+          "file": "03-the-linux-design/step-01.png"
+        },
+        {
+          "action": "type “as normal” into “How it starts: as normal, without the m…”",
+          "file": "03-the-linux-design/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-the-linux-design/step-03.png"
+        }
+      ]
     }
   ]
 }

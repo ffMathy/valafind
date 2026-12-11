@@ -3,359 +3,269 @@
   "shots": [
     {
       "test": "the meters mark the targets of the default limits",
-      "dir": "01-the-meters-mark-the-targets-of-the-default-limits",
-      "file": "01-the-meters-mark-the-targets-of-the-default-limits/final.png",
-      "doc": "01-the-meters-mark-the-targets-of-the-default-limits/README.md",
+      "dir": "01-the-meters-mark-the-targets-of-the-defau",
+      "file": "01-the-meters-mark-the-targets-of-the-defau/final.png",
+      "doc": "01-the-meters-mark-the-targets-of-the-defau/README.md",
       "ok": true,
-      "why": "Settings showed the starting limits of 30 % processor and 25 % disk busy (I cancelled without changing them). After saving 300 notes in PaceNotes, the launcher's index panel shows indexing under way (\"19 of 21 · indexing\"). Pointing at the CPU progress bar showed a tooltip reading \"Target 27%\". Pointing at the Disk progress bar now shows a tooltip reading \"Target 22%\".",
+      "why": "The Settings limits were 30 % CPU and 25 % disk, and 300 new notes were saved, so indexing was under way with the launcher's index panel showing \"Indexing in the background\". Pointing at the CPU progress bar showed a tooltip \"Target 27%\". Pointing at the Disk progress bar now shows a tooltip \"Target 22%\".",
       "data": [
         "chose “Save many text files” in “Tool to run”",
-        "typed “PaceNotes” into “Folder in the home folder, such as Notes”",
+        "typed “PacingNotes” into “Folder in the home folder, such as Notes”",
         "typed “300” into “How many, such as 200”",
         "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-        "300 text notes saved in the home folder's PaceNotes folder to start indexing"
+        "300 new text files saved in ~/PacingNotes to start indexing"
       ],
       "steps": [
         {
           "action": "choose “Save many text files” in “Tool to run”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-01.png"
+          "file": "01-the-meters-mark-the-targets-of-the-defau/step-01.png"
         },
         {
-          "action": "type “PaceNotes” into “Folder in the home folder, such as Notes”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-02.png"
+          "action": "type “PacingNotes” into “Folder in the home folder, such as Notes”",
+          "file": "01-the-meters-mark-the-targets-of-the-defau/step-02.png"
         },
         {
           "action": "type “300” into “How many, such as 200”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-03.png"
+          "file": "01-the-meters-mark-the-targets-of-the-defau/step-03.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-04.png"
+          "file": "01-the-meters-mark-the-targets-of-the-defau/step-04.png"
         },
         {
-          "action": "click “Index status and preferences”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-05.png"
-        },
-        {
-          "action": "hover over “CPU”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-06.png"
+          "action": "click “Cancel”",
+          "file": "01-the-meters-mark-the-targets-of-the-defau/step-05.png"
         },
         {
           "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-07.png"
+          "file": "01-the-meters-mark-the-targets-of-the-defau/step-06.png"
         },
         {
           "action": "click “Tap”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-08.png"
+          "file": "01-the-meters-mark-the-targets-of-the-defau/step-07.png"
         },
         {
           "action": "wait 1.5 s",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-09.png"
+          "file": "01-the-meters-mark-the-targets-of-the-defau/step-08.png"
         },
         {
           "action": "hover over “CPU”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-10.png"
+          "file": "01-the-meters-mark-the-targets-of-the-defau/step-09.png"
         },
         {
           "action": "hover over “CPU”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-11.png"
-        },
-        {
-          "action": "0.5 s after hover over “CPU”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after hover over “CPU”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after hover over “CPU”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after hover over “CPU”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after hover over “CPU”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-16.png",
-          "watched": true
+          "file": "01-the-meters-mark-the-targets-of-the-defau/step-10.png"
         },
         {
           "action": "hover over “Disk”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-17.png"
+          "file": "01-the-meters-mark-the-targets-of-the-defau/step-11.png"
         },
         {
-          "action": "0.6 s after hover over “Disk”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after hover over “Disk”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after hover over “Disk”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after hover over “Disk”",
-          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-21.png",
-          "watched": true
+          "action": "hover over “Disk”",
+          "file": "01-the-meters-mark-the-targets-of-the-defau/step-12.png"
         }
       ]
     },
     {
       "test": "a higher processor limit moves the CPU target",
-      "dir": "02-a-higher-processor-limit-moves-the-cpu-target",
-      "file": "02-a-higher-processor-limit-moves-the-cpu-target/final.png",
-      "doc": "02-a-higher-processor-limit-moves-the-cpu-target/README.md",
+      "dir": "02-a-higher-processor-limit-moves-the-cpu-t",
+      "file": "02-a-higher-processor-limit-moves-the-cpu-t/final.png",
+      "doc": "02-a-higher-processor-limit-moves-the-cpu-t/README.md",
       "ok": false,
       "why": "not decided after 30 actions",
+      "data": [
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
+        "typed “as on its first start” into “How it starts: as normal, without the m…”"
+      ],
       "steps": [
         {
           "action": "click “Index status and preferences”",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-01.png"
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-01.png"
         },
         {
           "action": "click “Preferences”",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-02.png"
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-02.png"
         },
         {
-          "action": "click “Index status and preferences”",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-03.png"
+          "action": "click “Main menu”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-03.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-04.png"
+        },
+        {
+          "action": "click “Preferences”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-05.png"
         },
         {
           "action": "press ArrowRight on “Maximum CPU percent”",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-04.png"
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-06.png"
         },
         {
           "action": "press ArrowRight on “Maximum CPU percent”",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-05.png"
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-07.png"
         },
         {
           "action": "press ArrowRight on “Maximum CPU percent”",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-06.png"
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-08.png"
+        },
+        {
+          "action": "press ArrowRight on “Maximum CPU percent”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-09.png"
         },
         {
           "action": "click “Save”",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-07.png"
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-10.png"
         },
         {
           "action": "press ArrowLeft on “Maximum CPU percent”",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-08.png"
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-11.png"
         },
         {
-          "action": "wait 1 s",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-09.png"
+          "action": "click “Tray icon”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-12.png"
         },
         {
           "action": "click “Index status and preferences”",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-10.png"
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-13.png"
         },
         {
           "action": "press ArrowLeft on “Maximum CPU percent”",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-11.png"
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-14.png"
         },
         {
           "action": "click “Save”",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-12.png"
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-15.png"
         },
         {
           "action": "press ArrowRight on “Maximum CPU percent”",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-13.png"
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-16.png"
         },
         {
-          "action": "wait 1 s",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-14.png"
+          "action": "click “Tray icon”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-17.png"
         },
         {
-          "action": "click “Index status and preferences”",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-15.png"
+          "action": "click “Tray icon”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-18.png"
         },
         {
-          "action": "press ArrowRight on “Maximum CPU percent”",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-16.png"
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-19.png"
         },
         {
-          "action": "click “Save”",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-17.png"
+          "action": "type “as on its first start” into “How it starts: as normal, without the m…”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-20.png"
         },
         {
-          "action": "press ArrowLeft on “Maximum CPU percent”",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-18.png"
+          "action": "click “Run tool”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-21.png"
         },
         {
-          "action": "wait 1 s",
-          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-19.png"
+          "action": "wait 3 s",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-22.png"
         }
       ]
     },
     {
       "test": "pausing from the launcher's menu holds new files back until the user resumes",
-      "dir": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-",
-      "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/final.png",
-      "doc": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/README.md",
+      "dir": "03-pausing-from-the-launcher-s-menu-holds-n",
+      "file": "03-pausing-from-the-launcher-s-menu-holds-n/final.png",
+      "doc": "03-pausing-from-the-launcher-s-menu-holds-n/README.md",
       "ok": true,
-      "why": "After choosing \"Pause indexing\" in the launcher's menu, the banner read \"Indexing paused — … of your files are searchable\" with a \"Resume\" button, and the index panel's state read \"Paused by you\". With Paused/k7q2/held-k7q2.txt saved, searching \"apple orchard\" for more than 30 s listed no held-k7q2.txt. After pressing Resume, clearing the search box and seeing the footer read \"Up to date\", searching \"apple orchard\" lists \"held-k7q2.txt\" (~/Paused/k7q2, match 0.80, 1 result).",
+      "why": "After \"Pause indexing\" from the main menu, the banner \"Indexing paused — … of your files are searchable\" appeared with a \"Resume\" button, and the index panel read \"Paused by you\" (checked at step 4). I then saved ~/Paused/q7k3/held-q7k3.txt about an apple orchard. Searching \"apple orchard\" for about 30 s listed no held-q7k3.txt (0 results). After pressing Resume and clearing the search box, the footer read \"Up to date\". Searching \"apple orchard\" again now lists held-q7k3.txt (1 result, match 0.78).",
       "data": [
-        "typed “Paused/k7q2/held-k7q2.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Notes from the orchard: rows of apple t…” into “Contents”",
+        "typed “Paused/q7k3/held-q7k3.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Notes on our orchard of apple trees: we…” into “Contents”",
         "typed “apple orchard” into “Search files by meaning”",
-        "indexing paused from the launcher's Main menu, later resumed with the banner's Resume",
-        "~/Paused/k7q2/held-k7q2.txt: notes about an orchard of apple trees, saved while paused"
+        "a text file ~/Paused/q7k3/held-q7k3.txt about an orchard of apple trees, saved while indexing was paused"
       ],
       "steps": [
         {
           "action": "click “Main menu”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-01.png"
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-01.png"
         },
         {
           "action": "click “Pause indexing”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-02.png"
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-02.png"
         },
         {
-          "action": "click “Main menu”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-03.png"
+          "action": "type “Paused/q7k3/held-q7k3.txt” into “Path in the home folder, such as Docume…”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-03.png"
         },
         {
-          "action": "0.5 s after click “Main menu”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Main menu”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Main menu”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "click “Pause indexing”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "0.5 s after click “Pause indexing”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Pause indexing”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Pause indexing”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "type “Paused/k7q2/held-k7q2.txt” into “Path in the home folder, such as Docume…”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "type “Notes from the orchard: rows of apple t…” into “Contents”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-12.png"
+          "action": "type “Notes on our orchard of apple trees: we…” into “Contents”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-04.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-13.png"
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-05.png"
         },
         {
           "action": "type “apple orchard” into “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-14.png"
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-06.png"
         },
         {
-          "action": "4 s after type “apple orchard” into “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-15.png",
+          "action": "5.1 s after type “apple orchard” into “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-07.png",
           "watched": true
         },
         {
-          "action": "wait 24 s",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-16.png",
+          "action": "wait 22 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-08.png",
           "watched": true
         },
         {
           "action": "click “Resume”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-17.png"
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-09.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-10.png"
         },
         {
           "action": "type “” into “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-18.png"
-        },
-        {
-          "action": "1 s after type “” into “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after type “” into “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after type “” into “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "press Control+a on “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-22.png",
-          "watched": true
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-11.png"
         },
         {
           "action": "press Backspace on “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-23.png"
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-12.png"
         },
         {
-          "action": "1 s after press Backspace on “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-24.png",
-          "watched": true
+          "action": "press Control+a on “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-13.png"
         },
         {
-          "action": "2 s after press Backspace on “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-25.png",
-          "watched": true
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-14.png"
         },
         {
-          "action": "3 s after press Backspace on “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-26.png",
-          "watched": true
+          "action": "press Delete on “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-15.png"
         },
         {
           "action": "type “apple orchard” into “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-27.png",
-          "watched": true
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-16.png"
         },
         {
           "action": "1.1 s after type “apple orchard” into “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-28.png",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-17.png",
           "watched": true
         },
         {
-          "action": "2 s after type “apple orchard” into “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-29.png",
+          "action": "2.1 s after type “apple orchard” into “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-18.png",
           "watched": true
         },
         {
           "action": "3.1 s after type “apple orchard” into “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-30.png",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-19.png",
           "watched": true
         },
         {
-          "action": "4 s after type “apple orchard” into “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-31.png",
+          "action": "4.1 s after type “apple orchard” into “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-20.png",
           "watched": true
         }
       ]

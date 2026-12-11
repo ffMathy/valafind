@@ -1,6 +1,6 @@
 # PhaseTabs · the phase under way is the open tab
 
-✅ **Holds.** The launcher was opened with nothing typed after saving 300 notes. Its index panel shows the Phase 1 tab "Phase 1 · Frequently used" with a green check and "0 of 0 · done". The open tab is "Phase 2 · Home folder" with a blue "Now" pill, "77%" and the caption "7 of 9 · indexing". The line above the four stages reads "Everything else, in the same order." The screen stayed this way over 3 s of watching. Phase 2's total reads 9 rather than counting all 300 notes; the scenario only gives its numbers as an example, so I did not judge them.
+✅ **Holds.** In the launcher's index panel (nothing typed), Phase 1's tab shows a green check, "Phase 1 · Frequently used" and "0 of 0 · done". Phase 2's tab is the open one, joined to the card, and reads "Phase 2 · Home folder" with a "Now" pill, "60%" and the caption "3 of 5 · indexing". The line above the stages reads "Everything else, in the same order."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -23,7 +23,7 @@ And the line above the stages reads "Everything else, in the same order."
 - typed “300” into “How many, such as 200”
 - 300 new text notes saved in ~/Notes with the desktop tool "Save many text files"
 
-**Steps** (19)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,51 +39,42 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: type “300” into “How many, such as 200”<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “300” into “How many, such as 200”">
 
-5. after: click “Run tool”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
+5. 👁 watched, 1 s after click “Run tool”<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1 s after click “Run tool”">
 
-6. 👁 watched, 0.6 s after click “Index status and preferences”<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.6 s after click “Index status and preferences”">
+6. 👁 watched, 2 s after click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2 s after click “Run tool”">
 
-7. 👁 watched, 1.1 s after click “Index status and preferences”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.1 s after click “Index status and preferences”">
+7. 👁 watched, 3.1 s after click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3.1 s after click “Run tool”">
 
-8. 👁 watched, 1.6 s after click “Index status and preferences”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.6 s after click “Index status and preferences”">
+8. 👁 watched, wait 1 s<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, wait 1 s">
 
-9. 👁 watched, 2.1 s after click “Index status and preferences”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.1 s after click “Index status and preferences”">
+9. 👁 watched, 1.1 s after wait 1 s<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after wait 1 s">
 
-10. 👁 watched, 2.6 s after click “Index status and preferences”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.6 s after click “Index status and preferences”">
+10. 👁 watched, 2.1 s after wait 1 s<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after wait 1 s">
 
-11. 👁 watched, 3.1 s after click “Index status and preferences”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3.1 s after click “Index status and preferences”">
+11. 👁 watched, 3.1 s after wait 1 s<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3.1 s after wait 1 s">
 
-12. 👁 watched, 3.6 s after click “Index status and preferences”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 3.6 s after click “Index status and preferences”">
+12. 👁 watched, 4.1 s after wait 1 s<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 4.1 s after wait 1 s">
 
-13. 👁 watched, click “Tray icon”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, click “Tray icon”">
+13. 👁 watched, 5 s after wait 1 s<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 5 s after wait 1 s">
 
-14. 👁 watched, 0.5 s after click “Tray icon”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 0.5 s after click “Tray icon”">
+14. 👁 watched, 6.1 s after wait 1 s<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 6.1 s after wait 1 s">
 
-15. 👁 watched, 1 s after click “Tray icon”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1 s after click “Tray icon”">
+15. 👁 watched, 7.1 s after wait 1 s<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 7.1 s after wait 1 s">
 
-16. 👁 watched, 1.5 s after click “Tray icon”<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.5 s after click “Tray icon”">
+16. 👁 watched, 8.1 s after wait 1 s<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 8.1 s after wait 1 s">
 
-17. 👁 watched, 2.1 s after click “Tray icon”<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 2.1 s after click “Tray icon”">
-
-18. 👁 watched, 2.6 s after click “Tray icon”<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 2.6 s after click “Tray icon”">
-
-19. 👁 watched, 3 s after click “Tray icon”<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 3 s after click “Tray icon”">
-
-**The screen it ended on**, after: click “Index status and preferences”
+**The screen it ended on**, after: click “Run tool”
 
 <img src="final.png" width="512" alt="the phase under way is the open tab: the final screen">

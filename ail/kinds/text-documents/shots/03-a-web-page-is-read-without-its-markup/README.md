@@ -1,6 +1,6 @@
 # TextDocuments · a web page is read without its markup
 
-✅ **Holds.** Searching "jellyfish at the aquarium" lists zx41.html (1 result, 0.79) with the passage "Aquarium visit AQV-5813 The jellyfish tank glows blue in the dark." under its name. The same text appears under "Why it matched" and in the Preview. Neither "crimson" nor "trackingPixel" appears anywhere in the Valafind window: not in the list, the details or the preview. They appear only in the desktop tool's Contents box, outside the app, where the file was written.
+✅ **Holds.** After the search "jellyfish at the aquarium", the launcher lists page-x91.html (1 result) with the passage "Visit Aquarium visit QZ47 The jellyfish tank glows blue in the dark." The same text appears under "Why it matched" and in the Preview. Neither "crimson" nor "trackingPixel" appears anywhere in the Valafind window. The style, script and comment are left out.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,39 +17,36 @@ And neither "crimson" nor "trackingPixel" is shown anywhere
 
 **Test data**
 
-- typed “Documents/zx41.html” into “Path in the home folder, such as Docume…”
-- typed “&lt;html&gt;&lt;head&gt;&lt;style&gt;body { color: crimso…” into “Contents”
+- typed “Documents/page-x91.html” into “Path in the home folder, such as Docume…”
+- typed “&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;title&gt;Visit…” into “Contents”
 - typed “jellyfish at the aquarium” into “Search files by meaning”
-- a web page ~/Documents/zx41.html with a style "body { color: crimson; }", a script "var trackingPixel = 1;", the heading "Aquarium visit AQV-5813" and the paragraph "The jellyfish tank glows blue in the dark."
+- ~/Documents/page-x91.html: a web page with the title "Visit", a style "color: crimson", a script "var trackingPixel = 1;", a comment, the heading "Aquarium visit QZ47" and the paragraph "The jellyfish tank glows blue in the dark."
 
-**Steps** (8)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Documents/zx41.html” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/zx41.html” into “Path in the home folder, such as Docume…”">
+2. after: type “Documents/page-x91.html” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/page-x91.html” into “Path in the home folder, such as Docume…”">
 
-3. after: type “&lt;html&gt;&lt;head&gt;&lt;style&gt;body { color: crimso…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “&lt;html&gt;&lt;head&gt;&lt;style&gt;body { color: crimso…” into “Contents”">
+3. after: type “&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;title&gt;Visit…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;title&gt;Visit…” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. 👁 watched, 1 s after type “jellyfish at the aquarium” into “Search files by meaning”<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1 s after type “jellyfish at the aquarium” into “Search files by meaning”">
+5. after: type “jellyfish at the aquarium” into “Search files by meaning”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “jellyfish at the aquarium” into “Search files by meaning”">
 
-6. 👁 watched, 2 s after type “jellyfish at the aquarium” into “Search files by meaning”<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2 s after type “jellyfish at the aquarium” into “Search files by meaning”">
+6. after: wait 5 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 5 s">
 
-7. 👁 watched, 3.1 s after type “jellyfish at the aquarium” into “Search files by meaning”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3.1 s after type “jellyfish at the aquarium” into “Search files by meaning”">
+7. after: type “jellyfish at the aquarium” into “Search files by meaning”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “jellyfish at the aquarium” into “Search files by meaning”">
 
-8. 👁 watched, 4.1 s after type “jellyfish at the aquarium” into “Search files by meaning”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 4.1 s after type “jellyfish at the aquarium” into “Search files by meaning”">
-
-**The screen it ended on**, after: type “jellyfish at the aquarium” into “Search files by meaning”
+**The screen it ended on**, after: wait 10 s
 
 <img src="final.png" width="512" alt="a web page is read without its markup: the final screen">

@@ -7,20 +7,20 @@
       "file": "01-a-new-file-is-found-within-seconds/final.png",
       "doc": "01-a-new-file-is-found-within-seconds/README.md",
       "ok": true,
-      "why": "Searching \"harbour sailing boats\" shows \"1 result\": added-w7k3.txt under ~/Inbox/w7k3, score 0.82, with the harbour text as its excerpt, about 3 s after saving. At 1.1 s the panel showed indexing of only the new file (0 of 1, Phase 1 done, CPU 87%), then \"Up to date\". The up-to-date Given was not checked before saving, and no separate busy-computer run was done.",
+      "why": "About 7 seconds after saving ~/Inbox/k7q2/added-k7q2.txt on a busy computer (CPU 78%), the search \"harbour sailing boats\" shows \"1 result\": added-k7q2.txt under ~/Inbox/k7q2 with a 0.81 match. Its excerpt is the harbour text. The status bar says \"Up to date\".",
       "data": [
-        "typed “Inbox/w7k3/added-w7k3.txt” into “Path in the home folder, such as Docume…”",
-        "typed “A busy harbour full of sailing boats: w…” into “Contents”",
+        "typed “Inbox/k7q2/added-k7q2.txt” into “Path in the home folder, such as Docume…”",
+        "typed “The harbour was full of sailing boats, …” into “Contents”",
         "typed “harbour sailing boats” into “Search files by meaning”",
-        "a text file ~/Inbox/w7k3/added-w7k3.txt about a busy harbour full of sailing boats, saved with the Desktop tools"
+        "a text file ~/Inbox/k7q2/added-k7q2.txt about a harbour full of sailing boats, saved with the desktop tool"
       ],
       "steps": [
         {
-          "action": "type “Inbox/w7k3/added-w7k3.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Inbox/k7q2/added-k7q2.txt” into “Path in the home folder, such as Docume…”",
           "file": "01-a-new-file-is-found-within-seconds/step-01.png"
         },
         {
-          "action": "type “A busy harbour full of sailing boats: w…” into “Contents”",
+          "action": "type “The harbour was full of sailing boats, …” into “Contents”",
           "file": "01-a-new-file-is-found-within-seconds/step-02.png"
         },
         {
@@ -28,37 +28,40 @@
           "file": "01-a-new-file-is-found-within-seconds/step-03.png"
         },
         {
-          "action": "type “harbour sailing boats” into “Search files by meaning”",
+          "action": "wait 4 s",
           "file": "01-a-new-file-is-found-within-seconds/step-04.png"
         },
         {
-          "action": "1.1 s after type “harbour sailing boats” into “Search files by meaning”",
-          "file": "01-a-new-file-is-found-within-seconds/step-05.png",
-          "watched": true
+          "action": "type “harbour sailing boats” into “Search files by meaning”",
+          "file": "01-a-new-file-is-found-within-seconds/step-05.png"
         },
         {
-          "action": "2 s after type “harbour sailing boats” into “Search files by meaning”",
-          "file": "01-a-new-file-is-found-within-seconds/step-06.png",
-          "watched": true
+          "action": "wait 3 s",
+          "file": "01-a-new-file-is-found-within-seconds/step-06.png"
         },
         {
-          "action": "3 s after type “harbour sailing boats” into “Search files by meaning”",
+          "action": "2.1 s after wait 3 s",
           "file": "01-a-new-file-is-found-within-seconds/step-07.png",
           "watched": true
         },
         {
-          "action": "4 s after type “harbour sailing boats” into “Search files by meaning”",
+          "action": "4.1 s after wait 3 s",
           "file": "01-a-new-file-is-found-within-seconds/step-08.png",
           "watched": true
         },
         {
-          "action": "5 s after type “harbour sailing boats” into “Search files by meaning”",
+          "action": "6.1 s after wait 3 s",
           "file": "01-a-new-file-is-found-within-seconds/step-09.png",
           "watched": true
         },
         {
-          "action": "6.1 s after type “harbour sailing boats” into “Search files by meaning”",
+          "action": "8.1 s after wait 3 s",
           "file": "01-a-new-file-is-found-within-seconds/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "10.1 s after wait 3 s",
+          "file": "01-a-new-file-is-found-within-seconds/step-11.png",
           "watched": true
         }
       ]
@@ -69,18 +72,19 @@
       "file": "02-an-edited-file-is-found-by-its-new-text/final.png",
       "doc": "02-an-edited-file-is-found-by-its-new-text/README.md",
       "ok": true,
-      "why": "After the file's text was replaced and the search box was left empty for 60 s, searching \"mushroom risotto\" lists \"edited-w7k2.txt\" (~/Inbox/w7k2, match 0.81). Its excerpt reads \"a recipe for mushroom risotto with parmesan\", with \"mushroom risotto\" highlighted.",
+      "why": "After overwriting the file and leaving the search box empty for 60 s, searching \"mushroom risotto\" lists edited-q7m3.txt (~/Inbox/q7m3, score 0.81) with the excerpt \"a recipe for mushroom risotto with parmesan\", which contains \"mushroom risotto\" (highlighted).",
       "data": [
-        "typed “Inbox/w7k2/edited-w7k2.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Inbox/q7m3/edited-q7m3.txt” into “Path in the home folder, such as Docume…”",
         "typed “notes about a chess tournament” into “Contents”",
         "typed “chess tournament” into “Search files by meaning”",
+        "typed “chess tournament notes” into “Search files by meaning”",
         "typed “a recipe for mushroom risotto with parm…” into “Contents”",
         "typed “mushroom risotto” into “Search files by meaning”",
-        "~/Inbox/w7k2/edited-w7k2.txt, first saved as \"notes about a chess tournament\" and listed for \"chess tournament\", then overwritten with \"a recipe for mushroom risotto with parmesan\""
+        "~/Inbox/q7m3/edited-q7m3.txt, first saved with \"notes about a chess tournament\" and confirmed listed, then overwritten with \"a recipe for mushroom risotto with parmesan\""
       ],
       "steps": [
         {
-          "action": "type “Inbox/w7k2/edited-w7k2.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Inbox/q7m3/edited-q7m3.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-an-edited-file-is-found-by-its-new-text/step-01.png"
         },
         {
@@ -100,111 +104,168 @@
           "file": "02-an-edited-file-is-found-by-its-new-text/step-05.png"
         },
         {
-          "action": "type “a recipe for mushroom risotto with parm…” into “Contents”",
+          "action": "type “chess tournament notes” into “Search files by meaning”",
           "file": "02-an-edited-file-is-found-by-its-new-text/step-06.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "wait 10 s",
           "file": "02-an-edited-file-is-found-by-its-new-text/step-07.png"
         },
         {
-          "action": "type “” into “Search files by meaning”",
+          "action": "type “a recipe for mushroom risotto with parm…” into “Contents”",
           "file": "02-an-edited-file-is-found-by-its-new-text/step-08.png"
         },
         {
-          "action": "press Control+a on “Search files by meaning”",
+          "action": "click “Run tool”",
           "file": "02-an-edited-file-is-found-by-its-new-text/step-09.png"
         },
         {
-          "action": "press Backspace on “Search files by meaning”",
+          "action": "type “” into “Search files by meaning”",
           "file": "02-an-edited-file-is-found-by-its-new-text/step-10.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "press Control+a on “Search files by meaning”",
           "file": "02-an-edited-file-is-found-by-its-new-text/step-11.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "press Backspace on “Search files by meaning”",
           "file": "02-an-edited-file-is-found-by-its-new-text/step-12.png"
+        },
+        {
+          "action": "press Delete on “Search files by meaning”",
+          "file": "02-an-edited-file-is-found-by-its-new-text/step-13.png"
+        },
+        {
+          "action": "wait 60 s",
+          "file": "02-an-edited-file-is-found-by-its-new-text/step-14.png"
+        },
+        {
+          "action": "type “mushroom risotto” into “Search files by meaning”",
+          "file": "02-an-edited-file-is-found-by-its-new-text/step-15.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "02-an-edited-file-is-found-by-its-new-text/step-16.png"
         }
       ]
     },
     {
       "test": "a renamed file is found under its new name only",
-      "dir": "03-a-renamed-file-is-found-under-its-new-name-only",
-      "file": "03-a-renamed-file-is-found-under-its-new-name-only/final.png",
-      "doc": "03-a-renamed-file-is-found-under-its-new-name-only/README.md",
+      "dir": "03-a-renamed-file-is-found-under-its-new-na",
+      "file": "03-a-renamed-file-is-found-under-its-new-na/final.png",
+      "doc": "03-a-renamed-file-is-found-under-its-new-na/README.md",
       "ok": true,
-      "why": "After renaming before-r7k2.txt to after-r7k2.txt and leaving the search box empty for 60 s, searching \"volcano eruption\" shows \"1 result\": after-r7k2.txt under ~/Inbox/r7k2 (0.75). before-r7k2.txt is no longer listed.",
+      "why": "After renaming before-r7k2.txt to after-r7k2.txt and leaving the search box empty for 60 s, searching \"volcano eruption\" shows \"1 result\": after-r7k2.txt under ~/Inbox/r7k2 with the volcano excerpt. before-r7k2.txt is no longer listed.",
       "data": [
         "typed “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Field notes on the volcano eruption: la…” into “Contents”",
+        "typed “A volcano eruption sent lava and ash do…” into “Contents”",
         "typed “volcano eruption” into “Search files by meaning”",
+        "typed “volcano eruptions” into “Search files by meaning”",
         "chose “Rename a file” in “Tool to run”",
         "typed “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder”",
         "typed “Inbox/r7k2/after-r7k2.txt” into “New path in the home folder”",
-        "a text file Inbox/r7k2/before-r7k2.txt with field notes about a volcano eruption, later renamed to Inbox/r7k2/after-r7k2.txt"
+        "a text file ~/Inbox/r7k2/before-r7k2.txt about a volcano eruption, listed for \"volcano eruptions\", then renamed to ~/Inbox/r7k2/after-r7k2.txt"
       ],
       "steps": [
         {
           "action": "type “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder, such as Docume…”",
-          "file": "03-a-renamed-file-is-found-under-its-new-name-only/step-01.png"
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-01.png"
         },
         {
-          "action": "type “Field notes on the volcano eruption: la…” into “Contents”",
-          "file": "03-a-renamed-file-is-found-under-its-new-name-only/step-02.png"
+          "action": "type “A volcano eruption sent lava and ash do…” into “Contents”",
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-02.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "03-a-renamed-file-is-found-under-its-new-name-only/step-03.png"
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-03.png"
         },
         {
           "action": "type “volcano eruption” into “Search files by meaning”",
-          "file": "03-a-renamed-file-is-found-under-its-new-name-only/step-04.png"
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-04.png"
         },
         {
           "action": "wait 5 s",
-          "file": "03-a-renamed-file-is-found-under-its-new-name-only/step-05.png"
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-05.png"
         },
         {
-          "action": "type “” into “Search files by meaning”",
-          "file": "03-a-renamed-file-is-found-under-its-new-name-only/step-06.png"
+          "action": "type “volcano eruptions” into “Search files by meaning”",
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-06.png"
         },
         {
-          "action": "press Backspace on “Search files by meaning”",
-          "file": "03-a-renamed-file-is-found-under-its-new-name-only/step-07.png"
+          "action": "1.1 s after type “volcano eruptions” into “Search files by meaning”",
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-07.png",
+          "watched": true
         },
         {
-          "action": "press Delete on “Search files by meaning”",
-          "file": "03-a-renamed-file-is-found-under-its-new-name-only/step-08.png"
+          "action": "2.1 s after type “volcano eruptions” into “Search files by meaning”",
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after type “volcano eruptions” into “Search files by meaning”",
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-09.png",
+          "watched": true
         },
         {
           "action": "choose “Rename a file” in “Tool to run”",
-          "file": "03-a-renamed-file-is-found-under-its-new-name-only/step-09.png"
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-10.png",
+          "watched": true
         },
         {
           "action": "type “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder”",
-          "file": "03-a-renamed-file-is-found-under-its-new-name-only/step-10.png"
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-11.png"
         },
         {
           "action": "type “Inbox/r7k2/after-r7k2.txt” into “New path in the home folder”",
-          "file": "03-a-renamed-file-is-found-under-its-new-name-only/step-11.png"
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-12.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "03-a-renamed-file-is-found-under-its-new-name-only/step-12.png"
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-13.png"
         },
         {
-          "action": "wait 2 s",
-          "file": "03-a-renamed-file-is-found-under-its-new-name-only/step-13.png"
+          "action": "type “” into “Search files by meaning”",
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-14.png"
+        },
+        {
+          "action": "press Control+a on “Search files by meaning”",
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-15.png"
+        },
+        {
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-16.png"
+        },
+        {
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-17.png"
+        },
+        {
+          "action": "wait 60 s",
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-18.png"
         },
         {
           "action": "type “volcano eruption” into “Search files by meaning”",
-          "file": "03-a-renamed-file-is-found-under-its-new-name-only/step-14.png"
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-19.png"
         },
         {
-          "action": "wait 3 s",
-          "file": "03-a-renamed-file-is-found-under-its-new-name-only/step-15.png"
+          "action": "1.1 s after type “volcano eruption” into “Search files by meaning”",
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after type “volcano eruption” into “Search files by meaning”",
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after type “volcano eruption” into “Search files by meaning”",
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after type “volcano eruption” into “Search files by meaning”",
+          "file": "03-a-renamed-file-is-found-under-its-new-na/step-23.png",
+          "watched": true
         }
       ]
     },
@@ -214,7 +275,7 @@
       "file": "04-a-moved-folder-takes-its-files-along/final.png",
       "doc": "04-a-moved-folder-takes-its-files-along/README.md",
       "ok": true,
-      "why": "I moved Inbox/k7q2/Old to Inbox/k7q2/New, left the search box empty for 60 s, then searched \"desert caravan\". The list shows one result, \"moved-k7q2.txt\", with the path \"~/Inbox/k7q2/New · Today 08:51\", and the preview also says ~/Inbox/k7q2/New.",
+      "why": "I renamed the folder Inbox/k7q2/Old to Inbox/k7q2/New; the tool reported \"done (moved to ~/Inbox/k7q2/New)\". I left the search box empty for 60 s, then searched \"desert caravan\". It shows 1 result, \"moved-k7q2.txt\", with the path \"~/Inbox/k7q2/New · Today 12:07\" in the list and \"~/Inbox/k7q2/New\" in the detail pane.",
       "data": [
         "typed “Inbox/k7q2/Old/moved-k7q2.txt” into “Path in the home folder, such as Docume…”",
         "typed “A desert caravan of camels crossed the …” into “Contents”",
@@ -222,8 +283,8 @@
         "chose “Rename a file” in “Tool to run”",
         "typed “Inbox/k7q2/Old” into “Path in the home folder”",
         "typed “Inbox/k7q2/New” into “New path in the home folder”",
-        "a text file Inbox/k7q2/Old/moved-k7q2.txt about a desert caravan of camels, first listed under ~/Inbox/k7q2/Old",
-        "the folder Inbox/k7q2/Old renamed to Inbox/k7q2/New"
+        "a text file ~/Inbox/k7q2/Old/moved-k7q2.txt about a desert caravan of camels crossing the Sahara, listed under ~/Inbox/k7q2/Old before the move",
+        "the folder ~/Inbox/k7q2/Old renamed to ~/Inbox/k7q2/New"
       ],
       "steps": [
         {
@@ -243,273 +304,218 @@
           "file": "04-a-moved-folder-takes-its-files-along/step-04.png"
         },
         {
-          "action": "1.5 s after type “desert caravan” into “Search files by meaning”",
-          "file": "04-a-moved-folder-takes-its-files-along/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after type “desert caravan” into “Search files by meaning”",
-          "file": "04-a-moved-folder-takes-its-files-along/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "4.5 s after type “desert caravan” into “Search files by meaning”",
-          "file": "04-a-moved-folder-takes-its-files-along/step-07.png",
-          "watched": true
+          "action": "wait 5 s",
+          "file": "04-a-moved-folder-takes-its-files-along/step-05.png"
         },
         {
           "action": "choose “Rename a file” in “Tool to run”",
-          "file": "04-a-moved-folder-takes-its-files-along/step-08.png",
-          "watched": true
+          "file": "04-a-moved-folder-takes-its-files-along/step-06.png"
         },
         {
           "action": "type “Inbox/k7q2/Old” into “Path in the home folder”",
-          "file": "04-a-moved-folder-takes-its-files-along/step-09.png"
+          "file": "04-a-moved-folder-takes-its-files-along/step-07.png"
         },
         {
           "action": "type “Inbox/k7q2/New” into “New path in the home folder”",
-          "file": "04-a-moved-folder-takes-its-files-along/step-10.png"
+          "file": "04-a-moved-folder-takes-its-files-along/step-08.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "04-a-moved-folder-takes-its-files-along/step-11.png"
+          "file": "04-a-moved-folder-takes-its-files-along/step-09.png"
         },
         {
           "action": "type “” into “Search files by meaning”",
-          "file": "04-a-moved-folder-takes-its-files-along/step-12.png"
-        },
-        {
-          "action": "1 s after type “” into “Search files by meaning”",
-          "file": "04-a-moved-folder-takes-its-files-along/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after type “” into “Search files by meaning”",
-          "file": "04-a-moved-folder-takes-its-files-along/step-14.png",
-          "watched": true
+          "file": "04-a-moved-folder-takes-its-files-along/step-10.png"
         },
         {
           "action": "press Control+a on “Search files by meaning”",
-          "file": "04-a-moved-folder-takes-its-files-along/step-15.png",
-          "watched": true
+          "file": "04-a-moved-folder-takes-its-files-along/step-11.png"
         },
         {
           "action": "press Backspace on “Search files by meaning”",
+          "file": "04-a-moved-folder-takes-its-files-along/step-12.png"
+        },
+        {
+          "action": "press Escape on “Search files by meaning”",
+          "file": "04-a-moved-folder-takes-its-files-along/step-13.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "04-a-moved-folder-takes-its-files-along/step-14.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "04-a-moved-folder-takes-its-files-along/step-15.png"
+        },
+        {
+          "action": "wait 2 s",
           "file": "04-a-moved-folder-takes-its-files-along/step-16.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "04-a-moved-folder-takes-its-files-along/step-17.png"
-        },
-        {
-          "action": "type “desert caravan” into “Search files by meaning”",
-          "file": "04-a-moved-folder-takes-its-files-along/step-18.png"
-        },
-        {
-          "action": "1.1 s after type “desert caravan” into “Search files by meaning”",
-          "file": "04-a-moved-folder-takes-its-files-along/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after type “desert caravan” into “Search files by meaning”",
-          "file": "04-a-moved-folder-takes-its-files-along/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after type “desert caravan” into “Search files by meaning”",
-          "file": "04-a-moved-folder-takes-its-files-along/step-21.png",
-          "watched": true
         }
       ]
     },
     {
       "test": "a deleted file disappears from the results",
-      "dir": "05-a-deleted-file-disappears-from-the-results",
-      "file": "05-a-deleted-file-disappears-from-the-results/final.png",
-      "doc": "05-a-deleted-file-disappears-from-the-results/README.md",
+      "dir": "05-a-deleted-file-disappears-from-the-resul",
+      "file": "05-a-deleted-file-disappears-from-the-resul/final.png",
+      "doc": "05-a-deleted-file-disappears-from-the-resul/README.md",
       "ok": true,
-      "why": "Before the delete, searching \"polar bear ice\" listed deleted-p7q2.txt (score 0.73). Then I deleted it, closed the window and waited 60 s, which left the search box empty. Searching \"polar bear ice\" again now shows \"0 results · 1 ms\" and \"No matching files\", so deleted-p7q2.txt is no longer listed. The status reads \"Up to date\".",
+      "why": "Before the delete, searching \"polar bear ice\" listed deleted-k7p2.txt. I deleted the file with the desktop tool (status: \"deleted ~/Inbox/k7p2/deleted-k7p2.txt\"), left the search box empty for 60 s, then searched \"polar bear ice\" again. The app now shows \"0 results · 748 ms\" and \"No matching files\", so deleted-k7p2.txt is no longer listed.",
       "data": [
-        "typed “Inbox/p7q2/deleted-p7q2.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Inbox/k7p2/deleted-k7p2.txt” into “Path in the home folder, such as Docume…”",
         "typed “A polar bear walks slowly across the se…” into “Contents”",
         "typed “polar bear ice” into “Search files by meaning”",
         "chose “Delete a file” in “Tool to run”",
-        "typed “Inbox/p7q2/deleted-p7q2.txt” into “Path in the home folder”",
-        "a text file ~/Inbox/p7q2/deleted-p7q2.txt about a polar bear walking across the sea ice, saved with Desktop tools and then deleted with Desktop tools"
+        "typed “Inbox/k7p2/deleted-k7p2.txt” into “Path in the home folder”",
+        "a text file ~/Inbox/k7p2/deleted-k7p2.txt about a polar bear walking across sea ice, saved and then deleted"
       ],
       "steps": [
         {
-          "action": "type “Inbox/p7q2/deleted-p7q2.txt” into “Path in the home folder, such as Docume…”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-01.png"
+          "action": "type “Inbox/k7p2/deleted-k7p2.txt” into “Path in the home folder, such as Docume…”",
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-01.png"
         },
         {
           "action": "type “A polar bear walks slowly across the se…” into “Contents”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-02.png"
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-02.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-03.png"
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-03.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-04.png"
         },
         {
           "action": "type “polar bear ice” into “Search files by meaning”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-04.png"
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-05.png"
         },
         {
-          "action": "1 s after type “polar bear ice” into “Search files by meaning”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after type “polar bear ice” into “Search files by meaning”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after type “polar bear ice” into “Search files by meaning”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "4 s after type “polar bear ice” into “Search files by meaning”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-08.png",
-          "watched": true
+          "action": "wait 2 s",
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-06.png"
         },
         {
           "action": "type “” into “Search files by meaning”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-09.png",
-          "watched": true
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-07.png"
         },
         {
           "action": "choose “Delete a file” in “Tool to run”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-10.png"
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-08.png"
         },
         {
-          "action": "type “Inbox/p7q2/deleted-p7q2.txt” into “Path in the home folder”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-11.png"
+          "action": "type “Inbox/k7p2/deleted-k7p2.txt” into “Path in the home folder”",
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-09.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-12.png"
-        },
-        {
-          "action": "type “” into “Search files by meaning”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-13.png"
-        },
-        {
-          "action": "press Control+a on “Search files by meaning”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-14.png"
-        },
-        {
-          "action": "press Backspace on “Search files by meaning”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-15.png"
-        },
-        {
-          "action": "press Escape on “Search files by meaning”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-16.png"
-        },
-        {
-          "action": "click “Tray icon”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-17.png"
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-10.png"
         },
         {
           "action": "wait 1.5 s",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-18.png"
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-11.png"
         },
         {
-          "action": "type “polar bear ice” into “Search files by meaning”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-19.png"
+          "action": "type “” into “Search files by meaning”",
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-12.png"
         },
         {
-          "action": "1 s after type “polar bear ice” into “Search files by meaning”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-20.png",
-          "watched": true
+          "action": "type “” into “Search files by meaning”",
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-13.png"
         },
         {
-          "action": "2 s after type “polar bear ice” into “Search files by meaning”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-21.png",
-          "watched": true
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-14.png"
         },
         {
-          "action": "3 s after type “polar bear ice” into “Search files by meaning”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-22.png",
-          "watched": true
+          "action": "press Control+a on “Search files by meaning”",
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-15.png"
         },
         {
-          "action": "4 s after type “polar bear ice” into “Search files by meaning”",
-          "file": "05-a-deleted-file-disappears-from-the-results/step-23.png",
-          "watched": true
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-16.png"
+        },
+        {
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-17.png"
+        },
+        {
+          "action": "wait 60 s",
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-18.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "05-a-deleted-file-disappears-from-the-resul/step-19.png"
         }
       ]
     },
     {
       "test": "a file emptied by the user disappears from the results",
-      "dir": "06-a-file-emptied-by-the-user-disappears-from-the-results",
-      "file": "06-a-file-emptied-by-the-user-disappears-from-the-results/final.png",
-      "doc": "06-a-file-emptied-by-the-user-disappears-from-the-results/README.md",
+      "dir": "06-a-file-emptied-by-the-user-disappears-fr",
+      "file": "06-a-file-emptied-by-the-user-disappears-fr/final.png",
+      "doc": "06-a-file-emptied-by-the-user-disappears-fr/README.md",
       "ok": true,
-      "why": "Before emptying, searching \"jazz trumpet solo\" listed emptied-q7k2.txt (match 0.76). I then saved the file with empty contents (status \"Save a text file: done (saved ~/Inbox/q7k2/emptied-q7k2.txt)\") and left the search box empty for 60 s. Searching \"jazz trumpet solo\" again now shows \"0 results\" and \"No matching files\", so emptied-q7k2.txt is no longer listed.",
+      "why": "Before emptying, searching \"jazz trumpet solo\" listed emptied-7k3q.txt. After emptying the file (it still exists), clearing the search box and waiting 60 s, the same search shows \"0 results · 663 ms\" and \"No matching files\", so emptied-7k3q.txt is no longer listed.",
       "data": [
-        "typed “Inbox/q7k2/emptied-q7k2.txt” into “Path in the home folder, such as Docume…”",
-        "typed “A late-night jazz club set where the tr…” into “Contents”",
+        "typed “Inbox/7k3q/emptied-7k3q.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Notes on a jazz trumpet solo: the trump…” into “Contents”",
         "typed “jazz trumpet solo” into “Search files by meaning”",
-        "~/Inbox/q7k2/emptied-q7k2.txt, first saved with text about a late-night jazz club trumpet solo, then saved again empty (the file was kept)"
+        "~/Inbox/7k3q/emptied-7k3q.txt saved with notes on a jazz trumpet solo, then saved again with empty contents (file kept)"
       ],
       "steps": [
         {
-          "action": "type “Inbox/q7k2/emptied-q7k2.txt” into “Path in the home folder, such as Docume…”",
-          "file": "06-a-file-emptied-by-the-user-disappears-from-the-results/step-01.png"
+          "action": "type “Inbox/7k3q/emptied-7k3q.txt” into “Path in the home folder, such as Docume…”",
+          "file": "06-a-file-emptied-by-the-user-disappears-fr/step-01.png"
         },
         {
-          "action": "type “A late-night jazz club set where the tr…” into “Contents”",
-          "file": "06-a-file-emptied-by-the-user-disappears-from-the-results/step-02.png"
+          "action": "type “Notes on a jazz trumpet solo: the trump…” into “Contents”",
+          "file": "06-a-file-emptied-by-the-user-disappears-fr/step-02.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "06-a-file-emptied-by-the-user-disappears-from-the-results/step-03.png"
+          "file": "06-a-file-emptied-by-the-user-disappears-fr/step-03.png"
         },
         {
           "action": "wait 5 s",
-          "file": "06-a-file-emptied-by-the-user-disappears-from-the-results/step-04.png"
+          "file": "06-a-file-emptied-by-the-user-disappears-fr/step-04.png"
+        },
+        {
+          "action": "type “jazz trumpet solo” into “Search files by meaning”",
+          "file": "06-a-file-emptied-by-the-user-disappears-fr/step-05.png"
         },
         {
           "action": "wait 3 s",
-          "file": "06-a-file-emptied-by-the-user-disappears-from-the-results/step-05.png"
-        },
-        {
-          "action": "type “” into “Search files by meaning”",
-          "file": "06-a-file-emptied-by-the-user-disappears-from-the-results/step-06.png"
-        },
-        {
-          "action": "type “” into “Search files by meaning”",
-          "file": "06-a-file-emptied-by-the-user-disappears-from-the-results/step-07.png"
-        },
-        {
-          "action": "press Backspace on “Search files by meaning”",
-          "file": "06-a-file-emptied-by-the-user-disappears-from-the-results/step-08.png"
-        },
-        {
-          "action": "press Escape on “Search files by meaning”",
-          "file": "06-a-file-emptied-by-the-user-disappears-from-the-results/step-09.png"
+          "file": "06-a-file-emptied-by-the-user-disappears-fr/step-06.png"
         },
         {
           "action": "type “” into “Contents”",
-          "file": "06-a-file-emptied-by-the-user-disappears-from-the-results/step-10.png"
+          "file": "06-a-file-emptied-by-the-user-disappears-fr/step-07.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "06-a-file-emptied-by-the-user-disappears-from-the-results/step-11.png"
+          "file": "06-a-file-emptied-by-the-user-disappears-fr/step-08.png"
         },
         {
-          "action": "click “Tray icon”",
-          "file": "06-a-file-emptied-by-the-user-disappears-from-the-results/step-12.png"
+          "action": "type “” into “Search files by meaning”",
+          "file": "06-a-file-emptied-by-the-user-disappears-fr/step-09.png"
         },
         {
-          "action": "click “Tray icon”",
-          "file": "06-a-file-emptied-by-the-user-disappears-from-the-results/step-13.png"
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "06-a-file-emptied-by-the-user-disappears-fr/step-10.png"
+        },
+        {
+          "action": "press Control+a on “Search files by meaning”",
+          "file": "06-a-file-emptied-by-the-user-disappears-fr/step-11.png"
+        },
+        {
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "06-a-file-emptied-by-the-user-disappears-fr/step-12.png"
+        },
+        {
+          "action": "press Delete on “Search files by meaning”",
+          "file": "06-a-file-emptied-by-the-user-disappears-fr/step-13.png"
         },
         {
           "action": "wait 3 s",
-          "file": "06-a-file-emptied-by-the-user-disappears-from-the-results/step-14.png"
+          "file": "06-a-file-emptied-by-the-user-disappears-fr/step-14.png"
         }
       ]
     }

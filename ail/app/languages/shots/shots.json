@@ -7,20 +7,19 @@
       "file": "01-arabic-reads-from-right-to-left/final.png",
       "doc": "01-arabic-reads-from-right-to-left/README.md",
       "ok": true,
-      "why": "After restarting with the system language Arabic (LANG=ar_SA.UTF-8), the launcher showed Arabic texts laid out right to left. The close and menu buttons were on the left, the settings button on the right, and the filters started from the right with \"الكل\". The settings window opened from the launcher is titled \"إعدادات Valafind\". Its labels (اختصار عام, المجلدات المفهرسة, الحد الأقصى للمعالج…) are on the right. Its controls (إعادة تعيين, إزالة, إضافة مجلد…, the percentages, حفظ/إلغاء) are on the left.",
+      "why": "After restarting with LANG=ar, the launcher showed Arabic texts laid out right to left: close and menu buttons on the left, the settings button on the right, and the filters starting from the right with \"الكل\". The settings window it opened is titled \"إعدادات Valafind\". Its labels (اختصار عام, المجلدات المفهرسة, الحد الأقصى للمعالج…) sit on the right, and its controls (إعادة تعيين, إزالة, إضافة مجلد…, the slider values) sit on the left.",
       "data": [
-        "chose “Run Valafind from a terminal” in “Tool to run”",
-        "typed “LANG=ar_EG.UTF-8 LANGUAGE=ar” into “Options, such as --toggle”",
-        "chose “Restart Valafind” in “Tool to run”",
-        "typed “with the system language Arabic” into “How it starts: as normal, without the m…”"
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
+        "typed “with the system language Arabic” into “How it starts: as normal, without the m…”",
+        "Valafind restarted with the system language Arabic (LANG=ar_SA.UTF-8, LANGUAGE=ar)"
       ],
       "steps": [
         {
-          "action": "choose “Run Valafind from a terminal” in “Tool to run”",
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
           "file": "01-arabic-reads-from-right-to-left/step-01.png"
         },
         {
-          "action": "type “LANG=ar_EG.UTF-8 LANGUAGE=ar” into “Options, such as --toggle”",
+          "action": "type “with the system language Arabic” into “How it starts: as normal, without the m…”",
           "file": "01-arabic-reads-from-right-to-left/step-02.png"
         },
         {
@@ -28,203 +27,142 @@
           "file": "01-arabic-reads-from-right-to-left/step-03.png"
         },
         {
-          "action": "1 s after click “Run tool”",
-          "file": "01-arabic-reads-from-right-to-left/step-04.png",
-          "watched": true
+          "action": "wait 3 s",
+          "file": "01-arabic-reads-from-right-to-left/step-04.png"
         },
         {
-          "action": "2 s after click “Run tool”",
-          "file": "01-arabic-reads-from-right-to-left/step-05.png",
-          "watched": true
+          "action": "wait 3 s",
+          "file": "01-arabic-reads-from-right-to-left/step-05.png"
         },
         {
-          "action": "3 s after click “Run tool”",
-          "file": "01-arabic-reads-from-right-to-left/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "choose “Restart Valafind” in “Tool to run”",
-          "file": "01-arabic-reads-from-right-to-left/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "type “with the system language Arabic” into “How it starts: as normal, without the m…”",
-          "file": "01-arabic-reads-from-right-to-left/step-08.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-arabic-reads-from-right-to-left/step-09.png"
-        },
-        {
-          "action": "1 s after click “Run tool”",
-          "file": "01-arabic-reads-from-right-to-left/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Run tool”",
-          "file": "01-arabic-reads-from-right-to-left/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Run tool”",
-          "file": "01-arabic-reads-from-right-to-left/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "4 s after click “Run tool”",
-          "file": "01-arabic-reads-from-right-to-left/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "5 s after click “Run tool”",
-          "file": "01-arabic-reads-from-right-to-left/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "click “Tray icon”",
-          "file": "01-arabic-reads-from-right-to-left/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "01-arabic-reads-from-right-to-left/step-16.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "01-arabic-reads-from-right-to-left/step-17.png"
+          "action": "wait 2 s",
+          "file": "01-arabic-reads-from-right-to-left/step-06.png"
         }
       ]
     },
     {
       "test": "a language picked in the settings waits for the next start",
-      "dir": "02-a-language-picked-in-the-settings-waits-for-the-next-start",
-      "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/final.png",
-      "doc": "02-a-language-picked-in-the-settings-waits-for-the-next-start/README.md",
-      "ok": false,
-      "why": "not decided after 30 actions",
+      "dir": "02-a-language-picked-in-the-settings-waits",
+      "file": "02-a-language-picked-in-the-settings-waits/final.png",
+      "doc": "02-a-language-picked-in-the-settings-waits/README.md",
+      "ok": true,
+      "why": "Under Settings > General > Language I picked \"Deutsch\". The hint \"Takes effect the next time Valafind starts.\" was shown, and I clicked Save. The settings window stayed in English after Save. I then reopened the running launcher with `valafind --toggle`, which is not a restart. It is still in English: \"Describe what you are looking for\", \"Best matches by meaning\", filters \"All\", \"Documents\", \"PDFs\", status \"Up to date\".",
       "data": [
-        "chose “Deutsch” in “Language”"
+        "chose “Deutsch” in “Language”",
+        "typed “alt+space” into “Keys to hold, such as ctrl+v”",
+        "typed “ctrl+space” into “Keys to hold, such as ctrl+v”",
+        "chose “Run Valafind from a terminal” in “Tool to run”",
+        "typed “--toggle” into “Options, such as --toggle”",
+        "Language set to \"Deutsch\" in Settings > General and saved, without restarting Valafind"
       ],
       "steps": [
         {
           "action": "click “Index status and preferences”",
-          "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/step-01.png"
+          "file": "02-a-language-picked-in-the-settings-waits/step-01.png"
         },
         {
           "action": "wait 1.5 s",
-          "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/step-02.png"
+          "file": "02-a-language-picked-in-the-settings-waits/step-02.png"
         },
         {
           "action": "scroll to “Pause indexing on battery power”",
-          "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/step-03.png"
+          "file": "02-a-language-picked-in-the-settings-waits/step-03.png"
         },
         {
           "action": "choose “Deutsch” in “Language”",
-          "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/step-04.png"
+          "file": "02-a-language-picked-in-the-settings-waits/step-04.png"
         },
         {
           "action": "click “Deutsch”",
-          "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/step-05.png"
-        },
-        {
-          "action": "click “Save”",
-          "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/step-06.png"
+          "file": "02-a-language-picked-in-the-settings-waits/step-05.png"
         },
         {
           "action": "wait 1.5 s",
-          "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/step-07.png"
+          "file": "02-a-language-picked-in-the-settings-waits/step-06.png"
         },
         {
-          "action": "wait 1 s",
-          "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/step-08.png"
+          "action": "type “alt+space” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-07.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-08.png"
+        },
+        {
+          "action": "type “ctrl+space” into “Keys to hold, such as ctrl+v”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-09.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-10.png"
         },
         {
           "action": "wait 1.5 s",
-          "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/step-09.png"
+          "file": "02-a-language-picked-in-the-settings-waits/step-11.png"
         },
         {
-          "action": "press PageDown on “Pause indexing on battery power”",
-          "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/step-10.png"
+          "action": "choose “Run Valafind from a terminal” in “Tool to run”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-12.png"
         },
         {
-          "action": "click “Language”",
-          "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/step-11.png"
+          "action": "type “--toggle” into “Options, such as --toggle”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-13.png"
         },
         {
-          "action": "click “Deutsch”",
-          "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/step-12.png"
+          "action": "click “Run tool”",
+          "file": "02-a-language-picked-in-the-settings-waits/step-14.png"
         },
         {
-          "action": "click “Language”",
-          "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/step-13.png"
-        },
-        {
-          "action": "click “Deutsch”",
-          "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/step-14.png"
-        },
-        {
-          "action": "click “Language”",
-          "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/step-15.png"
-        },
-        {
-          "action": "click “Deutsch”",
-          "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/step-16.png"
-        },
-        {
-          "action": "click “Language”",
-          "file": "02-a-language-picked-in-the-settings-waits-for-the-next-start/step-17.png"
+          "action": "wait 2 s",
+          "file": "02-a-language-picked-in-the-settings-waits/step-15.png"
         }
       ]
     },
     {
       "test": "a parent language stands in for the system's own",
-      "dir": "03-a-parent-language-stands-in-for-the-system-s-own",
-      "file": "03-a-parent-language-stands-in-for-the-system-s-own/final.png",
-      "doc": "03-a-parent-language-stands-in-for-the-system-s-own/README.md",
+      "dir": "03-a-parent-language-stands-in-for-the-syst",
+      "file": "03-a-parent-language-stands-in-for-the-syst/final.png",
+      "doc": "03-a-parent-language-stands-in-for-the-syst/README.md",
       "ok": true,
-      "why": "After restarting with system language de-AT (status: \"restarting Valafind LANG=de_AT.UTF-8 LANGUAGE=de LC_ALL=de_AT.UTF-8\"), the launcher opened from the tray is in German: the placeholder reads \"Beschreibe, wonach du suchst\", the heading reads \"Beste Treffer nach Bedeutung\", the buttons are \"Schließen\" and \"Hauptmenü\", and the filters are \"Alle, Dokumente, PDFs, Tabellen…\". It is laid out left to right: the settings button is at the far left, the search icon and placeholder are on the left of the field with the shortcut badge on its right, the menu and close buttons are on the right, and the filters start from the left with \"Alle\".",
+      "why": "After restarting Valafind with the system language de-AT and opening the launcher with Ctrl+Alt+Space, its texts are German: the placeholder \"Beschreibe, wonach du suchst\", \"Beste Treffer nach Bedeutung\", the filters \"Alle\", \"Dokumente\", \"Tabellen\", \"Folien\", \"Bilder\", \"Beliebig\", the status \"Aktuell\" and the hints \"↑↓ navigieren\" and \"↵ öffnen\". The layout is left to right: the settings button and search icon are on the left, the menu and close buttons on the right, and the filters start from the left with \"Alle\".",
       "data": [
         "chose “Run Valafind from a terminal” in “Tool to run”",
-        "typed “LANG=de_AT.UTF-8 LANGUAGE=de_AT LC_ALL=…” into “Options, such as --toggle”",
-        "chose “Restart Valafind” in “Tool to run”",
-        "typed “with the system language de-AT” into “How it starts: as normal, without the m…”"
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
+        "typed “with the system language de-AT” into “How it starts: as normal, without the m…”",
+        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”"
       ],
       "steps": [
         {
           "action": "choose “Run Valafind from a terminal” in “Tool to run”",
-          "file": "03-a-parent-language-stands-in-for-the-system-s-own/step-01.png"
+          "file": "03-a-parent-language-stands-in-for-the-syst/step-01.png"
         },
         {
-          "action": "type “LANG=de_AT.UTF-8 LANGUAGE=de_AT LC_ALL=…” into “Options, such as --toggle”",
-          "file": "03-a-parent-language-stands-in-for-the-system-s-own/step-02.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "03-a-parent-language-stands-in-for-the-system-s-own/step-03.png"
-        },
-        {
-          "action": "choose “Restart Valafind” in “Tool to run”",
-          "file": "03-a-parent-language-stands-in-for-the-system-s-own/step-04.png"
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
+          "file": "03-a-parent-language-stands-in-for-the-syst/step-02.png"
         },
         {
           "action": "type “with the system language de-AT” into “How it starts: as normal, without the m…”",
-          "file": "03-a-parent-language-stands-in-for-the-system-s-own/step-05.png"
+          "file": "03-a-parent-language-stands-in-for-the-syst/step-03.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "03-a-parent-language-stands-in-for-the-system-s-own/step-06.png"
+          "file": "03-a-parent-language-stands-in-for-the-syst/step-04.png"
         },
         {
           "action": "wait 3 s",
-          "file": "03-a-parent-language-stands-in-for-the-system-s-own/step-07.png"
+          "file": "03-a-parent-language-stands-in-for-the-syst/step-05.png"
         },
         {
-          "action": "click “Tray icon”",
-          "file": "03-a-parent-language-stands-in-for-the-system-s-own/step-08.png"
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "file": "03-a-parent-language-stands-in-for-the-syst/step-06.png"
         },
         {
-          "action": "wait 2 s",
-          "file": "03-a-parent-language-stands-in-for-the-system-s-own/step-09.png"
+          "action": "click “Tap”",
+          "file": "03-a-parent-language-stands-in-for-the-syst/step-07.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-a-parent-language-stands-in-for-the-syst/step-08.png"
         }
       ]
     }

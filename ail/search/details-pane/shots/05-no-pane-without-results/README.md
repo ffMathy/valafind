@@ -1,6 +1,6 @@
 # DetailsPane · no pane without results
 
-✅ **Holds.** With the nonsense query "zqxjvw kplmnrt wqzx" the app shows "0 results" and "No matching files" in a white card that fills the full width of the window, with no details pane beside it (no file name, "Match", "Preview" or "Open"/"Show in Files"/"Copy Path" buttons). Earlier, with the empty search box showing the hint, there was also no pane and the list filled the width.
+✅ **Holds.** The hint ("Search your files by meaning" …) is shown in a card that spans the whole launcher width, about x=133 to 890. No details pane appears, and neither the screen nor the accessibility tree has "Match", "Why it matched", "Preview", "Open", "Show in Files" or "Copy Path".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,18 +14,12 @@ Then there is no pane, and the list fills the width
 
 **Test data**
 
-- typed “zqxjvw kplmnrt wqzx” into “Search files by meaning”
+- none: the scenario starts from the app as it opens
 
-**Steps** (2)
+**Steps** (0)
 
-_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
+The agent took no action: it judged the screen the app opened on.
 
-1. at the start<br>
-   <img src="step-01.png" width="512" alt="step 1: at the start">
-
-2. after: type “zqxjvw kplmnrt wqzx” into “Search files by meaning”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “zqxjvw kplmnrt wqzx” into “Search files by meaning”">
-
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**
 
 <img src="final.png" width="512" alt="no pane without results: the final screen">

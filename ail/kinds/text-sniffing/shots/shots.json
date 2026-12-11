@@ -7,20 +7,20 @@
       "file": "01-a-text-file-without-an-extension-is-read/final.png",
       "doc": "01-a-text-file-without-an-extension-is-read/README.md",
       "ok": true,
-      "why": "Searching \"the printer ran out of paper\" lists zq74-CHANGELOG (~/Documents, match 0.69) with its passage \"Release rk58: fixed the crash when the printer ran out of paper during a long print job.\" in the result row and under \"Why it matched\". Its details show \"FILE · 89 B\".",
+      "why": "Searching \"the printer ran out of paper\" lists k7q2-CHANGELOG (~/Documents, 1 result) with the passage \"Release m3x8: fixed the crash when the printer ran out of paper during a long print job.\", with \"out of paper during a long print job\" highlighted. The details show \"FILE · 89 B\".",
       "data": [
-        "typed “Documents/zq74-CHANGELOG” into “Path in the home folder, such as Docume…”",
-        "typed “Release rk58: fixed the crash when the …” into “Contents”",
+        "typed “Documents/k7q2-CHANGELOG” into “Path in the home folder, such as Docume…”",
+        "typed “Release m3x8: fixed the crash when the …” into “Contents”",
         "typed “the printer ran out of paper” into “Search files by meaning”",
-        "a file ~/Documents/zq74-CHANGELOG with no extension, saying \"Release rk58: fixed the crash when the printer ran out of paper during a long print job.\""
+        "a text file ~/Documents/k7q2-CHANGELOG without an extension, saying \"Release m3x8: fixed the crash when the printer ran out of paper during a long print job.\""
       ],
       "steps": [
         {
-          "action": "type “Documents/zq74-CHANGELOG” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/k7q2-CHANGELOG” into “Path in the home folder, such as Docume…”",
           "file": "01-a-text-file-without-an-extension-is-read/step-01.png"
         },
         {
-          "action": "type “Release rk58: fixed the crash when the …” into “Contents”",
+          "action": "type “Release m3x8: fixed the crash when the …” into “Contents”",
           "file": "01-a-text-file-without-an-extension-is-read/step-02.png"
         },
         {
@@ -36,179 +36,157 @@
           "file": "01-a-text-file-without-an-extension-is-read/step-05.png"
         },
         {
-          "action": "1.5 s after wait 3 s",
-          "file": "01-a-text-file-without-an-extension-is-read/step-06.png",
-          "watched": true
+          "action": "type “the printer ran out of paper” into “Search files by meaning”",
+          "file": "01-a-text-file-without-an-extension-is-read/step-06.png"
         },
         {
-          "action": "3 s after wait 3 s",
+          "action": "1.6 s after type “the printer ran out of paper” into “Search files by meaning”",
           "file": "01-a-text-file-without-an-extension-is-read/step-07.png",
           "watched": true
         },
         {
-          "action": "4.5 s after wait 3 s",
+          "action": "3.1 s after type “the printer ran out of paper” into “Search files by meaning”",
           "file": "01-a-text-file-without-an-extension-is-read/step-08.png",
           "watched": true
         },
         {
-          "action": "6 s after wait 3 s",
+          "action": "4.6 s after type “the printer ran out of paper” into “Search files by meaning”",
           "file": "01-a-text-file-without-an-extension-is-read/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after type “the printer ran out of paper” into “Search files by meaning”",
+          "file": "01-a-text-file-without-an-extension-is-read/step-10.png",
           "watched": true
         }
       ]
     },
     {
       "test": "a UTF-16 text file without a byte order mark is read",
-      "dir": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read",
-      "file": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read/final.png",
-      "doc": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read/README.md",
+      "dir": "02-a-utf-16-text-file-without-a-byte-order",
+      "file": "02-a-utf-16-text-file-without-a-byte-order/final.png",
+      "doc": "02-a-utf-16-text-file-without-a-byte-order/README.md",
       "ok": true,
-      "why": "After searching \"frost in the greenhouse\", the result list shows \"greenhouse-7Q4K\" (~/Logs, 0.82). Its passage reads \"Night 3F9Z: the greenhouse heater switched on because frost was coming.\", and the same passage appears under Why it matched and in the preview. The file was saved by the desktop tool as UTF-16LE without a byte order mark (144 bytes).",
+      "why": "After searching \"frost in the greenhouse\", the result list shows \"greenhouse-night-4817\" (~/Logs, match 0.82) with its passage \"Night 4817: the greenhouse heater switched on because frost was coming.\" The tool reported saving the file as UTF-16LE without a byte order mark (144 bytes). The details also show \"FILE · 144 B\".",
       "data": [
         "chose “Save an encoded or binary file” in “Tool to run”",
-        "typed “Logs/greenhouse-7Q4K” into “Path in the home folder, such as Logs/r…”",
+        "typed “Logs/greenhouse-night-4817” into “Path in the home folder, such as Logs/r…”",
         "typed “utf-16le” into “Encoding: utf-16le, utf-16be, utf-16 wi…”",
-        "typed “Night 3F9Z: the greenhouse heater switc…” into “Text (for random bytes: how many, such …”",
+        "typed “Night 4817: the greenhouse heater switc…” into “Text (for random bytes: how many, such …”",
         "typed “frost in the greenhouse” into “Search files by meaning”",
-        "a file ~/Logs/greenhouse-7Q4K, no extension, UTF-16LE with no byte order mark, saying \"Night 3F9Z: the greenhouse heater switched on because frost was coming.\""
+        "~/Logs/greenhouse-night-4817, no extension, UTF-16LE without BOM, saying \"Night 4817: the greenhouse heater switched on because frost was coming.\""
       ],
       "steps": [
         {
           "action": "choose “Save an encoded or binary file” in “Tool to run”",
-          "file": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read/step-01.png"
+          "file": "02-a-utf-16-text-file-without-a-byte-order/step-01.png"
         },
         {
-          "action": "type “Logs/greenhouse-7Q4K” into “Path in the home folder, such as Logs/r…”",
-          "file": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read/step-02.png"
+          "action": "type “Logs/greenhouse-night-4817” into “Path in the home folder, such as Logs/r…”",
+          "file": "02-a-utf-16-text-file-without-a-byte-order/step-02.png"
         },
         {
           "action": "type “utf-16le” into “Encoding: utf-16le, utf-16be, utf-16 wi…”",
-          "file": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read/step-03.png"
+          "file": "02-a-utf-16-text-file-without-a-byte-order/step-03.png"
         },
         {
-          "action": "type “Night 3F9Z: the greenhouse heater switc…” into “Text (for random bytes: how many, such …”",
-          "file": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read/step-04.png"
+          "action": "type “Night 4817: the greenhouse heater switc…” into “Text (for random bytes: how many, such …”",
+          "file": "02-a-utf-16-text-file-without-a-byte-order/step-04.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read/step-05.png"
+          "file": "02-a-utf-16-text-file-without-a-byte-order/step-05.png"
         },
         {
           "action": "type “frost in the greenhouse” into “Search files by meaning”",
-          "file": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read/step-06.png"
+          "file": "02-a-utf-16-text-file-without-a-byte-order/step-06.png"
         },
         {
           "action": "wait 3 s",
-          "file": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read/step-07.png"
-        },
-        {
-          "action": "1.5 s after wait 3 s",
-          "file": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after wait 3 s",
-          "file": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "4.5 s after wait 3 s",
-          "file": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "6 s after wait 3 s",
-          "file": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "7.5 s after wait 3 s",
-          "file": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "9 s after wait 3 s",
-          "file": "02-a-utf-16-text-file-without-a-byte-order-mark-is-read/step-13.png",
-          "watched": true
+          "file": "02-a-utf-16-text-file-without-a-byte-order/step-07.png"
         }
       ]
     },
     {
       "test": "a binary file with an unknown extension is not indexed",
-      "dir": "03-a-binary-file-with-an-unknown-extension-is-not-indexed",
-      "file": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/final.png",
-      "doc": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/README.md",
+      "dir": "03-a-binary-file-with-an-unknown-extension",
+      "file": "03-a-binary-file-with-an-unknown-extension/final.png",
+      "doc": "03-a-binary-file-with-an-unknown-extension/README.md",
       "ok": true,
-      "why": "Searching \"sailing logbook\" shows \"1 result\": only sailing-notes-7Q4K.txt with its passage. sailing-logbook-7Q4K.bin is not listed, even though the home-folder listing shows ~/Documents/sailing-logbook-7Q4K.bin exists.",
+      "why": "With the index \"Up to date\", the search for \"sailing logbook\" shows \"1 result\": sailing-notes-k7q3.txt with its passage. sailing-logbook-k7q3.bin is not listed, even though its name matches the query and the home-folder listing shows it at ~/Documents/sailing-logbook-k7q3.bin.",
       "data": [
         "chose “Save an encoded or binary file” in “Tool to run”",
-        "typed “Documents/sailing-logbook-7Q4K.bin” into “Path in the home folder, such as Logs/r…”",
+        "typed “Documents/sailing-logbook-k7q3.bin” into “Path in the home folder, such as Logs/r…”",
         "typed “random bytes” into “Encoding: utf-16le, utf-16be, utf-16 wi…”",
         "typed “4096” into “Text (for random bytes: how many, such …”",
         "chose “Save a text file” in “Tool to run”",
-        "typed “Documents/sailing-notes-7Q4K.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Sailing notes 7Q4K: our logbook from th…” into “Contents”",
+        "typed “Documents/sailing-notes-k7q3.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Sailing notes k7q3: the sailing logbook…” into “Contents”",
         "typed “sailing logbook” into “Search files by meaning”",
         "chose “List the home folder” in “Tool to run”",
-        "~/Documents/sailing-logbook-7Q4K.bin: 4096 random bytes",
-        "~/Documents/sailing-notes-7Q4K.txt: \"Sailing notes 7Q4K: our logbook from the summer trip along the coast, wind and harbours each day.\""
+        "~/Documents/sailing-logbook-k7q3.bin: 4096 random bytes, saved first",
+        "~/Documents/sailing-notes-k7q3.txt: \"Sailing notes k7q3: the sailing logbook for the summer trip along the coast, with wind and tide notes for each day.\", saved after the .bin"
       ],
       "steps": [
         {
           "action": "choose “Save an encoded or binary file” in “Tool to run”",
-          "file": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/step-01.png"
+          "file": "03-a-binary-file-with-an-unknown-extension/step-01.png"
         },
         {
-          "action": "type “Documents/sailing-logbook-7Q4K.bin” into “Path in the home folder, such as Logs/r…”",
-          "file": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/step-02.png"
+          "action": "type “Documents/sailing-logbook-k7q3.bin” into “Path in the home folder, such as Logs/r…”",
+          "file": "03-a-binary-file-with-an-unknown-extension/step-02.png"
         },
         {
           "action": "type “random bytes” into “Encoding: utf-16le, utf-16be, utf-16 wi…”",
-          "file": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/step-03.png"
+          "file": "03-a-binary-file-with-an-unknown-extension/step-03.png"
         },
         {
           "action": "type “4096” into “Text (for random bytes: how many, such …”",
-          "file": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/step-04.png"
+          "file": "03-a-binary-file-with-an-unknown-extension/step-04.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/step-05.png"
+          "file": "03-a-binary-file-with-an-unknown-extension/step-05.png"
         },
         {
           "action": "choose “Save a text file” in “Tool to run”",
-          "file": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/step-06.png"
+          "file": "03-a-binary-file-with-an-unknown-extension/step-06.png"
         },
         {
-          "action": "type “Documents/sailing-notes-7Q4K.txt” into “Path in the home folder, such as Docume…”",
-          "file": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/step-07.png"
+          "action": "type “Documents/sailing-notes-k7q3.txt” into “Path in the home folder, such as Docume…”",
+          "file": "03-a-binary-file-with-an-unknown-extension/step-07.png"
         },
         {
-          "action": "type “Sailing notes 7Q4K: our logbook from th…” into “Contents”",
-          "file": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/step-08.png"
+          "action": "type “Sailing notes k7q3: the sailing logbook…” into “Contents”",
+          "file": "03-a-binary-file-with-an-unknown-extension/step-08.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/step-09.png"
+          "file": "03-a-binary-file-with-an-unknown-extension/step-09.png"
         },
         {
           "action": "wait 1.5 s",
-          "file": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/step-10.png"
+          "file": "03-a-binary-file-with-an-unknown-extension/step-10.png"
         },
         {
-          "action": "wait 3 s",
-          "file": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/step-11.png"
+          "action": "type “sailing logbook” into “Search files by meaning”",
+          "file": "03-a-binary-file-with-an-unknown-extension/step-11.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "03-a-binary-file-with-an-unknown-extension/step-12.png"
         },
         {
           "action": "choose “List the home folder” in “Tool to run”",
-          "file": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/step-12.png"
+          "file": "03-a-binary-file-with-an-unknown-extension/step-13.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/step-13.png"
+          "file": "03-a-binary-file-with-an-unknown-extension/step-14.png"
         },
         {
           "action": "wait 1.5 s",
-          "file": "03-a-binary-file-with-an-unknown-extension-is-not-indexed/step-14.png"
+          "file": "03-a-binary-file-with-an-unknown-extension/step-15.png"
         }
       ]
     }

@@ -1,6 +1,6 @@
 # DetailsPane · a picture in the pane
 
-✅ **Holds.** With sunset_beach.png chosen (highlighted in the list), the pane shows its header ("sunset_beach.png", "~/Pictures", "PNG · 7.3 KB · Modified Today 08:30"), the Match bar and 0.76. Below that, the picture (a red circle) is shown large, filling the space down to the Open / Show in Files / Copy Path buttons. Neither a "Why it matched" nor a "Preview" heading is shown, on screen or in the accessibility tree.
+✅ **Holds.** With sunset_beach.png as the chosen result (highlighted, 0.74), the pane shows its icon, name, "~/Pictures", "PNG · 7.3 KB · Modified Today 11:49" and the Match row. Below that, the picture (a red circle) fills the space down to the buttons. There is no "Why it matched" or "Preview" heading or panel; the tree has neither. Open, Show in Files and Copy Path are at the bottom.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,12 +17,11 @@ Then the pane shows the picture as large as fits, in place of "Why it matched" a
 - chose “Save a picture” in “Tool to run”
 - typed “Pictures/sunset_beach.png” into “Path in the home folder, such as Pictur…”
 - typed “a red circle” into “What it shows: a red circle, a blue squ…”
-- typed “a picture of a red circle” into “Search files by meaning”
 - typed “a red circle” into “Search files by meaning”
-- typed “sunset beach” into “Search files by meaning”
-- a picture ~/Pictures/sunset_beach.png showing a red circle, saved with the desktop tool and indexed (footer "Up to date")
+- typed “red circle” into “Search files by meaning”
+- a picture ~/Pictures/sunset_beach.png showing a red circle, saved with the desktop tool and indexed (footer "Up to date") before searching "red circle"
 
-**Steps** (8)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -41,15 +40,30 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: type “a picture of a red circle” into “Search files by meaning”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “a picture of a red circle” into “Search files by meaning”">
+6. after: type “a red circle” into “Search files by meaning”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “a red circle” into “Search files by meaning”">
 
-7. after: wait 3 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 3 s">
+7. after: wait 5 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 5 s">
 
-8. after: wait 5 s<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 5 s">
+8. after: wait 10 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 10 s">
 
-**The screen it ended on**, after: type “sunset beach” into “Search files by meaning”
+9. after: wait 15 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 15 s">
+
+10. after: wait 20 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 20 s">
+
+11. after: wait 30 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 30 s">
+
+12. 👁 watched, wait 30 s<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, wait 30 s">
+
+13. after: wait 30 s<br>
+   <img src="step-13.png" width="512" alt="step 13: after: wait 30 s">
+
+**The screen it ended on**, after: wait 3 s
 
 <img src="final.png" width="512" alt="a picture in the pane: the final screen">

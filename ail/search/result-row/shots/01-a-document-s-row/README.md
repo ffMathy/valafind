@@ -1,6 +1,6 @@
 # ResultRow · a document's row
 
-✅ **Holds.** The scan_0042.txt row shows a document icon, then "scan_0042.txt" in bold, then "~/Documents/Bolig · Today 20:30" under it. Under that is the excerpt "Lease agreement for the apartment in Bolig: we negotiated the deposit down to three m…", cut with "…" at the row's end. At the right it shows "0.81" in bold above a blue bar filled about 81 % of its track. The match is the model's value, which the scenario allows to differ from 0.77.
+✅ **Holds.** The scan_0042.txt row shows a document (TXT) icon, the name "scan_0042.txt" in bold, "~/Documents/Bolig · Today 20:30" under it, and under that the excerpt "Scanned letter from the housing association about the apartment lease, the deposit we …" cut with "…" at the row's end. At the right is the match "0.76" in bold (two decimals), above a blue bar filled about 76 % of its grey track.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,14 +18,15 @@ And at the right its match with two decimals in bold, above a bar filled as far 
 **Test data**
 
 - typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”
-- typed “Lease agreement for the apartment in Bo…” into “Contents”
+- typed “Scanned letter from the housing associa…” into “Contents”
 - chose “Change a file's date” in “Tool to run”
 - typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder”
 - typed “today 20:30” into “Date and time, such as 2020-03-03 10:00…”
-- typed “the lease where we negotiated the depos…” into “Search files by meaning”
-- a text file ~/Documents/Bolig/scan_0042.txt with a lease-deposit text, its date set to today 20:30
+- typed “letter from the housing association” into “Search files by meaning”
+- a text file ~/Documents/Bolig/scan_0042.txt about a housing association letter (apartment lease, deposit, rent), its date set to today 20:30
+- the search "letter from the housing association", which gave it as the only result with match 0.76
 
-**Steps** (9)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -35,8 +36,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”">
 
-3. after: type “Lease agreement for the apartment in Bo…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Lease agreement for the apartment in Bo…” into “Contents”">
+3. after: type “Scanned letter from the housing associa…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Scanned letter from the housing associa…” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
@@ -55,6 +56,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 9. after: wait 1.5 s<br>
    <img src="step-09.png" width="512" alt="step 9: after: wait 1.5 s">
+
+10. after: type “letter from the housing association” into “Search files by meaning”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “letter from the housing association” into “Search files by meaning”">
 
 **The screen it ended on**, after: wait 2 s
 

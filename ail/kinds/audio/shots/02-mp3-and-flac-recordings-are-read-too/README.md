@@ -1,6 +1,6 @@
 # Audio · MP3 and FLAC recordings are read too
 
-✅ **Holds.** Searching "a weather forecast" shows 3 results: rec_0822.flac (0.76), rec_0417.mp3 (0.76), then rec_0593.wav (0.58). Both forecast recordings are listed above the steady-tone WAV. The footer reads "Up to date".
+✅ **Holds.** Searching "a weather forecast" lists rec_0582.flac (FLAC forecast, 0.76) and rec_0417.mp3 (MP3 forecast, 0.76) above rec_0913.wav (the steady tone, 0.58). The footer reads "Up to date".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,13 +18,13 @@ Then both forecasts are listed above the tone
 - chose “Make a recording” in “Tool to run”
 - typed “Music/rec_0417.mp3” into “Path in the home folder, such as Music/…”
 - typed “the forecast” into “What it holds: a steady tone, the forec…”
-- typed “Music/rec_0822.flac” into “Path in the home folder, such as Music/…”
-- typed “Music/rec_0593.wav” into “Path in the home folder, such as Music/…”
+- typed “Music/rec_0582.flac” into “Path in the home folder, such as Music/…”
+- typed “Music/rec_0913.wav” into “Path in the home folder, such as Music/…”
 - typed “a steady tone” into “What it holds: a steady tone, the forec…”
 - typed “a weather forecast” into “Search files by meaning”
-- ~/Music/rec_0417.mp3: the forecast, as MP3
-- ~/Music/rec_0822.flac: the forecast, as FLAC
-- ~/Music/rec_0593.wav: 5 seconds of a steady 440 Hz tone
+- ~/Music/rec_0417.mp3: an MP3 recording of the forecast
+- ~/Music/rec_0582.flac: a FLAC recording of the forecast
+- ~/Music/rec_0913.wav: a WAV of a steady 440 Hz tone, 5 seconds
 
 **Steps** (14)
 
@@ -45,8 +45,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: type “Music/rec_0822.flac” into “Path in the home folder, such as Music/…”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “Music/rec_0822.flac” into “Path in the home folder, such as Music/…”">
+6. after: type “Music/rec_0582.flac” into “Path in the home folder, such as Music/…”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Music/rec_0582.flac” into “Path in the home folder, such as Music/…”">
 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
@@ -54,8 +54,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: wait 2 s<br>
    <img src="step-08.png" width="512" alt="step 8: after: wait 2 s">
 
-9. after: type “Music/rec_0593.wav” into “Path in the home folder, such as Music/…”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “Music/rec_0593.wav” into “Path in the home folder, such as Music/…”">
+9. after: type “Music/rec_0913.wav” into “Path in the home folder, such as Music/…”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “Music/rec_0913.wav” into “Path in the home folder, such as Music/…”">
 
 10. after: type “a steady tone” into “What it holds: a steady tone, the forec…”<br>
    <img src="step-10.png" width="512" alt="step 10: after: type “a steady tone” into “What it holds: a steady tone, the forec…”">
@@ -63,8 +63,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. after: click “Run tool”<br>
    <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
 
-12. after: wait 2 s<br>
-   <img src="step-12.png" width="512" alt="step 12: after: wait 2 s">
+12. after: wait 3 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 3 s">
 
 13. after: wait 5 s<br>
    <img src="step-13.png" width="512" alt="step 13: after: wait 5 s">

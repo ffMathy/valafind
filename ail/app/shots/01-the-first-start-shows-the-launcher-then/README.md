@@ -1,6 +1,6 @@
 # AppShell · the first start shows the launcher, then the shortcut hides and shows it
 
-✅ **Holds.** After the restart as a first start, the launcher showed with the textbox "Search files by meaning", and the xfce panel held a "Tray icon". The first Ctrl+Alt+Space tap removed the launcher while the tray icon stayed. After the second tap, and a short wait, the launcher window "Valafind" with the textbox "Search files by meaning" is shown again, and the tray icon is still there.
+✅ **Holds.** After a restart as on its first start, the launcher window showed with the textbox "Search files by meaning" and xfce4-panel held the "Tray icon" button. After the first Ctrl+Alt+Space tap the launcher was gone (the desktop was black) and the tray icon stayed. After the second tap the launcher window "Valafind" with the textbox "Search files by meaning" was shown again, from about 1.1 s after the tap.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,7 +22,7 @@ Then the launcher is shown again
 - typed “as on its first start” into “How it starts: as normal, without the m…”
 - typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
 
-**Steps** (7)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -41,12 +41,33 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: wait 3 s<br>
    <img src="step-05.png" width="512" alt="step 5: after: wait 3 s">
 
-6. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+6. after: wait 2 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 2 s">
 
-7. after: click “Tap”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Tap”">
+7. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
 
-**The screen it ended on**, after: wait 2 s
+8. after: click “Tap”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Tap”">
+
+9. after: wait 1.5 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 1.5 s">
+
+10. 👁 watched, 0.6 s after click “Tap”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 0.6 s after click “Tap”">
+
+11. 👁 watched, 1.1 s after click “Tap”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after click “Tap”">
+
+12. 👁 watched, 1.6 s after click “Tap”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1.6 s after click “Tap”">
+
+13. 👁 watched, 2 s after click “Tap”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2 s after click “Tap”">
+
+14. 👁 watched, 2.6 s after click “Tap”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2.6 s after click “Tap”">
+
+**The screen it ended on**, after: click “Tap”
 
 <img src="final.png" width="512" alt="the first start shows the launcher, then the shortcut hides and shows it: the final screen">

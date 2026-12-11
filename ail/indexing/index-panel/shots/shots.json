@@ -3,50 +3,57 @@
   "shots": [
     {
       "test": "the panel shows while new files are indexed",
-      "dir": "01-the-panel-shows-while-new-files-are-indexed",
-      "file": "01-the-panel-shows-while-new-files-are-indexed/final.png",
-      "doc": "01-the-panel-shows-while-new-files-are-indexed/README.md",
+      "dir": "01-the-panel-shows-while-new-files-are-inde",
+      "file": "01-the-panel-shows-while-new-files-are-inde/final.png",
+      "doc": "01-the-panel-shows-while-new-files-are-inde/README.md",
       "ok": true,
-      "why": "With the launcher opened by Ctrl+Alt+Space and nothing typed, the \"Index\" panel shows two tabs. One is \"Phase 1 · Frequently used\" (\"0 of 0 · done\"). The other is \"Phase 2 · Home folder\" (\"10 of 12 · indexing\", marked \"Now\" with \"83%\"). The state reads \"Indexing in the background\" after a green dot. The CPU meter reads 62% and the Disk meter 0.5 MB/s, each a progress bar. Caveat: I did not see the app say \"Up to date\" before saving the notes, so that part of the Given was assumed, not seen. Phase 2 counts only 12 files so far against the 300 notes saved, which the scenario does not check.",
+      "why": "After saving 300 notes in ~/Notes, the launcher with an empty search box shows the \"Index\" panel. It has the tabs \"Phase 1 · Frequently used\" (0 of 0 · done) and \"Phase 2 · Home folder\" (2 of 4 · indexing) with \"50%\". The state reads \"Indexing in the background\" next to a green dot. The CPU meter (93%) and the Disk meter (0.4 MB/s) are shown as progress bars.",
       "data": [
         "chose “Save many text files” in “Tool to run”",
         "typed “Notes” into “Folder in the home folder, such as Notes”",
         "typed “300” into “How many, such as 200”",
-        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-        "300 new text notes saved in ~/Notes with the \"Save many text files\" tool"
+        "300 new text notes saved in ~/Notes with the desktop tool \"Save many text files\""
       ],
       "steps": [
         {
           "action": "choose “Save many text files” in “Tool to run”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-01.png"
+          "file": "01-the-panel-shows-while-new-files-are-inde/step-01.png"
         },
         {
           "action": "type “Notes” into “Folder in the home folder, such as Notes”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-02.png"
+          "file": "01-the-panel-shows-while-new-files-are-inde/step-02.png"
         },
         {
           "action": "type “300” into “How many, such as 200”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-03.png"
+          "file": "01-the-panel-shows-while-new-files-are-inde/step-03.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-04.png"
+          "file": "01-the-panel-shows-while-new-files-are-inde/step-04.png"
         },
         {
-          "action": "click “Close”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-05.png"
+          "action": "wait 3 s",
+          "file": "01-the-panel-shows-while-new-files-are-inde/step-05.png"
         },
         {
-          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-06.png"
+          "action": "1.1 s after wait 3 s",
+          "file": "01-the-panel-shows-while-new-files-are-inde/step-06.png",
+          "watched": true
         },
         {
-          "action": "click “Tap”",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-07.png"
+          "action": "2.1 s after wait 3 s",
+          "file": "01-the-panel-shows-while-new-files-are-inde/step-07.png",
+          "watched": true
         },
         {
-          "action": "wait 1 s",
-          "file": "01-the-panel-shows-while-new-files-are-indexed/step-08.png"
+          "action": "3.1 s after wait 3 s",
+          "file": "01-the-panel-shows-while-new-files-are-inde/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after wait 3 s",
+          "file": "01-the-panel-shows-while-new-files-are-inde/step-09.png",
+          "watched": true
         }
       ]
     },
@@ -56,12 +63,12 @@
       "file": "02-the-panel-gives-way-to-up-to-date/final.png",
       "doc": "02-the-panel-gives-way-to-up-to-date/README.md",
       "ok": true,
-      "why": "After saving 5 notes, the Index panel showed while they were indexed. Once they were done it is gone: no 'Index' header above the filter chips, and the footer reads 'Up to date' with a check mark. The search box stayed empty throughout.",
+      "why": "After saving 5 notes, the Index panel showed (Phase 2 · Home folder 4 of 5, 80%, \"Indexing in the background\"). About 10 s later the panel was gone and the footer read \"Up to date\", with the search box empty.",
       "data": [
         "chose “Save many text files” in “Tool to run”",
         "typed “Notes” into “Folder in the home folder, such as Notes”",
         "typed “5” into “How many, such as 200”",
-        "5 new text notes saved in ~/Notes with the desktop tool 'Save many text files'"
+        "5 new text notes saved in ~/Notes"
       ],
       "steps": [
         {
@@ -81,7 +88,7 @@
           "file": "02-the-panel-gives-way-to-up-to-date/step-04.png"
         },
         {
-          "action": "1 s after click “Run tool”",
+          "action": "1.1 s after click “Run tool”",
           "file": "02-the-panel-gives-way-to-up-to-date/step-05.png",
           "watched": true
         },
@@ -96,28 +103,38 @@
           "watched": true
         },
         {
-          "action": "4 s after click “Run tool”",
+          "action": "4.1 s after click “Run tool”",
           "file": "02-the-panel-gives-way-to-up-to-date/step-08.png",
           "watched": true
         },
         {
-          "action": "5 s after click “Run tool”",
+          "action": "5.1 s after click “Run tool”",
           "file": "02-the-panel-gives-way-to-up-to-date/step-09.png",
           "watched": true
         },
         {
-          "action": "wait 1 s",
+          "action": "6 s after click “Run tool”",
           "file": "02-the-panel-gives-way-to-up-to-date/step-10.png",
           "watched": true
         },
         {
-          "action": "5 s after wait 1 s",
+          "action": "7.1 s after click “Run tool”",
           "file": "02-the-panel-gives-way-to-up-to-date/step-11.png",
           "watched": true
         },
         {
-          "action": "10 s after wait 1 s",
+          "action": "wait 1 s",
           "file": "02-the-panel-gives-way-to-up-to-date/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after wait 1 s",
+          "file": "02-the-panel-gives-way-to-up-to-date/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "10 s after wait 1 s",
+          "file": "02-the-panel-gives-way-to-up-to-date/step-14.png",
           "watched": true
         }
       ]
@@ -128,65 +145,41 @@
       "file": "03-pausing-shows-in-the-panel/final.png",
       "doc": "03-pausing-shows-in-the-panel/README.md",
       "ok": true,
-      "why": "After choosing \"Pause indexing\" in the main menu, the Index panel's state reads \"Paused by you\" and the Phase 2 · Home folder tab's caption reads \"0 of 0 · paused\", which ends in \"· paused\".",
+      "why": "After choosing \"Pause indexing\" in the Main menu, the Index panel's state reads \"Paused by you\" (amber dot) and the Phase 2 · Home folder tab's caption reads \"2 of 4 · paused\", ending \"· paused\".",
+      "data": [
+        "chose “Save many text files” in “Tool to run”",
+        "typed “Notes” into “Folder in the home folder, such as Notes”",
+        "typed “300” into “How many, such as 200”",
+        "300 new notes saved in ~/Notes with the desktop tool so the Index panel shows while they are indexed"
+      ],
       "steps": [
         {
           "action": "click “Main menu”",
           "file": "03-pausing-shows-in-the-panel/step-01.png"
         },
         {
-          "action": "0.6 s after click “Main menu”",
-          "file": "03-pausing-shows-in-the-panel/step-02.png",
-          "watched": true
+          "action": "choose “Save many text files” in “Tool to run”",
+          "file": "03-pausing-shows-in-the-panel/step-02.png"
         },
         {
-          "action": "1.1 s after click “Main menu”",
-          "file": "03-pausing-shows-in-the-panel/step-03.png",
-          "watched": true
+          "action": "type “Notes” into “Folder in the home folder, such as Notes”",
+          "file": "03-pausing-shows-in-the-panel/step-03.png"
         },
         {
-          "action": "1.6 s after click “Main menu”",
-          "file": "03-pausing-shows-in-the-panel/step-04.png",
-          "watched": true
+          "action": "type “300” into “How many, such as 200”",
+          "file": "03-pausing-shows-in-the-panel/step-04.png"
         },
         {
-          "action": "click “Main menu”",
+          "action": "click “Run tool”",
           "file": "03-pausing-shows-in-the-panel/step-05.png"
         },
         {
-          "action": "0.3 s after click “Main menu”",
-          "file": "03-pausing-shows-in-the-panel/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click “Main menu”",
-          "file": "03-pausing-shows-in-the-panel/step-07.png",
-          "watched": true
-        },
-        {
           "action": "click “Pause indexing”",
-          "file": "03-pausing-shows-in-the-panel/step-08.png",
-          "watched": true
+          "file": "03-pausing-shows-in-the-panel/step-06.png"
         },
         {
-          "action": "0.5 s after click “Pause indexing”",
-          "file": "03-pausing-shows-in-the-panel/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Pause indexing”",
-          "file": "03-pausing-shows-in-the-panel/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Pause indexing”",
-          "file": "03-pausing-shows-in-the-panel/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Pause indexing”",
-          "file": "03-pausing-shows-in-the-panel/step-12.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "03-pausing-shows-in-the-panel/step-07.png"
         }
       ]
     }

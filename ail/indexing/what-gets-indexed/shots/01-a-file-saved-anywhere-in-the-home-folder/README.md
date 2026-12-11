@@ -1,6 +1,6 @@
 # WhatGetsIndexed · a file saved anywhere in the home folder is found
 
-✅ **Holds.** After searching "blueberry pancakes recipe" the launcher lists "pancakes-7k3q.txt" with the path "~/Recipes/7k3q · Today 11:03" (match 0.84, 1 result).
+✅ **Holds.** After searching "blueberry pancakes recipe", the launcher's list shows "pancakes-k7q2.txt" with "~/Recipes/k7q2 · Today 11:56" under it (1 result, match 0.85).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,10 @@ Then the launcher lists "pancakes-<id>.txt" under "~/Recipes/<id>"
 
 **Test data**
 
-- typed “Recipes/7k3q/pancakes-7k3q.txt” into “Path in the home folder, such as Docume…”
+- typed “Recipes/k7q2/pancakes-k7q2.txt” into “Path in the home folder, such as Docume…”
 - typed “a recipe for blueberry pancakes” into “Contents”
 - typed “blueberry pancakes recipe” into “Search files by meaning”
-- a text file ~/Recipes/7k3q/pancakes-7k3q.txt saying "a recipe for blueberry pancakes", saved with the desktop tool "Save a text file"
+- a text file ~/Recipes/k7q2/pancakes-k7q2.txt saying "a recipe for blueberry pancakes", saved with the desktop tool "Save a text file"
 
 **Steps** (5)
 
@@ -27,8 +27,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Recipes/7k3q/pancakes-7k3q.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Recipes/7k3q/pancakes-7k3q.txt” into “Path in the home folder, such as Docume…”">
+2. after: type “Recipes/k7q2/pancakes-k7q2.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Recipes/k7q2/pancakes-k7q2.txt” into “Path in the home folder, such as Docume…”">
 
 3. after: type “a recipe for blueberry pancakes” into “Contents”<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “a recipe for blueberry pancakes” into “Contents”">

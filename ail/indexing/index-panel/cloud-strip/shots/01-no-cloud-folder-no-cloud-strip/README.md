@@ -1,6 +1,6 @@
 # CloudStrip · no cloud folder, no cloud strip
 
-✅ **Holds.** With the launcher open and nothing typed, the index panel shows "Indexing in the background" and Phase 2 "9 of 11 · indexing". Its four stages read only Documents "Indexing now", Pictures "Up next", and Audio and Video "Queued". There is no "… cloud files indexed" line, no "on this device" pill, no explanation about online-only files, and no stage says "from the cloud". The home-folder listing was cut off; every entry it showed is under ~/Notes, so no cloud folder appeared.
+✅ **Holds.** With the launcher open and nothing typed, Phase 2 shows "57 of 59 · indexing" and Documents shows "Indexing now". The panel holds only the phase tabs and four stage cards. There is no line saying "… cloud files indexed" and no stage says "from the cloud". The home folder listing showed only ~/Notes and no cloud folder. The Notes files were still arriving (totals went from 33 to 46 to 59), so not all 300 had joined the totals yet.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,9 +19,10 @@ Then the panel shows no line about cloud files, and no stage says "from the clou
 - chose “Save many text files” in “Tool to run”
 - typed “Notes” into “Folder in the home folder, such as Notes”
 - typed “300” into “How many, such as 200”
-- 300 new text notes saved in ~/Notes (note-1.txt … note-300.txt) with the desktop tool 'Save many text files'
+- typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
+- 300 text notes saved in ~/Notes with 'Save many text files'; the home folder has no cloud folder
 
-**Steps** (24)
+**Steps** (27)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -37,66 +38,75 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: wait 1.5 s<br>
    <img src="step-04.png" width="512" alt="step 4: after: wait 1.5 s">
 
-5. 👁 watched, 0.6 s after click “Run tool”<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.6 s after click “Run tool”">
+5. after: choose “Save many text files” in “Tool to run”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: choose “Save many text files” in “Tool to run”">
 
-6. 👁 watched, 1 s after click “Run tool”<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1 s after click “Run tool”">
+6. after: type “Notes” into “Folder in the home folder, such as Notes”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Notes” into “Folder in the home folder, such as Notes”">
 
-7. 👁 watched, 1.6 s after click “Run tool”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.6 s after click “Run tool”">
+7. after: type “300” into “How many, such as 200”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “300” into “How many, such as 200”">
 
-8. 👁 watched, 2.1 s after click “Run tool”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2.1 s after click “Run tool”">
+8. after: click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. 👁 watched, 2.6 s after click “Run tool”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.6 s after click “Run tool”">
+9. after: wait 3 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 3 s">
 
-10. 👁 watched, choose “Save many text files” in “Tool to run”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, choose “Save many text files” in “Tool to run”">
+10. after: wait 5 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 5 s">
 
-11. after: click “Run tool”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
+11. 👁 watched, 2.5 s after wait 5 s<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.5 s after wait 5 s">
 
-12. after: type “Notes” into “Folder in the home folder, such as Notes”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “Notes” into “Folder in the home folder, such as Notes”">
+12. 👁 watched, 5.1 s after wait 5 s<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 5.1 s after wait 5 s">
 
-13. after: type “300” into “How many, such as 200”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: type “300” into “How many, such as 200”">
+13. 👁 watched, 7.6 s after wait 5 s<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 7.6 s after wait 5 s">
 
-14. 👁 watched, 1 s after click “Run tool”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1 s after click “Run tool”">
+14. 👁 watched, wait 15 s<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, wait 15 s">
 
-15. 👁 watched, 2.1 s after click “Run tool”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2.1 s after click “Run tool”">
+15. 👁 watched, 5.1 s after wait 15 s<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 5.1 s after wait 15 s">
 
-16. 👁 watched, wait 3 s<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, wait 3 s">
+16. 👁 watched, wait 20 s<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, wait 20 s">
 
-17. 👁 watched, 1.6 s after wait 3 s<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1.6 s after wait 3 s">
+17. 👁 watched, 5 s after wait 20 s<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 5 s after wait 20 s">
 
-18. 👁 watched, 3.1 s after wait 3 s<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 3.1 s after wait 3 s">
+18. 👁 watched, choose “List the home folder” in “Tool to run”<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, choose “List the home folder” in “Tool to run”">
 
-19. 👁 watched, 4.6 s after wait 3 s<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 4.6 s after wait 3 s">
+19. after: wait 5 s<br>
+   <img src="step-19.png" width="512" alt="step 19: after: wait 5 s">
 
-20. 👁 watched, choose “List the home folder” in “Tool to run”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, choose “List the home folder” in “Tool to run”">
+20. after: click “Run tool”<br>
+   <img src="step-20.png" width="512" alt="step 20: after: click “Run tool”">
 
-21. after: click “Run tool”<br>
-   <img src="step-21.png" width="512" alt="step 21: after: click “Run tool”">
+21. after: wait 3 s<br>
+   <img src="step-21.png" width="512" alt="step 21: after: wait 3 s">
 
-22. 👁 watched, 1.1 s after click “Run tool”<br>
-   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 1.1 s after click “Run tool”">
+22. 👁 watched, 5 s after wait 20 s<br>
+   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 5 s after wait 20 s">
 
-23. 👁 watched, 2.1 s after click “Run tool”<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 2.1 s after click “Run tool”">
+23. 👁 watched, click “Close”<br>
+   <img src="step-23.png" width="512" alt="step 23: 👁 watched, click “Close”">
 
-24. 👁 watched, 3.1 s after click “Run tool”<br>
-   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 3.1 s after click “Run tool”">
+24. after: wait 20 s<br>
+   <img src="step-24.png" width="512" alt="step 24: after: wait 20 s">
 
-**The screen it ended on**, after: click “Run tool”
+25. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-25.png" width="512" alt="step 25: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+
+26. after: click “Tap”<br>
+   <img src="step-26.png" width="512" alt="step 26: after: click “Tap”">
+
+27. after: click “Tap”<br>
+   <img src="step-27.png" width="512" alt="step 27: after: click “Tap”">
+
+**The screen it ended on**, after: wait 1.5 s
 
 <img src="final.png" width="512" alt="no cloud folder, no cloud strip: the final screen">

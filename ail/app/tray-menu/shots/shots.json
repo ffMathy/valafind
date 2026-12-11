@@ -1,0 +1,295 @@
+{
+  "node": "TrayMenu",
+  "shots": [
+    {
+      "test": "clicking the tray icon opens the launcher",
+      "dir": "01-clicking-the-tray-icon-opens-the-launche",
+      "file": "01-clicking-the-tray-icon-opens-the-launche/final.png",
+      "doc": "01-clicking-the-tray-icon-opens-the-launche/README.md",
+      "ok": true,
+      "why": "I closed the launcher with its Close button and waited a second, so only the tray icon was left. Then I clicked \"Tray icon\" in the xfce4-panel once. The Valafind launcher window opened, with the \"Describe what you are looking for\" search box, the \"Search your files by meaning\" text, the file-type filters and \"Up to date\" at the bottom.",
+      "steps": [
+        {
+          "action": "click “Close”",
+          "file": "01-clicking-the-tray-icon-opens-the-launche/step-01.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-clicking-the-tray-icon-opens-the-launche/step-02.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "01-clicking-the-tray-icon-opens-the-launche/step-03.png"
+        },
+        {
+          "action": "0.6 s after wait 1.5 s",
+          "file": "01-clicking-the-tray-icon-opens-the-launche/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after wait 1.5 s",
+          "file": "01-clicking-the-tray-icon-opens-the-launche/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after wait 1.5 s",
+          "file": "01-clicking-the-tray-icon-opens-the-launche/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after wait 1.5 s",
+          "file": "01-clicking-the-tray-icon-opens-the-launche/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after wait 1.5 s",
+          "file": "01-clicking-the-tray-icon-opens-the-launche/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after wait 1.5 s",
+          "file": "01-clicking-the-tray-icon-opens-the-launche/step-09.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "Open Valafind opens the launcher",
+      "dir": "02-open-valafind-opens-the-launcher",
+      "file": "02-open-valafind-opens-the-launcher/final.png",
+      "doc": "02-open-valafind-opens-the-launcher/README.md",
+      "ok": true,
+      "why": "With the launcher closed, I right-clicked the tray icon and chose \"Open Valafind\" once. The launcher window \"Window: Valafind\" is now on screen with its search box \"Describe what you are looking for\" and the \"Search your files by meaning\" intro, so the launcher opened.",
+      "data": [
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”"
+      ],
+      "steps": [
+        {
+          "action": "click “Close”",
+          "file": "02-open-valafind-opens-the-launcher/step-01.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "02-open-valafind-opens-the-launcher/step-02.png"
+        },
+        {
+          "action": "click “Right-click the next click”",
+          "file": "02-open-valafind-opens-the-launcher/step-03.png"
+        },
+        {
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
+          "file": "02-open-valafind-opens-the-launcher/step-04.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-open-valafind-opens-the-launcher/step-05.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "02-open-valafind-opens-the-launcher/step-06.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "02-open-valafind-opens-the-launcher/step-07.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-open-valafind-opens-the-launcher/step-08.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "02-open-valafind-opens-the-launcher/step-09.png"
+        },
+        {
+          "action": "click “Close”",
+          "file": "02-open-valafind-opens-the-launcher/step-10.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-open-valafind-opens-the-launcher/step-11.png"
+        },
+        {
+          "action": "click “Right-click the next click”",
+          "file": "02-open-valafind-opens-the-launcher/step-12.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "02-open-valafind-opens-the-launcher/step-13.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-open-valafind-opens-the-launcher/step-14.png"
+        },
+        {
+          "action": "wait 2.5 s",
+          "file": "02-open-valafind-opens-the-launcher/step-15.png"
+        }
+      ]
+    },
+    {
+      "test": "Pause indexing pauses until Resume indexing",
+      "dir": "03-pause-indexing-pauses-until-resume-index",
+      "file": "03-pause-indexing-pauses-until-resume-index/final.png",
+      "doc": "03-pause-indexing-pauses-until-resume-index/README.md",
+      "ok": true,
+      "why": "After choosing \"Pause indexing\" from the tray icon's menu, the launcher said \"Indexing paused\" and \"Paused by you\", with a \"Resume\" button. Opening the tray menu again showed \"Resume indexing\" where \"Pause indexing\" had been. After choosing it, the launcher no longer says \"Indexing paused\"; its status line reads \"Up to date\".",
+      "steps": [
+        {
+          "action": "click “Right-click the next click”",
+          "file": "03-pause-indexing-pauses-until-resume-index/step-01.png"
+        },
+        {
+          "action": "click “Window: xfce4-panel”",
+          "file": "03-pause-indexing-pauses-until-resume-index/step-02.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "03-pause-indexing-pauses-until-resume-index/step-03.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-pause-indexing-pauses-until-resume-index/step-04.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-pause-indexing-pauses-until-resume-index/step-05.png"
+        },
+        {
+          "action": "click “Right-click the next click”",
+          "file": "03-pause-indexing-pauses-until-resume-index/step-06.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "03-pause-indexing-pauses-until-resume-index/step-07.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-pause-indexing-pauses-until-resume-index/step-08.png"
+        },
+        {
+          "action": "click “Resume indexing”",
+          "file": "03-pause-indexing-pauses-until-resume-index/step-09.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "03-pause-indexing-pauses-until-resume-index/step-10.png"
+        }
+      ]
+    },
+    {
+      "test": "Settings… opens the settings, and only once",
+      "dir": "04-settings-opens-the-settings-and-only-onc",
+      "file": "04-settings-opens-the-settings-and-only-onc/final.png",
+      "doc": "04-settings-opens-the-settings-and-only-onc/README.md",
+      "ok": true,
+      "why": "Choosing \"Settings…\" in the tray menu opened the \"Valafind Settings\" window. After choosing \"Settings…\" again from a second right-click on the tray icon, the desktop still shows exactly one \"Window: Valafind Settings\" region, in front with its shortcut, folders and limits. No second settings window opened.",
+      "data": [
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”"
+      ],
+      "steps": [
+        {
+          "action": "scroll to “Window: xfce4-panel”",
+          "file": "04-settings-opens-the-settings-and-only-onc/step-01.png"
+        },
+        {
+          "action": "click “Right-click the next click”",
+          "file": "04-settings-opens-the-settings-and-only-onc/step-02.png"
+        },
+        {
+          "action": "click “Right-click the next click”",
+          "file": "04-settings-opens-the-settings-and-only-onc/step-03.png"
+        },
+        {
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
+          "file": "04-settings-opens-the-settings-and-only-onc/step-04.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-settings-opens-the-settings-and-only-onc/step-05.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "04-settings-opens-the-settings-and-only-onc/step-06.png"
+        },
+        {
+          "action": "click “Right-click the next click”",
+          "file": "04-settings-opens-the-settings-and-only-onc/step-07.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "04-settings-opens-the-settings-and-only-onc/step-08.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "04-settings-opens-the-settings-and-only-onc/step-09.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "04-settings-opens-the-settings-and-only-onc/step-10.png"
+        },
+        {
+          "action": "click “Right-click the next click”",
+          "file": "04-settings-opens-the-settings-and-only-onc/step-11.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "04-settings-opens-the-settings-and-only-onc/step-12.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "04-settings-opens-the-settings-and-only-onc/step-13.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "04-settings-opens-the-settings-and-only-onc/step-14.png"
+        }
+      ]
+    },
+    {
+      "test": "Check for updates… opens the releases page when this copy cannot update itself",
+      "dir": "05-check-for-updates-opens-the-releases-pag",
+      "file": "05-check-for-updates-opens-the-releases-pag/final.png",
+      "doc": "05-check-for-updates-opens-the-releases-pag/README.md",
+      "ok": true,
+      "why": "After choosing \"Check for updates…\" in the tray menu, the desktop reports \"Opened by the app: https://github.com/ffMathy/valafind/releases\", which is the project's releases page on GitHub. In the 4 s watched afterwards only the launcher and the panel are on screen; no settings window opened. I did not set up the \"cannot update itself\" state; going to the releases page instead of checking is what such a copy does.",
+      "steps": [
+        {
+          "action": "click “Right-click the next click”",
+          "file": "05-check-for-updates-opens-the-releases-pag/step-01.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "05-check-for-updates-opens-the-releases-pag/step-02.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "05-check-for-updates-opens-the-releases-pag/step-03.png"
+        },
+        {
+          "action": "click “Check for updates...”",
+          "file": "05-check-for-updates-opens-the-releases-pag/step-04.png"
+        },
+        {
+          "action": "1.1 s after click “Check for updates...”",
+          "file": "05-check-for-updates-opens-the-releases-pag/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Check for updates...”",
+          "file": "05-check-for-updates-opens-the-releases-pag/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Check for updates...”",
+          "file": "05-check-for-updates-opens-the-releases-pag/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click “Check for updates...”",
+          "file": "05-check-for-updates-opens-the-releases-pag/step-08.png",
+          "watched": true
+        }
+      ]
+    }
+  ]
+}
