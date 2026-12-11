@@ -280,10 +280,15 @@ function poll() { return inFlight ??= ask().finally(() => { inFlight = null; });
 async function ask() {
   polling = true;
   try {
-    const s = await fetch("/api/state", { cache: "no-store" }).then((r) => r.json());
+    // The screen is shown as soon as it comes, not after the tree: a tree read can take the app seconds, and a screen
+    // held back that long showed a menu already gone, or a click not yet taken, to the one looking at it.
+    const state = fetch("/api/state", { cache: "no-store" }).then((r) => r.json());
+    await new Promise((res) => { screenImg.onload = screenImg.onerror = res; screenImg.src = "/api/screen.png?v=" + Date.now(); });
+    const s = await state;
     document.getElementById("wait").style.display = s.state === "ready" ? "none" : "grid";
     document.getElementById("wait").textContent = s.state === "failed" ? `The app failed to start: ${s.detail}` : "Starting the app…";
-    await new Promise((res) => { screenImg.onload = screenImg.onerror = res; screenImg.src = "/api/screen.png?v=" + Date.now(); });
+    // The screen again if the read took long: it shows what the tree now says.
+    if (s.state === "ready") await new Promise((res) => { screenImg.onload = screenImg.onerror = res; screenImg.src = "/api/screen.png?v=" + Date.now(); });
     if (s.state === "ready") render(s.elements); else render([]);
     document.getElementById("status").textContent = s.status || "";
     document.getElementById("held").textContent = s.held.length ? `Held: ${s.held.join("+")}` : "No keys held";
@@ -311,6 +316,16 @@ async function soon() {
 }
 poll();
 setInterval(poll, 1000);
+// The screen also on its own, every 300 ms, while a tree read keeps the next answer waiting.
+let loading = false;
+setInterval(() => {
+  if (loading) return;
+  loading = true;
+  const img = new Image(), src = "/api/screen.png?v=" + Date.now();
+  img.onload = () => { if (src > screenImg.src.slice(screenImg.src.indexOf("/api/"))) screenImg.src = src; loading = false; };
+  img.onerror = () => { loading = false; };
+  img.src = src;
+}, 300);
 </script>
 </body>
 </html>

@@ -48,7 +48,10 @@ const W = config.screen?.width ?? 1024, H = config.screen?.height ?? 704;
 const SCALE = Math.min(1, 1024 / W, 704 / H);
 const SLOTS = Number(process.env.AIL_DESKTOPS ?? config.slots ?? 4);
 const PORT = Number(process.env.AIL_BRIDGE_PORT ?? config.port);
-const base = join(root, ".ail", "desktop");
+// A second bridge on another port (a repro beside a running build) gets its own folders and X displays: sharing the
+// first one's would empty its desktops' folders, sockets included, under the app running there.
+const ISOLATED = PORT !== Number(config.port);
+const base = join(root, ".ail", ISOLATED ? `desktop-${PORT}` : "desktop");
 const PYTHON = existsSync("/usr/bin/python3.12") ? "/usr/bin/python3.12" : "/usr/bin/python3";
 const log = (s: string) => console.log(`[bridge] ${s}`);
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -61,6 +64,12 @@ interface Slot {
   session: string | null; seen: number; state: "starting" | "ready" | "busy" | "failed"; detail: string;
   held: Set<string>; version: number; shot: { at: number; png: Buffer } | null;
   status: string; resetting: Promise<void> | null;
+  /** The last tree read, and the screen and actions it was read at. */
+  tree?: { version: number; seen: string; at: number; took: number; elements: unknown[] };
+  /** When the last action reached the desktop. */
+  acted?: number;
+  /** The tree read under way, if one is. */
+  reading?: Promise<unknown[]>;
   /** Where the pointer is, and since when: a click waits until it has rested there a moment. */
   pointer?: { x: number; y: number; at: number };
 }
@@ -183,6 +192,33 @@ async function readTree(slot: Slot): Promise<unknown[]> {
   return next;
 }
 
+/**
+ * The tree as it is now, for the page. The app answers each read on its UI thread, which a read keeps busy for up to
+ * seconds, and the page asks every 200 ms while it settles: read each time, the app had no time left for the click
+ * the page was waiting on (a menu's item, chosen seconds late, read as a menu that would not take a click). So after
+ * a read the app has as long again to itself (at least 800 ms), and after an action 300 ms before the next read; in
+ * between, the last read is the answer. A screen unchanged since a read keeps it for up to 5 s.
+ */
+async function currentTree(slot: Slot): Promise<unknown[]> {
+  const t = slot.tree;
+  const free = t ? t.at + Math.max(800, t.took) : 0;
+  if (t && t.version === slot.version) {
+    const seen = Bun.hash(await screen(slot)).toString();
+    if ((t.seen === seen && Date.now() - t.at < 5000) || Date.now() < free) return t.elements;
+  }
+  // An action since: its effect is read once the app has had its time, never answered by the tree from before it.
+  // Requests that come meanwhile share the one read.
+  return slot.reading ??= (async () => {
+    const wait = Math.max(free, (slot.acted ?? 0) + 300) - Date.now();
+    if (wait > 0) await sleep(wait);
+    const version = slot.version, start = Date.now();
+    const shot = Bun.hash(await screen(slot)).toString();
+    const elements = await readTree(slot);
+    slot.tree = { version, seen: shot, at: Date.now(), took: Date.now() - start, elements };
+    return elements;
+  })().finally(() => { slot.reading = undefined; });
+}
+
 /** Stop the app, empty its state (unless keep), start it again and wait until it is ready. */
 async function resetApp(slot: Slot, keep = false) {
   slot.state = "starting";
@@ -296,6 +332,7 @@ function chord(text: string): string[] {
 function xdo(slot: Slot, args: string[]) {
   Bun.spawnSync(["xdotool", ...args], { env: { ...process.env, ...slot.env }, stdout: "ignore", stderr: "ignore" });
   slot.shot = null;
+  slot.acted = Date.now();
   slot.version++;
 }
 
@@ -339,7 +376,7 @@ async function serve(req: Request): Promise<Response> {
   const body = req.method === "POST" ? await req.json().catch(() => ({})) as Record<string, any> : {};
   switch (url.pathname) {
     case "/api/state": {
-      const elements = slot.state === "ready" ? [...await readTree(slot), ...ocrElements(slot)] : [];
+      const elements = slot.state === "ready" ? [...await currentTree(slot), ...ocrElements(slot)] : [];
       return json({ version: slot.version, state: slot.state, detail: slot.detail, elements, held: [...slot.held], opened: opened(slot), status: slot.status });
     }
     case "/api/screen.png": return new Response(await screen(slot), { headers: { "content-type": "image/png", "cache-control": "no-store" } });
@@ -442,7 +479,7 @@ async function main() {
   }
   mkdirSync(base, { recursive: true });
   for (let i = 0; i < SLOTS; i++) {
-    const n = (config.firstDisplay ?? 110) + i;
+    const n = (config.firstDisplay ?? 110) + (ISOLATED ? 100 + (PORT % 100) : 0) + i;
     slots.push({ id: i, display: `:${n}`, dir: join(base, String(i)), env: {}, procs: [], app: null, atspi: null, atspiQueue: [], atspiBuffer: "", session: null, seen: 0, state: "starting", detail: "", held: new Set(), version: 0, shot: null, status: "", resetting: null });
   }
   const stopAll = () => { for (const s of slots) { kill(s.app); kill(s.atspi); for (const p of s.procs) kill(p); sh(`kill $(cat ${JSON.stringify(join(s.dir, "tray", "panel.pid"))} ${JSON.stringify(join(s.dir, "tray", "dbus.pid"))} 2>/dev/null) 2>/dev/null; true`, {}); } process.exit(0); };
