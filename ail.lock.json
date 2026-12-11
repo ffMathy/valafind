@@ -113,8 +113,8 @@
       "spec": "b1ab245470c68861a0686e4d7064ef199fb4a723039ab7e80edbe19b398202ba"
     },
     "DetailsPane": {
-      "hash": "2b74db7cb38158f3b7d3a69c8844c6b1efa3d66838349a599b859ad2a4e0ac89",
-      "spec": "b7705087248fc4d98ff3f18c4de1a9acbac3767845130dfad9683d2ac5790ed6",
+      "hash": "b579aed79b0262770ef9eb0fe05153289ea6218dd7408a162d03effbdc315c3f",
+      "spec": "58ee1ddae330484e3dccbbff3548a541c79fa4b6b5c836137303e8517efe47ff",
       "files": {},
       "by": "adopted",
       "adopted": true,
@@ -248,8 +248,8 @@
       "spec": "cf54a37fa3c3e0ecafde963066fec6f94f61f2a2568d415f41a949e97a6cfcc0"
     },
     "LauncherLayout": {
-      "hash": "a40e6a0ce4f30805368cae209d2c60568288d1e58d36fbde9ec88d7b4a623afb",
-      "spec": "147ddb908d40283f08caa0160897a649dceaa6604fbefdeaab48327e5a4fd977",
+      "hash": "a62875f5f9c6634d7f9b5e658d5514978c80716a635088e478e64563881b408a",
+      "spec": "235c0ae0f8d5b2ac2c7737a5674c45c8ce67979a209bf90780a736d974836038",
       "files": {},
       "by": "adopted",
       "adopted": true,
@@ -666,11 +666,12 @@
       "intent": "3ab080fe6ae333f4a5f1e7a539df4e47094a3aeda5eee1663faa99f18e276989"
     },
     "WatchChanges": {
-      "hash": "113c36b6e9c2677fe651d6bc5abb2c28103279464b46430b52981490974ce11d",
+      "hash": "0db164e096be2c521e5b2e067d50c489e068a63102901790bd76e23f2077d27d",
+      "spec": "f3c6b9249279407d1968aa59beced98bf283653d5e3e9cf49f4fe049d1c61683",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "spec": "8eb31b3a549828e5b943c6ddea3b023e3a001e8bd5378216584e322f1f15f7e6"
+      "intent": "2b24a8dbf7613b9b60f7659cf18e61ed2a4bd6970f7d5ea417b63977553ccde3"
     },
     "WhatGetsIndexed": {
       "hash": "f97d53c19c0a468247d701cf1adb7205dde86353be73fed3de9d9fe55a0275e9",
