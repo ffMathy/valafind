@@ -37,15 +37,12 @@ public sealed class MeterBar : Control
     /// <summary>A bar with an <see cref="AutomationProperties.NameProperty"/> (the CPU, disk and GPU meters) is a
     /// progress bar to screen readers, so its tooltip can be reached; unnamed bars (scores, phase progress) stay
     /// decoration, as their numbers are written beside them.</summary>
-    protected override AutomationPeer OnCreateAutomationPeer() => new MeterBarAutomationPeer(this);
+    protected override AutomationPeer OnCreateAutomationPeer() =>
+        string.IsNullOrEmpty(AutomationProperties.GetName(this)) ? base.OnCreateAutomationPeer() : new MeterBarAutomationPeer(this);
 
     private sealed class MeterBarAutomationPeer(MeterBar owner) : ControlAutomationPeer(owner)
     {
         protected override AutomationControlType GetAutomationControlTypeCore() => AutomationControlType.ProgressBar;
-
-        protected override bool IsControlElementCore() => !string.IsNullOrEmpty(AutomationProperties.GetName(Owner));
-
-        protected override bool IsContentElementCore() => IsControlElementCore();
     }
 
     /// <summary>How far the marker reaches above and below the bar, in pixels.</summary>
