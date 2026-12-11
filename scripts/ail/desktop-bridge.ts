@@ -370,7 +370,13 @@ async function serve(req: Request): Promise<Response> {
       const keys = chord(String(body.keys ?? ""));
       if (!keys.length) { slot.status = "Name the keys first, such as ctrl+v"; return json({ ok: false }); }
       if (body.action === "down") { for (const k of keys) { xdo(slot, ["keydown", k]); slot.held.add(k); } }
-      else if (body.action === "up") { for (const k of [...keys].reverse()) { xdo(slot, ["keyup", k]); slot.held.delete(k); } }
+      else if (body.action === "up") {
+        // A key held down here never repeats, as a real one does, so a person never holds a letter on its own past a
+        // moment: letting go of a modifier lets go of the other keys still held first (ctrl after ctrl+v lets go of v).
+        const MODIFIERS = new Set(["ctrl", "shift", "alt", "super", "ISO_Level3_Shift"]);
+        const first = keys.some((k) => MODIFIERS.has(k)) ? [...slot.held].filter((k) => !MODIFIERS.has(k) && !keys.includes(k)) : [];
+        for (const k of [...first, ...[...keys].reverse()]) { xdo(slot, ["keyup", k]); slot.held.delete(k); }
+      }
       else xdo(slot, ["key", keys.join("+")]);
       slot.status = body.action === "down" ? `Holding ${keys.join("+")}` : body.action === "up" ? `Let go of ${keys.join("+")}` : `Tapped ${keys.join("+")}`;
       return json({ ok: true });
