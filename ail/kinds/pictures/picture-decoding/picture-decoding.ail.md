@@ -4,7 +4,7 @@ Which pictures are decoded where, and the pixels the model is given: upright, wi
 than it needs.
 
 ```ail
-node PictureDecoding : fn   level: system
+node PictureDecoding : fn   level: 3-system
   why   The model must see a picture the way a person does (upright, whole) and the way the reference loader did, and
         a hostile or huge picture must not cost unbounded memory.   <- Pictures
   what

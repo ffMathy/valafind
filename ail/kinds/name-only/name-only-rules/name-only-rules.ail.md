@@ -4,7 +4,7 @@ Which files are never opened, the kind they are given, and the text that stands 
 read.
 
 ```ail
-node NameOnlyRules : fn   level: system
+node NameOnlyRules : fn   level: 3-system
   why   A file whose content is not read must still get a kind (for its icon and the filters) and a meaning, and the
         same file must get the same meaning on every platform.   <- NameOnly
   what

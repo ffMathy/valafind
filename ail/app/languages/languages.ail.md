@@ -4,7 +4,7 @@ Every text Valafind shows comes in 21 languages. It follows the system's languag
 in the settings, which applies at the next start.
 
 ```ail
-node Languages : view   level: experience
+node Languages : view   level: 2-experience
   why   Valafind is meant for anyone's files, in any language; its own texts should be in the user's language too,
         and read in the direction that language reads.   <- AppShell
   what

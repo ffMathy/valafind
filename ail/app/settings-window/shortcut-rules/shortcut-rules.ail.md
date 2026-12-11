@@ -4,7 +4,7 @@ The global shortcut is written as text such as "Ctrl+Alt+Space". These rules say
 settings box records, and what Valafind says when a desktop does not let it register one (Wayland).
 
 ```ail
-node ShortcutRules : fn   level: system
+node ShortcutRules : fn   level: 3-system
   why   A shortcut that silently does nothing makes Valafind look broken; a bad one must be refused with a reason,
         and where the desktop will not allow one, the user must be told the exact command to bind.   <- SettingsWindow
   what

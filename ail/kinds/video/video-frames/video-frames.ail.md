@@ -3,7 +3,7 @@
 Which frames of a video are taken, at what size, and which clips of its sound.
 
 ```ail
-node VideoFrames : fn   level: system
+node VideoFrames : fn   level: 3-system
   why   Every frame costs an encoder run; a few frames at the reference's one-per-second sampling stand for the
         video at a bounded cost.   <- Video
   what

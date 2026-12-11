@@ -3,7 +3,7 @@
 The position of the launcher window on the screen with the pointer, as numbers.
 
 ```ail
-node LauncherPlacement : fn   level: system
+node LauncherPlacement : fn   level: 3-system
   why   The launcher should appear where the user is looking: on the screen with the pointer, centred, in the upper
         part, and never off the screen.   <- OpenLauncher
   what

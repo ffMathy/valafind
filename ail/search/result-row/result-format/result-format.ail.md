@@ -3,7 +3,7 @@
 How a result's date, size, score, folder and kind become the text in its row and in the details pane.
 
 ```ail
-node ResultFormat : fn   level: system
+node ResultFormat : fn   level: 3-system
   why   The same file must read the same way in the row and in the pane, on every platform.   <- ResultRow
   what
     DisplayFormat.relativeDate(value: time, now: time, zone: text or nothing) -> text — in the given zone (the local one by default): "Today HH:mm" on the day of now, "Yesterday" the day before, else "d MMM yyyy" in the user's culture

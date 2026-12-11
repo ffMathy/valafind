@@ -4,7 +4,7 @@ Word, Excel and PowerPoint files, their OpenDocument counterparts, EPUB books, R
 text, read in the order a reader meets it.
 
 ```ail
-node OfficeDocuments : flow   level: experience
+node OfficeDocuments : flow   level: 2-experience
   why   Letters, reports, spreadsheets, slides and books are where people keep what they will look for later, and
         they rarely remember a file name like "scan_0042.pdf".   <- TextDocuments
   what

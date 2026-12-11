@@ -4,7 +4,7 @@ Described from the code only: Windows and macOS, which could not be driven here.
 so no file is online-only.
 
 ```ail
-node CloudFiles : fn   level: system
+node CloudFiles : fn   level: 3-system
   why   OneDrive Files On-Demand leaves most of a OneDrive folder online-only, so skipping those files left most of it
         out of the index; but indexing must never fill the disk, wait on the cloud, or change the user's files.   <- Indexing
   what

@@ -4,7 +4,7 @@ How a chunk of a file is split into sentences, which sentence the excerpt is cen
 (TextAnalysis.sentences, Snippet).
 
 ```ail
-node SnippetRules : fn   level: system
+node SnippetRules : fn   level: 3-system
   why   The excerpt must show the part of the file that answers the question, cut at words, and keep sentences apart
         so that one sentence can be highlighted.   <- SearchRules
   what

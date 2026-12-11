@@ -4,7 +4,7 @@ While Valafind runs it watches the indexed folders: a file added, changed, moved
 seconds later. Changes made while it was not running are caught up shortly after it starts.
 
 ```ail
-node WatchChanges : flow   level: experience
+node WatchChanges : flow   level: 2-experience
   why   A search that misses yesterday's file, or still offers a file that was deleted, cannot be trusted; and the
         user should never have to ask for the index to be refreshed.   <- Indexing
   what

@@ -4,7 +4,7 @@ What the list shows when there are no results to show: the hint before anything 
 and "No matching files".
 
 ```ail
-node LauncherMessages : view   level: experience
+node LauncherMessages : view   level: 2-experience
   why   An empty list says nothing; the user needs to know what to type, and what to try when nothing matched.   <- SearchFiles
   what
     Scenario: the hint

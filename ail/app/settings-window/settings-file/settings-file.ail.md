@@ -3,7 +3,7 @@
 The record behind the settings window, its defaults and limits, and how it is kept on disk.
 
 ```ail
-node SettingsFile : data   level: system
+node SettingsFile : data   level: 3-system
   why   Every setting needs one default, one valid range and one place on disk, and a broken or hand-edited file
         must never stop Valafind from starting.   <- SettingsWindow
   what

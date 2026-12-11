@@ -4,7 +4,7 @@ Release builds carry the model inside and unpack it on the first start. A build 
 without the model) shows the one command that installs it, and starts searching as soon as the model is there.
 
 ```ail
-node ModelSetup : flow   level: experience
+node ModelSetup : flow   level: 2-experience
   why   A smaller build without the model must still tell the user exactly how to get it, and must not ask for a
         restart once it is there.   <- AppShell
   what

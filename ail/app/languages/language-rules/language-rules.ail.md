@@ -3,7 +3,7 @@
 The list of languages, how the saved choice is applied at start, and which ones read from right to left.
 
 ```ail
-node LanguageRules : data   level: system
+node LanguageRules : data   level: 3-system
   why   The language must be settled once, before any window exists, so that every text and its direction agree;
         and a hand-edited or unknown choice must never stop the app.   <- Languages
   what

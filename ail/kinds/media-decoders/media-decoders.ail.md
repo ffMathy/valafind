@@ -4,7 +4,7 @@ The decoders each platform uses for sound and video, how they are found, and wha
 behind. Windows and macOS are described from the code; only Linux was driven.
 
 ```ail
-node MediaDecoders : fn   level: system
+node MediaDecoders : fn   level: 3-system
   why   Valafind ships no codecs: it reads media with what the computer already has, and must behave the same
         whichever decoder answers, never stopping indexing over a damaged file.   <- KindsOfFiles
   what

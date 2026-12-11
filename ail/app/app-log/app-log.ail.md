@@ -3,7 +3,7 @@
 What Valafind writes about itself, where, and how much.
 
 ```ail
-node AppLog : fn   level: system
+node AppLog : fn   level: 3-system
   why   When something goes wrong on a user's computer, the log is the only record of what happened; it must always
         be there, never stop the app, and stay small.   <- AppShell
   what

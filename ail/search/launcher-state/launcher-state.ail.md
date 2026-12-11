@@ -4,7 +4,7 @@ The rules behind the launcher, without its look: when a search runs, which answe
 and which result is chosen. Shared by the Windows, macOS and Linux designs.
 
 ```ail
-node LauncherState : fn   level: system
+node LauncherState : fn   level: 3-system
   why   Every design must behave the same while the user types quickly, and a late answer must never replace a newer one.   <- SearchFiles
   what
     type LauncherContent = "hint" | "results" | "noResults" | "error" | "modelLoading" | "modelMissing" | "modelFailed"

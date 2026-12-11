@@ -4,7 +4,7 @@ Starting Valafind again never starts a second copy: the start is handed to the c
 what that copy should do, which is how a desktop shortcut on Wayland opens the launcher.
 
 ```ail
-node CommandLine : flow   level: experience
+node CommandLine : flow   level: 2-experience
   why   A second copy would index the same files twice and fight over the shortcut; and where the desktop does not
         let Valafind grab keys, a shortcut bound to a command must be able to open and close the launcher.   <- AppShell
   what

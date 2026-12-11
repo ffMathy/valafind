@@ -4,7 +4,7 @@ The model runs on the GPU through ONNX Runtime's WebGPU provider when one is usa
 log's "Core services ready" line says which.
 
 ```ail
-node ComputeDevice : fn   level: system
+node ComputeDevice : fn   level: 3-system
   why   On a graphics card indexing is 10 to 20 times faster (about 70 ms instead of a second per text chunk), but no
         user should have to install CUDA or any other toolkit, and a broken driver must never stop the app.   <- EmbeddingModel
   what

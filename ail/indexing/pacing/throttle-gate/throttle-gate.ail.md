@@ -3,7 +3,7 @@
 Whether indexing may run at all, the samples that feed the pace, and the hold while the user is searching.
 
 ```ail
-node ThrottleGate : fn   level: system
+node ThrottleGate : fn   level: 3-system
   why   Only the user's own choices may stop indexing; everything else only changes its speed, which the gate's
         samples steer.   <- Pacing
   what

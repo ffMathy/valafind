@@ -4,7 +4,7 @@ Indexing uses the processor and disk the computer is not using, up to the limits
 the battery) pauses it.
 
 ```ail
-node Pacing : flow   level: experience
+node Pacing : flow   level: 2-experience
   why   Indexing can take days of processor time; it must never make the computer feel slow, yet must not stop every
         time something else runs, or it would never finish.   <- Indexing
   what

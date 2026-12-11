@@ -4,7 +4,7 @@ Exactly which text each reader takes from a file, in which order and with which 
 own fixtures.
 
 ```ail
-node FormatRules : fn   level: system
+node FormatRules : fn   level: 3-system
   why   The passages a document is cut into, the excerpt a result shows and the preview all start from this text;
         the same file must give the same text on every platform.   <- DocumentReading
   what

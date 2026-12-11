@@ -3,7 +3,7 @@
 How the indexer's status becomes the panel's texts, fractions and meters.
 
 ```ail
-node IndexStatusText : fn   level: system
+node IndexStatusText : fn   level: 3-system
   why   The panel, the Linux banner, the tray tooltip and the Mac footer must all say the same thing about the same
         status, in every language.   <- IndexPanel
   what

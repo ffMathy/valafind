@@ -3,7 +3,7 @@
 How a copy knows another one runs, and how a command reaches it.
 
 ```ail
-node SingleInstance : fn   level: system
+node SingleInstance : fn   level: 3-system
   why   Two copies would index the same files into the same database and fight over the shortcut; a later start
         must find the running copy and hand it the user's request.   <- CommandLine
   what

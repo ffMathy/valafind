@@ -3,7 +3,7 @@
 Which reader takes a file, within which limits, and what a file that cannot be read becomes.
 
 ```ail
-node DocumentReading : fn   level: system
+node DocumentReading : fn   level: 3-system
   why   Every file in a home folder is untrusted input of any size; reading one must never stop indexing, never take
         unbounded memory or time, and must say whether the file is still worth an entry.   <- TextDocuments
   what

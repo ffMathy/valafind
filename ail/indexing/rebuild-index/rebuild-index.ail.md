@@ -1,7 +1,7 @@
 # Rebuilding the index
 
 ```ail
-node RebuildIndex : fn   level: system
+node RebuildIndex : fn   level: 3-system
   why   Users need one simple way to start over when the index seems wrong, and an index made by another model or
         another size of meanings cannot be searched at all.   <- Indexing
   what

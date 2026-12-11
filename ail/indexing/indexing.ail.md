@@ -5,7 +5,7 @@ folder (or the folders chosen in Settings), starts with the files the user uses 
 and stays out of the way of whatever else the computer is doing.
 
 ```ail
-node Indexing : flow   level: experience
+node Indexing : flow   level: 2-experience
   why   A search can only find what has been read, so every file the user cares about must get into the index, and
         stay current, without the user ever having to start, stop or babysit it.   <- Valafind
   what

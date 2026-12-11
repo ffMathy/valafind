@@ -4,7 +4,7 @@ From a watcher event to an index update: which watchers, debouncing, de-duplicat
 in, and what each kind of change does.
 
 ```ail
-node ChangeRules : fn   level: system
+node ChangeRules : fn   level: 3-system
   why   File events arrive in bursts, twice, out of order, or not at all; the index must still end up matching the disk,
         with as little work as possible.   <- WatchChanges
   what

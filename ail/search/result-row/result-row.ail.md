@@ -4,7 +4,7 @@ A row of the list: what kind of file it is, its name, where it is and when it ch
 how close the match is.
 
 ```ail
-node ResultRow : view   level: experience
+node ResultRow : view   level: 2-experience
   why   The user must tell at a glance which result is the file they meant, from what it says, not only from its name.   <- SearchFiles
   what
     Scenario: a document's row

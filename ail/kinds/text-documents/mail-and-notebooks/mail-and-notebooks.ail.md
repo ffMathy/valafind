@@ -4,7 +4,7 @@ Saved e-mail (.eml), mailboxes (.mbox) and Jupyter notebooks (.ipynb) are found 
 headers and body, a notebook by its cells. The mail that mail apps keep on the computer is in Mail apps.
 
 ```ail
-node MailAndNotebooks : flow   level: experience
+node MailAndNotebooks : flow   level: 2-experience
   why   An agreement is often only in an e-mail ("where did we negotiate the deposit?"), and an analysis only in a
         notebook; both must be found by what they say.   <- TextDocuments
   what

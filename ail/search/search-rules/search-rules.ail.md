@@ -4,7 +4,7 @@ The search as plain code (SearchService): one question in, ranked results out, e
 that explain it; and the optional second pass that finds the sentence closest in meaning.
 
 ```ail
-node SearchRules : fn   level: system
+node SearchRules : fn   level: 3-system
   why   What a question finds, in what order, and why each result matched must be exact and testable without a
         desktop or the real model.   <- SearchFiles
   what

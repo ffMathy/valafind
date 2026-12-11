@@ -3,7 +3,7 @@
 What each control in the settings window does, and what Save and Cancel do with it.
 
 ```ail
-node ChangeSettings : flow   level: experience
+node ChangeSettings : flow   level: 2-experience
   why   A choice must be easy to make and easy to take back: nothing should change by accident while looking around,
         and a shortcut that cannot work must be caught before it replaces one that does.   <- SettingsWindow
   what

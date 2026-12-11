@@ -4,7 +4,7 @@ Archives, older Office and Outlook files, iWork files, and media that no decoder
 found by their name and the folders they are in, never by what is inside.
 
 ```ail
-node NameOnly : flow   level: experience
+node NameOnly : flow   level: 2-experience
   why   A file whose content Valafind cannot read is still one the user may look for, and its name often says what it
         is ("contract_apartment.doc").   <- KindsOfFiles
   what

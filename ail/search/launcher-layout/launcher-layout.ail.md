@@ -4,7 +4,7 @@ The GNOME-style launcher as a whole: the header with the search box, the list of
 kind chips, and the footer with the index status and the keys. Its parts have nodes of their own.
 
 ```ail
-node LauncherLayout : view   level: experience
+node LauncherLayout : view   level: 2-experience
   why   One window holds the whole search, laid out like a GNOME dialog so it looks at home on Linux.   <- SearchFiles
   what
     Scenario: the launcher at rest

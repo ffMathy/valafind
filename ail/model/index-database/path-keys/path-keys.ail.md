@@ -3,7 +3,7 @@
 How a path is stored and turned into the unique key of its row, so that a file has one row however its path is spelled.
 
 ```ail
-node PathKeys : fn   level: system
+node PathKeys : fn   level: 3-system
   why   Windows and macOS treat "Report.pdf" and "report.pdf" as one file, and macOS hands out the same name in two
         Unicode spellings; Linux keeps them apart. A file indexed twice would show up twice.   <- IndexDatabase
   what

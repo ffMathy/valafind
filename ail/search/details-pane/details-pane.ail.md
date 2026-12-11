@@ -4,7 +4,7 @@ Beside the list, the chosen result in full: where it is, what it is, how close i
 file itself, with buttons to open it, show it in Files or copy its path.
 
 ```ail
-node DetailsPane : view   level: experience
+node DetailsPane : view   level: 2-experience
   why   Before opening a file the user wants to be sure it is the right one, without leaving the launcher.   <- SearchFiles
   what
     Scenario: a document in the pane

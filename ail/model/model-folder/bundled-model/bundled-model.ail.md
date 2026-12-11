@@ -3,7 +3,7 @@
 Release builds carry the model files inside the executable and copy them out into the data folder on the first start.
 
 ```ail
-node BundledModel : fn   level: system
+node BundledModel : fn   level: 3-system
   why   A single file to download, with nothing else to fetch, is what makes the app work out of the box and offline.
         <- ModelFolder
   what

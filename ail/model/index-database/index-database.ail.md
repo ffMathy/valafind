@@ -4,7 +4,7 @@ index.db in the data folder: one SQLite database (WAL) with every indexed file, 
 vectors, the indexer's bookkeeping, and the cloud files it asked to download.
 
 ```ail
-node IndexDatabase : data   level: system
+node IndexDatabase : data   level: 3-system
   why   The index must survive restarts, so a file is only read and embedded again when it changes; it holds copies of
         the user's text, so only the user may read it.   <- ModelAndIndex
   what

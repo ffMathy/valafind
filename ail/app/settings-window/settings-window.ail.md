@@ -3,7 +3,7 @@
 One window with every choice Valafind offers, in five cards, and Cancel and Save at the bottom.
 
 ```ail
-node SettingsWindow : view   level: experience
+node SettingsWindow : view   level: 2-experience
   why   People need one place for the shortcut, what is searched, how much of the computer indexing may use, and
         the language, start at login and updates, with the version to hand when something goes wrong.   <- AppShell
   what

@@ -111,7 +111,7 @@ catalog
 ---
 
 ```ail
-node Valafind : system   level: product
+node Valafind : system   level: 1-product
   why   People remember what a file was about, not what it was called or where they put it.
   what
     1. Press Ctrl+Alt+Space anywhere, describe a file in your own words, and the launcher lists the files closest in meaning, best first.   refined-by: SearchFiles, OpenLauncher

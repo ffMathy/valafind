@@ -4,7 +4,7 @@ A document's text is cut into overlapping chunks that each fit the model's token
 text itself breaks: between paragraphs, then sentences, then lines, then words.
 
 ```ail
-node TextChunking : fn   level: specialist
+node TextChunking : fn   level: 3-system
   why   The model reads at most 512 tokens at a time, and a meaning is sharpest for a passage about one thing; a cut in
         the middle of a sentence blurs both halves.   <- ModelAndIndex
   what

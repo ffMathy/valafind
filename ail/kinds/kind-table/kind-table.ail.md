@@ -4,7 +4,7 @@ Every file gets a kind from its extension alone. The kind picks its reader, its 
 the index order.
 
 ```ail
-node KindTable : data   level: system
+node KindTable : data   level: 3-system
   why   One table decides how every file is read, shown, filtered and queued, so these never disagree about a
         file.   <- KindsOfFiles
   what

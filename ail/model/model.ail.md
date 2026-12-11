@@ -25,7 +25,7 @@ vector-search/vector-search.ail.md                                  VectorSearch
 ```
 
 ```ail
-node ModelAndIndex : library   level: experience
+node ModelAndIndex : library   level: 2-experience
   why   Searching by meaning needs a model that understands text, pictures and sound alike, and it must run on the
         user's own computer, because their files and questions are private.   <- Valafind
   what

@@ -23,7 +23,7 @@ platform-launchers/platform-launchers.ail.md          PlatformLaunchers: the Win
 ```
 
 ```ail
-node SearchFiles : flow   level: experience
+node SearchFiles : flow   level: 2-experience
   why   People remember what a file was about, not its name or where they put it, and often not even the language it
         is written in: the user asks in their own words and gets the file.   <- Valafind
   what

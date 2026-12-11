@@ -3,7 +3,7 @@
 The exact tests that decide whether bytes are text, and which encoding text is read in.
 
 ```ail
-node SniffRules : fn   level: system
+node SniffRules : fn   level: 3-system
   why   A wrong "yes" fills the index with binary noise, a wrong "no" loses a user's notes, and a wrong encoding turns
         every accented letter into garbage that no question matches.   <- TextSniffing
   what

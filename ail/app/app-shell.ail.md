@@ -26,7 +26,7 @@ languages/language-rules/language-rules.ail.md                LanguageRules: the
 ```
 
 ```ail
-node AppShell : flow   level: experience
+node AppShell : flow   level: 2-experience
   why   Valafind waits out of sight until it is summoned, so it needs a quiet home around the launcher: a sign that it
         runs, one place for every choice, a way to start with the computer and stay current, and a first start that
         works without any setup.   <- Valafind
