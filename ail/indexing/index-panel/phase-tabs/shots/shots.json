@@ -7,12 +7,12 @@
       "file": "01-the-phase-under-way-is-the-open-tab/final.png",
       "doc": "01-the-phase-under-way-is-the-open-tab/README.md",
       "ok": true,
-      "why": "With the search empty, the launcher's index panel shows the Phase 1 tab as \"Phase 1 · Frequently used\" with a green check and \"0 of 0 · done\". The open Phase 2 tab shows \"Phase 2 · Home folder\", a \"Now\" pill, \"83%\" and the caption \"10 of 12 · indexing\". The line above the stages reads \"Everything else, in the same order.\"",
+      "why": "The launcher was opened with nothing typed after saving 300 notes. Its index panel shows the Phase 1 tab \"Phase 1 · Frequently used\" with a green check and \"0 of 0 · done\". The open tab is \"Phase 2 · Home folder\" with a blue \"Now\" pill, \"77%\" and the caption \"7 of 9 · indexing\". The line above the four stages reads \"Everything else, in the same order.\" The screen stayed this way over 3 s of watching. Phase 2's total reads 9 rather than counting all 300 notes; the scenario only gives its numbers as an example, so I did not judge them.",
       "data": [
         "chose “Save many text files” in “Tool to run”",
         "typed “Notes” into “Folder in the home folder, such as Notes”",
         "typed “300” into “How many, such as 200”",
-        "300 new text notes saved in ~/Notes with the desktop tool, so Phase 2 indexes them"
+        "300 new text notes saved in ~/Notes with the desktop tool \"Save many text files\""
       ],
       "steps": [
         {
@@ -32,113 +32,77 @@
           "file": "01-the-phase-under-way-is-the-open-tab/step-04.png"
         },
         {
-          "action": "0.6 s after click “Run tool”",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-05.png",
-          "watched": true
+          "action": "click “Index status and preferences”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-05.png"
         },
         {
-          "action": "1 s after click “Run tool”",
+          "action": "0.6 s after click “Index status and preferences”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-06.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Run tool”",
+          "action": "1.1 s after click “Index status and preferences”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-07.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Run tool”",
+          "action": "1.6 s after click “Index status and preferences”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-08.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click “Run tool”",
+          "action": "2.1 s after click “Index status and preferences”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-09.png",
           "watched": true
         },
         {
-          "action": "click “Index status and preferences”",
+          "action": "2.6 s after click “Index status and preferences”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-10.png",
           "watched": true
         },
         {
-          "action": "0.6 s after click “Index status and preferences”",
+          "action": "3.1 s after click “Index status and preferences”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-11.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Index status and preferences”",
+          "action": "3.6 s after click “Index status and preferences”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-12.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Index status and preferences”",
+          "action": "click “Tray icon”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-13.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Index status and preferences”",
+          "action": "0.5 s after click “Tray icon”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-14.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click “Index status and preferences”",
+          "action": "1 s after click “Tray icon”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-15.png",
           "watched": true
         },
         {
-          "action": "click “Cancel”",
+          "action": "1.5 s after click “Tray icon”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-16.png",
           "watched": true
         },
         {
-          "action": "0.6 s after click “Cancel”",
+          "action": "2.1 s after click “Tray icon”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-17.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Cancel”",
+          "action": "2.6 s after click “Tray icon”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-18.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Cancel”",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "click “Tray icon”",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "0.5 s after click “Tray icon”",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tray icon”",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Tray icon”",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Tray icon”",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Tray icon”",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-25.png",
-          "watched": true
-        },
-        {
           "action": "3 s after click “Tray icon”",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-26.png",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-19.png",
           "watched": true
         }
       ]
