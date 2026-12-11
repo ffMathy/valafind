@@ -22,8 +22,8 @@
         "Path in the home folder, such as Documents/notes.txt",
         "Contents"
       ],
-      "run": "f=\"$AIL_STATE/home/$INPUT1\" && mkdir -p \"$(dirname \"$f\")\" && { [ -n \"$INPUT2\" ] && printf '%s\\n' \"$INPUT2\" || :; } >\"$f\" && echo \"saved ~/$INPUT1\"",
-      "help": "Saves a text file in the home folder, as an editor does (empty Contents leaves it empty). Not for a mail app's folder: Thunderbird writes a summary file next to each folder, so use \"Make a document\" with mbox for one. Valafind takes the change in within about a minute, but only while the launcher's search box is empty: while a question stands there, indexing holds back (up to two minutes), and the footer can still read \"Up to date\"."
+      "run": "f=\"$AIL_STATE/home/$INPUT1\" && mkdir -p \"$(dirname \"$f\")\" && { [ -n \"$INPUT2\" ] && printf '%s\\n' \"$INPUT2\" || :; } >\"$f\" && msf=\"\" && case \"$INPUT1\" in *thunderbird*/Mail/*|*thunderbird*/ImapMail/*) case \"${INPUT1##*/}\" in *.*) ;; *) [ -e \"$f.msf\" ] || printf '// <!-- <mdb:mork:z v=\"1.4\"/> -->\\n' >\"$f.msf\"; msf=\", with the .msf summary Thunderbird keeps next to a mail folder\";; esac;; esac; echo \"saved ~/$INPUT1$msf\"",
+      "help": "Saves a text file in the home folder, as an editor does (empty Contents leaves it empty). A mail folder of a Thunderbird profile (a name without an extension below Mail or ImapMail) gets the .msf summary Thunderbird keeps next to it. Valafind takes the change in within about a minute, but only while the launcher's search box is empty: while a question stands there, indexing holds back (up to two minutes), and the footer can still read \"Up to date\"."
     },
     {
       "name": "Save a long text file",
