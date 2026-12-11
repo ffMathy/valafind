@@ -1,6 +1,6 @@
 # Indexing · a file saved in the home folder can be found by meaning, one in a skipped folder cannot
 
-✅ **Holds.** With the footer reading "Up to date", the search "breakfast with syrup" shows "1 result · 1088 ms". The only match is pancakes.txt in ~/Recipes (match 0.72); the copy in code/app/node_modules does not appear.
+✅ **Holds.** With the footer reading "Up to date", the search "breakfast with syrup" shows "1 result · 825 ms", and the only result is pancakes.txt in ~/Recipes (match 0.72). The copy in ~/code/app/node_modules was saved but is not listed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,10 +21,10 @@ Then there is "1 result", pancakes.txt in ~/Recipes
 - typed “Pancakes: mix flour, eggs and milk, the…” into “Contents”
 - typed “code/app/node_modules/pancakes.txt” into “Path in the home folder, such as Docume…”
 - typed “breakfast with syrup” into “Search files by meaning”
-- ~/Recipes/pancakes.txt saved, reading "Pancakes: mix flour, eggs and milk, then fry them in butter and serve with maple syrup."
-- ~/code/app/node_modules/pancakes.txt saved with the same contents
+- ~/Recipes/pancakes.txt reading "Pancakes: mix flour, eggs and milk, then fry them in butter and serve with maple syrup."
+- ~/code/app/node_modules/pancakes.txt with the same text
 
-**Steps** (7)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -46,8 +46,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click “Run tool”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. after: wait 2 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 2 s">
+7. after: wait 5 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 5 s">
+
+8. after: type “breakfast with syrup” into “Search files by meaning”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “breakfast with syrup” into “Search files by meaning”">
 
 **The screen it ended on**, after: wait 2 s
 

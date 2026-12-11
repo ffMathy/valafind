@@ -1,6 +1,6 @@
 # ResultRow · the chosen row
 
-✅ **Holds.** After clicking the garden_plan.txt row, that row has a light blue background and the lease_notes.txt row does not. The details pane beside the list shows garden_plan.txt: "~/Documents", "TXT · 92 B · Modified Today 11:49", Match 0.58, and its garden text under Why it matched and Preview.
+✅ **Holds.** After clicking it, the only result row ("lease_notes.txt", "~/Documents · Today 13:03", 0.87) has a light blue background. The details pane beside the list shows that file: "lease_notes.txt", "~/Documents", "TXT · 102 B · Modified Today 13:03", Match 0.87, and its text under "Why it matched" and "Preview".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,14 +15,10 @@ Then the chosen row has a light blue background, and the details pane beside the
 
 - typed “Documents/lease_notes.txt” into “Path in the home folder, such as Docume…”
 - typed “Notes on the apartment lease: we negoti…” into “Contents”
-- typed “Documents/garden_plan.txt” into “Path in the home folder, such as Docume…”
-- typed “Garden plan for spring: plant tomatoes …” into “Contents”
-- typed “lease where we negotiated the deposit” into “Search files by meaning”
-- ~/Documents/lease_notes.txt with a sentence about negotiating the apartment lease deposit
-- ~/Documents/garden_plan.txt with a sentence about a spring garden plan
-- a search for "lease where we negotiated the deposit" that returned both files
+- typed “the lease where we negotiated the depos…” into “Search files by meaning”
+- a text file ~/Documents/lease_notes.txt reading "Notes on the apartment lease: we negotiated the deposit down to two months of rent with the landlord.", found by searching "the lease where we negotiated the deposit"
 
-**Steps** (10)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -38,24 +34,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: type “Documents/garden_plan.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/garden_plan.txt” into “Path in the home folder, such as Docume…”">
+5. after: type “the lease where we negotiated the depos…” into “Search files by meaning”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “the lease where we negotiated the depos…” into “Search files by meaning”">
 
-6. after: type “Garden plan for spring: plant tomatoes …” into “Contents”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “Garden plan for spring: plant tomatoes …” into “Contents”">
+6. after: wait 3 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 3 s">
 
-7. after: click “Run tool”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
-
-8. after: type “lease where we negotiated the deposit” into “Search files by meaning”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “lease where we negotiated the deposit” into “Search files by meaning”">
-
-9. after: wait 3 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 3 s">
-
-10. after: click “garden_plan.txt”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “garden_plan.txt”">
-
-**The screen it ended on**, after: click “Garden plan for spring: plant tomatoes …”
+**The screen it ended on**, after: click “lease_notes.txt”
 
 <img src="final.png" width="512" alt="the chosen row: the final screen">

@@ -1,6 +1,6 @@
 # SearchFiles · the sentence closest in meaning is highlighted
 
-✅ **Holds.** Under "Why it matched" for budget.md, the whole sentence "We agreed to cut the travel budget by twenty percent next quarter." is highlighted (light blue behind semibold text). "# Quarterly budget meeting" and "Marketing keeps its spend, but the conference booth is cancelled." are plain text, not highlighted.
+✅ **Holds.** Under "Why it matched" for budget.md (0.83), the whole sentence "We agreed to cut the travel budget by twenty percent next quarter." is highlighted in light blue with semibold text. "# Quarterly budget meeting" before it and "Marketing keeps its spend, but the conference booth is cancelled." after it are plain, not highlighted.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,7 +21,7 @@ And neither the heading nor the sentence about marketing is
 
 We agreed t…” into “Contents”
 - typed “the travel budget was cut” into “Search files by meaning”
-- ~/Documents/budget.md with the heading "# Quarterly budget meeting", the travel-budget sentence and the marketing sentence, saved through the desktop tools
+- ~/Documents/budget.md with "# Quarterly budget meeting", "We agreed to cut the travel budget by twenty percent next quarter." and "Marketing keeps its spend, but the conference booth is cancelled."
 
 **Steps** (7)
 
@@ -43,15 +43,15 @@ We agreed t…” into “Contents”">
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. 👁 watched, 1.1 s after type “the travel budget was cut” into “Search files by meaning”<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.1 s after type “the travel budget was cut” into “Search files by meaning”">
+5. after: type “the travel budget was cut” into “Search files by meaning”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “the travel budget was cut” into “Search files by meaning”">
 
-6. 👁 watched, 2.1 s after type “the travel budget was cut” into “Search files by meaning”<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2.1 s after type “the travel budget was cut” into “Search files by meaning”">
+6. after: wait 5 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 5 s">
 
-7. 👁 watched, 3 s after type “the travel budget was cut” into “Search files by meaning”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3 s after type “the travel budget was cut” into “Search files by meaning”">
+7. after: type “the travel budget was cut” into “Search files by meaning”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “the travel budget was cut” into “Search files by meaning”">
 
-**The screen it ended on**, after: type “the travel budget was cut” into “Search files by meaning”
+**The screen it ended on**, after: wait 5 s
 
 <img src="final.png" width="512" alt="the sentence closest in meaning is highlighted: the final screen">

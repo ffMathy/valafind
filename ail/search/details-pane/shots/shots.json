@@ -7,16 +7,15 @@
       "file": "01-a-document-in-the-pane/final.png",
       "doc": "01-a-document-in-the-pane/README.md",
       "ok": true,
-      "why": "The pane shows the file's icon, the name in bold, the folder, the meta line and a match row. Name: \"scan_0042.txt\". Folder: \"~/Documents/Bolig\". Meta line: \"TXT · 268 B · Modified Today 20:30\". Match row: \"Match\", a blue bar filled about 80 %, and \"0.80\". Under \"Why it matched\" are four lines of the excerpt, with \"We negotiated the deposit down from three months of rent to two months after the landlord agreed the kitchen needed repairs.\" highlighted in light blue and bold. Under \"Preview\" is the file's full text as written, on a grey panel that fills the remaining height. At the bottom are the buttons \"Open\", \"Show in Files\" and \"Copy Path\". The footer reads \"Up to date\", and scan_0042.txt is the chosen result.",
+      "why": "The chosen result scan_0042.txt shows in the pane: the TXT icon, \"scan_0042.txt\" in bold, \"~/Documents/Bolig\", and \"TXT · 233 B · Modified Today 20:30\". \"Match\" has a bar filled about 75 % beside \"0.75\". \"Why it matched\" is over 4 lines of the excerpt with the explaining sentence highlighted light blue. \"Preview\" is over the file's text as saved, on a grey panel filling the remaining height. At the bottom are the buttons \"Open\", \"Show in Files\" and \"Copy Path\".",
       "data": [
         "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Lease agreement for the flat on Nørrebr…” into “Contents”",
+        "typed “Scanned letter from the landlord about …” into “Contents”",
         "chose “Change a file's date” in “Tool to run”",
         "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder”",
         "typed “today 20:30” into “Date and time, such as 2020-03-03 10:00…”",
-        "typed “the lease where we negotiated the depos…” into “Search files by meaning”",
-        "a text file ~/Documents/Bolig/scan_0042.txt (268 B) with a lease agreement about negotiating the deposit, its date set to today 20:30",
-        "the search \"the lease where we negotiated the deposit\", with scan_0042.txt as the chosen result"
+        "typed “letter from the landlord” into “Search files by meaning”",
+        "text file ~/Documents/Bolig/scan_0042.txt (233 B) holding a scanned landlord letter about the apartment on Nørrebrogade and its deposit, its date changed to today 20:30, indexed (footer \"Up to date\")"
       ],
       "steps": [
         {
@@ -24,7 +23,7 @@
           "file": "01-a-document-in-the-pane/step-01.png"
         },
         {
-          "action": "type “Lease agreement for the flat on Nørrebr…” into “Contents”",
+          "action": "type “Scanned letter from the landlord about …” into “Contents”",
           "file": "01-a-document-in-the-pane/step-02.png"
         },
         {
@@ -48,11 +47,11 @@
           "file": "01-a-document-in-the-pane/step-07.png"
         },
         {
-          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "wait 1.5 s",
           "file": "01-a-document-in-the-pane/step-08.png"
         },
         {
-          "action": "type “” into “Search files by meaning”",
+          "action": "wait 2 s",
           "file": "01-a-document-in-the-pane/step-09.png"
         }
       ]
@@ -63,21 +62,21 @@
       "file": "02-code-in-the-pane/final.png",
       "doc": "02-code-in-the-pane/README.md",
       "ok": true,
-      "why": "sort.py is the chosen, highlighted result. The pane's Preview shows its code in a fixed-width font. The indentation matches the file: \"n = len(items)\" and \"for i in range(n):\" sit one level in, \"for j in range(n - i - 1):\" two, \"if items[j] > items[j + 1]:\" three, the swap four, and \"return items\" one.",
+      "why": "sort.py is the chosen (highlighted) result. Its Preview panel shows the code in a fixed-width font. The indentation matches the file: the docstring and \"result = list(numbers)\" are indented one level under \"def sort_numbers(numbers):\", \"for j in range(...)\" sits inside \"for i\", \"if result[j] > result[j + 1]:\" is one level deeper, and the swap line is deeper again. \"return result\" is back at the function body's level.",
       "data": [
-        "typed “Code/sort.py” into “Path in the home folder, such as Docume…”",
-        "typed “def bubble_sort(items):\n    n = len(ite…” into “Contents”",
+        "typed “Documents/sort.py” into “Path in the home folder, such as Docume…”",
+        "typed “def sort_numbers(numbers):\n    \"\"\"Sort …” into “Contents”",
         "typed “sort a list of numbers” into “Search files by meaning”",
-        "typed “bubble sort function in python” into “Search files by meaning”",
-        "a Python file ~/Code/sort.py (223 B) with an indented bubble_sort function, indexed (footer \"Up to date\"), found by searching \"bubble sort function in python\""
+        "typed “sort numbers in python” into “Search files by meaning”",
+        "a Python file ~/Documents/sort.py (314 B) with an indented bubble-sort function sort_numbers, saved and indexed before searching \"sort numbers in python\""
       ],
       "steps": [
         {
-          "action": "type “Code/sort.py” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/sort.py” into “Path in the home folder, such as Docume…”",
           "file": "02-code-in-the-pane/step-01.png"
         },
         {
-          "action": "type “def bubble_sort(items):\n    n = len(ite…” into “Contents”",
+          "action": "type “def sort_numbers(numbers):\n    \"\"\"Sort …” into “Contents”",
           "file": "02-code-in-the-pane/step-02.png"
         },
         {
@@ -93,16 +92,8 @@
           "file": "02-code-in-the-pane/step-05.png"
         },
         {
-          "action": "type “” into “Search files by meaning”",
+          "action": "wait 2 s",
           "file": "02-code-in-the-pane/step-06.png"
-        },
-        {
-          "action": "type “bubble sort function in python” into “Search files by meaning”",
-          "file": "02-code-in-the-pane/step-07.png"
-        },
-        {
-          "action": "wait 3 s",
-          "file": "02-code-in-the-pane/step-08.png"
         }
       ]
     },
@@ -112,14 +103,15 @@
       "file": "03-a-picture-in-the-pane/final.png",
       "doc": "03-a-picture-in-the-pane/README.md",
       "ok": true,
-      "why": "With sunset_beach.png as the chosen result (highlighted, 0.74), the pane shows its icon, name, \"~/Pictures\", \"PNG · 7.3 KB · Modified Today 11:49\" and the Match row. Below that, the picture (a red circle) fills the space down to the buttons. There is no \"Why it matched\" or \"Preview\" heading or panel; the tree has neither. Open, Show in Files and Copy Path are at the bottom.",
+      "why": "With sunset_beach.png chosen (the only result, highlighted), the pane shows its thumbnail icon, the name, \"~/Pictures\", \"PNG · 7.3 KB · Modified Today 13:02\" and Match 0.76. Below that, the picture (a red circle) fills the space between the match row and the buttons. There is no \"Why it matched\" or \"Preview\" heading in the pane, and \"Open\", \"Show in Files\" and \"Copy Path\" are at the bottom. Because of the white background I can't see the picture's exact edges, but it sits centred across the full width of the pane's free space.",
       "data": [
         "chose “Save a picture” in “Tool to run”",
         "typed “Pictures/sunset_beach.png” into “Path in the home folder, such as Pictur…”",
         "typed “a red circle” into “What it shows: a red circle, a blue squ…”",
         "typed “a red circle” into “Search files by meaning”",
-        "typed “red circle” into “Search files by meaning”",
-        "a picture ~/Pictures/sunset_beach.png showing a red circle, saved with the desktop tool and indexed (footer \"Up to date\") before searching \"red circle\""
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
+        "typed “as normal” into “How it starts: as normal, without the m…”",
+        "a PNG picture ~/Pictures/sunset_beach.png showing a red circle, saved with the desktop tool and indexed after a normal restart of Valafind"
       ],
       "steps": [
         {
@@ -147,19 +139,19 @@
           "file": "03-a-picture-in-the-pane/step-06.png"
         },
         {
-          "action": "wait 10 s",
+          "action": "wait 8 s",
           "file": "03-a-picture-in-the-pane/step-07.png"
         },
         {
-          "action": "wait 15 s",
+          "action": "wait 10 s",
           "file": "03-a-picture-in-the-pane/step-08.png"
         },
         {
-          "action": "wait 20 s",
+          "action": "wait 15 s",
           "file": "03-a-picture-in-the-pane/step-09.png"
         },
         {
-          "action": "wait 30 s",
+          "action": "wait 20 s",
           "file": "03-a-picture-in-the-pane/step-10.png"
         },
         {
@@ -168,12 +160,31 @@
         },
         {
           "action": "wait 30 s",
-          "file": "03-a-picture-in-the-pane/step-12.png",
-          "watched": true
+          "file": "03-a-picture-in-the-pane/step-12.png"
+        },
+        {
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
+          "file": "03-a-picture-in-the-pane/step-13.png"
+        },
+        {
+          "action": "type “as normal” into “How it starts: as normal, without the m…”",
+          "file": "03-a-picture-in-the-pane/step-14.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-a-picture-in-the-pane/step-15.png"
+        },
+        {
+          "action": "wait 10 s",
+          "file": "03-a-picture-in-the-pane/step-16.png"
         },
         {
           "action": "wait 3 s",
-          "file": "03-a-picture-in-the-pane/step-13.png"
+          "file": "03-a-picture-in-the-pane/step-17.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "03-a-picture-in-the-pane/step-18.png"
         }
       ]
     },
@@ -183,23 +194,24 @@
       "file": "04-the-pane-follows-the-choice/final.png",
       "doc": "04-the-pane-follows-the-choice/README.md",
       "ok": true,
-      "why": "Before the choice the pane showed tomato_garden.txt, the first result. After I clicked tomato_soup.txt, the pane shows \"tomato_soup.txt\", \"~/Documents\", \"TXT · 155 B · Modified Today 11:53\" and Match 0.77. Its Preview panel begins with the file's first words, \"Recipe for tomato soup: roast ripe tomatoes…\", so it is scrolled to the top.",
+      "why": "After choosing garden_roses.txt, the second of two results, the pane changed from garden_tomatoes.txt to that file. It shows \"garden_roses.txt\", \"~/Documents\", \"TXT · 129 B · Modified Today 13:07\" and \"Match\" 0.71. Its Preview starts with the file's first words, \"Pruning roses in the garden: cut back old canes…\", so it is at the top. The footer read \"Up to date\" before the search.",
       "data": [
-        "typed “Documents/tomato_garden.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Notes on growing tomatoes in the garden…” into “Contents”",
-        "typed “Documents/tomato_soup.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Recipe for tomato soup: roast ripe toma…” into “Contents”",
-        "typed “tomatoes” into “Search files by meaning”",
-        "~/Documents/tomato_garden.txt with notes on growing tomatoes, saved while the search box was empty",
-        "~/Documents/tomato_soup.txt with a tomato soup recipe, saved next; the footer read \"Up to date\" before searching \"tomatoes\""
+        "typed “Documents/garden_tomatoes.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Growing tomatoes in the garden: plant s…” into “Contents”",
+        "typed “Documents/garden_roses.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Pruning roses in the garden: cut back o…” into “Contents”",
+        "typed “garden plants” into “Search files by meaning”",
+        "~/Documents/garden_tomatoes.txt, a text file about growing tomatoes in the garden, saved while the search box was empty",
+        "~/Documents/garden_roses.txt, a text file about pruning roses in the garden, saved while the search box was empty",
+        "a search for \"garden plants\" returning both files"
       ],
       "steps": [
         {
-          "action": "type “Documents/tomato_garden.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/garden_tomatoes.txt” into “Path in the home folder, such as Docume…”",
           "file": "04-the-pane-follows-the-choice/step-01.png"
         },
         {
-          "action": "type “Notes on growing tomatoes in the garden…” into “Contents”",
+          "action": "type “Growing tomatoes in the garden: plant s…” into “Contents”",
           "file": "04-the-pane-follows-the-choice/step-02.png"
         },
         {
@@ -207,11 +219,11 @@
           "file": "04-the-pane-follows-the-choice/step-03.png"
         },
         {
-          "action": "type “Documents/tomato_soup.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/garden_roses.txt” into “Path in the home folder, such as Docume…”",
           "file": "04-the-pane-follows-the-choice/step-04.png"
         },
         {
-          "action": "type “Recipe for tomato soup: roast ripe toma…” into “Contents”",
+          "action": "type “Pruning roses in the garden: cut back o…” into “Contents”",
           "file": "04-the-pane-follows-the-choice/step-05.png"
         },
         {
@@ -223,16 +235,20 @@
           "file": "04-the-pane-follows-the-choice/step-07.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "wait 3 s",
           "file": "04-the-pane-follows-the-choice/step-08.png"
         },
         {
-          "action": "click “tomato_soup.txt”",
+          "action": "wait 2 s",
           "file": "04-the-pane-follows-the-choice/step-09.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click “garden_roses.txt”",
           "file": "04-the-pane-follows-the-choice/step-10.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "04-the-pane-follows-the-choice/step-11.png"
         }
       ]
     },
@@ -242,7 +258,7 @@
       "file": "05-no-pane-without-results/final.png",
       "doc": "05-no-pane-without-results/README.md",
       "ok": true,
-      "why": "The hint (\"Search your files by meaning\" …) is shown in a card that spans the whole launcher width, about x=133 to 890. No details pane appears, and neither the screen nor the accessibility tree has \"Match\", \"Why it matched\", \"Preview\", \"Open\", \"Show in Files\" or \"Copy Path\"."
+      "why": "With the search box empty the hint \"Search your files by meaning\" is shown. Its white card spans the full width of the window (about x=133 to x=890). There is no details pane: no \"Match\", \"Why it matched\", \"Preview\", \"Open\", \"Show in Files\" or \"Copy Path\" appears on screen or in the accessibility tree."
     }
   ]
 }

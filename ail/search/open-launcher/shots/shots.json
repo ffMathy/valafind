@@ -7,18 +7,18 @@
       "file": "01-ctrl-alt-space-opens-the-launcher-ready/final.png",
       "doc": "01-ctrl-alt-space-opens-the-launcher-ready/README.md",
       "ok": true,
-      "why": "With the launcher closed (no window after Close), tapping Ctrl+Alt+Space brought up a window titled \"Valafind\". Tapping 'l' next, without clicking it, put 'l' into the \"Search files by meaning\" box, which now shows \"l\".",
+      "why": "With the launcher closed (Esc), tapping Ctrl+Alt+Space brought up the window \"Window: Valafind\". The next key, \"l\", landed in its \"Search files by meaning\" box, which now shows \"l\" with the caret after it.",
       "data": [
         "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
         "typed “l” into “Keys to hold, such as ctrl+v”"
       ],
       "steps": [
         {
-          "action": "click “Close”",
+          "action": "press Escape on “Search files by meaning”",
           "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-01.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click “Close”",
           "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-02.png"
         },
         {
@@ -30,32 +30,20 @@
           "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-04.png"
         },
         {
-          "action": "0.6 s after click “Tap”",
-          "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Tap”",
-          "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Tap”",
-          "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-07.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-05.png"
         },
         {
           "action": "type “l” into “Keys to hold, such as ctrl+v”",
-          "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-08.png",
-          "watched": true
+          "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-06.png"
         },
         {
           "action": "click “Tap”",
-          "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-09.png"
+          "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-07.png"
         },
         {
           "action": "wait 1 s",
-          "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-10.png"
+          "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-08.png"
         }
       ]
     },
@@ -65,21 +53,21 @@
       "file": "02-ctrl-alt-space-closes-it-again/final.png",
       "doc": "02-ctrl-alt-space-closes-it-again/README.md",
       "ok": true,
-      "why": "Before the last tap the Valafind launcher was open, opened by the shortcut tap before it. After tapping Ctrl+Alt+Space once more, no Valafind window shows: the desktop is empty at every screen watched from 0.5 s to 4.1 s and on the screen now. The status reads \"Tapped ctrl+alt+space\". So the launcher closed.",
+      "why": "After the launcher was opened with a first Ctrl+Alt+Space tap, a second Ctrl+Alt+Space tap left the desktop empty: the screen is black and the accessibility tree no longer has any \"Window: Valafind\", only the xfce4-panel with its tray icon. The launcher closed.",
       "data": [
         "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”"
       ],
       "steps": [
         {
-          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Close”",
           "file": "02-ctrl-alt-space-closes-it-again/step-01.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "wait 1 s",
           "file": "02-ctrl-alt-space-closes-it-again/step-02.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
           "file": "02-ctrl-alt-space-closes-it-again/step-03.png"
         },
         {
@@ -87,59 +75,16 @@
           "file": "02-ctrl-alt-space-closes-it-again/step-04.png"
         },
         {
-          "action": "0.6 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-06.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "02-ctrl-alt-space-closes-it-again/step-05.png"
         },
         {
           "action": "click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-07.png",
-          "watched": true
+          "file": "02-ctrl-alt-space-closes-it-again/step-06.png"
         },
         {
-          "action": "0.5 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "3.6 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-15.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "02-ctrl-alt-space-closes-it-again/step-07.png"
         }
       ]
     },
@@ -149,15 +94,11 @@
       "file": "03-esc-closes-it/final.png",
       "doc": "03-esc-closes-it/README.md",
       "ok": true,
-      "why": "The launcher was open at start with focus in its search box (\"Search files by meaning\"). After pressing Esc once and waiting, the Valafind window is gone: the desktop shows only the xfce4-panel with its tray icon and no launcher window.",
+      "why": "The launcher was open: Esc was pressed in its \"Search files by meaning\" box. After waiting 1.5 s the screen shows only the desktop with the xfce4-panel and its tray icon. No Valafind window is on screen or in the accessibility tree, so the launcher closed.",
       "steps": [
         {
-          "action": "press Escape on “Search files by meaning”",
-          "file": "03-esc-closes-it/step-01.png"
-        },
-        {
           "action": "wait 1.5 s",
-          "file": "03-esc-closes-it/step-02.png"
+          "file": "03-esc-closes-it/step-01.png"
         }
       ]
     },
@@ -167,123 +108,125 @@
       "file": "04-the-question-and-its-results-are-kept-fo/final.png",
       "doc": "04-the-question-and-its-results-are-kept-fo/README.md",
       "ok": true,
-      "why": "I searched 'lease deposit returned' (1 result, lease-deposit.txt chosen, 0.86), pressed Esc and the launcher closed, then pressed Ctrl+Alt+Space. It reopened with 'lease deposit returned' selected and lease-deposit.txt still the chosen result. Typing 't' then replaced the question: the search box shows only 't' and the result was searched again (score 0.63, '1 result · 604 ms'). The accessibility tree still lists the old text, which I read as stale, since the screen and the new score both show the replacement.",
+      "why": "After Esc and Ctrl+Alt+Space the launcher showed the same question, selected, with the same 2 results and rental-notes.txt still chosen. Pressing 'w' replaced the question: the search box now reads \"w\".",
       "data": [
-        "typed “lease deposit” into “Search files by meaning”",
+        "typed “the lease where we negotiated the depos…” into “Search files by meaning”",
         "typed “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”",
-        "typed “The lease deposit of 1200 euros is retu…” into “Contents”",
-        "typed “lease deposit returned” into “Search files by meaning”",
+        "typed “Lease agreement for the flat on Elm Str…” into “Contents”",
+        "typed “Documents/rental-notes.txt” into “Path in the home folder, such as Docume…”",
         "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-        "typed “t” into “Keys to hold, such as ctrl+v”",
-        "a text file ~/Documents/lease-deposit.txt reading \"The lease deposit of 1200 euros is returned when the tenant moves out and the flat is inspected.\""
+        "~/Documents/lease-deposit.txt with a sentence about the Elm Street lease deposit",
+        "~/Documents/rental-notes.txt with the same sentence",
+        "a search for 'the lease where we negotiated the deposit', with the second result, rental-notes.txt, chosen before pressing Esc"
       ],
       "steps": [
         {
-          "action": "type “lease deposit” into “Search files by meaning”",
+          "action": "wait 2 s",
           "file": "04-the-question-and-its-results-are-kept-fo/step-01.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-02.png"
         },
         {
-          "action": "type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Lease agreement for the flat on Elm Str…” into “Contents”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-03.png"
         },
         {
-          "action": "type “The lease deposit of 1200 euros is retu…” into “Contents”",
+          "action": "click “Run tool”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-04.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Documents/rental-notes.txt” into “Path in the home folder, such as Docume…”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-05.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "click “Run tool”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-06.png"
         },
         {
-          "action": "wait 8 s",
+          "action": "wait 4 s",
           "file": "04-the-question-and-its-results-are-kept-fo/step-07.png"
         },
         {
-          "action": "wait 10 s",
+          "action": "wait 5 s",
           "file": "04-the-question-and-its-results-are-kept-fo/step-08.png"
         },
         {
-          "action": "type “lease deposit” into “Search files by meaning”",
+          "action": "wait 8 s",
           "file": "04-the-question-and-its-results-are-kept-fo/step-09.png"
         },
         {
-          "action": "wait 15 s",
+          "action": "wait 10 s",
           "file": "04-the-question-and-its-results-are-kept-fo/step-10.png"
         },
         {
-          "action": "wait 20 s",
+          "action": "wait 15 s",
           "file": "04-the-question-and-its-results-are-kept-fo/step-11.png"
         },
         {
-          "action": "wait 30 s",
+          "action": "click “Index status and preferences”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-12.png"
         },
         {
-          "action": "type “lease deposit” into “Search files by meaning”",
+          "action": "wait 20 s",
           "file": "04-the-question-and-its-results-are-kept-fo/step-13.png"
         },
         {
-          "action": "wait 30 s",
+          "action": "click “Cancel”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-14.png"
         },
         {
-          "action": "click “Index status and preferences”",
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-15.png"
         },
         {
-          "action": "press Escape on “Search files by meaning”",
+          "action": "click “Tap”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-16.png"
         },
         {
-          "action": "click “Cancel”",
+          "action": "wait 1.5 s",
           "file": "04-the-question-and-its-results-are-kept-fo/step-17.png"
         },
         {
-          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Index status and preferences”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-18.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "press ArrowDown on “Search files by meaning”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-19.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click “Cancel”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-20.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "click “Tap”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-21.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "wait 1.5 s",
           "file": "04-the-question-and-its-results-are-kept-fo/step-22.png"
         },
         {
-          "action": "0.6 s after click “Tap”",
-          "file": "04-the-question-and-its-results-are-kept-fo/step-23.png",
-          "watched": true
+          "action": "click “rental-notes.txt”",
+          "file": "04-the-question-and-its-results-are-kept-fo/step-23.png"
         },
         {
-          "action": "1.1 s after click “Tap”",
-          "file": "04-the-question-and-its-results-are-kept-fo/step-24.png",
-          "watched": true
+          "action": "press Escape on “Search files by meaning”",
+          "file": "04-the-question-and-its-results-are-kept-fo/step-24.png"
         },
         {
-          "action": "type “t” into “Keys to hold, such as ctrl+v”",
-          "file": "04-the-question-and-its-results-are-kept-fo/step-25.png",
-          "watched": true
+          "action": "click “Tap”",
+          "file": "04-the-question-and-its-results-are-kept-fo/step-25.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "wait 1.5 s",
           "file": "04-the-question-and-its-results-are-kept-fo/step-26.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "04-the-question-and-its-results-are-kept-fo/step-27.png"
         }
       ]
     },
@@ -293,11 +236,11 @@
       "file": "05-opened-with-the-shortcut-it-closes-when/final.png",
       "doc": "05-opened-with-the-shortcut-it-closes-when/README.md",
       "ok": true,
-      "why": "After Ctrl+Alt+Space was tapped, the Valafind launcher was showing next to the \"Another app\" window. I clicked the other window: 1.1 s after the click the launcher was still there, and from 1.6 s on it was gone. Only the \"Another app\" window remains on the desktop. The launcher closed.",
+      "why": "The launcher was reopened with Ctrl+Alt+Space while the Xmessage window was on screen, and I clicked that window. After a short wait the screen shows only \"Another app: a window of another app\" and the panel, with no \"Valafind\" window left, so the launcher closed.",
       "data": [
         "chose “Open another app's window” in “Tool to run”",
-        "typed “Escape” into “Keys to hold, such as ctrl+v”",
-        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”"
+        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+        "another app's window (Xmessage) opened on the desktop beside the launcher"
       ],
       "steps": [
         {
@@ -309,7 +252,7 @@
           "file": "05-opened-with-the-shortcut-it-closes-when/step-02.png"
         },
         {
-          "action": "type “Escape” into “Keys to hold, such as ctrl+v”",
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
           "file": "05-opened-with-the-shortcut-it-closes-when/step-03.png"
         },
         {
@@ -317,51 +260,16 @@
           "file": "05-opened-with-the-shortcut-it-closes-when/step-04.png"
         },
         {
-          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "05-opened-with-the-shortcut-it-closes-when/step-05.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "click “Another app: a window of another app”",
           "file": "05-opened-with-the-shortcut-it-closes-when/step-06.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "wait 1.5 s",
           "file": "05-opened-with-the-shortcut-it-closes-when/step-07.png"
-        },
-        {
-          "action": "0.5 s after click “Tap”",
-          "file": "05-opened-with-the-shortcut-it-closes-when/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "05-opened-with-the-shortcut-it-closes-when/step-09.png",
-          "watched": true
-        },
-        {
-          "action": "click “Another app: a window of another app”",
-          "file": "05-opened-with-the-shortcut-it-closes-when/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click “Another app: a window of another app”",
-          "file": "05-opened-with-the-shortcut-it-closes-when/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Another app: a window of another app”",
-          "file": "05-opened-with-the-shortcut-it-closes-when/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Another app: a window of another app”",
-          "file": "05-opened-with-the-shortcut-it-closes-when/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Another app: a window of another app”",
-          "file": "05-opened-with-the-shortcut-it-closes-when/step-14.png",
-          "watched": true
         }
       ]
     },
@@ -371,42 +279,35 @@
       "file": "06-it-appears-centred-across-the-screen-nea/final.png",
       "doc": "06-it-appears-centred-across-the-screen-nea/README.md",
       "ok": true,
-      "why": "After tapping Ctrl+Alt+Space, the Valafind launcher appeared spanning x≈122 to 902 on the 1024-wide screen. Its centre is at about 512, so it is centred left to right. Its top is at y≈116 on a desktop about 620 tall (a fifth would be about 124). Its bottom reaches about 619, so at 124 it would not fully fit; it sits slightly higher, which the scenario allows.",
+      "why": "After tapping Ctrl+Alt+Space, the \"Window: Valafind\" launcher shows from x≈122 to x≈902, centred at 512 on the 1024-wide screen. Its top is at y≈116 on a desktop about 620 tall, where a fifth is about 124. The launcher is about 503 tall, so it would not fit from 124, and it sits just high enough to fit, with its bottom at the screen's edge. That matches \"about a fifth, or higher when it would not fit\".",
       "data": [
+        "typed “Escape” into “Keys to hold, such as ctrl+v”",
         "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”"
       ],
       "steps": [
         {
-          "action": "wait 1 s",
+          "action": "type “Escape” into “Keys to hold, such as ctrl+v”",
           "file": "06-it-appears-centred-across-the-screen-nea/step-01.png"
         },
         {
-          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "06-it-appears-centred-across-the-screen-nea/step-02.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "click “Close”",
           "file": "06-it-appears-centred-across-the-screen-nea/step-03.png"
         },
         {
-          "action": "0.6 s after click “Tap”",
-          "file": "06-it-appears-centred-across-the-screen-nea/step-04.png",
-          "watched": true
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "file": "06-it-appears-centred-across-the-screen-nea/step-04.png"
         },
         {
-          "action": "1.1 s after click “Tap”",
-          "file": "06-it-appears-centred-across-the-screen-nea/step-05.png",
-          "watched": true
+          "action": "click “Tap”",
+          "file": "06-it-appears-centred-across-the-screen-nea/step-05.png"
         },
         {
-          "action": "1.6 s after click “Tap”",
-          "file": "06-it-appears-centred-across-the-screen-nea/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Tap”",
-          "file": "06-it-appears-centred-across-the-screen-nea/step-07.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "06-it-appears-centred-across-the-screen-nea/step-06.png"
         }
       ]
     }

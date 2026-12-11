@@ -1,6 +1,6 @@
 # LauncherLayout · while paused, the paused banner takes the notice's place
 
-✅ **Holds.** Indexing was paused at 77% and the user searched 'notes', which gave 7 results. Under the header the paused banner reads "Indexing paused — 77% of your files are searchable" (with Resume). No yellow "Indexing isn’t finished yet, so results may be incomplete" notice is shown.
+✅ **Holds.** With results shown for "notes about the workshop" (14 results) after pausing indexing at 14 of 16, the paused banner shows under the header reading "Indexing paused — 87% of your files are searchable" with a Resume button. No yellow "Indexing isn’t finished yet, so results may be incomplete" notice appears.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,11 +18,10 @@ Then the paused banner shows, with how much is searchable, and the yellow notice
 - chose “Save many text files” in “Tool to run”
 - typed “PauseNotes” into “Folder in the home folder, such as Notes”
 - typed “300” into “How many, such as 200”
-- typed “notes” into “Search files by meaning”
-- 300 text notes saved in ~/PauseNotes, so there was work to index
-- indexing paused from Main menu &gt; Pause indexing while 77% of files were searchable
+- typed “notes about the workshop” into “Search files by meaning”
+- 300 text notes saved in ~/PauseNotes with the desktop tool, then indexing paused from the tray menu before it finished (87% searchable)
 
-**Steps** (13)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -53,17 +52,26 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: click “Main menu”<br>
    <img src="step-09.png" width="512" alt="step 9: after: click “Main menu”">
 
-10. after: wait 0.7 s<br>
-   <img src="step-10.png" width="512" alt="step 10: after: wait 0.7 s">
+10. after: click “Main menu”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Main menu”">
 
 11. after: click “Pause indexing”<br>
    <img src="step-11.png" width="512" alt="step 11: after: click “Pause indexing”">
 
-12. after: click “Pause indexing”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click “Pause indexing”">
+12. after: click “Main menu”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Main menu”">
 
-13. after: type “notes” into “Search files by meaning”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: type “notes” into “Search files by meaning”">
+13. after: click “Tray icon”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Tray icon”">
+
+14. after: click “Pause indexing”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Pause indexing”">
+
+15. after: click “Pause indexing”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Pause indexing”">
+
+16. after: type “notes about the workshop” into “Search files by meaning”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: type “notes about the workshop” into “Search files by meaning”">
 
 **The screen it ended on**, after: wait 1.5 s
 

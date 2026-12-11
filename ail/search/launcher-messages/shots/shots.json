@@ -7,7 +7,7 @@
       "file": "01-the-hint/final.png",
       "doc": "01-the-hint/README.md",
       "ok": true,
-      "why": "With the search box blank and the status reading \"Up to date\", the list's card shows \"Search your files by meaning\", \"Describe what you are looking for in your own words — “the lease where we negotiated the deposit”. Everything runs on this computer.\" and \"Summon Valafind from anywhere with Ctrl+Alt+Space.\", exactly as the scenario states."
+      "why": "With the question blank and the status reading \"Up to date\", the list's card shows \"Search your files by meaning\", \"Describe what you are looking for in your own words — “the lease where we negotiated the deposit”. Everything runs on this computer.\" and \"Summon Valafind from anywhere with Ctrl+Alt+Space.\""
     },
     {
       "test": "nothing matched",
@@ -15,17 +15,17 @@
       "file": "02-nothing-matched/final.png",
       "doc": "02-nothing-matched/README.md",
       "ok": true,
-      "why": "With the Images filter chosen and the query \"holiday photos from the beach\" searched, the list shows \"No matching files\" and \"Try describing it differently, pick another filter, or wait for indexing to cover more of your files.\" The heading row above it still reads \"0 results · 792 ms\", the \"0 results · … ms\" form the scenario expects (\"or so\").",
+      "why": "With the Mail filter chosen and the question \"the invoice from the plumber\" searched, the list shows \"No matching files\" and \"Try describing it differently, pick another filter, or wait for indexing to cover more of your files.\". The heading row above it still reads \"0 results · 1151 ms\", which is the 0-results-with-timing row the scenario expects.",
       "data": [
-        "typed “holiday photos from the beach” into “Search files by meaning”"
+        "typed “the invoice from the plumber” into “Search files by meaning”"
       ],
       "steps": [
         {
-          "action": "click “Images”",
+          "action": "click “Mail”",
           "file": "02-nothing-matched/step-01.png"
         },
         {
-          "action": "type “holiday photos from the beach” into “Search files by meaning”",
+          "action": "type “the invoice from the plumber” into “Search files by meaning”",
           "file": "02-nothing-matched/step-02.png"
         },
         {
@@ -40,15 +40,24 @@
       "file": "03-a-search-on-the-way-from-the-hint/final.png",
       "doc": "03-a-search-on-the-way-from-the-hint/README.md",
       "ok": true,
-      "why": "With two files indexed and the hint shown, typing the question changed the hint's title to \"Searching…\" while the first search was running. It stayed that way until the results came (\"2 results · 542 ms\", lease-notes.txt at 0.85, tractor-parts.txt at 0.58), which replaced it.",
+      "why": "I typed \"south fence\" into the empty box while the hint was shown. The hint's title changed from \"Search your files by meaning\" to \"Searching…\" while the first search ran. It stayed until the results came: \"2 results · 520 ms\" with garden-plan.txt and lease-notes.txt, which replaced the hint.",
       "data": [
         "typed “Documents/lease-notes.txt” into “Path in the home folder, such as Docume…”",
         "typed “Notes on the flat lease: we negotiated …” into “Contents”",
-        "typed “Documents/tractor-parts.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Line 1 lists tractor parts for the work…” into “Contents”",
+        "typed “Documents/garden-plan.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Garden plan for spring: plant tomatoes …” into “Contents”",
         "typed “the lease where we negotiated the depos…” into “Search files by meaning”",
-        "~/Documents/lease-notes.txt with a note about negotiating the flat lease deposit",
-        "~/Documents/tractor-parts.txt listing tractor parts for the workshop"
+        "typed “plans for the garden in spring” into “Search files by meaning”",
+        "typed “where did I put the tractor notes” into “Search files by meaning”",
+        "typed “tomato planting ideas” into “Search files by meaning”",
+        "typed “BackSpace” into “Keys to hold, such as ctrl+v”",
+        "typed “deposit for the flat” into “Search files by meaning”",
+        "typed “tractor parts for the workshop” into “Search files by meaning”",
+        "typed “herb bed by the kitchen” into “Search files by meaning”",
+        "typed “kitchen door” into “Search files by meaning”",
+        "typed “south fence” into “Search files by meaning”",
+        "~/Documents/lease-notes.txt: \"Notes on the flat lease: we negotiated the deposit down to two months' rent with the landlord.\"",
+        "~/Documents/garden-plan.txt: \"Garden plan for spring: plant tomatoes along the south fence and move the herb bed near the kitchen door.\""
       ],
       "steps": [
         {
@@ -64,11 +73,11 @@
           "file": "03-a-search-on-the-way-from-the-hint/step-03.png"
         },
         {
-          "action": "type “Documents/tractor-parts.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/garden-plan.txt” into “Path in the home folder, such as Docume…”",
           "file": "03-a-search-on-the-way-from-the-hint/step-04.png"
         },
         {
-          "action": "type “Line 1 lists tractor parts for the work…” into “Contents”",
+          "action": "type “Garden plan for spring: plant tomatoes …” into “Contents”",
           "file": "03-a-search-on-the-way-from-the-hint/step-05.png"
         },
         {
@@ -76,146 +85,1081 @@
           "file": "03-a-search-on-the-way-from-the-hint/step-06.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "wait 2 s",
           "file": "03-a-search-on-the-way-from-the-hint/step-07.png"
         },
         {
-          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "wait 3 s",
           "file": "03-a-search-on-the-way-from-the-hint/step-08.png"
         },
         {
-          "action": "0.3 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-09.png",
-          "watched": true
+          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-09.png"
         },
         {
-          "action": "0.5 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "0.3 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-10.png",
           "watched": true
         },
         {
-          "action": "0.7 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "0.5 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-11.png",
           "watched": true
         },
         {
-          "action": "0.9 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "0.7 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-12.png",
           "watched": true
         },
         {
-          "action": "1.1 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "0.9 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-13.png",
           "watched": true
         },
         {
-          "action": "1.3 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "1.1 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-14.png",
           "watched": true
         },
         {
-          "action": "1.5 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "1.3 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-15.png",
           "watched": true
         },
         {
-          "action": "1.7 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "1.5 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-16.png",
           "watched": true
         },
         {
-          "action": "1.9 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "1.7 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-17.png",
           "watched": true
         },
         {
-          "action": "2.1 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "1.9 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-18.png",
           "watched": true
         },
         {
-          "action": "2.3 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "2.1 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-19.png",
           "watched": true
         },
         {
-          "action": "2.5 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "2.3 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-20.png",
           "watched": true
         },
         {
-          "action": "2.7 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "2.5 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-21.png",
           "watched": true
         },
         {
-          "action": "2.9 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "2.7 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-22.png",
           "watched": true
         },
         {
-          "action": "wait 4 s",
+          "action": "2.9 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-23.png",
           "watched": true
         },
         {
-          "action": "0.6 s after wait 4 s",
+          "action": "wait 1 s",
           "file": "03-a-search-on-the-way-from-the-hint/step-24.png",
           "watched": true
         },
         {
-          "action": "1.1 s after wait 4 s",
+          "action": "0.6 s after wait 1 s",
           "file": "03-a-search-on-the-way-from-the-hint/step-25.png",
           "watched": true
         },
         {
-          "action": "1.6 s after wait 4 s",
+          "action": "1.1 s after wait 1 s",
           "file": "03-a-search-on-the-way-from-the-hint/step-26.png",
           "watched": true
         },
         {
-          "action": "2.1 s after wait 4 s",
+          "action": "1.5 s after wait 1 s",
           "file": "03-a-search-on-the-way-from-the-hint/step-27.png",
           "watched": true
         },
         {
-          "action": "2.6 s after wait 4 s",
+          "action": "2.1 s after wait 1 s",
           "file": "03-a-search-on-the-way-from-the-hint/step-28.png",
           "watched": true
         },
         {
-          "action": "3 s after wait 4 s",
+          "action": "2.6 s after wait 1 s",
           "file": "03-a-search-on-the-way-from-the-hint/step-29.png",
           "watched": true
         },
         {
-          "action": "3.6 s after wait 4 s",
+          "action": "3 s after wait 1 s",
           "file": "03-a-search-on-the-way-from-the-hint/step-30.png",
           "watched": true
         },
         {
-          "action": "4.1 s after wait 4 s",
+          "action": "3.5 s after wait 1 s",
           "file": "03-a-search-on-the-way-from-the-hint/step-31.png",
           "watched": true
         },
         {
-          "action": "4.6 s after wait 4 s",
+          "action": "4.1 s after wait 1 s",
           "file": "03-a-search-on-the-way-from-the-hint/step-32.png",
           "watched": true
         },
         {
-          "action": "5.1 s after wait 4 s",
+          "action": "4.5 s after wait 1 s",
           "file": "03-a-search-on-the-way-from-the-hint/step-33.png",
           "watched": true
         },
         {
-          "action": "5.6 s after wait 4 s",
+          "action": "5 s after wait 1 s",
           "file": "03-a-search-on-the-way-from-the-hint/step-34.png",
           "watched": true
         },
         {
-          "action": "6.1 s after wait 4 s",
+          "action": "5.5 s after wait 1 s",
           "file": "03-a-search-on-the-way-from-the-hint/step-35.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-36.png",
+          "watched": true
+        },
+        {
+          "action": "6.6 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-37.png",
+          "watched": true
+        },
+        {
+          "action": "7.1 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-38.png",
+          "watched": true
+        },
+        {
+          "action": "7.6 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-39.png",
+          "watched": true
+        },
+        {
+          "action": "type “” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-40.png",
+          "watched": true
+        },
+        {
+          "action": "press Control+a on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-41.png"
+        },
+        {
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-42.png"
+        },
+        {
+          "action": "click “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-43.png"
+        },
+        {
+          "action": "type “plans for the garden in spring” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-44.png"
+        },
+        {
+          "action": "0.2 s after type “plans for the garden in spring” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-45.png",
+          "watched": true
+        },
+        {
+          "action": "0.5 s after type “plans for the garden in spring” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-46.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after type “plans for the garden in spring” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-47.png",
+          "watched": true
+        },
+        {
+          "action": "0.9 s after type “plans for the garden in spring” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-48.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after type “plans for the garden in spring” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-49.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after type “plans for the garden in spring” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-50.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after type “plans for the garden in spring” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-51.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after type “plans for the garden in spring” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-52.png",
+          "watched": true
+        },
+        {
+          "action": "1.9 s after type “plans for the garden in spring” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-53.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after type “plans for the garden in spring” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-54.png",
+          "watched": true
+        },
+        {
+          "action": "2.3 s after type “plans for the garden in spring” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-55.png",
+          "watched": true
+        },
+        {
+          "action": "wait 3 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-56.png",
+          "watched": true
+        },
+        {
+          "action": "0.4 s after wait 3 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-57.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after wait 3 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-58.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after wait 3 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-59.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after wait 3 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-60.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after wait 3 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-61.png",
+          "watched": true
+        },
+        {
+          "action": "1.9 s after wait 3 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-62.png",
+          "watched": true
+        },
+        {
+          "action": "2.2 s after wait 3 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-63.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after wait 3 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-64.png",
+          "watched": true
+        },
+        {
+          "action": "2.8 s after wait 3 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-65.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after wait 3 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-66.png",
+          "watched": true
+        },
+        {
+          "action": "3.3 s after wait 3 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-67.png",
+          "watched": true
+        },
+        {
+          "action": "3.6 s after wait 3 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-68.png",
+          "watched": true
+        },
+        {
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-69.png",
+          "watched": true
+        },
+        {
+          "action": "type “” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-70.png"
+        },
+        {
+          "action": "type “where did I put the tractor notes” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-71.png"
+        },
+        {
+          "action": "0.2 s after type “where did I put the tractor notes” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-72.png",
+          "watched": true
+        },
+        {
+          "action": "0.5 s after type “where did I put the tractor notes” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-73.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after type “where did I put the tractor notes” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-74.png",
+          "watched": true
+        },
+        {
+          "action": "0.9 s after type “where did I put the tractor notes” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-75.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after type “where did I put the tractor notes” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-76.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after type “where did I put the tractor notes” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-77.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after type “where did I put the tractor notes” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-78.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after type “where did I put the tractor notes” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-79.png",
+          "watched": true
+        },
+        {
+          "action": "1.9 s after type “where did I put the tractor notes” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-80.png",
+          "watched": true
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-81.png",
+          "watched": true
+        },
+        {
+          "action": "0.3 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-82.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-83.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-84.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-85.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-86.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-87.png",
+          "watched": true
+        },
+        {
+          "action": "1.8 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-88.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-89.png",
+          "watched": true
+        },
+        {
+          "action": "2.4 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-90.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-91.png",
+          "watched": true
+        },
+        {
+          "action": "2.9 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-92.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-93.png",
+          "watched": true
+        },
+        {
+          "action": "3.3 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-94.png",
+          "watched": true
+        },
+        {
+          "action": "3.6 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-95.png",
+          "watched": true
+        },
+        {
+          "action": "3.8 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-96.png",
+          "watched": true
+        },
+        {
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-97.png",
+          "watched": true
+        },
+        {
+          "action": "type “” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-98.png"
+        },
+        {
+          "action": "type “tomato planting ideas” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-99.png"
+        },
+        {
+          "action": "0.3 s after type “tomato planting ideas” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-100.png",
+          "watched": true
+        },
+        {
+          "action": "0.5 s after type “tomato planting ideas” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-101.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after type “tomato planting ideas” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-102.png",
+          "watched": true
+        },
+        {
+          "action": "0.9 s after type “tomato planting ideas” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-103.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after type “tomato planting ideas” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-104.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after type “tomato planting ideas” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-105.png",
+          "watched": true
+        },
+        {
+          "action": "wait 2 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-106.png",
+          "watched": true
+        },
+        {
+          "action": "0.3 s after wait 2 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-107.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after wait 2 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-108.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after wait 2 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-109.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after wait 2 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-110.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after wait 2 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-111.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after wait 2 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-112.png",
+          "watched": true
+        },
+        {
+          "action": "1.8 s after wait 2 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-113.png",
+          "watched": true
+        },
+        {
+          "action": "press Control+a on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-114.png",
+          "watched": true
+        },
+        {
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-115.png"
+        },
+        {
+          "action": "type “BackSpace” into “Keys to hold, such as ctrl+v”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-116.png"
+        },
+        {
+          "action": "type “deposit for the flat” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-117.png"
+        },
+        {
+          "action": "0.2 s after type “deposit for the flat” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-118.png",
+          "watched": true
+        },
+        {
+          "action": "0.4 s after type “deposit for the flat” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-119.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after type “deposit for the flat” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-120.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after type “deposit for the flat” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-121.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after type “deposit for the flat” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-122.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after type “deposit for the flat” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-123.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after type “deposit for the flat” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-124.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after type “deposit for the flat” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-125.png",
+          "watched": true
+        },
+        {
+          "action": "1.8 s after type “deposit for the flat” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-126.png",
+          "watched": true
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-127.png",
+          "watched": true
+        },
+        {
+          "action": "0.3 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-128.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-129.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-130.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-131.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-132.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-133.png",
+          "watched": true
+        },
+        {
+          "action": "1.8 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-134.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-135.png",
+          "watched": true
+        },
+        {
+          "action": "2.3 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-136.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-137.png",
+          "watched": true
+        },
+        {
+          "action": "2.8 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-138.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-139.png",
+          "watched": true
+        },
+        {
+          "action": "3.3 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-140.png",
+          "watched": true
+        },
+        {
+          "action": "3.6 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-141.png",
+          "watched": true
+        },
+        {
+          "action": "3.8 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-142.png",
+          "watched": true
+        },
+        {
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-143.png",
+          "watched": true
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-144.png"
+        },
+        {
+          "action": "type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-145.png"
+        },
+        {
+          "action": "0.3 s after type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-146.png",
+          "watched": true
+        },
+        {
+          "action": "0.5 s after type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-147.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-148.png",
+          "watched": true
+        },
+        {
+          "action": "0.9 s after type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-149.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-150.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after type “tractor parts for the workshop” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-151.png",
+          "watched": true
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-152.png",
+          "watched": true
+        },
+        {
+          "action": "0.3 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-153.png",
+          "watched": true
+        },
+        {
+          "action": "0.4 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-154.png",
+          "watched": true
+        },
+        {
+          "action": "0.6 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-155.png",
+          "watched": true
+        },
+        {
+          "action": "0.9 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-156.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-157.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-158.png",
+          "watched": true
+        },
+        {
+          "action": "1.4 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-159.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-160.png",
+          "watched": true
+        },
+        {
+          "action": "1.9 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-161.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-162.png",
+          "watched": true
+        },
+        {
+          "action": "2.3 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-163.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-164.png",
+          "watched": true
+        },
+        {
+          "action": "2.7 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-165.png",
+          "watched": true
+        },
+        {
+          "action": "2.9 s after wait 1 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-166.png",
+          "watched": true
+        },
+        {
+          "action": "press Control+a on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-167.png",
+          "watched": true
+        },
+        {
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-168.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-169.png"
+        },
+        {
+          "action": "type “herb bed by the kitchen” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-170.png"
+        },
+        {
+          "action": "0.3 s after type “herb bed by the kitchen” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-171.png",
+          "watched": true
+        },
+        {
+          "action": "0.5 s after type “herb bed by the kitchen” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-172.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after type “herb bed by the kitchen” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-173.png",
+          "watched": true
+        },
+        {
+          "action": "0.9 s after type “herb bed by the kitchen” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-174.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after type “herb bed by the kitchen” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-175.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after type “herb bed by the kitchen” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-176.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after type “herb bed by the kitchen” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-177.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after type “herb bed by the kitchen” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-178.png",
+          "watched": true
+        },
+        {
+          "action": "1.9 s after type “herb bed by the kitchen” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-179.png",
+          "watched": true
+        },
+        {
+          "action": "click “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-180.png",
+          "watched": true
+        },
+        {
+          "action": "press Control+a on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-181.png"
+        },
+        {
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-182.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-183.png"
+        },
+        {
+          "action": "type “kitchen door” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-184.png"
+        },
+        {
+          "action": "0.3 s after type “kitchen door” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-185.png",
+          "watched": true
+        },
+        {
+          "action": "0.5 s after type “kitchen door” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-186.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after type “kitchen door” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-187.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after type “kitchen door” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-188.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after type “kitchen door” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-189.png",
+          "watched": true
+        },
+        {
+          "action": "1.2 s after type “kitchen door” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-190.png",
+          "watched": true
+        },
+        {
+          "action": "press k on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-191.png",
+          "watched": true
+        },
+        {
+          "action": "0.3 s after press k on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-192.png",
+          "watched": true
+        },
+        {
+          "action": "0.5 s after press k on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-193.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after press k on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-194.png",
+          "watched": true
+        },
+        {
+          "action": "0.9 s after press k on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-195.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after press k on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-196.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after press k on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-197.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after press k on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-198.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after press k on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-199.png",
+          "watched": true
+        },
+        {
+          "action": "1.9 s after press k on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-200.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after press k on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-201.png",
+          "watched": true
+        },
+        {
+          "action": "press Control+a on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-202.png"
+        },
+        {
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-203.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-204.png"
+        },
+        {
+          "action": "type “south fence” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-205.png"
+        },
+        {
+          "action": "0.3 s after type “south fence” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-206.png",
+          "watched": true
+        },
+        {
+          "action": "0.5 s after type “south fence” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-207.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after type “south fence” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-208.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after type “south fence” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-209.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after type “south fence” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-210.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after type “south fence” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-211.png",
+          "watched": true
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-212.png",
+          "watched": true
+        },
+        {
+          "action": "0.3 s after wait 1.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-213.png",
+          "watched": true
+        },
+        {
+          "action": "0.5 s after wait 1.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-214.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after wait 1.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-215.png",
+          "watched": true
+        },
+        {
+          "action": "0.8 s after wait 1.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-216.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after wait 1.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-217.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after wait 1.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-218.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after wait 1.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-219.png",
+          "watched": true
+        },
+        {
+          "action": "1.7 s after wait 1.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-220.png",
+          "watched": true
+        },
+        {
+          "action": "1.9 s after wait 1.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-221.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after wait 1.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-222.png",
+          "watched": true
+        },
+        {
+          "action": "2.3 s after wait 1.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-223.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after wait 1.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-224.png",
+          "watched": true
+        },
+        {
+          "action": "2.7 s after wait 1.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-225.png",
+          "watched": true
+        },
+        {
+          "action": "2.8 s after wait 1.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-226.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after wait 1.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-227.png",
           "watched": true
         }
       ]

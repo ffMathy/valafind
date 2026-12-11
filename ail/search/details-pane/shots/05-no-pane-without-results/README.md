@@ -1,6 +1,6 @@
 # DetailsPane · no pane without results
 
-✅ **Holds.** The hint ("Search your files by meaning" …) is shown in a card that spans the whole launcher width, about x=133 to 890. No details pane appears, and neither the screen nor the accessibility tree has "Match", "Why it matched", "Preview", "Open", "Show in Files" or "Copy Path".
+✅ **Holds.** With the search box empty the hint "Search your files by meaning" is shown. Its white card spans the full width of the window (about x=133 to x=890). There is no details pane: no "Match", "Why it matched", "Preview", "Open", "Show in Files" or "Copy Path" appears on screen or in the accessibility tree.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

@@ -1,6 +1,6 @@
 # SearchFiles · the excerpt is cut around the sentence that matches
 
-✅ **Holds.** For "pineapple", the farm.txt excerpt (in the result row and under "Why it matched") reads "…Sentence number 8 talks about the weather … The pineapple harvest failed in June because of the frost. Line 1 lists tractor parts for the workshop. Line 2 lists tractor parts for the workshop.…". It starts with "…Sentence number 8", includes the pineapple sentence and goes on to "Line 2 lists tractor parts".
+✅ **Holds.** For "pineapple", the farm.txt row and its "Why it matched" excerpt both read "…Sentence number 8 talks about the weather in the north of the country and nothing else. The pineapple harvest failed in June because of the frost. Line 1 lists tractor parts for the workshop. Line 2 lists tractor parts for the workshop.…". It starts with "…Sentence number 8" and goes on through the pineapple sentence to "Line 2 lists tractor parts".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -44,8 +44,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. 👁 watched, 2.1 s after type “pineapple” into “Search files by meaning”<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2.1 s after type “pineapple” into “Search files by meaning”">
 
-7. 👁 watched, 3 s after type “pineapple” into “Search files by meaning”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3 s after type “pineapple” into “Search files by meaning”">
+7. 👁 watched, wait 5 s<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, wait 5 s">
 
 8. after: type “pineapple” into “Search files by meaning”<br>
    <img src="step-08.png" width="512" alt="step 8: after: type “pineapple” into “Search files by meaning”">

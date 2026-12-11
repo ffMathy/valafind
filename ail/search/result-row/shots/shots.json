@@ -7,16 +7,15 @@
       "file": "01-a-document-s-row/final.png",
       "doc": "01-a-document-s-row/README.md",
       "ok": true,
-      "why": "The scan_0042.txt row shows a document (TXT) icon, the name \"scan_0042.txt\" in bold, \"~/Documents/Bolig · Today 20:30\" under it, and under that the excerpt \"Scanned letter from the housing association about the apartment lease, the deposit we …\" cut with \"…\" at the row's end. At the right is the match \"0.76\" in bold (two decimals), above a blue bar filled about 76 % of its grey track.",
+      "why": "The scan_0042.txt row shows a grey document (TXT) icon, \"scan_0042.txt\" in bold, \"~/Documents/Bolig · Today 20:30\" under it, and the excerpt \"…12. The tenant and the landlord negotiated the deposit down to three months of rent, …\" on one line, cut with \"…\" at the row's end. At the right, \"0.79\" is in bold above a blue bar filled about 79 %, which matches the score.",
       "data": [
         "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Scanned letter from the housing associa…” into “Contents”",
+        "typed “Lease agreement for the apartment at Nø…” into “Contents”",
         "chose “Change a file's date” in “Tool to run”",
         "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder”",
         "typed “today 20:30” into “Date and time, such as 2020-03-03 10:00…”",
-        "typed “letter from the housing association” into “Search files by meaning”",
-        "a text file ~/Documents/Bolig/scan_0042.txt about a housing association letter (apartment lease, deposit, rent), its date set to today 20:30",
-        "the search \"letter from the housing association\", which gave it as the only result with match 0.76"
+        "typed “the lease where we negotiated the depos…” into “Search files by meaning”",
+        "a text file ~/Documents/Bolig/scan_0042.txt holding a lease agreement for Nørrebrogade 12 (deposit negotiated down to three months of rent), its date set to today 20:30"
       ],
       "steps": [
         {
@@ -24,7 +23,7 @@
           "file": "01-a-document-s-row/step-01.png"
         },
         {
-          "action": "type “Scanned letter from the housing associa…” into “Contents”",
+          "action": "type “Lease agreement for the apartment at Nø…” into “Contents”",
           "file": "01-a-document-s-row/step-02.png"
         },
         {
@@ -52,7 +51,7 @@
           "file": "01-a-document-s-row/step-08.png"
         },
         {
-          "action": "type “letter from the housing association” into “Search files by meaning”",
+          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "01-a-document-s-row/step-09.png"
         },
         {
@@ -67,29 +66,33 @@
       "file": "02-the-dates/final.png",
       "doc": "02-the-dates/README.md",
       "ok": true,
-      "why": "The search 'kayak rental receipt' returns three rows. Their captions read \"~/Documents · Today 09:12\" (kayak_rental_today.txt), \"~/Documents · Yesterday\" (kayak_rental_yesterday.txt) and \"~/Documents · 3 Mar 2020\" (kayak_rental_2020.txt).",
+      "why": "Searching 'datetest pelican harbour' shows three rows whose captions read \"~/Documents · Today 09:12\", \"~/Documents · Yesterday\" and \"~/Documents · 3 Mar 2020\", as the scenario states.",
       "data": [
-        "typed “Documents/kayak_rental_today.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Kayak rental receipt: two kayaks rented…” into “Contents”",
-        "typed “Documents/kayak_rental_yesterday.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Documents/kayak_rental_2020.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Documents/datetest_today.txt” into “Path in the home folder, such as Docume…”",
+        "typed “datetest pelican harbour today notes ab…” into “Contents”",
+        "typed “Documents/datetest_yesterday.txt” into “Path in the home folder, such as Docume…”",
+        "typed “datetest pelican harbour yesterday note…” into “Contents”",
+        "typed “Documents/datetest_old.txt” into “Path in the home folder, such as Docume…”",
+        "typed “datetest pelican harbour old notes abou…” into “Contents”",
         "chose “Change a file's date” in “Tool to run”",
-        "typed “Documents/kayak_rental_today.txt” into “Path in the home folder”",
+        "typed “Documents/datetest_today.txt” into “Path in the home folder”",
         "typed “today 09:12” into “Date and time, such as 2020-03-03 10:00…”",
-        "typed “Documents/kayak_rental_yesterday.txt” into “Path in the home folder”",
+        "typed “Documents/datetest_yesterday.txt” into “Path in the home folder”",
         "typed “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”",
-        "typed “Documents/kayak_rental_2020.txt” into “Path in the home folder”",
+        "typed “Documents/datetest_old.txt” into “Path in the home folder”",
         "typed “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
-        "typed “kayak rental receipt” into “Search files by meaning”",
-        "three text files in ~/Documents about a kayak rental receipt: kayak_rental_today.txt changed today at 09:12, kayak_rental_yesterday.txt changed yesterday at 14:00, kayak_rental_2020.txt changed on 2020-03-03 at 10:00"
+        "typed “datetest pelican harbour” into “Search files by meaning”",
+        "~/Documents/datetest_today.txt, changed today at 09:12",
+        "~/Documents/datetest_yesterday.txt, changed yesterday at 14:00",
+        "~/Documents/datetest_old.txt, changed 2020-03-03 10:00"
       ],
       "steps": [
         {
-          "action": "type “Documents/kayak_rental_today.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/datetest_today.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-the-dates/step-01.png"
         },
         {
-          "action": "type “Kayak rental receipt: two kayaks rented…” into “Contents”",
+          "action": "type “datetest pelican harbour today notes ab…” into “Contents”",
           "file": "02-the-dates/step-02.png"
         },
         {
@@ -97,80 +100,84 @@
           "file": "02-the-dates/step-03.png"
         },
         {
-          "action": "type “Documents/kayak_rental_yesterday.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/datetest_yesterday.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-the-dates/step-04.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “datetest pelican harbour yesterday note…” into “Contents”",
           "file": "02-the-dates/step-05.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click “Run tool”",
           "file": "02-the-dates/step-06.png"
         },
         {
-          "action": "type “Documents/kayak_rental_2020.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/datetest_old.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-the-dates/step-07.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “datetest pelican harbour old notes abou…” into “Contents”",
           "file": "02-the-dates/step-08.png"
         },
         {
-          "action": "choose “Change a file's date” in “Tool to run”",
+          "action": "click “Run tool”",
           "file": "02-the-dates/step-09.png"
         },
         {
-          "action": "type “Documents/kayak_rental_today.txt” into “Path in the home folder”",
+          "action": "wait 1 s",
           "file": "02-the-dates/step-10.png"
         },
         {
-          "action": "type “today 09:12” into “Date and time, such as 2020-03-03 10:00…”",
+          "action": "choose “Change a file's date” in “Tool to run”",
           "file": "02-the-dates/step-11.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Documents/datetest_today.txt” into “Path in the home folder”",
           "file": "02-the-dates/step-12.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "type “today 09:12” into “Date and time, such as 2020-03-03 10:00…”",
           "file": "02-the-dates/step-13.png"
         },
         {
-          "action": "type “Documents/kayak_rental_yesterday.txt” into “Path in the home folder”",
+          "action": "click “Run tool”",
           "file": "02-the-dates/step-14.png"
         },
         {
-          "action": "type “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”",
+          "action": "wait 1 s",
           "file": "02-the-dates/step-15.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Documents/datetest_yesterday.txt” into “Path in the home folder”",
           "file": "02-the-dates/step-16.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "type “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”",
           "file": "02-the-dates/step-17.png"
         },
         {
-          "action": "type “Documents/kayak_rental_2020.txt” into “Path in the home folder”",
+          "action": "click “Run tool”",
           "file": "02-the-dates/step-18.png"
         },
         {
-          "action": "type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
+          "action": "wait 1 s",
           "file": "02-the-dates/step-19.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Documents/datetest_old.txt” into “Path in the home folder”",
           "file": "02-the-dates/step-20.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
           "file": "02-the-dates/step-21.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "click “Run tool”",
           "file": "02-the-dates/step-22.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "02-the-dates/step-23.png"
         }
       ]
     },
@@ -180,16 +187,12 @@
       "file": "03-the-chosen-row/final.png",
       "doc": "03-the-chosen-row/README.md",
       "ok": true,
-      "why": "After clicking the garden_plan.txt row, that row has a light blue background and the lease_notes.txt row does not. The details pane beside the list shows garden_plan.txt: \"~/Documents\", \"TXT · 92 B · Modified Today 11:49\", Match 0.58, and its garden text under Why it matched and Preview.",
+      "why": "After clicking it, the only result row (\"lease_notes.txt\", \"~/Documents · Today 13:03\", 0.87) has a light blue background. The details pane beside the list shows that file: \"lease_notes.txt\", \"~/Documents\", \"TXT · 102 B · Modified Today 13:03\", Match 0.87, and its text under \"Why it matched\" and \"Preview\".",
       "data": [
         "typed “Documents/lease_notes.txt” into “Path in the home folder, such as Docume…”",
         "typed “Notes on the apartment lease: we negoti…” into “Contents”",
-        "typed “Documents/garden_plan.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Garden plan for spring: plant tomatoes …” into “Contents”",
-        "typed “lease where we negotiated the deposit” into “Search files by meaning”",
-        "~/Documents/lease_notes.txt with a sentence about negotiating the apartment lease deposit",
-        "~/Documents/garden_plan.txt with a sentence about a spring garden plan",
-        "a search for \"lease where we negotiated the deposit\" that returned both files"
+        "typed “the lease where we negotiated the depos…” into “Search files by meaning”",
+        "a text file ~/Documents/lease_notes.txt reading \"Notes on the apartment lease: we negotiated the deposit down to two months of rent with the landlord.\", found by searching \"the lease where we negotiated the deposit\""
       ],
       "steps": [
         {
@@ -205,32 +208,16 @@
           "file": "03-the-chosen-row/step-03.png"
         },
         {
-          "action": "type “Documents/garden_plan.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-the-chosen-row/step-04.png"
         },
         {
-          "action": "type “Garden plan for spring: plant tomatoes …” into “Contents”",
+          "action": "wait 3 s",
           "file": "03-the-chosen-row/step-05.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “lease_notes.txt”",
           "file": "03-the-chosen-row/step-06.png"
-        },
-        {
-          "action": "type “lease where we negotiated the deposit” into “Search files by meaning”",
-          "file": "03-the-chosen-row/step-07.png"
-        },
-        {
-          "action": "wait 3 s",
-          "file": "03-the-chosen-row/step-08.png"
-        },
-        {
-          "action": "click “garden_plan.txt”",
-          "file": "03-the-chosen-row/step-09.png"
-        },
-        {
-          "action": "click “Garden plan for spring: plant tomatoes …”",
-          "file": "03-the-chosen-row/step-10.png"
         }
       ]
     },
@@ -240,15 +227,15 @@
       "file": "04-a-picture-s-row/final.png",
       "doc": "04-a-picture-s-row/README.md",
       "ok": true,
-      "why": "The result row for the picture sunset_beach.png shows a small copy of the picture (the red circle on white, the same as in the details pane) in the 38×38 square where a kind icon would be. Under the bold name it shows only \"~/Pictures · Today 11:50\" and no excerpt line. The accessibility tree does list an empty 'HighlightedTextBlock' element, but no excerpt text is visible.",
+      "why": "After restarting Valafind and searching \"red circle\", the row for red_barn.png shows a small copy of the picture (the red circle) in the 38×38 icon spot instead of a kind glyph. Under the name it has only \"~/Pictures · Today 13:04\", with no excerpt line. The accessibility tree does list an element named \"HighlightedTextBlock\" in the row, but it shows no text on screen.",
       "data": [
         "chose “Save a picture” in “Tool to run”",
-        "typed “Pictures/sunset_beach.png” into “Path in the home folder, such as Pictur…”",
+        "typed “Pictures/red_barn.png” into “Path in the home folder, such as Pictur…”",
         "typed “a red circle” into “What it shows: a red circle, a blue squ…”",
-        "typed “a red circle” into “Search files by meaning”",
+        "typed “red circle” into “Search files by meaning”",
         "chose “Restart Valafind (also without the mode…” in “Tool to run”",
         "typed “as normal” into “How it starts: as normal, without the m…”",
-        "a picture ~/Pictures/sunset_beach.png showing a red circle, saved with the 'Save a picture' tool; searched for \"a red circle\" after restarting Valafind"
+        "a picture Pictures/red_barn.png showing a red circle, saved through the desktop tools"
       ],
       "steps": [
         {
@@ -256,7 +243,7 @@
           "file": "04-a-picture-s-row/step-01.png"
         },
         {
-          "action": "type “Pictures/sunset_beach.png” into “Path in the home folder, such as Pictur…”",
+          "action": "type “Pictures/red_barn.png” into “Path in the home folder, such as Pictur…”",
           "file": "04-a-picture-s-row/step-02.png"
         },
         {
@@ -268,60 +255,64 @@
           "file": "04-a-picture-s-row/step-04.png"
         },
         {
-          "action": "type “a red circle” into “Search files by meaning”",
+          "action": "type “red circle” into “Search files by meaning”",
           "file": "04-a-picture-s-row/step-05.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "wait 3 s",
           "file": "04-a-picture-s-row/step-06.png"
         },
         {
-          "action": "wait 10 s",
+          "action": "wait 5 s",
           "file": "04-a-picture-s-row/step-07.png"
         },
         {
-          "action": "wait 15 s",
+          "action": "wait 10 s",
           "file": "04-a-picture-s-row/step-08.png"
         },
         {
-          "action": "wait 20 s",
+          "action": "wait 15 s",
           "file": "04-a-picture-s-row/step-09.png"
         },
         {
-          "action": "wait 30 s",
+          "action": "wait 20 s",
           "file": "04-a-picture-s-row/step-10.png"
         },
         {
-          "action": "wait 60 s",
+          "action": "wait 30 s",
           "file": "04-a-picture-s-row/step-11.png"
         },
         {
-          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
+          "action": "wait 30 s",
           "file": "04-a-picture-s-row/step-12.png"
         },
         {
-          "action": "type “as normal” into “How it starts: as normal, without the m…”",
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
           "file": "04-a-picture-s-row/step-13.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “as normal” into “How it starts: as normal, without the m…”",
           "file": "04-a-picture-s-row/step-14.png"
         },
         {
-          "action": "wait 15 s",
+          "action": "click “Run tool”",
           "file": "04-a-picture-s-row/step-15.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "wait 5 s",
           "file": "04-a-picture-s-row/step-16.png"
         },
         {
-          "action": "type “a red circle” into “Search files by meaning”",
+          "action": "wait 3 s",
           "file": "04-a-picture-s-row/step-17.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "type “red circle” into “Search files by meaning”",
           "file": "04-a-picture-s-row/step-18.png"
+        },
+        {
+          "action": "wait 4 s",
+          "file": "04-a-picture-s-row/step-19.png"
         }
       ]
     }
