@@ -31,7 +31,7 @@ public sealed class SqliteIndexStore : IIndexStore, IIndexedPathSource, IIndexed
     private const UnixFileMode GroupOtherBits = UnixFileMode.GroupRead | UnixFileMode.GroupWrite | UnixFileMode.GroupExecute |
                                                 UnixFileMode.OtherRead | UnixFileMode.OtherWrite | UnixFileMode.OtherExecute;
 
-    private const int SchemaVersion = 2;
+    private const int SchemaVersion = 3;
     private const int BusyTimeoutMs = 10_000;
     private const int MaxPooledReaders = 8;
     /// <summary>Keys per <see cref="GetEntries"/> query (SQLite allows 32766 parameters; a few hundred keep each
@@ -228,7 +228,8 @@ public sealed class SqliteIndexStore : IIndexStore, IIndexedPathSource, IIndexed
                 kind        INTEGER NOT NULL,
                 phase       INTEGER NOT NULL,
                 indexed_utc INTEGER NOT NULL,
-                content_pending INTEGER NOT NULL DEFAULT 0);
+                content_pending INTEGER NOT NULL DEFAULT 0,
+                title       TEXT);
             CREATE TABLE IF NOT EXISTS chunks(
                 file_id INTEGER NOT NULL,
                 idx     INTEGER NOT NULL,
@@ -249,6 +250,9 @@ public sealed class SqliteIndexStore : IIndexStore, IIndexedPathSource, IIndexed
         // Schema 1 → 2: online-only files indexed by name until their content can be read.
         if (!HasColumn(db, tx, "files", "content_pending"))
             Execute(db, "ALTER TABLE files ADD COLUMN content_pending INTEGER NOT NULL DEFAULT 0;", tx);
+        // Schema 2 → 3: a title for entries that are not files of their own (a message inside an Outlook data file).
+        if (!HasColumn(db, tx, "files", "title"))
+            Execute(db, "ALTER TABLE files ADD COLUMN title TEXT;", tx);
         if (!HasColumn(db, tx, "cloud_downloads", "file_id"))
             Execute(db, "ALTER TABLE cloud_downloads ADD COLUMN file_id INTEGER NOT NULL DEFAULT 0;", tx);
         tx.Commit();
@@ -522,12 +526,12 @@ public sealed class SqliteIndexStore : IIndexStore, IIndexedPathSource, IIndexed
                     write.CommandText = fileId != 0
                         ? """
                           UPDATE files SET path = $path, size = $size, mtime_utc = $mtime, kind = $kind, phase = $phase, indexed_utc = $now,
-                                           content_pending = $pending
+                                           content_pending = $pending, title = $title
                           WHERE id = $id RETURNING id;
                           """
                         : """
-                          INSERT INTO files(path, path_key, size, mtime_utc, kind, phase, indexed_utc, content_pending)
-                          VALUES ($path, $key, $size, $mtime, $kind, $phase, $now, $pending) RETURNING id;
+                          INSERT INTO files(path, path_key, size, mtime_utc, kind, phase, indexed_utc, content_pending, title)
+                          VALUES ($path, $key, $size, $mtime, $kind, $phase, $now, $pending, $title) RETURNING id;
                           """;
                     write.Parameters.AddWithValue("$id", fileId);
                     write.Parameters.AddWithValue("$path", path);
@@ -538,6 +542,7 @@ public sealed class SqliteIndexStore : IIndexStore, IIndexedPathSource, IIndexed
                     write.Parameters.AddWithValue("$phase", (int)file.Phase);
                     write.Parameters.AddWithValue("$now", DateTime.UtcNow.Ticks);
                     write.Parameters.AddWithValue("$pending", file.ContentPending ? 1 : 0);
+                    write.Parameters.AddWithValue("$title", (object?)file.Title ?? DBNull.Value);
                     fileId = Convert.ToInt64(write.ExecuteScalar(), CultureInfo.InvariantCulture);
                 }
 
@@ -812,7 +817,7 @@ public sealed class SqliteIndexStore : IIndexStore, IIndexedPathSource, IIndexed
                 var batch = Math.Min(RescoreBatchSize, candidates.Count - offset);
                 using var cmd = db.CreateCommand();
                 var sql = new StringBuilder("""
-                    SELECT c.file_id, c.idx, c.vector, c.text, f.path, f.kind, f.size, f.mtime_utc
+                    SELECT c.file_id, c.idx, c.vector, c.text, f.path, f.kind, f.size, f.mtime_utc, f.title
                     FROM chunks c JOIN files f ON f.id = c.file_id
                     WHERE c.file_id IN (
                     """);
@@ -852,7 +857,8 @@ public sealed class SqliteIndexStore : IIndexStore, IIndexedPathSource, IIndexed
                         ModifiedUtc: new DateTimeOffset(ticks, TimeSpan.Zero),
                         Score: score,
                         ChunkIndex: reader.GetInt32(1),
-                        ChunkText: reader.GetString(3));
+                        ChunkText: reader.GetString(3),
+                        Title: reader.IsDBNull(8) ? null : reader.GetString(8));
                 }
             }
             return best.Values.ToList();

@@ -33,7 +33,8 @@ public sealed partial class MailExtractor : ITextExtractor
 
     /// <inheritdoc />
     public bool CanHandle(string path) =>
-        ExtractionIO.HasExtension(path, ".eml", ".mbox", ".emlx", ".olk15MsgSource") || MailStores.KindOf(path) is not null;
+        ExtractionIO.HasExtension(path, ".eml", ".mbox", ".emlx", ".olk15MsgSource") ||
+        MailStores.KindOf(path) is { } kind && kind != MailFileKind.DataFile;
 
     /// <summary>True when the file is read only in part, so its size does not matter (a mail app's mailbox).</summary>
     internal static bool ReadsTailOnly(string path) =>

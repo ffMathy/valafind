@@ -8,8 +8,8 @@ node MailStores : fn   level: 3-system
         and the readers must agree on exactly which of their files are mail, on every platform, testable on any
         host. Which of them the walk and the watchers keep is decided by the exclusion rules, with this table.   <- MailApps
   what
-    type MailStoreFormat = "appleMail" | "outlookMac" | "thunderbird" | "maildir"
-    type MailFileKind = "message" | "emlx" | "outlookMacSource" | "mailbox"
+    type MailStoreFormat = "appleMail" | "outlookMac" | "thunderbird" | "maildir" | "outlookWindows"
+    type MailFileKind = "message" | "emlx" | "outlookMacSource" | "mailbox" | "dataFile"
     type MailStore = { app: text, relativePath: text, format: MailStoreFormat } — relativePath is below the home folder, '/'-separated
     STORES: map of PathFlavor to list of MailStore =
       linux:   [{ "Thunderbird", ".thunderbird", "thunderbird" }, { "Thunderbird", "snap/thunderbird/common/.thunderbird", "thunderbird" },
@@ -19,12 +19,15 @@ node MailStores : fn   level: 3-system
       macOS:   [{ "Apple Mail", "Library/Mail", "appleMail" },
                 { "Outlook", "Library/Group Containers/UBF8T346G9.Office/Outlook/Outlook 15 Profiles", "outlookMac" },
                 { "Thunderbird", "Library/Thunderbird/Profiles", "thunderbird" }]
-      windows: [{ "Thunderbird", "AppData/Roaming/Thunderbird/Profiles", "thunderbird" }]
+      windows: [{ "Thunderbird", "AppData/Roaming/Thunderbird/Profiles", "thunderbird" },
+                { "Outlook", "AppData/Local/Microsoft/Outlook", "outlookWindows" }]
     mailStores.kindInside(format: MailStoreFormat, parts: list of text) -> MailFileKind? — parts is the path below the
       store, the file name last; a name starting with "." is never mail
       appleMail: a name ending ".emlx" (".partial.emlx" too) => "emlx"
       outlookMac: a name ending ".olk15MsgSource" in a "Message Sources" folder => "outlookMacSource"
       maildir: a file whose folder, or that folder's folder, is "cur" or "new" => "message" ("tmp" holds unfinished messages)
+      outlookWindows: a name ending ".ost" or ".pst" directly in the store => "dataFile" (its offline address books,
+        caches and settings are not mail)
       thunderbird: only below a "Mail" or "ImapMail" folder; in a Maildir folder as above => "message"; otherwise a
         name not ending ".msf", ".dat", ".html", ".json", ".sqlite", ".js", ".log", ".txt", ".bak", ".tmp", ".mozlz4"
         or ".lock" => "mailbox"
@@ -41,6 +44,7 @@ node MailStores : fn   level: 3-system
         flag 0x0008 is dropped, the newest 500 are kept, and they are given newest first, a blank line apart, up to
         the document's character limit; with no message starting in that part it gives no text, kind "mail". The
         64 MB file limit does not apply to it.
+      "dataFile": read message by message (OutlookDataFiles), not by the mail reader
     a file whose kind is given by kindOf has the kind "mail", also when it is found by its name only
     examples
       mailStores.kindOf("/home/u/.thunderbird/p/ImapMail/host/INBOX") => "mailbox"
@@ -49,6 +53,8 @@ node MailStores : fn   level: 3-system
       mailStores.kindOf("/home/u/.cache/evolution/mail/1a2b/folders/INBOX/tmp/1234") => nothing
       mailStores.kindOf("/Users/u/Library/Mail/V10/a/INBOX.mbox/b/Data/Messages/1.emlx") => "emlx"
       mailStores.kindOf("C:\Users\U\AppData\Roaming\Thunderbird\Profiles\p\Mail\Local Folders\Inbox") => "mailbox"
+      mailStores.kindOf("C:\Users\U\AppData\Local\Microsoft\Outlook\me@example.com.ost") => "dataFile"
+      mailStores.kindOf("C:\Users\U\AppData\Local\Microsoft\Outlook\RoamCache\Stream_Autocomplete_0.dat") => nothing
       mailStores.kindOf("/home/u/Documents/new/notes.txt") => nothing
       mailStores.kindOf("/home/u/Documents/Mail/Inbox") => nothing
   how

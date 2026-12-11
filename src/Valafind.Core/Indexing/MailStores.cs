@@ -15,6 +15,10 @@ public enum MailStoreFormat
 
     /// <summary>Evolution and KMail: Maildir, one file per message in a <c>cur</c> or <c>new</c> folder.</summary>
     Maildir,
+
+    /// <summary>Classic Outlook for Windows: one data file (.ost for an account, .pst for a local archive) holding every
+    /// folder; each message in it is its own result (<see cref="MailItemPath"/>).</summary>
+    OutlookWindows,
 }
 
 /// <summary>What one file inside a mail store holds.</summary>
@@ -31,6 +35,9 @@ public enum MailFileKind
 
     /// <summary>A whole mail folder in one mbox file (Thunderbird); read newest messages first.</summary>
     Mailbox,
+
+    /// <summary>An Outlook data file (.pst, .ost) holding many folders; indexed message by message.</summary>
+    DataFile,
 }
 
 /// <summary>One mail app's store: the folder, relative to the home folder, that holds its messages.</summary>
@@ -45,8 +52,8 @@ public sealed record MailStore(string App, string RelativePath, MailStoreFormat 
 /// that are messages or mailboxes. All checks here are string checks, so they work for any platform on any host.
 /// </summary>
 /// <remarks>
-/// Not covered: the new Outlook (Windows and Mac) keeps no readable copy of the mail on the computer, and classic
-/// Outlook for Windows keeps it in .pst/.ost files, which need a reader of their own.
+/// Not covered: the new Outlook (Windows and Mac) keeps no readable copy of the mail on the computer. Classic Outlook's
+/// .pst/.ost files are read wherever they are (an archive in Documents too), not only in its store.
 /// </remarks>
 public static class MailStores
 {
@@ -70,6 +77,7 @@ public static class MailStores
     private static readonly MailStore[] Windows =
     [
         new("Thunderbird", "AppData/Roaming/Thunderbird/Profiles", MailStoreFormat.Thunderbird),
+        new("Outlook", "AppData/Local/Microsoft/Outlook", MailStoreFormat.OutlookWindows),
     ];
 
     /// <summary>Thunderbird folders that hold mailboxes; everything else in a profile (settings, address books,
@@ -134,6 +142,10 @@ public static class MailStores
                     : null;
             case MailStoreFormat.Maildir:
                 return InMaildirFolder(parts) ? MailFileKind.Message : null;
+            case MailStoreFormat.OutlookWindows:
+                return parts.Count == 1 && (name.EndsWith(".ost", StringComparison.OrdinalIgnoreCase) || name.EndsWith(".pst", StringComparison.OrdinalIgnoreCase))
+                    ? MailFileKind.DataFile
+                    : null;
             case MailStoreFormat.Thunderbird:
                 if (!HasAnyFolder(parts, ThunderbirdMailFolders))
                     return null;
