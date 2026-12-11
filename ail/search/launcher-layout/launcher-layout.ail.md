@@ -18,10 +18,10 @@ node LauncherLayout : view   level: 2-experience
       Given files are being indexed
       Then the index panel shows between the list and the chips, and the footer has no "Up to date"
     Scenario: while indexing, a yellow notice under the search box says the results may be incomplete
-      Given indexing is running and 41% of the files are searchable
+      Given indexing is running and some of the files are searchable, such as 41%
       When the user searches for anything
-      Then right under the header a yellow notice reads "Indexing isn’t finished yet, so results may be incomplete · 41% of your files are searchable"
-      And it shows above "No matching files" too, but not with the hint before anything is asked
+      Then right under the header a yellow notice reads "Indexing isn’t finished yet, so results may be incomplete · 41% of your files are searchable", with the share searchable at that moment
+      And it shows above "No matching files" too (a kind chip that none of the files has gives it), but not with the hint before anything is asked
     Scenario: the notice goes once every file is searchable
       Given the notice is shown over the results of a question
       When the user clears the question, indexing finishes (while a question stands in the box it holds back), and
