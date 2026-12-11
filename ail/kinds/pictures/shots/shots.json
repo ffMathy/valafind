@@ -3,19 +3,324 @@
   "shots": [
     {
       "test": "a picture is found by what it shows",
-      "file": "01-a-picture-is-found-by-what-it-shows.png"
+      "dir": "01-a-picture-is-found-by-what-it-shows",
+      "file": "01-a-picture-is-found-by-what-it-shows/final.png",
+      "doc": "01-a-picture-is-found-by-what-it-shows/README.md",
+      "ok": true,
+      "why": "Searching \"a red circle\" listed qzx481.png (the red circle) at 0.76 above wvk903.png (the blue square) at 0.63. Searching \"a blue square\" now lists wvk903.png (blue square thumbnail) at 0.79 above qzx481.png (red circle thumbnail) at 0.68.",
+      "data": [
+        "chose “Save a picture” in “Tool to run”",
+        "typed “Pictures/qzx481.png” into “Path in the home folder, such as Pictur…”",
+        "typed “a red circle” into “What it shows: a red circle, a blue squ…”",
+        "typed “Pictures/wvk903.png” into “Path in the home folder, such as Pictur…”",
+        "typed “a blue square” into “What it shows: a red circle, a blue squ…”",
+        "typed “a red circle” into “Search files by meaning”",
+        "typed “a blue square” into “Search files by meaning”",
+        "a picture of a red circle saved as ~/Pictures/qzx481.png",
+        "a picture of a blue square saved as ~/Pictures/wvk903.png"
+      ],
+      "steps": [
+        {
+          "action": "choose “Save a picture” in “Tool to run”",
+          "file": "01-a-picture-is-found-by-what-it-shows/step-01.png"
+        },
+        {
+          "action": "type “Pictures/qzx481.png” into “Path in the home folder, such as Pictur…”",
+          "file": "01-a-picture-is-found-by-what-it-shows/step-02.png"
+        },
+        {
+          "action": "type “a red circle” into “What it shows: a red circle, a blue squ…”",
+          "file": "01-a-picture-is-found-by-what-it-shows/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-a-picture-is-found-by-what-it-shows/step-04.png"
+        },
+        {
+          "action": "type “Pictures/wvk903.png” into “Path in the home folder, such as Pictur…”",
+          "file": "01-a-picture-is-found-by-what-it-shows/step-05.png"
+        },
+        {
+          "action": "type “a blue square” into “What it shows: a red circle, a blue squ…”",
+          "file": "01-a-picture-is-found-by-what-it-shows/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-a-picture-is-found-by-what-it-shows/step-07.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "01-a-picture-is-found-by-what-it-shows/step-08.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "01-a-picture-is-found-by-what-it-shows/step-09.png"
+        },
+        {
+          "action": "wait 8 s",
+          "file": "01-a-picture-is-found-by-what-it-shows/step-10.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "01-a-picture-is-found-by-what-it-shows/step-11.png"
+        },
+        {
+          "action": "type “a blue square” into “Search files by meaning”",
+          "file": "01-a-picture-is-found-by-what-it-shows/step-12.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "01-a-picture-is-found-by-what-it-shows/step-13.png"
+        }
+      ]
     },
     {
       "test": "a picture is found by the words written in it",
-      "file": "02-a-picture-is-found-by-the-words-written-in-it.png"
+      "dir": "02-a-picture-is-found-by-the-words-written-in-it",
+      "file": "02-a-picture-is-found-by-the-words-written-in-it/final.png",
+      "doc": "02-a-picture-is-found-by-the-words-written-in-it/README.md",
+      "ok": true,
+      "why": "Searching \"a sign that says banana\" lists img-7q3k.png (the BANANA picture, match 0.77) first and img-x9m2.png (the TRACTOR picture, 0.62) below it, so the BANANA picture is listed above the other.",
+      "data": [
+        "chose “Save a picture” in “Tool to run”",
+        "typed “Pictures/img-7q3k.png” into “Path in the home folder, such as Pictur…”",
+        "typed “BANANA” into “What it shows: a red circle, a blue squ…”",
+        "typed “Pictures/img-x9m2.png” into “Path in the home folder, such as Pictur…”",
+        "typed “TRACTOR” into “What it shows: a red circle, a blue squ…”",
+        "typed “a sign that says banana” into “Search files by meaning”",
+        "~/Pictures/img-7q3k.png: a picture of the word \"BANANA\"",
+        "~/Pictures/img-x9m2.png: a picture of the word \"TRACTOR\""
+      ],
+      "steps": [
+        {
+          "action": "choose “Save a picture” in “Tool to run”",
+          "file": "02-a-picture-is-found-by-the-words-written-in-it/step-01.png"
+        },
+        {
+          "action": "type “Pictures/img-7q3k.png” into “Path in the home folder, such as Pictur…”",
+          "file": "02-a-picture-is-found-by-the-words-written-in-it/step-02.png"
+        },
+        {
+          "action": "type “BANANA” into “What it shows: a red circle, a blue squ…”",
+          "file": "02-a-picture-is-found-by-the-words-written-in-it/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-picture-is-found-by-the-words-written-in-it/step-04.png"
+        },
+        {
+          "action": "type “Pictures/img-x9m2.png” into “Path in the home folder, such as Pictur…”",
+          "file": "02-a-picture-is-found-by-the-words-written-in-it/step-05.png"
+        },
+        {
+          "action": "type “TRACTOR” into “What it shows: a red circle, a blue squ…”",
+          "file": "02-a-picture-is-found-by-the-words-written-in-it/step-06.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-picture-is-found-by-the-words-written-in-it/step-07.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "02-a-picture-is-found-by-the-words-written-in-it/step-08.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "02-a-picture-is-found-by-the-words-written-in-it/step-09.png"
+        },
+        {
+          "action": "type “a sign that says banana” into “Search files by meaning”",
+          "file": "02-a-picture-is-found-by-the-words-written-in-it/step-10.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-a-picture-is-found-by-the-words-written-in-it/step-11.png"
+        }
+      ]
     },
     {
       "test": "PNG, JPEG, GIF, BMP and WebP pictures are all read",
-      "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read.png"
+      "dir": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read",
+      "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/final.png",
+      "doc": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/README.md",
+      "ok": true,
+      "why": "Searching \"a red circle\" lists qz7k5.webp, qz7k2.jpg, qz7k3.gif, qz7k4.bmp and qz7k1.png, each at 0.76 with a red-circle thumbnail. The blue square wp9m.png comes last at 0.67, so each of the five circles is listed above the square.",
+      "data": [
+        "chose “Save a picture” in “Tool to run”",
+        "typed “Pictures/qz7k1.png” into “Path in the home folder, such as Pictur…”",
+        "typed “a red circle” into “What it shows: a red circle, a blue squ…”",
+        "typed “Pictures/qz7k2.jpg” into “Path in the home folder, such as Pictur…”",
+        "typed “Pictures/qz7k3.gif” into “Path in the home folder, such as Pictur…”",
+        "typed “Pictures/qz7k4.bmp” into “Path in the home folder, such as Pictur…”",
+        "typed “Pictures/qz7k5.webp” into “Path in the home folder, such as Pictur…”",
+        "typed “Pictures/wp9m.png” into “Path in the home folder, such as Pictur…”",
+        "typed “a blue square” into “What it shows: a red circle, a blue squ…”",
+        "typed “a red circle” into “Search files by meaning”",
+        "~/Pictures/qz7k1.png, qz7k2.jpg, qz7k3.gif, qz7k4.bmp, qz7k5.webp: a red circle in each format",
+        "~/Pictures/wp9m.png: a blue square"
+      ],
+      "steps": [
+        {
+          "action": "choose “Save a picture” in “Tool to run”",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-01.png"
+        },
+        {
+          "action": "type “Pictures/qz7k1.png” into “Path in the home folder, such as Pictur…”",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-02.png"
+        },
+        {
+          "action": "type “a red circle” into “What it shows: a red circle, a blue squ…”",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-04.png"
+        },
+        {
+          "action": "type “Pictures/qz7k2.jpg” into “Path in the home folder, such as Pictur…”",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-05.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-06.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-07.png"
+        },
+        {
+          "action": "type “Pictures/qz7k3.gif” into “Path in the home folder, such as Pictur…”",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-08.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-09.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-10.png"
+        },
+        {
+          "action": "type “Pictures/qz7k4.bmp” into “Path in the home folder, such as Pictur…”",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-11.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-12.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-13.png"
+        },
+        {
+          "action": "type “Pictures/qz7k5.webp” into “Path in the home folder, such as Pictur…”",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-14.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-15.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-16.png"
+        },
+        {
+          "action": "type “Pictures/wp9m.png” into “Path in the home folder, such as Pictur…”",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-17.png"
+        },
+        {
+          "action": "type “a blue square” into “What it shows: a red circle, a blue squ…”",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-18.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-19.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-20.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-21.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-22.png"
+        },
+        {
+          "action": "type “a red circle” into “Search files by meaning”",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-23.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "03-png-jpeg-gif-bmp-and-webp-pictures-are-all-read/step-24.png"
+        }
+      ]
     },
     {
       "test": "a TIFF picture is found by its name only, except on a Mac",
-      "file": "04-a-tiff-picture-is-found-by-its-name-only-except-on-a-mac.png"
+      "dir": "04-a-tiff-picture-is-found-by-its-name-only-except-on-a-mac",
+      "file": "04-a-tiff-picture-is-found-by-its-name-only-except-on-a-mac/final.png",
+      "doc": "04-a-tiff-picture-is-found-by-its-name-only-except-on-a-mac/README.md",
+      "ok": true,
+      "why": "Searching \"lighthouse\" listed lighthouse-q7x2.tiff. Once the index finished, searching \"a red circle\" lists x9k4m2.png first (0.76), shown with its red-circle thumbnail, above lighthouse-q7x2.tiff (0.62), which shows the purple picture icon because it was found by name only. While indexing was still running this search had briefly shown the TIFF on top.",
+      "data": [
+        "chose “Save a picture” in “Tool to run”",
+        "typed “Pictures/lighthouse-q7x2.tiff” into “Path in the home folder, such as Pictur…”",
+        "typed “a red circle” into “What it shows: a red circle, a blue squ…”",
+        "typed “Pictures/x9k4m2.png” into “Path in the home folder, such as Pictur…”",
+        "typed “lighthouse” into “Search files by meaning”",
+        "typed “a red circle” into “Search files by meaning”",
+        "a red circle saved as TIFF at ~/Pictures/lighthouse-q7x2.tiff",
+        "the same red circle saved as PNG at ~/Pictures/x9k4m2.png"
+      ],
+      "steps": [
+        {
+          "action": "choose “Save a picture” in “Tool to run”",
+          "file": "04-a-tiff-picture-is-found-by-its-name-only-except-on-a-mac/step-01.png"
+        },
+        {
+          "action": "type “Pictures/lighthouse-q7x2.tiff” into “Path in the home folder, such as Pictur…”",
+          "file": "04-a-tiff-picture-is-found-by-its-name-only-except-on-a-mac/step-02.png"
+        },
+        {
+          "action": "type “a red circle” into “What it shows: a red circle, a blue squ…”",
+          "file": "04-a-tiff-picture-is-found-by-its-name-only-except-on-a-mac/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-a-tiff-picture-is-found-by-its-name-only-except-on-a-mac/step-04.png"
+        },
+        {
+          "action": "type “Pictures/x9k4m2.png” into “Path in the home folder, such as Pictur…”",
+          "file": "04-a-tiff-picture-is-found-by-its-name-only-except-on-a-mac/step-05.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "04-a-tiff-picture-is-found-by-its-name-only-except-on-a-mac/step-06.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "04-a-tiff-picture-is-found-by-its-name-only-except-on-a-mac/step-07.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "04-a-tiff-picture-is-found-by-its-name-only-except-on-a-mac/step-08.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "04-a-tiff-picture-is-found-by-its-name-only-except-on-a-mac/step-09.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "04-a-tiff-picture-is-found-by-its-name-only-except-on-a-mac/step-10.png"
+        },
+        {
+          "action": "wait 2.5 s",
+          "file": "04-a-tiff-picture-is-found-by-its-name-only-except-on-a-mac/step-11.png"
+        }
+      ]
     }
   ]
 }

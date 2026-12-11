@@ -1,0 +1,51 @@
+{
+  "node": "Indexing",
+  "shots": [
+    {
+      "test": "a file saved in the home folder can be found by meaning, one in a skipped folder cannot",
+      "dir": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-",
+      "file": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/final.png",
+      "doc": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/README.md",
+      "ok": true,
+      "why": "After both files were saved and the footer read \"Up to date\", searching \"breakfast with syrup\" shows \"1 result · 813 ms\". The only result is pancakes.txt in ~/Recipes (match 0.72). The copy in ~/code/app/node_modules is not listed.",
+      "data": [
+        "typed “Recipes/pancakes.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Pancakes: mix flour, eggs and milk, the…” into “Contents”",
+        "typed “code/app/node_modules/pancakes.txt” into “Path in the home folder, such as Docume…”",
+        "typed “breakfast with syrup” into “Search files by meaning”",
+        "~/Recipes/pancakes.txt reading \"Pancakes: mix flour, eggs and milk, then fry them in butter and serve with maple syrup.\"",
+        "~/code/app/node_modules/pancakes.txt with the same contents"
+      ],
+      "steps": [
+        {
+          "action": "type “Recipes/pancakes.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/step-01.png"
+        },
+        {
+          "action": "type “Pancakes: mix flour, eggs and milk, the…” into “Contents”",
+          "file": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/step-03.png"
+        },
+        {
+          "action": "type “code/app/node_modules/pancakes.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/step-04.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/step-05.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/step-06.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "01-a-file-saved-in-the-home-folder-can-be-found-by-meaning-one-/step-07.png"
+        }
+      ]
+    }
+  ]
+}

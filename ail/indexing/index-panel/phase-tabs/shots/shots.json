@@ -1,0 +1,157 @@
+{
+  "node": "PhaseTabs",
+  "shots": [
+    {
+      "test": "the phase under way is the open tab",
+      "dir": "01-the-phase-under-way-is-the-open-tab",
+      "file": "01-the-phase-under-way-is-the-open-tab/final.png",
+      "doc": "01-the-phase-under-way-is-the-open-tab/README.md",
+      "ok": false,
+      "why": "not decided after 30 actions",
+      "data": [
+        "typed “Notes/note01.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Meeting note 1: ideas for the garden pr…” into “Contents”",
+        "typed “Notes/note02.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Meeting note 2: budget for the garden p…” into “Contents”",
+        "typed “Notes/note03.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Meeting note 3: watering schedule for t…” into “Contents”",
+        "typed “Notes/note04.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Meeting note 4: seeds to order for the …” into “Contents”",
+        "typed “Notes/note05.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Meeting note 5: tools to borrow for the…” into “Contents”",
+        "typed “Notes/note06.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Meeting note 6: compost bins and where …” into “Contents”",
+        "typed “Notes/note07.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Meeting note 7: fence repairs along the…” into “Contents”",
+        "typed “Notes/note08.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Meeting note 8: paint colours for the g…” into “Contents”",
+        "typed “Notes/note09.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Meeting note 9: lighting along the gard…” into “Contents”",
+        "typed “Notes/note10.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Meeting note 10: a bench under the appl…” into “Contents”"
+      ],
+      "steps": [
+        {
+          "action": "type “Notes/note01.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-01.png"
+        },
+        {
+          "action": "type “Meeting note 1: ideas for the garden pr…” into “Contents”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-03.png"
+        },
+        {
+          "action": "type “Notes/note02.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-04.png"
+        },
+        {
+          "action": "type “Meeting note 2: budget for the garden p…” into “Contents”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-05.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-06.png"
+        },
+        {
+          "action": "type “Notes/note03.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-07.png"
+        },
+        {
+          "action": "type “Meeting note 3: watering schedule for t…” into “Contents”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-08.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-09.png"
+        },
+        {
+          "action": "type “Notes/note04.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-10.png"
+        },
+        {
+          "action": "type “Meeting note 4: seeds to order for the …” into “Contents”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-11.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-12.png"
+        },
+        {
+          "action": "type “Notes/note05.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-13.png"
+        },
+        {
+          "action": "type “Meeting note 5: tools to borrow for the…” into “Contents”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-14.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-15.png"
+        },
+        {
+          "action": "type “Notes/note06.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-16.png"
+        },
+        {
+          "action": "type “Meeting note 6: compost bins and where …” into “Contents”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-17.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-18.png"
+        },
+        {
+          "action": "type “Notes/note07.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-19.png"
+        },
+        {
+          "action": "type “Meeting note 7: fence repairs along the…” into “Contents”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-20.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-21.png"
+        },
+        {
+          "action": "type “Notes/note08.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-22.png"
+        },
+        {
+          "action": "type “Meeting note 8: paint colours for the g…” into “Contents”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-23.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-24.png"
+        },
+        {
+          "action": "type “Notes/note09.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-25.png"
+        },
+        {
+          "action": "type “Meeting note 9: lighting along the gard…” into “Contents”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-26.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-27.png"
+        },
+        {
+          "action": "type “Notes/note10.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-28.png"
+        },
+        {
+          "action": "type “Meeting note 10: a bench under the appl…” into “Contents”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-29.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-30.png"
+        }
+      ]
+    }
+  ]
+}

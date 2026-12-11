@@ -1,0 +1,515 @@
+{
+  "node": "Pacing",
+  "shots": [
+    {
+      "test": "the meters mark the targets of the default limits",
+      "dir": "01-the-meters-mark-the-targets-of-the-default-limits",
+      "file": "01-the-meters-mark-the-targets-of-the-default-limits/final.png",
+      "doc": "01-the-meters-mark-the-targets-of-the-default-limits/README.md",
+      "ok": false,
+      "why": "not decided after 30 actions",
+      "data": [
+        "typed “Documents/pacing-notes-1.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Notes on pacing the indexer: it steers …” into “Contents”",
+        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+        "typed “Documents/pacing-notes-2.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Documents/pacing-notes-3.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Documents/pacing-notes-4.txt” into “Path in the home folder, such as Docume…”"
+      ],
+      "steps": [
+        {
+          "action": "type “Documents/pacing-notes-1.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-01.png"
+        },
+        {
+          "action": "type “Notes on pacing the indexer: it steers …” into “Contents”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-03.png"
+        },
+        {
+          "action": "click “Cancel”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-04.png"
+        },
+        {
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-05.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-06.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-07.png"
+        },
+        {
+          "action": "click “Up to date”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-08.png"
+        },
+        {
+          "action": "type “Documents/pacing-notes-2.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-09.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-10.png"
+        },
+        {
+          "action": "1.1 s after click “Run tool”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Run tool”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Run tool”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "hover over “CPU”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-15.png"
+        },
+        {
+          "action": "click “Cancel”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-16.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-17.png"
+        },
+        {
+          "action": "0.5 s after click “Tap”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Tap”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "type “Documents/pacing-notes-3.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-22.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-23.png"
+        },
+        {
+          "action": "0.5 s after click “Run tool”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Run tool”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Run tool”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-28.png"
+        },
+        {
+          "action": "click “Cancel”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-29.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-30.png"
+        },
+        {
+          "action": "0.8 s after click “Tap”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "2.3 s after click “Tap”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "type “Documents/pacing-notes-4.txt” into “Path in the home folder, such as Docume…”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-35.png"
+        },
+        {
+          "action": "0.6 s after click “Run tool”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-36.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Run tool”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-37.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Run tool”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-38.png",
+          "watched": true
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-39.png",
+          "watched": true
+        },
+        {
+          "action": "hover over “CPU”",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-40.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "01-the-meters-mark-the-targets-of-the-default-limits/step-41.png"
+        }
+      ]
+    },
+    {
+      "test": "a higher processor limit moves the CPU target",
+      "dir": "02-a-higher-processor-limit-moves-the-cpu-target",
+      "file": "02-a-higher-processor-limit-moves-the-cpu-target/final.png",
+      "doc": "02-a-higher-processor-limit-moves-the-cpu-target/README.md",
+      "ok": false,
+      "why": "not decided after 30 actions",
+      "data": [
+        "typed “Documents/pacing-cpu-1.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Notes on pacing: the orchard harvest sc…” into “Contents”",
+        "typed “Documents/pacing-cpu-2.txt” into “Path in the home folder, such as Docume…”",
+        "typed “50” into “Maximum CPU percent”",
+        "typed “Documents/pacing-cpu-3.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Documents/pacing-cpu-4.txt” into “Path in the home folder, such as Docume…”"
+      ],
+      "steps": [
+        {
+          "action": "type “Documents/pacing-cpu-1.txt” into “Path in the home folder, such as Docume…”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-01.png"
+        },
+        {
+          "action": "type “Notes on pacing: the orchard harvest sc…” into “Contents”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-02.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-03.png"
+        },
+        {
+          "action": "type “Documents/pacing-cpu-2.txt” into “Path in the home folder, such as Docume…”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-04.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-05.png"
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-06.png"
+        },
+        {
+          "action": "click “Main menu”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-07.png"
+        },
+        {
+          "action": "press ArrowRight on “Maximum CPU percent”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-08.png"
+        },
+        {
+          "action": "type “50” into “Maximum CPU percent”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-09.png"
+        },
+        {
+          "action": "scroll to “Maximum GPU percent”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-10.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-11.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-12.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-13.png"
+        },
+        {
+          "action": "type “Documents/pacing-cpu-3.txt” into “Path in the home folder, such as Docume…”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-14.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-15.png"
+        },
+        {
+          "action": "click “Index status and preferences”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-16.png"
+        },
+        {
+          "action": "hover over “CPU”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-17.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-18.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-19.png"
+        },
+        {
+          "action": "type “Documents/pacing-cpu-4.txt” into “Path in the home folder, such as Docume…”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-20.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-21.png"
+        },
+        {
+          "action": "1 s after click “Run tool”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Run tool”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Run tool”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "hover over “77%”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "hover over “CPU”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-26.png"
+        },
+        {
+          "action": "0.6 s after hover over “CPU”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after hover over “CPU”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after hover over “CPU”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-target/step-29.png",
+          "watched": true
+        }
+      ]
+    },
+    {
+      "test": "pausing from the launcher's menu holds new files back until the user resumes",
+      "dir": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-",
+      "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/final.png",
+      "doc": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/README.md",
+      "ok": true,
+      "why": "Choosing \"Pause indexing\" in the launcher's menu showed the \"Indexing paused — … of your files are searchable\" banner with a \"Resume\" button, and the index panel's state read \"Paused by you\". I saved ~/Paused/k7q2/held-k7q2.txt about an apple orchard while paused. Searching \"apple orchard\" for over 30 s did not list it. After pressing \"Resume\", the panel reached \"Up to date\" and the same search lists \"held-k7q2.txt\" (1 result, match 0.79, path ~/Paused/k7q2).",
+      "data": [
+        "typed “Paused/k7q2/held-k7q2.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Notes on our orchard of apple trees: th…” into “Contents”",
+        "typed “apple orchard” into “Search files by meaning”",
+        "indexing paused from the launcher's Main menu, then resumed with the banner's Resume button",
+        "a text file ~/Paused/k7q2/held-k7q2.txt about an orchard of apple trees (Bramley and Cox), saved while paused"
+      ],
+      "steps": [
+        {
+          "action": "click “Main menu”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-01.png"
+        },
+        {
+          "action": "click “Pause indexing”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-02.png"
+        },
+        {
+          "action": "click “Main menu”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-03.png"
+        },
+        {
+          "action": "0.5 s after click “Main menu”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “Main menu”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Main menu”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "click “Pause indexing”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-08.png"
+        },
+        {
+          "action": "type “Paused/k7q2/held-k7q2.txt” into “Path in the home folder, such as Docume…”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-09.png"
+        },
+        {
+          "action": "type “Notes on our orchard of apple trees: th…” into “Contents”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-10.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-11.png"
+        },
+        {
+          "action": "type “apple orchard” into “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-12.png"
+        },
+        {
+          "action": "4.1 s after type “apple orchard” into “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after wait 1 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "wait 25 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-16.png"
+        },
+        {
+          "action": "5.1 s after wait 25 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "click “Resume”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Resume”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after click “Resume”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "7.5 s after click “Resume”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "wait 30 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "type “” into “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after type “” into “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "press Control+a on “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-26.png"
+        },
+        {
+          "action": "2 s after press Backspace on “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after press Backspace on “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "type “apple orchard” into “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after type “apple orchard” into “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after type “apple orchard” into “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "6.1 s after type “apple orchard” into “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-new-files-back-until-/step-32.png",
+          "watched": true
+        }
+      ]
+    }
+  ]
+}

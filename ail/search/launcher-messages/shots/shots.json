@@ -3,15 +3,103 @@
   "shots": [
     {
       "test": "the hint",
-      "file": "01-the-hint.png"
+      "dir": "01-the-hint",
+      "file": "01-the-hint/final.png",
+      "doc": "01-the-hint/README.md",
+      "ok": true,
+      "why": "With the search box blank and the status reading \"Up to date\", the list's card shows \"Search your files by meaning\", \"Describe what you are looking for in your own words — “the lease where we negotiated the deposit”. Everything runs on this computer.\" and \"Summon Valafind from anywhere with Ctrl+Alt+Space.\""
     },
     {
       "test": "nothing matched",
-      "file": "02-nothing-matched.png"
+      "dir": "02-nothing-matched",
+      "file": "02-nothing-matched/final.png",
+      "doc": "02-nothing-matched/README.md",
+      "ok": true,
+      "why": "With the Images filter chosen and the query \"the lease where we negotiated the deposit\" searched, the list shows \"No matching files\" and \"Try describing it differently, pick another filter, or wait for indexing to cover more of your files.\" The heading row above still reads \"0 results · 1055 ms\", which fits the scenario's \"0 results · 1 ms or so\" because the timing varies.",
+      "data": [
+        "typed “the lease where we negotiated the depos…” into “Search files by meaning”"
+      ],
+      "steps": [
+        {
+          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "02-nothing-matched/step-01.png"
+        },
+        {
+          "action": "wait 1.5 s",
+          "file": "02-nothing-matched/step-02.png"
+        }
+      ]
     },
     {
       "test": "a search on the way from the hint",
-      "file": "03-a-search-on-the-way-from-the-hint.png"
+      "dir": "03-a-search-on-the-way-from-the-hint",
+      "file": "03-a-search-on-the-way-from-the-hint/final.png",
+      "doc": "03-a-search-on-the-way-from-the-hint/README.md",
+      "ok": false,
+      "why": "After typing \"the lease where we negotiated the deposit\" with the hint shown, the first search took 2312 ms (heading row now reads \"0 results · 2312 ms\"). During the ~2 s of watched frames before it answered, the hint's title still read \"Search your files by meaning\" and never changed. The scenario says the title reads \"Searching…\" until the results come.",
+      "data": [
+        "typed “the lease where we negotiated the depos…” into “Search files by meaning”"
+      ],
+      "steps": [
+        {
+          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-01.png"
+        },
+        {
+          "action": "0.3 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-02.png",
+          "watched": true
+        },
+        {
+          "action": "0.5 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "0.7 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "0.9 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "1.3 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "1.8 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "1.9 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "wait 2.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-12.png"
+        }
+      ]
     }
   ]
 }
