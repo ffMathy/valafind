@@ -23,7 +23,8 @@ node LauncherLayout : view   level: 2-experience
       Then right under the header a yellow notice reads "Indexing isn’t finished yet, so results may be incomplete · 41% of your files are searchable", with the share searchable at that moment
       And it shows above "No matching files" too (a kind chip that none of the files has gives it), but not with the hint before anything is asked
     Scenario: the notice goes once every file is searchable
-      Given the notice is shown over the results of a question
+      Given a handful of new files (such as 10 notes) are being indexed, and the notice is shown over the results of a
+        question
       When the user clears the question, indexing finishes (while a question stands in the box it holds back), and
         the user asks again
       Then the notice is gone, and the footer reads "✓ Up to date"
