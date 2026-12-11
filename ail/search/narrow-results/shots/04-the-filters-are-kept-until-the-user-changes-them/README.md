@@ -27,55 +27,55 @@ def ripe_pears…” into “Contents”
 
 **Steps** (15)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Documents/pears.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/pears.txt” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “A note about pears: ripe pears from the…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “A note about pears: ripe pears from the…” into “Contents”">
+2. after: type “Documents/pears.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/pears.txt” into “Path in the home folder, such as Docume…”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “A note about pears: ripe pears from the…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “A note about pears: ripe pears from the…” into “Contents”">
 
-4. before: type “Documents/pears.py” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “Documents/pears.py” into “Path in the home folder, such as Docume…”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: type “# Sort pears by ripeness
+5. after: type “Documents/pears.py” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/pears.py” into “Path in the home folder, such as Docume…”">
+
+6. after: type “# Sort pears by ripeness
 def ripe_pears…” into “Contents”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “# Sort pears by ripeness
+   <img src="step-06.png" width="512" alt="step 6: after: type “# Sort pears by ripeness
 def ripe_pears…” into “Contents”">
 
-6. before: click “Run tool”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: click “Run tool”">
+7. after: click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-7. before: wait 1.5 s<br>
-   <img src="step-07.png" width="320" alt="step 7: before: wait 1.5 s">
+8. after: wait 1.5 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1.5 s">
 
-8. before: wait 1.5 s<br>
-   <img src="step-08.png" width="320" alt="step 8: before: wait 1.5 s">
+9. after: wait 1.5 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 1.5 s">
 
-9. before: click “Code”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: click “Code”">
+10. after: click “Code”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Code”">
 
-10. before: wait 1.5 s<br>
-   <img src="step-10.png" width="320" alt="step 10: before: wait 1.5 s">
+11. after: wait 1.5 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 1.5 s">
 
-11. before: wait 1 s<br>
-   <img src="step-11.png" width="320" alt="step 11: before: wait 1 s">
+12. after: wait 1 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 1 s">
 
-12. before: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-12.png" width="320" alt="step 12: before: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+13. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
 
-13. before: click “Tap”<br>
-   <img src="step-13.png" width="320" alt="step 13: before: click “Tap”">
+14. after: click “Tap”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Tap”">
 
-14. before: wait 1.5 s<br>
-   <img src="step-14.png" width="320" alt="step 14: before: wait 1.5 s">
+15. after: wait 1.5 s<br>
+   <img src="step-15.png" width="512" alt="step 15: after: wait 1.5 s">
 
-15. before: type “pears” into “Search files by meaning”<br>
-   <img src="step-15.png" width="320" alt="step 15: before: type “pears” into “Search files by meaning”">
+**The screen it ended on**, after: type “pears” into “Search files by meaning”
 
-**The screen it ended on**
-
-<img src="final.png" width="480" alt="the filters are kept until the user changes them: the final screen">
+<img src="final.png" width="512" alt="the filters are kept until the user changes them: the final screen">

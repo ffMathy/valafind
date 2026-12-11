@@ -26,41 +26,41 @@ Then the video of the red circle is listed above the other
 
 **Steps** (11)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: choose “Make a video” in “Tool to run”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: choose “Make a video” in “Tool to run”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Videos/qx7k2.mp4” into “Path in the home folder, such as Videos…”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Videos/qx7k2.mp4” into “Path in the home folder, such as Videos…”">
+2. after: choose “Make a video” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “Make a video” in “Tool to run”">
 
-3. before: type “a red circle” into “What it holds: a red circle, a blue squ…”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: type “a red circle” into “What it holds: a red circle, a blue squ…”">
+3. after: type “Videos/qx7k2.mp4” into “Path in the home folder, such as Videos…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Videos/qx7k2.mp4” into “Path in the home folder, such as Videos…”">
 
-4. before: click “Run tool”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: click “Run tool”">
+4. after: type “a red circle” into “What it holds: a red circle, a blue squ…”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “a red circle” into “What it holds: a red circle, a blue squ…”">
 
-5. before: type “Videos/zp4m9.mp4” into “Path in the home folder, such as Videos…”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “Videos/zp4m9.mp4” into “Path in the home folder, such as Videos…”">
+5. after: click “Run tool”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. before: type “a blue square” into “What it holds: a red circle, a blue squ…”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “a blue square” into “What it holds: a red circle, a blue squ…”">
+6. after: type “Videos/zp4m9.mp4” into “Path in the home folder, such as Videos…”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Videos/zp4m9.mp4” into “Path in the home folder, such as Videos…”">
 
-7. before: click “Run tool”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Run tool”">
+7. after: type “a blue square” into “What it holds: a red circle, a blue squ…”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “a blue square” into “What it holds: a red circle, a blue squ…”">
 
-8. before: wait 5 s<br>
-   <img src="step-08.png" width="320" alt="step 8: before: wait 5 s">
+8. after: click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. before: wait 15 s<br>
-   <img src="step-09.png" width="320" alt="step 9: before: wait 15 s">
+9. after: wait 5 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 5 s">
 
-10. before: wait 15 s<br>
-   <img src="step-10.png" width="320" alt="step 10: before: wait 15 s">
+10. after: wait 15 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 15 s">
 
-11. before: wait 2 s<br>
-   <img src="step-11.png" width="320" alt="step 11: before: wait 2 s">
+11. after: wait 15 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 15 s">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 2 s
 
-<img src="final.png" width="480" alt="a video is found by what its pictures show: the final screen">
+<img src="final.png" width="512" alt="a video is found by what its pictures show: the final screen">

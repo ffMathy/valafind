@@ -24,29 +24,29 @@ Then the document is listed with its passage
 
 **Steps** (7)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: choose “Make a document” in “Tool to run”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: choose “Make a document” in “Tool to run”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “rtf” into “Format: docx, xlsx, pptx, odt, epub, rt…”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “rtf” into “Format: docx, xlsx, pptx, odt, epub, rt…”">
+2. after: choose “Make a document” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “Make a document” in “Tool to run”">
 
-3. before: type “Documents/Pattern K7Q2.rtf” into “Path in the home folder”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: type “Documents/Pattern K7Q2.rtf” into “Path in the home folder”">
+3. after: type “rtf” into “Format: docx, xlsx, pptx, odt, epub, rt…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “rtf” into “Format: docx, xlsx, pptx, odt, epub, rt…”">
 
-4. before: type “How to knit a wool scarf for the winter.” into “Paragraphs, separated by |”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “How to knit a wool scarf for the winter.” into “Paragraphs, separated by |”">
+4. after: type “Documents/Pattern K7Q2.rtf” into “Path in the home folder”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “Documents/Pattern K7Q2.rtf” into “Path in the home folder”">
 
-5. before: click “Run tool”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: click “Run tool”">
+5. after: type “How to knit a wool scarf for the winter.” into “Paragraphs, separated by |”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “How to knit a wool scarf for the winter.” into “Paragraphs, separated by |”">
 
-6. before: type “knitting a scarf” into “Search files by meaning”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “knitting a scarf” into “Search files by meaning”">
+6. after: click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. before: wait 2 s<br>
-   <img src="step-07.png" width="320" alt="step 7: before: wait 2 s">
+7. after: type “knitting a scarf” into “Search files by meaning”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “knitting a scarf” into “Search files by meaning”">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 2 s
 
-<img src="final.png" width="480" alt="an RTF document is found by its text: the final screen">
+<img src="final.png" width="512" alt="an RTF document is found by its text: the final screen">

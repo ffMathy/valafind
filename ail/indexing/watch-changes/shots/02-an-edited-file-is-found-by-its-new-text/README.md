@@ -25,44 +25,44 @@ Then searching for "mushroom risotto" lists "edited-<id>.txt" with "mushroom ris
 
 **Steps** (12)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Inbox/w7k2/edited-w7k2.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Inbox/w7k2/edited-w7k2.txt” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “notes about a chess tournament” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “notes about a chess tournament” into “Contents”">
+2. after: type “Inbox/w7k2/edited-w7k2.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Inbox/w7k2/edited-w7k2.txt” into “Path in the home folder, such as Docume…”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “notes about a chess tournament” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “notes about a chess tournament” into “Contents”">
 
-4. before: type “chess tournament” into “Search files by meaning”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “chess tournament” into “Search files by meaning”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: wait 5 s<br>
-   <img src="step-05.png" width="320" alt="step 5: before: wait 5 s">
+5. after: type “chess tournament” into “Search files by meaning”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “chess tournament” into “Search files by meaning”">
 
-6. before: type “a recipe for mushroom risotto with parm…” into “Contents”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “a recipe for mushroom risotto with parm…” into “Contents”">
+6. after: wait 5 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 5 s">
 
-7. before: click “Run tool”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Run tool”">
+7. after: type “a recipe for mushroom risotto with parm…” into “Contents”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “a recipe for mushroom risotto with parm…” into “Contents”">
 
-8. before: type “” into “Search files by meaning”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: type “” into “Search files by meaning”">
+8. after: click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. before: press Control+a on “Search files by meaning”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: press Control+a on “Search files by meaning”">
+9. after: type “” into “Search files by meaning”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “” into “Search files by meaning”">
 
-10. before: press Backspace on “Search files by meaning”<br>
-   <img src="step-10.png" width="320" alt="step 10: before: press Backspace on “Search files by meaning”">
+10. after: press Control+a on “Search files by meaning”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: press Control+a on “Search files by meaning”">
 
-11. before: wait 1 s<br>
-   <img src="step-11.png" width="320" alt="step 11: before: wait 1 s">
+11. after: press Backspace on “Search files by meaning”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: press Backspace on “Search files by meaning”">
 
-12. before: wait 3 s<br>
-   <img src="step-12.png" width="320" alt="step 12: before: wait 3 s">
+12. after: wait 1 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 1 s">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 3 s
 
-<img src="final.png" width="480" alt="an edited file is found by its new text: the final screen">
+<img src="final.png" width="512" alt="an edited file is found by its new text: the final screen">

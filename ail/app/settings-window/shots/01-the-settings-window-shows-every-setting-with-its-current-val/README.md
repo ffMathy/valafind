@@ -24,17 +24,17 @@ And the version and the log folder are shown at the end
 
 **Steps** (3)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: click “Index status and preferences”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: click “Index status and preferences”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: wait 1.5 s<br>
-   <img src="step-02.png" width="320" alt="step 2: before: wait 1.5 s">
+2. after: click “Index status and preferences”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click “Index status and preferences”">
 
-3. before: click “Line down”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Line down”">
+3. after: wait 1.5 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
 
-**The screen it ended on**
+**The screen it ended on**, after: click “Line down”
 
-<img src="final.png" width="480" alt="the settings window shows every setting with its current value: the final screen">
+<img src="final.png" width="512" alt="the settings window shows every setting with its current value: the final screen">

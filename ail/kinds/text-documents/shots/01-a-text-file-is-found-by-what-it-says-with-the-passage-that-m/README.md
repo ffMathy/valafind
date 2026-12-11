@@ -23,23 +23,23 @@ Then the file is listed with that passage, code included
 
 **Steps** (5)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Documents/qx7f2b.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/qx7f2b.txt” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Logbook LH-4821: the lighthouse keeper …” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Logbook LH-4821: the lighthouse keeper …” into “Contents”">
+2. after: type “Documents/qx7f2b.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/qx7f2b.txt” into “Path in the home folder, such as Docume…”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “Logbook LH-4821: the lighthouse keeper …” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Logbook LH-4821: the lighthouse keeper …” into “Contents”">
 
-4. before: type “who looks after the lighthouse” into “Search files by meaning”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “who looks after the lighthouse” into “Search files by meaning”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: wait 5 s<br>
-   <img src="step-05.png" width="320" alt="step 5: before: wait 5 s">
+5. after: type “who looks after the lighthouse” into “Search files by meaning”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “who looks after the lighthouse” into “Search files by meaning”">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 5 s
 
-<img src="final.png" width="480" alt="a text file is found by what it says, with the passage that matched: the final screen">
+<img src="final.png" width="512" alt="a text file is found by what it says, with the passage that matched: the final screen">

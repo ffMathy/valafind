@@ -21,32 +21,32 @@ Then the list shows "No matching files", and the heading row reads "0 results ·
 
 **Steps** (8)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: choose “List the home folder” in “Tool to run”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: choose “List the home folder” in “Tool to run”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: click “Run tool”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: click “Run tool”">
+2. after: choose “List the home folder” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “List the home folder” in “Tool to run”">
 
-3. before: wait 1.5 s<br>
-   <img src="step-03.png" width="320" alt="step 3: before: wait 1.5 s">
+3. after: click “Run tool”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Run tool”">
 
-4. before: click “Spreadsheets”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: click “Spreadsheets”">
+4. after: wait 1.5 s<br>
+   <img src="step-04.png" width="512" alt="step 4: after: wait 1.5 s">
 
 5. 👁 watched, 0.5 s after click “Spreadsheets”<br>
-   <img src="step-05.png" width="320" alt="step 5: 👁 watched, 0.5 s after click “Spreadsheets”">
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.5 s after click “Spreadsheets”">
 
 6. 👁 watched, 1 s after click “Spreadsheets”<br>
-   <img src="step-06.png" width="320" alt="step 6: 👁 watched, 1 s after click “Spreadsheets”">
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1 s after click “Spreadsheets”">
 
 7. 👁 watched, 1.5 s after click “Spreadsheets”<br>
-   <img src="step-07.png" width="320" alt="step 7: 👁 watched, 1.5 s after click “Spreadsheets”">
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.5 s after click “Spreadsheets”">
 
 8. 👁 watched, 2 s after click “Spreadsheets”<br>
-   <img src="step-08.png" width="320" alt="step 8: 👁 watched, 2 s after click “Spreadsheets”">
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Spreadsheets”">
 
-**The screen it ended on**
+**The screen it ended on**, after: click “Spreadsheets”
 
-<img src="final.png" width="480" alt="a kind with no files shows No matching files: the final screen">
+<img src="final.png" width="512" alt="a kind with no files shows No matching files: the final screen">

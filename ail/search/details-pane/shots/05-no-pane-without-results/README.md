@@ -18,14 +18,14 @@ Then there is no pane, and the list fills the width
 
 **Steps** (2)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “zqxjvw kplmnrt wqzx” into “Search files by meaning”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “zqxjvw kplmnrt wqzx” into “Search files by meaning”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: wait 2 s<br>
-   <img src="step-02.png" width="320" alt="step 2: before: wait 2 s">
+2. after: type “zqxjvw kplmnrt wqzx” into “Search files by meaning”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “zqxjvw kplmnrt wqzx” into “Search files by meaning”">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 2 s
 
-<img src="final.png" width="480" alt="no pane without results: the final screen">
+<img src="final.png" width="512" alt="no pane without results: the final screen">

@@ -18,38 +18,38 @@ Then the file manager opens the "logs" folder in Valafind's data folder
 
 **Steps** (10)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: click “Index status and preferences”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: click “Index status and preferences”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: click “Tray icon”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: click “Tray icon”">
+2. after: click “Index status and preferences”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click “Index status and preferences”">
 
-3. before: click “Page down”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Page down”">
+3. after: click “Tray icon”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Tray icon”">
 
-4. before: click “Page down”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: click “Page down”">
+4. after: click “Page down”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Page down”">
 
-5. before: click “Valafind Settings”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: click “Valafind Settings”">
+5. after: click “Page down”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Page down”">
 
-6. before: click “Line down”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: click “Line down”">
+6. after: click “Valafind Settings”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Valafind Settings”">
 
-7. before: click “Open log folder”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Open log folder”">
+7. after: click “Line down”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Line down”">
 
 8. 👁 watched, 1 s after click “Open log folder”<br>
-   <img src="step-08.png" width="320" alt="step 8: 👁 watched, 1 s after click “Open log folder”">
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1 s after click “Open log folder”">
 
 9. 👁 watched, 2 s after click “Open log folder”<br>
-   <img src="step-09.png" width="320" alt="step 9: 👁 watched, 2 s after click “Open log folder”">
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2 s after click “Open log folder”">
 
 10. 👁 watched, 3 s after click “Open log folder”<br>
-   <img src="step-10.png" width="320" alt="step 10: 👁 watched, 3 s after click “Open log folder”">
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3 s after click “Open log folder”">
 
-**The screen it ended on**
+**The screen it ended on**, after: click “Open log folder”
 
-<img src="final.png" width="480" alt="Open log folder opens the folder of the logs: the final screen">
+<img src="final.png" width="512" alt="Open log folder opens the folder of the logs: the final screen">

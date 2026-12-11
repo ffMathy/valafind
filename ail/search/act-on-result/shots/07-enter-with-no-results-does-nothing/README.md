@@ -19,26 +19,26 @@ Then nothing is opened and the launcher stays open
 
 **Steps** (6)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: wait 2 s<br>
-   <img src="step-01.png" width="320" alt="step 1: before: wait 2 s">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: press Enter on “Search files by meaning”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: press Enter on “Search files by meaning”">
+2. after: wait 2 s<br>
+   <img src="step-02.png" width="512" alt="step 2: after: wait 2 s">
 
 3. 👁 watched, 0.5 s after press Enter on “Search files by meaning”<br>
-   <img src="step-03.png" width="320" alt="step 3: 👁 watched, 0.5 s after press Enter on “Search files by meaning”">
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 0.5 s after press Enter on “Search files by meaning”">
 
 4. 👁 watched, 1 s after press Enter on “Search files by meaning”<br>
-   <img src="step-04.png" width="320" alt="step 4: 👁 watched, 1 s after press Enter on “Search files by meaning”">
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1 s after press Enter on “Search files by meaning”">
 
 5. 👁 watched, 1.5 s after press Enter on “Search files by meaning”<br>
-   <img src="step-05.png" width="320" alt="step 5: 👁 watched, 1.5 s after press Enter on “Search files by meaning”">
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.5 s after press Enter on “Search files by meaning”">
 
 6. 👁 watched, 2 s after press Enter on “Search files by meaning”<br>
-   <img src="step-06.png" width="320" alt="step 6: 👁 watched, 2 s after press Enter on “Search files by meaning”">
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2 s after press Enter on “Search files by meaning”">
 
-**The screen it ended on**
+**The screen it ended on**, after: press Enter on “Search files by meaning”
 
-<img src="final.png" width="480" alt="Enter with no results does nothing: the final screen">
+<img src="final.png" width="512" alt="Enter with no results does nothing: the final screen">

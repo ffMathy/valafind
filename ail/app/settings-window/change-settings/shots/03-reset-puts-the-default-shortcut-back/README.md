@@ -19,56 +19,56 @@ Then the box reads "Ctrl+Alt+Space" again
 
 **Steps** (16)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: click “Index status and preferences”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: click “Index status and preferences”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: press Control+Alt+K on “Global shortcut”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: press Control+Alt+K on “Global shortcut”">
+2. after: click “Index status and preferences”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click “Index status and preferences”">
 
-3. before: click “Global shortcut”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Global shortcut”">
+3. after: press Control+Alt+K on “Global shortcut”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: press Control+Alt+K on “Global shortcut”">
 
-4. before: click “Reset”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: click “Reset”">
+4. after: click “Global shortcut”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Global shortcut”">
 
-5. before: wait 1 s<br>
-   <img src="step-05.png" width="320" alt="step 5: before: wait 1 s">
+5. after: click “Reset”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Reset”">
 
-6. before: click “Global shortcut”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: click “Global shortcut”">
+6. after: wait 1 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 1 s">
 
-7. before: press Control+Alt+K on “Global shortcut”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: press Control+Alt+K on “Global shortcut”">
+7. after: click “Global shortcut”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Global shortcut”">
 
-8. before: type “ctrl+alt+k” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: type “ctrl+alt+k” into “Keys to hold, such as ctrl+v”">
+8. after: press Control+Alt+K on “Global shortcut”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: press Control+Alt+K on “Global shortcut”">
 
-9. before: click “Global shortcut”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: click “Global shortcut”">
+9. after: type “ctrl+alt+k” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “ctrl+alt+k” into “Keys to hold, such as ctrl+v”">
 
-10. before: click “Tap”<br>
-   <img src="step-10.png" width="320" alt="step 10: before: click “Tap”">
+10. after: click “Global shortcut”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Global shortcut”">
 
-11. before: click “Reset”<br>
-   <img src="step-11.png" width="320" alt="step 11: before: click “Reset”">
+11. after: click “Tap”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Tap”">
 
-12. before: wait 1.5 s<br>
-   <img src="step-12.png" width="320" alt="step 12: before: wait 1.5 s">
+12. after: click “Reset”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Reset”">
 
 13. 👁 watched, 0.5 s after wait 1.5 s<br>
-   <img src="step-13.png" width="320" alt="step 13: 👁 watched, 0.5 s after wait 1.5 s">
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 0.5 s after wait 1.5 s">
 
 14. 👁 watched, 1 s after wait 1.5 s<br>
-   <img src="step-14.png" width="320" alt="step 14: 👁 watched, 1 s after wait 1.5 s">
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1 s after wait 1.5 s">
 
 15. 👁 watched, 1.5 s after wait 1.5 s<br>
-   <img src="step-15.png" width="320" alt="step 15: 👁 watched, 1.5 s after wait 1.5 s">
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.5 s after wait 1.5 s">
 
 16. 👁 watched, 2 s after wait 1.5 s<br>
-   <img src="step-16.png" width="320" alt="step 16: 👁 watched, 2 s after wait 1.5 s">
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 2 s after wait 1.5 s">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 1.5 s
 
-<img src="final.png" width="480" alt="Reset puts the default shortcut back: the final screen">
+<img src="final.png" width="512" alt="Reset puts the default shortcut back: the final screen">

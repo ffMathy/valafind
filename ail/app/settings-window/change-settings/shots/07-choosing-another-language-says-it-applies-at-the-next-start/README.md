@@ -18,20 +18,20 @@ Then "Takes effect the next time Valafind starts." appears under "Language", sti
 
 **Steps** (4)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: click “Index status and preferences”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: click “Index status and preferences”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: scroll to “Pause indexing on battery power”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: scroll to “Pause indexing on battery power”">
+2. after: click “Index status and preferences”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click “Index status and preferences”">
 
-3. before: click “Language”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Language”">
+3. after: scroll to “Pause indexing on battery power”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: scroll to “Pause indexing on battery power”">
 
-4. before: click “Deutsch”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: click “Deutsch”">
+4. after: click “Language”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Language”">
 
-**The screen it ended on**
+**The screen it ended on**, after: click “Deutsch”
 
-<img src="final.png" width="480" alt="choosing another language says it applies at the next start: the final screen">
+<img src="final.png" width="512" alt="choosing another language says it applies at the next start: the final screen">

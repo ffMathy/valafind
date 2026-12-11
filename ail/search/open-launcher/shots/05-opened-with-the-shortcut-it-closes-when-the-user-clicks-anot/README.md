@@ -22,38 +22,38 @@ Then the launcher closes
 
 **Steps** (10)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: choose “Open another app's window” in “Tool to run”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: choose “Open another app's window” in “Tool to run”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Shopping list” into “What it says, such as Shopping list”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Shopping list” into “What it says, such as Shopping list”">
+2. after: choose “Open another app's window” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “Open another app's window” in “Tool to run”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “Shopping list” into “What it says, such as Shopping list”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Shopping list” into “What it says, such as Shopping list”">
 
-4. before: press Escape on “Search files by meaning”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: press Escape on “Search files by meaning”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+5. after: press Escape on “Search files by meaning”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: press Escape on “Search files by meaning”">
 
-6. before: click “Tap”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: click “Tap”">
+6. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
 
-7. before: click “Shopping list: a window of another app”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Shopping list: a window of another app”">
+7. after: click “Tap”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Tap”">
 
 8. 👁 watched, 0.5 s after click “Shopping list: a window of another app”<br>
-   <img src="step-08.png" width="320" alt="step 8: 👁 watched, 0.5 s after click “Shopping list: a window of another app”">
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.5 s after click “Shopping list: a window of another app”">
 
 9. 👁 watched, 1 s after click “Shopping list: a window of another app”<br>
-   <img src="step-09.png" width="320" alt="step 9: 👁 watched, 1 s after click “Shopping list: a window of another app”">
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1 s after click “Shopping list: a window of another app”">
 
 10. 👁 watched, 1.5 s after click “Shopping list: a window of another app”<br>
-   <img src="step-10.png" width="320" alt="step 10: 👁 watched, 1.5 s after click “Shopping list: a window of another app”">
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.5 s after click “Shopping list: a window of another app”">
 
-**The screen it ended on**
+**The screen it ended on**, after: click “Shopping list: a window of another app”
 
-<img src="final.png" width="480" alt="opened with the shortcut, it closes when the user clicks another window: the final screen">
+<img src="final.png" width="512" alt="opened with the shortcut, it closes when the user clicks another window: the final screen">

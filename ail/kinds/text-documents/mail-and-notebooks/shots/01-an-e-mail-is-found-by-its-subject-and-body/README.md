@@ -24,29 +24,29 @@ Then the e-mail is listed with a passage that starts "Subject: Dentist appointme
 
 **Steps** (7)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: choose “Make a document” in “Tool to run”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: choose “Make a document” in “Tool to run”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “eml” into “Format: docx, xlsx, pptx, odt, epub, rt…”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “eml” into “Format: docx, xlsx, pptx, odt, epub, rt…”">
+2. after: choose “Make a document” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “Make a document” in “Tool to run”">
 
-3. before: type “Documents/dentist.eml” into “Path in the home folder”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: type “Documents/dentist.eml” into “Path in the home folder”">
+3. after: type “eml” into “Format: docx, xlsx, pptx, odt, epub, rt…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “eml” into “Format: docx, xlsx, pptx, odt, epub, rt…”">
 
-4. before: type “Dentist appointment|Your teeth cleaning…” into “Paragraphs, separated by |”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “Dentist appointment|Your teeth cleaning…” into “Paragraphs, separated by |”">
+4. after: type “Documents/dentist.eml” into “Path in the home folder”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “Documents/dentist.eml” into “Path in the home folder”">
 
-5. before: click “Run tool”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: click “Run tool”">
+5. after: type “Dentist appointment|Your teeth cleaning…” into “Paragraphs, separated by |”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Dentist appointment|Your teeth cleaning…” into “Paragraphs, separated by |”">
 
-6. before: type “when do I see the dentist” into “Search files by meaning”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “when do I see the dentist” into “Search files by meaning”">
+6. after: click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. before: wait 5 s<br>
-   <img src="step-07.png" width="320" alt="step 7: before: wait 5 s">
+7. after: type “when do I see the dentist” into “Search files by meaning”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “when do I see the dentist” into “Search files by meaning”">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 5 s
 
-<img src="final.png" width="480" alt="an e-mail is found by its subject and body: the final screen">
+<img src="final.png" width="512" alt="an e-mail is found by its subject and body: the final screen">

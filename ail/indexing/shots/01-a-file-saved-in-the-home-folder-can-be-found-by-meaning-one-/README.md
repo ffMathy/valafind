@@ -26,29 +26,29 @@ Then there is "1 result", pancakes.txt in ~/Recipes
 
 **Steps** (7)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Recipes/pancakes.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Recipes/pancakes.txt” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Pancakes: mix flour, eggs and milk, the…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Pancakes: mix flour, eggs and milk, the…” into “Contents”">
+2. after: type “Recipes/pancakes.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Recipes/pancakes.txt” into “Path in the home folder, such as Docume…”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “Pancakes: mix flour, eggs and milk, the…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Pancakes: mix flour, eggs and milk, the…” into “Contents”">
 
-4. before: type “code/app/node_modules/pancakes.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “code/app/node_modules/pancakes.txt” into “Path in the home folder, such as Docume…”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: click “Run tool”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: click “Run tool”">
+5. after: type “code/app/node_modules/pancakes.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “code/app/node_modules/pancakes.txt” into “Path in the home folder, such as Docume…”">
 
-6. before: wait 3 s<br>
-   <img src="step-06.png" width="320" alt="step 6: before: wait 3 s">
+6. after: click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. before: wait 2 s<br>
-   <img src="step-07.png" width="320" alt="step 7: before: wait 2 s">
+7. after: wait 3 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 3 s">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 2 s
 
-<img src="final.png" width="480" alt="a file saved in the home folder can be found by meaning, one in a skipped folder cannot: the final screen">
+<img src="final.png" width="512" alt="a file saved in the home folder can be found by meaning, one in a skipped folder cannot: the final screen">

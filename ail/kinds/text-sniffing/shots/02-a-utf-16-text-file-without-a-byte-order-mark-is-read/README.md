@@ -25,47 +25,47 @@ Then the file is listed with its passage
 
 **Steps** (13)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: choose “Save an encoded or binary file” in “Tool to run”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: choose “Save an encoded or binary file” in “Tool to run”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Logs/greenhouse-7Q4K” into “Path in the home folder, such as Logs/r…”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Logs/greenhouse-7Q4K” into “Path in the home folder, such as Logs/r…”">
+2. after: choose “Save an encoded or binary file” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “Save an encoded or binary file” in “Tool to run”">
 
-3. before: type “utf-16le” into “Encoding: utf-16le, utf-16be, utf-16 wi…”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: type “utf-16le” into “Encoding: utf-16le, utf-16be, utf-16 wi…”">
+3. after: type “Logs/greenhouse-7Q4K” into “Path in the home folder, such as Logs/r…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Logs/greenhouse-7Q4K” into “Path in the home folder, such as Logs/r…”">
 
-4. before: type “Night 3F9Z: the greenhouse heater switc…” into “Text (for random bytes: how many, such …”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “Night 3F9Z: the greenhouse heater switc…” into “Text (for random bytes: how many, such …”">
+4. after: type “utf-16le” into “Encoding: utf-16le, utf-16be, utf-16 wi…”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “utf-16le” into “Encoding: utf-16le, utf-16be, utf-16 wi…”">
 
-5. before: click “Run tool”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: click “Run tool”">
+5. after: type “Night 3F9Z: the greenhouse heater switc…” into “Text (for random bytes: how many, such …”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Night 3F9Z: the greenhouse heater switc…” into “Text (for random bytes: how many, such …”">
 
-6. before: type “frost in the greenhouse” into “Search files by meaning”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “frost in the greenhouse” into “Search files by meaning”">
+6. after: click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. before: wait 3 s<br>
-   <img src="step-07.png" width="320" alt="step 7: before: wait 3 s">
+7. after: type “frost in the greenhouse” into “Search files by meaning”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “frost in the greenhouse” into “Search files by meaning”">
 
 8. 👁 watched, 1.5 s after wait 3 s<br>
-   <img src="step-08.png" width="320" alt="step 8: 👁 watched, 1.5 s after wait 3 s">
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.5 s after wait 3 s">
 
 9. 👁 watched, 3.1 s after wait 3 s<br>
-   <img src="step-09.png" width="320" alt="step 9: 👁 watched, 3.1 s after wait 3 s">
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 3.1 s after wait 3 s">
 
 10. 👁 watched, 4.5 s after wait 3 s<br>
-   <img src="step-10.png" width="320" alt="step 10: 👁 watched, 4.5 s after wait 3 s">
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 4.5 s after wait 3 s">
 
 11. 👁 watched, 6 s after wait 3 s<br>
-   <img src="step-11.png" width="320" alt="step 11: 👁 watched, 6 s after wait 3 s">
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 6 s after wait 3 s">
 
 12. 👁 watched, 7.5 s after wait 3 s<br>
-   <img src="step-12.png" width="320" alt="step 12: 👁 watched, 7.5 s after wait 3 s">
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 7.5 s after wait 3 s">
 
 13. 👁 watched, 9 s after wait 3 s<br>
-   <img src="step-13.png" width="320" alt="step 13: 👁 watched, 9 s after wait 3 s">
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 9 s after wait 3 s">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 3 s
 
-<img src="final.png" width="480" alt="a UTF-16 text file without a byte order mark is read: the final screen">
+<img src="final.png" width="512" alt="a UTF-16 text file without a byte order mark is read: the final screen">

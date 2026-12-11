@@ -25,29 +25,29 @@ And the foot shows keycaps for "Navigate", "Open", "Show in folder" and "Preview
 
 **Steps** (7)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: choose “Run Valafind from a terminal” in “Tool to run”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: choose “Run Valafind from a terminal” in “Tool to run”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “VALAFIND_UI=windows” into “Options, such as --toggle”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “VALAFIND_UI=windows” into “Options, such as --toggle”">
+2. after: choose “Run Valafind from a terminal” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “Run Valafind from a terminal” in “Tool to run”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “VALAFIND_UI=windows” into “Options, such as --toggle”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “VALAFIND_UI=windows” into “Options, such as --toggle”">
 
-4. before: choose “Restart Valafind” in “Tool to run”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: choose “Restart Valafind” in “Tool to run”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: type “with the Windows design, as on its firs…” into “How it starts: as normal, without the m…”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “with the Windows design, as on its firs…” into “How it starts: as normal, without the m…”">
+5. after: choose “Restart Valafind” in “Tool to run”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: choose “Restart Valafind” in “Tool to run”">
 
-6. before: click “Run tool”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: click “Run tool”">
+6. after: type “with the Windows design, as on its firs…” into “How it starts: as normal, without the m…”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “with the Windows design, as on its firs…” into “How it starts: as normal, without the m…”">
 
-7. before: wait 2 s<br>
-   <img src="step-07.png" width="320" alt="step 7: before: wait 2 s">
+7. after: click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 2 s
 
-<img src="final.png" width="480" alt="the Windows design: the final screen">
+<img src="final.png" width="512" alt="the Windows design: the final screen">

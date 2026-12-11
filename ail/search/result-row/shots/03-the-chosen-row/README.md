@@ -20,26 +20,26 @@ Then the chosen row has a light blue background, and the details pane beside the
 
 **Steps** (6)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Documents/lease_notes.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/lease_notes.txt” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Lease notes: we negotiated the apartmen…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Lease notes: we negotiated the apartmen…” into “Contents”">
+2. after: type “Documents/lease_notes.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/lease_notes.txt” into “Path in the home folder, such as Docume…”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “Lease notes: we negotiated the apartmen…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Lease notes: we negotiated the apartmen…” into “Contents”">
 
-4. before: type “apartment lease deposit” into “Search files by meaning”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “apartment lease deposit” into “Search files by meaning”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: type “apartment lease deposit” into “Search files by meaning”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “apartment lease deposit” into “Search files by meaning”">
+5. after: type “apartment lease deposit” into “Search files by meaning”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “apartment lease deposit” into “Search files by meaning”">
 
-6. before: click “lease_notes.txt”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: click “lease_notes.txt”">
+6. after: type “apartment lease deposit” into “Search files by meaning”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “apartment lease deposit” into “Search files by meaning”">
 
-**The screen it ended on**
+**The screen it ended on**, after: click “lease_notes.txt”
 
-<img src="final.png" width="480" alt="the chosen row: the final screen">
+<img src="final.png" width="512" alt="the chosen row: the final screen">

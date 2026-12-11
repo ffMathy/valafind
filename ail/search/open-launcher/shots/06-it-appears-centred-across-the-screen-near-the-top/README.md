@@ -19,20 +19,20 @@ And its top is at about a fifth of the screen's height, or higher when it would 
 
 **Steps** (4)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: wait 0.8 s<br>
-   <img src="step-01.png" width="320" alt="step 1: before: wait 0.8 s">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+2. after: wait 0.8 s<br>
+   <img src="step-02.png" width="512" alt="step 2: after: wait 0.8 s">
 
-3. before: click “Tap”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Tap”">
+3. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
 
-4. before: wait 1 s<br>
-   <img src="step-04.png" width="320" alt="step 4: before: wait 1 s">
+4. after: click “Tap”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Tap”">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 1 s
 
-<img src="final.png" width="480" alt="it appears centred across the screen, near the top: the final screen">
+<img src="final.png" width="512" alt="it appears centred across the screen, near the top: the final screen">

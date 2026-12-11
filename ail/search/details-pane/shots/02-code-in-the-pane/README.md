@@ -22,34 +22,34 @@ Then its preview is in a fixed-width font, indented as in the file
 
 **Steps** (8)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Documents/sort.py” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/sort.py” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “def sort_items(items):
+2. after: type “Documents/sort.py” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/sort.py” into “Path in the home folder, such as Docume…”">
+
+3. after: type “def sort_items(items):
     result = lis…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “def sort_items(items):
+   <img src="step-03.png" width="512" alt="step 3: after: type “def sort_items(items):
     result = lis…” into “Contents”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
-
 4. 👁 watched, 1 s after click “Run tool”<br>
-   <img src="step-04.png" width="320" alt="step 4: 👁 watched, 1 s after click “Run tool”">
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1 s after click “Run tool”">
 
 5. 👁 watched, 2 s after click “Run tool”<br>
-   <img src="step-05.png" width="320" alt="step 5: 👁 watched, 2 s after click “Run tool”">
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 2 s after click “Run tool”">
 
 6. 👁 watched, 3 s after click “Run tool”<br>
-   <img src="step-06.png" width="320" alt="step 6: 👁 watched, 3 s after click “Run tool”">
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 3 s after click “Run tool”">
 
-7. before: wait 4 s<br>
-   <img src="step-07.png" width="320" alt="step 7: before: wait 4 s">
+7. after: click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. before: wait 2 s<br>
-   <img src="step-08.png" width="320" alt="step 8: before: wait 2 s">
+8. after: wait 4 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 4 s">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 2 s
 
-<img src="final.png" width="480" alt="code in the pane: the final screen">
+<img src="final.png" width="512" alt="code in the pane: the final screen">

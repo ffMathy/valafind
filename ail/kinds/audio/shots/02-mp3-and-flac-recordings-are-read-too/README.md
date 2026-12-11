@@ -28,50 +28,50 @@ Then both forecasts are listed above the tone
 
 **Steps** (14)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: choose “Make a recording” in “Tool to run”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: choose “Make a recording” in “Tool to run”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Music/rec_0417.mp3” into “Path in the home folder, such as Music/…”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Music/rec_0417.mp3” into “Path in the home folder, such as Music/…”">
+2. after: choose “Make a recording” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “Make a recording” in “Tool to run”">
 
-3. before: type “the forecast” into “What it holds: a steady tone, the forec…”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: type “the forecast” into “What it holds: a steady tone, the forec…”">
+3. after: type “Music/rec_0417.mp3” into “Path in the home folder, such as Music/…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Music/rec_0417.mp3” into “Path in the home folder, such as Music/…”">
 
-4. before: click “Run tool”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: click “Run tool”">
+4. after: type “the forecast” into “What it holds: a steady tone, the forec…”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “the forecast” into “What it holds: a steady tone, the forec…”">
 
-5. before: type “Music/rec_0822.flac” into “Path in the home folder, such as Music/…”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “Music/rec_0822.flac” into “Path in the home folder, such as Music/…”">
+5. after: click “Run tool”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. before: click “Run tool”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: click “Run tool”">
+6. after: type “Music/rec_0822.flac” into “Path in the home folder, such as Music/…”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Music/rec_0822.flac” into “Path in the home folder, such as Music/…”">
 
-7. before: wait 2 s<br>
-   <img src="step-07.png" width="320" alt="step 7: before: wait 2 s">
+7. after: click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. before: type “Music/rec_0593.wav” into “Path in the home folder, such as Music/…”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: type “Music/rec_0593.wav” into “Path in the home folder, such as Music/…”">
+8. after: wait 2 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 2 s">
 
-9. before: type “a steady tone” into “What it holds: a steady tone, the forec…”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: type “a steady tone” into “What it holds: a steady tone, the forec…”">
+9. after: type “Music/rec_0593.wav” into “Path in the home folder, such as Music/…”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “Music/rec_0593.wav” into “Path in the home folder, such as Music/…”">
 
-10. before: click “Run tool”<br>
-   <img src="step-10.png" width="320" alt="step 10: before: click “Run tool”">
+10. after: type “a steady tone” into “What it holds: a steady tone, the forec…”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “a steady tone” into “What it holds: a steady tone, the forec…”">
 
-11. before: wait 2 s<br>
-   <img src="step-11.png" width="320" alt="step 11: before: wait 2 s">
+11. after: click “Run tool”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
 
-12. before: wait 5 s<br>
-   <img src="step-12.png" width="320" alt="step 12: before: wait 5 s">
+12. after: wait 2 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 2 s">
 
-13. before: type “a weather forecast” into “Search files by meaning”<br>
-   <img src="step-13.png" width="320" alt="step 13: before: type “a weather forecast” into “Search files by meaning”">
+13. after: wait 5 s<br>
+   <img src="step-13.png" width="512" alt="step 13: after: wait 5 s">
 
-14. before: wait 2 s<br>
-   <img src="step-14.png" width="320" alt="step 14: before: wait 2 s">
+14. after: type “a weather forecast” into “Search files by meaning”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “a weather forecast” into “Search files by meaning”">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 2 s
 
-<img src="final.png" width="480" alt="MP3 and FLAC recordings are read too: the final screen">
+<img src="final.png" width="512" alt="MP3 and FLAC recordings are read too: the final screen">

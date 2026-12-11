@@ -24,38 +24,38 @@ Then the file is listed
 
 **Steps** (10)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: choose “Save an encoded or binary file” in “Tool to run”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: choose “Save an encoded or binary file” in “Tool to run”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Videos/sailing-trip-to-norway-k7q2.mp4” into “Path in the home folder, such as Logs/r…”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Videos/sailing-trip-to-norway-k7q2.mp4” into “Path in the home folder, such as Logs/r…”">
+2. after: choose “Save an encoded or binary file” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “Save an encoded or binary file” in “Tool to run”">
 
-3. before: type “random bytes” into “Encoding: utf-16le, utf-16be, utf-16 wi…”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: type “random bytes” into “Encoding: utf-16le, utf-16be, utf-16 wi…”">
+3. after: type “Videos/sailing-trip-to-norway-k7q2.mp4” into “Path in the home folder, such as Logs/r…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Videos/sailing-trip-to-norway-k7q2.mp4” into “Path in the home folder, such as Logs/r…”">
 
-4. before: type “4096” into “Text (for random bytes: how many, such …”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “4096” into “Text (for random bytes: how many, such …”">
+4. after: type “random bytes” into “Encoding: utf-16le, utf-16be, utf-16 wi…”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “random bytes” into “Encoding: utf-16le, utf-16be, utf-16 wi…”">
 
-5. before: click “Run tool”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: click “Run tool”">
+5. after: type “4096” into “Text (for random bytes: how many, such …”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “4096” into “Text (for random bytes: how many, such …”">
 
-6. before: type “sailing trip to Norway” into “Search files by meaning”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “sailing trip to Norway” into “Search files by meaning”">
+6. after: click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
 7. 👁 watched, 1 s after type “sailing trip to Norway” into “Search files by meaning”<br>
-   <img src="step-07.png" width="320" alt="step 7: 👁 watched, 1 s after type “sailing trip to Norway” into “Search files by meaning”">
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1 s after type “sailing trip to Norway” into “Search files by meaning”">
 
 8. 👁 watched, 2 s after type “sailing trip to Norway” into “Search files by meaning”<br>
-   <img src="step-08.png" width="320" alt="step 8: 👁 watched, 2 s after type “sailing trip to Norway” into “Search files by meaning”">
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after type “sailing trip to Norway” into “Search files by meaning”">
 
 9. 👁 watched, 3 s after type “sailing trip to Norway” into “Search files by meaning”<br>
-   <img src="step-09.png" width="320" alt="step 9: 👁 watched, 3 s after type “sailing trip to Norway” into “Search files by meaning”">
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 3 s after type “sailing trip to Norway” into “Search files by meaning”">
 
 10. 👁 watched, 4 s after type “sailing trip to Norway” into “Search files by meaning”<br>
-   <img src="step-10.png" width="320" alt="step 10: 👁 watched, 4 s after type “sailing trip to Norway” into “Search files by meaning”">
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 4 s after type “sailing trip to Norway” into “Search files by meaning”">
 
-**The screen it ended on**
+**The screen it ended on**, after: type “sailing trip to Norway” into “Search files by meaning”
 
-<img src="final.png" width="480" alt="a video no decoder can read is still found by its name: the final screen">
+<img src="final.png" width="512" alt="a video no decoder can read is still found by its name: the final screen">

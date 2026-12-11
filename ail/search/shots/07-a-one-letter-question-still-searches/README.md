@@ -28,53 +28,53 @@ Then the launcher lists results with their scores, and nothing is highlighted
 
 **Steps** (15)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “The tenant pays a deposit equal to thre…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “The tenant pays a deposit equal to thre…” into “Contents”">
+2. after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “The tenant pays a deposit equal to thre…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “The tenant pays a deposit equal to thre…” into “Contents”">
 
-4. before: type “Documents/notes.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “Documents/notes.txt” into “Path in the home folder, such as Docume…”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: type “Meeting notes: we agreed to cut the tra…” into “Contents”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “Meeting notes: we agreed to cut the tra…” into “Contents”">
+5. after: type “Documents/notes.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/notes.txt” into “Path in the home folder, such as Docume…”">
 
-6. before: click “Run tool”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: click “Run tool”">
+6. after: type “Meeting notes: we agreed to cut the tra…” into “Contents”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Meeting notes: we agreed to cut the tra…” into “Contents”">
 
-7. before: wait 1.5 s<br>
-   <img src="step-07.png" width="320" alt="step 7: before: wait 1.5 s">
+7. after: click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. before: type “Documents/recipe.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: type “Documents/recipe.txt” into “Path in the home folder, such as Docume…”">
+8. after: wait 1.5 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1.5 s">
 
-9. before: type “Pancake recipe: whisk two eggs with mil…” into “Contents”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: type “Pancake recipe: whisk two eggs with mil…” into “Contents”">
+9. after: type “Documents/recipe.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “Documents/recipe.txt” into “Path in the home folder, such as Docume…”">
 
-10. before: click “Run tool”<br>
-   <img src="step-10.png" width="320" alt="step 10: before: click “Run tool”">
+10. after: type “Pancake recipe: whisk two eggs with mil…” into “Contents”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “Pancake recipe: whisk two eggs with mil…” into “Contents”">
 
-11. before: wait 1.5 s<br>
-   <img src="step-11.png" width="320" alt="step 11: before: wait 1.5 s">
+11. after: click “Run tool”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
 
-12. before: type “a” into “Search files by meaning”<br>
-   <img src="step-12.png" width="320" alt="step 12: before: type “a” into “Search files by meaning”">
+12. after: wait 1.5 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 1.5 s">
 
 13. 👁 watched, 1.1 s after type “a” into “Search files by meaning”<br>
-   <img src="step-13.png" width="320" alt="step 13: 👁 watched, 1.1 s after type “a” into “Search files by meaning”">
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 1.1 s after type “a” into “Search files by meaning”">
 
 14. 👁 watched, 2 s after type “a” into “Search files by meaning”<br>
-   <img src="step-14.png" width="320" alt="step 14: 👁 watched, 2 s after type “a” into “Search files by meaning”">
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 2 s after type “a” into “Search files by meaning”">
 
 15. 👁 watched, 3 s after type “a” into “Search files by meaning”<br>
-   <img src="step-15.png" width="320" alt="step 15: 👁 watched, 3 s after type “a” into “Search files by meaning”">
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 3 s after type “a” into “Search files by meaning”">
 
-**The screen it ended on**
+**The screen it ended on**, after: type “a” into “Search files by meaning”
 
-<img src="final.png" width="480" alt="a one-letter question still searches: the final screen">
+<img src="final.png" width="512" alt="a one-letter question still searches: the final screen">

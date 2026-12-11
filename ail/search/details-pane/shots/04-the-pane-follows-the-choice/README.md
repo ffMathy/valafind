@@ -28,56 +28,56 @@ Then the pane shows that file, its preview scrolled to the top
 
 **Steps** (16)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: choose “Save a long text file” in “Tool to run”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: choose “Save a long text file” in “Tool to run”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Documents/tractor_parts_a.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Documents/tractor_parts_a.txt” into “Path in the home folder, such as Docume…”">
+2. after: choose “Save a long text file” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “Save a long text file” in “Tool to run”">
 
-3. before: type “6000” into “Characters of filler before the ending,…”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: type “6000” into “Characters of filler before the ending,…”">
+3. after: type “Documents/tractor_parts_a.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Documents/tractor_parts_a.txt” into “Path in the home folder, such as Docume…”">
 
-4. before: type “This file lists tractor parts for the w…” into “The ending, a sentence”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “This file lists tractor parts for the w…” into “The ending, a sentence”">
+4. after: type “6000” into “Characters of filler before the ending,…”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “6000” into “Characters of filler before the ending,…”">
 
-5. before: click “Run tool”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: click “Run tool”">
+5. after: type “This file lists tractor parts for the w…” into “The ending, a sentence”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “This file lists tractor parts for the w…” into “The ending, a sentence”">
 
-6. before: type “Documents/tractor_parts_b.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “Documents/tractor_parts_b.txt” into “Path in the home folder, such as Docume…”">
+6. after: click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. before: click “Run tool”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Run tool”">
+7. after: type “Documents/tractor_parts_b.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “Documents/tractor_parts_b.txt” into “Path in the home folder, such as Docume…”">
 
-8. before: wait 4 s<br>
-   <img src="step-08.png" width="320" alt="step 8: before: wait 4 s">
+8. after: click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. before: wait 5 s<br>
-   <img src="step-09.png" width="320" alt="step 9: before: wait 5 s">
+9. after: wait 4 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 4 s">
 
-10. before: wait 5 s<br>
-   <img src="step-10.png" width="320" alt="step 10: before: wait 5 s">
+10. after: wait 5 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 5 s">
 
-11. before: wait 8 s<br>
-   <img src="step-11.png" width="320" alt="step 11: before: wait 8 s">
+11. after: wait 5 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 5 s">
 
-12. before: type “tractor parts for the workshop” into “Search files by meaning”<br>
-   <img src="step-12.png" width="320" alt="step 12: before: type “tractor parts for the workshop” into “Search files by meaning”">
+12. after: wait 8 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 8 s">
 
-13. before: wait 3 s<br>
-   <img src="step-13.png" width="320" alt="step 13: before: wait 3 s">
+13. after: type “tractor parts for the workshop” into “Search files by meaning”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “tractor parts for the workshop” into “Search files by meaning”">
 
-14. before: click “Page down”<br>
-   <img src="step-14.png" width="320" alt="step 14: before: click “Page down”">
+14. after: wait 3 s<br>
+   <img src="step-14.png" width="512" alt="step 14: after: wait 3 s">
 
-15. before: click “tractor_parts_a.txt”<br>
-   <img src="step-15.png" width="320" alt="step 15: before: click “tractor_parts_a.txt”">
+15. after: click “Page down”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Page down”">
 
-16. before: wait 1.5 s<br>
-   <img src="step-16.png" width="320" alt="step 16: before: wait 1.5 s">
+16. after: click “tractor_parts_a.txt”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “tractor_parts_a.txt”">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 1.5 s
 
-<img src="final.png" width="480" alt="the pane follows the choice: the final screen">
+<img src="final.png" width="512" alt="the pane follows the choice: the final screen">

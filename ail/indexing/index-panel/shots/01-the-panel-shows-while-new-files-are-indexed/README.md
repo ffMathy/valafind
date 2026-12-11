@@ -24,32 +24,32 @@ the state "Indexing in the background" with the CPU and Disk meters
 
 **Steps** (8)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: choose “Save many text files” in “Tool to run”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: choose “Save many text files” in “Tool to run”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Notes” into “Folder in the home folder, such as Notes”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Notes” into “Folder in the home folder, such as Notes”">
+2. after: choose “Save many text files” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “Save many text files” in “Tool to run”">
 
-3. before: type “300” into “How many, such as 200”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: type “300” into “How many, such as 200”">
+3. after: type “Notes” into “Folder in the home folder, such as Notes”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Notes” into “Folder in the home folder, such as Notes”">
 
-4. before: click “Run tool”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: click “Run tool”">
+4. after: type “300” into “How many, such as 200”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “300” into “How many, such as 200”">
 
-5. before: click “Close”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: click “Close”">
+5. after: click “Run tool”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. before: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+6. after: click “Close”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Close”">
 
-7. before: click “Tap”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Tap”">
+7. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
 
-8. before: wait 1 s<br>
-   <img src="step-08.png" width="320" alt="step 8: before: wait 1 s">
+8. after: click “Tap”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Tap”">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 1 s
 
-<img src="final.png" width="480" alt="the panel shows while new files are indexed: the final screen">
+<img src="final.png" width="512" alt="the panel shows while new files are indexed: the final screen">

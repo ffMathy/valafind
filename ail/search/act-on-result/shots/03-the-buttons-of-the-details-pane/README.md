@@ -24,47 +24,47 @@ Then the file's folder is opened and the launcher closes
 
 **Steps** (13)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Lease agreement for the flat on Elm Str…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Lease agreement for the flat on Elm Str…” into “Contents”">
+2. after: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “Lease agreement for the flat on Elm Str…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Lease agreement for the flat on Elm Str…” into “Contents”">
 
-4. before: type “deposit” into “Search files by meaning”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “deposit” into “Search files by meaning”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: type “deposit” into “Search files by meaning”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “deposit” into “Search files by meaning”">
+5. after: type “deposit” into “Search files by meaning”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “deposit” into “Search files by meaning”">
 
-6. before: click “Open”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: click “Open”">
+6. after: type “deposit” into “Search files by meaning”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “deposit” into “Search files by meaning”">
 
 7. 👁 watched, 1.1 s after click “Open”<br>
-   <img src="step-07.png" width="320" alt="step 7: 👁 watched, 1.1 s after click “Open”">
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.1 s after click “Open”">
 
 8. 👁 watched, 2 s after click “Open”<br>
-   <img src="step-08.png" width="320" alt="step 8: 👁 watched, 2 s after click “Open”">
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Open”">
 
 9. 👁 watched, wait 1.5 s<br>
-   <img src="step-09.png" width="320" alt="step 9: 👁 watched, wait 1.5 s">
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, wait 1.5 s">
 
-10. before: click “Show in Files”<br>
-   <img src="step-10.png" width="320" alt="step 10: before: click “Show in Files”">
+10. after: click “Open”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Open”">
 
 11. 👁 watched, 1 s after click “Show in Files”<br>
-   <img src="step-11.png" width="320" alt="step 11: 👁 watched, 1 s after click “Show in Files”">
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1 s after click “Show in Files”">
 
 12. 👁 watched, 2 s after click “Show in Files”<br>
-   <img src="step-12.png" width="320" alt="step 12: 👁 watched, 2 s after click “Show in Files”">
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2 s after click “Show in Files”">
 
 13. 👁 watched, 3 s after click “Show in Files”<br>
-   <img src="step-13.png" width="320" alt="step 13: 👁 watched, 3 s after click “Show in Files”">
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 3 s after click “Show in Files”">
 
-**The screen it ended on**
+**The screen it ended on**, after: click “Show in Files”
 
-<img src="final.png" width="480" alt="the buttons of the details pane: the final screen">
+<img src="final.png" width="512" alt="the buttons of the details pane: the final screen">

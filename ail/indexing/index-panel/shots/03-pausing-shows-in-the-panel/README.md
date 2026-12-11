@@ -18,44 +18,44 @@ Then the state reads "Paused by you" and Phase 2's caption ends "· paused"
 
 **Steps** (12)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: click “Main menu”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: click “Main menu”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
 2. 👁 watched, 0.6 s after click “Main menu”<br>
-   <img src="step-02.png" width="320" alt="step 2: 👁 watched, 0.6 s after click “Main menu”">
+   <img src="step-02.png" width="512" alt="step 2: 👁 watched, 0.6 s after click “Main menu”">
 
 3. 👁 watched, 1.1 s after click “Main menu”<br>
-   <img src="step-03.png" width="320" alt="step 3: 👁 watched, 1.1 s after click “Main menu”">
+   <img src="step-03.png" width="512" alt="step 3: 👁 watched, 1.1 s after click “Main menu”">
 
 4. 👁 watched, 1.6 s after click “Main menu”<br>
-   <img src="step-04.png" width="320" alt="step 4: 👁 watched, 1.6 s after click “Main menu”">
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1.6 s after click “Main menu”">
 
-5. before: click “Main menu”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: click “Main menu”">
+5. after: click “Main menu”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Main menu”">
 
 6. 👁 watched, 0.3 s after click “Main menu”<br>
-   <img src="step-06.png" width="320" alt="step 6: 👁 watched, 0.3 s after click “Main menu”">
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.3 s after click “Main menu”">
 
 7. 👁 watched, 0.6 s after click “Main menu”<br>
-   <img src="step-07.png" width="320" alt="step 7: 👁 watched, 0.6 s after click “Main menu”">
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 0.6 s after click “Main menu”">
 
 8. 👁 watched, click “Pause indexing”<br>
-   <img src="step-08.png" width="320" alt="step 8: 👁 watched, click “Pause indexing”">
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, click “Pause indexing”">
 
 9. 👁 watched, 0.5 s after click “Pause indexing”<br>
-   <img src="step-09.png" width="320" alt="step 9: 👁 watched, 0.5 s after click “Pause indexing”">
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.5 s after click “Pause indexing”">
 
 10. 👁 watched, 1 s after click “Pause indexing”<br>
-   <img src="step-10.png" width="320" alt="step 10: 👁 watched, 1 s after click “Pause indexing”">
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1 s after click “Pause indexing”">
 
 11. 👁 watched, 1.5 s after click “Pause indexing”<br>
-   <img src="step-11.png" width="320" alt="step 11: 👁 watched, 1.5 s after click “Pause indexing”">
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.5 s after click “Pause indexing”">
 
 12. 👁 watched, 2 s after click “Pause indexing”<br>
-   <img src="step-12.png" width="320" alt="step 12: 👁 watched, 2 s after click “Pause indexing”">
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2 s after click “Pause indexing”">
 
-**The screen it ended on**
+**The screen it ended on**, after: click “Main menu”
 
-<img src="final.png" width="480" alt="pausing shows in the panel: the final screen">
+<img src="final.png" width="512" alt="pausing shows in the panel: the final screen">

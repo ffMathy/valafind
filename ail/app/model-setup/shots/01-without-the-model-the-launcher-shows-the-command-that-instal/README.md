@@ -27,4 +27,4 @@ The agent took no action: it judged the screen the app opened on.
 
 **The screen it ended on**
 
-<img src="final.png" width="480" alt="without the model the launcher shows the command that installs it: the final screen">
+<img src="final.png" width="646" alt="without the model the launcher shows the command that installs it: the final screen">

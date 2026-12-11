@@ -130,7 +130,7 @@
       "name": "List the home folder",
       "inputs": [],
       "run": "cd \"$AIL_STATE/home\" && find . -type f -not -path './.*' | sed 's#^\\./#~/#' | head -40 | tr '\\n' ' '",
-      "help": "Lists the files in the home folder"
+      "help": "Lists the files in the home folder, not the hidden ones (to see a hidden folder such as .config/autostart, use \"Show a file of the home folder\")"
     },
     {
       "name": "Show a file of the home folder",
@@ -157,10 +157,11 @@
     {
       "name": "Run Valafind from a terminal",
       "inputs": [
-        "Options, such as --toggle"
+        "Options, such as --toggle",
+        "Display: leave empty for this desktop, or \"none\" for a terminal with no graphical session (no copy of Valafind running there)"
       ],
       "run": "scripts/ail/run-valafind.sh",
-      "help": "Runs Valafind with the options given, as from a terminal on this desktop, and shows what it printed and its exit code"
+      "help": "Runs Valafind with the options given, as from a terminal on this desktop (or, with Display \"none\", from a terminal with no graphical session and no copy running), and shows what it printed and its exit code"
     },
     {
       "name": "Restart Valafind",
@@ -169,7 +170,15 @@
       ],
       "run": "scripts/ail/restart-valafind.sh",
       "restart": true,
-      "help": "Quits Valafind and starts it again as asked, keeping the home folder; the screen says \"Starting the app…\" until it is up"
+      "help": "Quits Valafind and starts it again as asked, keeping the home folder; the screen says \"Starting the app…\" until it is up. \"as on its first start\" empties Valafind's data folder (its settings, index and logs, kept outside the home folder), so it starts as on a computer it never ran on; \"without the model\" starts a build that has no model installed"
+    },
+    {
+      "name": "Save an Outlook data file",
+      "inputs": [
+        "Path in the home folder, such as Documents/Outlook Files/archive.pst"
+      ],
+      "run": "f=\"$AIL_STATE/home/$INPUT1\"; mkdir -p \"$(dirname \"$f\")\" && gunzip -c tests/Valafind.Core.Tests/Fixtures/Outlook/example-2013.ost.gz >\"$f\" && echo \"saved ~/$INPUT1\"",
+      "help": "Saves classic Outlook's data file of a test account (written by Outlook 2013): its Inbox holds two messages \"Microsoft Outlook Test Message\", sent automatically by Outlook while testing the account, and its Sent Items \"Test 2\". Valafind takes it in within about a minute, while the search box is empty"
     }
   ],
   "ocrOtherWindows": [

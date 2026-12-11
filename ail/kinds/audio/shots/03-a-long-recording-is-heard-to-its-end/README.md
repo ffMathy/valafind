@@ -27,47 +27,47 @@ Then the long recording is listed above the tone
 
 **Steps** (13)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: choose “Make a recording” in “Tool to run”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: choose “Make a recording” in “Tool to run”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Music/rec_0417.wav” into “Path in the home folder, such as Music/…”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Music/rec_0417.wav” into “Path in the home folder, such as Music/…”">
+2. after: choose “Make a recording” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “Make a recording” in “Tool to run”">
 
-3. before: type “150 seconds of silence, then the foreca…” into “What it holds: a steady tone, the forec…”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: type “150 seconds of silence, then the foreca…” into “What it holds: a steady tone, the forec…”">
+3. after: type “Music/rec_0417.wav” into “Path in the home folder, such as Music/…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Music/rec_0417.wav” into “Path in the home folder, such as Music/…”">
 
-4. before: click “Run tool”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: click “Run tool”">
+4. after: type “150 seconds of silence, then the foreca…” into “What it holds: a steady tone, the forec…”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “150 seconds of silence, then the foreca…” into “What it holds: a steady tone, the forec…”">
 
-5. before: type “Music/rec_0418.wav” into “Path in the home folder, such as Music/…”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “Music/rec_0418.wav” into “Path in the home folder, such as Music/…”">
+5. after: click “Run tool”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. before: type “a steady tone” into “What it holds: a steady tone, the forec…”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “a steady tone” into “What it holds: a steady tone, the forec…”">
+6. after: type “Music/rec_0418.wav” into “Path in the home folder, such as Music/…”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Music/rec_0418.wav” into “Path in the home folder, such as Music/…”">
 
-7. before: click “Run tool”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Run tool”">
+7. after: type “a steady tone” into “What it holds: a steady tone, the forec…”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “a steady tone” into “What it holds: a steady tone, the forec…”">
 
-8. before: wait 3 s<br>
-   <img src="step-08.png" width="320" alt="step 8: before: wait 3 s">
+8. after: click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. before: wait 5 s<br>
-   <img src="step-09.png" width="320" alt="step 9: before: wait 5 s">
+9. after: wait 3 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 3 s">
 
-10. before: wait 10 s<br>
-   <img src="step-10.png" width="320" alt="step 10: before: wait 10 s">
+10. after: wait 5 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 5 s">
 
-11. before: wait 15 s<br>
-   <img src="step-11.png" width="320" alt="step 11: before: wait 15 s">
+11. after: wait 10 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 10 s">
 
-12. before: wait 20 s<br>
-   <img src="step-12.png" width="320" alt="step 12: before: wait 20 s">
+12. after: wait 15 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 15 s">
 
-13. before: wait 2 s<br>
-   <img src="step-13.png" width="320" alt="step 13: before: wait 2 s">
+13. after: wait 20 s<br>
+   <img src="step-13.png" width="512" alt="step 13: after: wait 20 s">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 2 s
 
-<img src="final.png" width="480" alt="a long recording is heard to its end: the final screen">
+<img src="final.png" width="512" alt="a long recording is heard to its end: the final screen">

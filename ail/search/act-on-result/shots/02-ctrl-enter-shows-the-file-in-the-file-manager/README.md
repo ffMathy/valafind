@@ -24,50 +24,50 @@ And the launcher closes
 
 **Steps** (14)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Lease agreement for the flat on Elm Str…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Lease agreement for the flat on Elm Str…” into “Contents”">
+2. after: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “Lease agreement for the flat on Elm Str…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Lease agreement for the flat on Elm Str…” into “Contents”">
 
-4. before: type “the lease where we negotiated the depos…” into “Search files by meaning”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “the lease where we negotiated the depos…” into “Search files by meaning”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: wait 4 s<br>
-   <img src="step-05.png" width="320" alt="step 5: before: wait 4 s">
+5. after: type “the lease where we negotiated the depos…” into “Search files by meaning”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “the lease where we negotiated the depos…” into “Search files by meaning”">
 
-6. before: click “lease-deposit.txt”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: click “lease-deposit.txt”">
+6. after: wait 4 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 4 s">
 
-7. before: type “ctrl+enter” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: type “ctrl+enter” into “Keys to hold, such as ctrl+v”">
+7. after: click “lease-deposit.txt”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “lease-deposit.txt”">
 
-8. before: click “Tap”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: click “Tap”">
+8. after: type “ctrl+enter” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “ctrl+enter” into “Keys to hold, such as ctrl+v”">
 
 9. 👁 watched, 1 s after click “Tap”<br>
-   <img src="step-09.png" width="320" alt="step 9: 👁 watched, 1 s after click “Tap”">
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1 s after click “Tap”">
 
 10. 👁 watched, 2 s after click “Tap”<br>
-   <img src="step-10.png" width="320" alt="step 10: 👁 watched, 2 s after click “Tap”">
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2 s after click “Tap”">
 
 11. 👁 watched, 3 s after click “Tap”<br>
-   <img src="step-11.png" width="320" alt="step 11: 👁 watched, 3 s after click “Tap”">
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3 s after click “Tap”">
 
 12. 👁 watched, 4 s after click “Tap”<br>
-   <img src="step-12.png" width="320" alt="step 12: 👁 watched, 4 s after click “Tap”">
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 4 s after click “Tap”">
 
 13. 👁 watched, 5 s after click “Tap”<br>
-   <img src="step-13.png" width="320" alt="step 13: 👁 watched, 5 s after click “Tap”">
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 5 s after click “Tap”">
 
 14. 👁 watched, 6 s after click “Tap”<br>
-   <img src="step-14.png" width="320" alt="step 14: 👁 watched, 6 s after click “Tap”">
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 6 s after click “Tap”">
 
-**The screen it ended on**
+**The screen it ended on**, after: click “Tap”
 
-<img src="final.png" width="480" alt="Ctrl+Enter shows the file in the file manager: the final screen">
+<img src="final.png" width="512" alt="Ctrl+Enter shows the file in the file manager: the final screen">

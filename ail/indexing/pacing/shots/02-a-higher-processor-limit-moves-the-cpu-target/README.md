@@ -21,65 +21,65 @@ Then a tooltip reads "Target 45%"
 
 **Steps** (19)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: click “Index status and preferences”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: click “Index status and preferences”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: click “Preferences”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: click “Preferences”">
+2. after: click “Index status and preferences”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click “Index status and preferences”">
 
-3. before: click “Index status and preferences”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Index status and preferences”">
+3. after: click “Preferences”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Preferences”">
 
-4. before: press ArrowRight on “Maximum CPU percent”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: press ArrowRight on “Maximum CPU percent”">
+4. after: click “Index status and preferences”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Index status and preferences”">
 
-5. before: press ArrowRight on “Maximum CPU percent”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: press ArrowRight on “Maximum CPU percent”">
+5. after: press ArrowRight on “Maximum CPU percent”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: press ArrowRight on “Maximum CPU percent”">
 
-6. before: press ArrowRight on “Maximum CPU percent”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: press ArrowRight on “Maximum CPU percent”">
+6. after: press ArrowRight on “Maximum CPU percent”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: press ArrowRight on “Maximum CPU percent”">
 
-7. before: click “Save”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Save”">
+7. after: press ArrowRight on “Maximum CPU percent”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: press ArrowRight on “Maximum CPU percent”">
 
-8. before: press ArrowLeft on “Maximum CPU percent”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: press ArrowLeft on “Maximum CPU percent”">
+8. after: click “Save”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Save”">
 
-9. before: wait 1 s<br>
-   <img src="step-09.png" width="320" alt="step 9: before: wait 1 s">
+9. after: press ArrowLeft on “Maximum CPU percent”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: press ArrowLeft on “Maximum CPU percent”">
 
-10. before: click “Index status and preferences”<br>
-   <img src="step-10.png" width="320" alt="step 10: before: click “Index status and preferences”">
+10. after: wait 1 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 1 s">
 
-11. before: press ArrowLeft on “Maximum CPU percent”<br>
-   <img src="step-11.png" width="320" alt="step 11: before: press ArrowLeft on “Maximum CPU percent”">
+11. after: click “Index status and preferences”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Index status and preferences”">
 
-12. before: click “Save”<br>
-   <img src="step-12.png" width="320" alt="step 12: before: click “Save”">
+12. after: press ArrowLeft on “Maximum CPU percent”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: press ArrowLeft on “Maximum CPU percent”">
 
-13. before: press ArrowRight on “Maximum CPU percent”<br>
-   <img src="step-13.png" width="320" alt="step 13: before: press ArrowRight on “Maximum CPU percent”">
+13. after: click “Save”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Save”">
 
-14. before: wait 1 s<br>
-   <img src="step-14.png" width="320" alt="step 14: before: wait 1 s">
+14. after: press ArrowRight on “Maximum CPU percent”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: press ArrowRight on “Maximum CPU percent”">
 
-15. before: click “Index status and preferences”<br>
-   <img src="step-15.png" width="320" alt="step 15: before: click “Index status and preferences”">
+15. after: wait 1 s<br>
+   <img src="step-15.png" width="512" alt="step 15: after: wait 1 s">
 
-16. before: press ArrowRight on “Maximum CPU percent”<br>
-   <img src="step-16.png" width="320" alt="step 16: before: press ArrowRight on “Maximum CPU percent”">
+16. after: click “Index status and preferences”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Index status and preferences”">
 
-17. before: click “Save”<br>
-   <img src="step-17.png" width="320" alt="step 17: before: click “Save”">
+17. after: press ArrowRight on “Maximum CPU percent”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: press ArrowRight on “Maximum CPU percent”">
 
-18. before: press ArrowLeft on “Maximum CPU percent”<br>
-   <img src="step-18.png" width="320" alt="step 18: before: press ArrowLeft on “Maximum CPU percent”">
+18. after: click “Save”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click “Save”">
 
-19. before: wait 1 s<br>
-   <img src="step-19.png" width="320" alt="step 19: before: wait 1 s">
+19. after: press ArrowLeft on “Maximum CPU percent”<br>
+   <img src="step-19.png" width="512" alt="step 19: after: press ArrowLeft on “Maximum CPU percent”">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 1 s
 
-<img src="final.png" width="480" alt="a higher processor limit moves the CPU target: the final screen">
+<img src="final.png" width="512" alt="a higher processor limit moves the CPU target: the final screen">

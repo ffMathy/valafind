@@ -19,44 +19,44 @@ And Ctrl+Alt+Space still opens the launcher
 
 **Steps** (12)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: click “Main menu”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: click “Main menu”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: press Control+Escape on “Global shortcut”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: press Control+Escape on “Global shortcut”">
+2. after: click “Main menu”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click “Main menu”">
 
-3. before: click “Global shortcut”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Global shortcut”">
+3. after: press Control+Escape on “Global shortcut”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: press Control+Escape on “Global shortcut”">
 
-4. before: click “Save”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: click “Save”">
+4. after: click “Global shortcut”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Global shortcut”">
 
-5. before: wait 1.5 s<br>
-   <img src="step-05.png" width="320" alt="step 5: before: wait 1.5 s">
+5. after: click “Save”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Save”">
 
-6. before: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+6. after: wait 1.5 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 1.5 s">
 
-7. before: click “Tap”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Tap”">
+7. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
 
 8. 👁 watched, 0.6 s after click “Tap”<br>
-   <img src="step-08.png" width="320" alt="step 8: 👁 watched, 0.6 s after click “Tap”">
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.6 s after click “Tap”">
 
 9. 👁 watched, 1.1 s after click “Tap”<br>
-   <img src="step-09.png" width="320" alt="step 9: 👁 watched, 1.1 s after click “Tap”">
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after click “Tap”">
 
 10. 👁 watched, 1.5 s after click “Tap”<br>
-   <img src="step-10.png" width="320" alt="step 10: 👁 watched, 1.5 s after click “Tap”">
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.5 s after click “Tap”">
 
 11. 👁 watched, 2.1 s after click “Tap”<br>
-   <img src="step-11.png" width="320" alt="step 11: 👁 watched, 2.1 s after click “Tap”">
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2.1 s after click “Tap”">
 
 12. 👁 watched, 2.6 s after click “Tap”<br>
-   <img src="step-12.png" width="320" alt="step 12: 👁 watched, 2.6 s after click “Tap”">
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.6 s after click “Tap”">
 
-**The screen it ended on**
+**The screen it ended on**, after: click “Tap”
 
-<img src="final.png" width="480" alt="a shortcut that cannot be used keeps the window open with the reason: the final screen">
+<img src="final.png" width="512" alt="a shortcut that cannot be used keeps the window open with the reason: the final screen">

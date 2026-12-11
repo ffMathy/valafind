@@ -26,34 +26,34 @@ Then "sort.py" is listed too, below the lease, with a lower score
 
 **Steps** (8)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Documents/sort.py” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/sort.py” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “def bubble_sort(items):
+2. after: type “Documents/sort.py” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/sort.py” into “Path in the home folder, such as Docume…”">
+
+3. after: type “def bubble_sort(items):
     n = len(ite…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “def bubble_sort(items):
+   <img src="step-03.png" width="512" alt="step 3: after: type “def bubble_sort(items):
     n = len(ite…” into “Contents”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-4. before: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”">
+5. after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”">
 
-5. before: type “Lease agreement for the apartment at El…” into “Contents”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “Lease agreement for the apartment at El…” into “Contents”">
+6. after: type “Lease agreement for the apartment at El…” into “Contents”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Lease agreement for the apartment at El…” into “Contents”">
 
-6. before: click “Run tool”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: click “Run tool”">
+7. after: click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-7. before: wait 1.5 s<br>
-   <img src="step-07.png" width="320" alt="step 7: before: wait 1.5 s">
+8. after: wait 1.5 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1.5 s">
 
-8. before: wait 2 s<br>
-   <img src="step-08.png" width="320" alt="step 8: before: wait 2 s">
+**The screen it ended on**, after: wait 2 s
 
-**The screen it ended on**
-
-<img src="final.png" width="480" alt="every indexed file is listed, however weak the match: the final screen">
+<img src="final.png" width="512" alt="every indexed file is listed, however weak the match: the final screen">

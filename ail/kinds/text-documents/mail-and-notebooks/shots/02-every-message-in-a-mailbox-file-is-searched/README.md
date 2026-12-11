@@ -31,56 +31,56 @@ Then the mailbox is listed with the second message's passage
 
 **Steps** (16)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Mail/weekend.mbox” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Mail/weekend.mbox” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “From alice@example.com Sat Jun  1 09:00…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “From alice@example.com Sat Jun  1 09:00…” into “Contents”">
+2. after: type “Mail/weekend.mbox” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Mail/weekend.mbox” into “Path in the home folder, such as Docume…”">
 
-3. before: choose “Save a long text file” in “Tool to run”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: choose “Save a long text file” in “Tool to run”">
+3. after: type “From alice@example.com Sat Jun  1 09:00…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “From alice@example.com Sat Jun  1 09:00…” into “Contents”">
 
-4. before: choose “Save an encoded or binary file” in “Tool to run”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: choose “Save an encoded or binary file” in “Tool to run”">
+4. after: choose “Save a long text file” in “Tool to run”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: choose “Save a long text file” in “Tool to run”">
 
-5. before: choose “Make a document” in “Tool to run”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: choose “Make a document” in “Tool to run”">
+5. after: choose “Save an encoded or binary file” in “Tool to run”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: choose “Save an encoded or binary file” in “Tool to run”">
 
-6. before: type “mbox” into “Format: docx, xlsx, pptx, odt, epub, rt…”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “mbox” into “Format: docx, xlsx, pptx, odt, epub, rt…”">
+6. after: choose “Make a document” in “Tool to run”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: choose “Make a document” in “Tool to run”">
 
-7. before: type “Mail/weekend.mbox” into “Path in the home folder”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: type “Mail/weekend.mbox” into “Path in the home folder”">
+7. after: type “mbox” into “Format: docx, xlsx, pptx, odt, epub, rt…”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “mbox” into “Format: docx, xlsx, pptx, odt, epub, rt…”">
 
-8. before: type “We should paint the fence green this we…” into “Paragraphs, separated by |”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: type “We should paint the fence green this we…” into “Paragraphs, separated by |”">
+8. after: type “Mail/weekend.mbox” into “Path in the home folder”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “Mail/weekend.mbox” into “Path in the home folder”">
 
-9. before: click “Run tool”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: click “Run tool”">
+9. after: type “We should paint the fence green this we…” into “Paragraphs, separated by |”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “We should paint the fence green this we…” into “Paragraphs, separated by |”">
 
-10. before: type “chess competition” into “Search files by meaning”<br>
-   <img src="step-10.png" width="320" alt="step 10: before: type “chess competition” into “Search files by meaning”">
+10. after: click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
 
-11. before: wait 3 s<br>
-   <img src="step-11.png" width="320" alt="step 11: before: wait 3 s">
+11. after: type “chess competition” into “Search files by meaning”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “chess competition” into “Search files by meaning”">
 
-12. before: choose “Show a file of the home folder” in “Tool to run”<br>
-   <img src="step-12.png" width="320" alt="step 12: before: choose “Show a file of the home folder” in “Tool to run”">
+12. after: wait 3 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 3 s">
 
-13. before: type “Mail/weekend.mbox” into “Path in the home folder, such as .confi…”<br>
-   <img src="step-13.png" width="320" alt="step 13: before: type “Mail/weekend.mbox” into “Path in the home folder, such as .confi…”">
+13. after: choose “Show a file of the home folder” in “Tool to run”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: choose “Show a file of the home folder” in “Tool to run”">
 
-14. before: click “Run tool”<br>
-   <img src="step-14.png" width="320" alt="step 14: before: click “Run tool”">
+14. after: type “Mail/weekend.mbox” into “Path in the home folder, such as .confi…”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “Mail/weekend.mbox” into “Path in the home folder, such as .confi…”">
 
-15. before: click “Run tool”<br>
-   <img src="step-15.png" width="320" alt="step 15: before: click “Run tool”">
+15. after: click “Run tool”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Run tool”">
 
-16. before: press Enter on “Search files by meaning”<br>
-   <img src="step-16.png" width="320" alt="step 16: before: press Enter on “Search files by meaning”">
+16. after: click “Run tool”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Run tool”">
 
-**The screen it ended on**
+**The screen it ended on**, after: press Enter on “Search files by meaning”
 
-<img src="final.png" width="480" alt="every message in a mailbox file is searched: the final screen">
+<img src="final.png" width="512" alt="every message in a mailbox file is searched: the final screen">

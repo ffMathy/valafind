@@ -24,32 +24,32 @@ And neither "crimson" nor "trackingPixel" is shown anywhere
 
 **Steps** (8)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Documents/zx41.html” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/zx41.html” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “&lt;html&gt;&lt;head&gt;&lt;style&gt;body { color: crimso…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “&lt;html&gt;&lt;head&gt;&lt;style&gt;body { color: crimso…” into “Contents”">
+2. after: type “Documents/zx41.html” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/zx41.html” into “Path in the home folder, such as Docume…”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “&lt;html&gt;&lt;head&gt;&lt;style&gt;body { color: crimso…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “&lt;html&gt;&lt;head&gt;&lt;style&gt;body { color: crimso…” into “Contents”">
 
-4. before: type “jellyfish at the aquarium” into “Search files by meaning”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “jellyfish at the aquarium” into “Search files by meaning”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
 5. 👁 watched, 1 s after type “jellyfish at the aquarium” into “Search files by meaning”<br>
-   <img src="step-05.png" width="320" alt="step 5: 👁 watched, 1 s after type “jellyfish at the aquarium” into “Search files by meaning”">
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1 s after type “jellyfish at the aquarium” into “Search files by meaning”">
 
 6. 👁 watched, 2 s after type “jellyfish at the aquarium” into “Search files by meaning”<br>
-   <img src="step-06.png" width="320" alt="step 6: 👁 watched, 2 s after type “jellyfish at the aquarium” into “Search files by meaning”">
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2 s after type “jellyfish at the aquarium” into “Search files by meaning”">
 
 7. 👁 watched, 3.1 s after type “jellyfish at the aquarium” into “Search files by meaning”<br>
-   <img src="step-07.png" width="320" alt="step 7: 👁 watched, 3.1 s after type “jellyfish at the aquarium” into “Search files by meaning”">
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3.1 s after type “jellyfish at the aquarium” into “Search files by meaning”">
 
 8. 👁 watched, 4.1 s after type “jellyfish at the aquarium” into “Search files by meaning”<br>
-   <img src="step-08.png" width="320" alt="step 8: 👁 watched, 4.1 s after type “jellyfish at the aquarium” into “Search files by meaning”">
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 4.1 s after type “jellyfish at the aquarium” into “Search files by meaning”">
 
-**The screen it ended on**
+**The screen it ended on**, after: type “jellyfish at the aquarium” into “Search files by meaning”
 
-<img src="final.png" width="480" alt="a web page is read without its markup: the final screen">
+<img src="final.png" width="512" alt="a web page is read without its markup: the final screen">

@@ -18,29 +18,29 @@ Then "Changing the dimensions re-indexes all files." appears
 
 **Steps** (7)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: click “Tray icon”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: click “Tray icon”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: click “Page down”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: click “Page down”">
+2. after: click “Tray icon”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click “Tray icon”">
 
-3. before: click “Global shortcut”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Global shortcut”">
+3. after: click “Page down”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Page down”">
 
-4. before: scroll to “Save”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: scroll to “Save”">
+4. after: click “Global shortcut”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Global shortcut”">
 
-5. before: scroll to “Pause indexing on battery power”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: scroll to “Pause indexing on battery power”">
+5. after: scroll to “Save”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: scroll to “Save”">
 
-6. before: choose “256” in “Embedding dimensions”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: choose “256” in “Embedding dimensions”">
+6. after: scroll to “Pause indexing on battery power”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: scroll to “Pause indexing on battery power”">
 
-7. before: click “256”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “256”">
+7. after: choose “256” in “Embedding dimensions”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: choose “256” in “Embedding dimensions”">
 
-**The screen it ended on**
+**The screen it ended on**, after: click “256”
 
-<img src="final.png" width="480" alt="choosing other dimensions warns that every file is indexed again: the final screen">
+<img src="final.png" width="512" alt="choosing other dimensions warns that every file is indexed again: the final screen">

@@ -30,47 +30,47 @@ Then each search lists its file with its passage
 
 **Steps** (11)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Documents/zq81.md” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/zq81.md” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “# Packing list PK4471
+2. after: type “Documents/zq81.md” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/zq81.md” into “Path in the home folder, such as Docume…”">
+
+3. after: type “# Packing list PK4471
 
 - tent
 - sleepin…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “# Packing list PK4471
+   <img src="step-03.png" width="512" alt="step 3: after: type “# Packing list PK4471
 
 - tent
 - sleepin…” into “Contents”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-4. before: type “Documents/kv37.py” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “Documents/kv37.py” into “Path in the home folder, such as Docume…”">
+5. after: type “Documents/kv37.py” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/kv37.py” into “Path in the home folder, such as Docume…”">
 
-5. before: type “# Convert a temperature from Fahrenheit…” into “Contents”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “# Convert a temperature from Fahrenheit…” into “Contents”">
+6. after: type “# Convert a temperature from Fahrenheit…” into “Contents”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “# Convert a temperature from Fahrenheit…” into “Contents”">
 
-6. before: click “Run tool”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: click “Run tool”">
+7. after: click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-7. before: wait 2 s<br>
-   <img src="step-07.png" width="320" alt="step 7: before: wait 2 s">
+8. after: wait 2 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 2 s">
 
-8. before: wait 4 s<br>
-   <img src="step-08.png" width="320" alt="step 8: before: wait 4 s">
+9. after: wait 4 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 4 s">
 
-9. before: type “what to bring when camping” into “Search files by meaning”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: type “what to bring when camping” into “Search files by meaning”">
+10. after: type “what to bring when camping” into “Search files by meaning”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “what to bring when camping” into “Search files by meaning”">
 
-10. before: type “temperature conversion” into “Search files by meaning”<br>
-   <img src="step-10.png" width="320" alt="step 10: before: type “temperature conversion” into “Search files by meaning”">
+11. after: type “temperature conversion” into “Search files by meaning”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “temperature conversion” into “Search files by meaning”">
 
-11. before: wait 1.5 s<br>
-   <img src="step-11.png" width="320" alt="step 11: before: wait 1.5 s">
+**The screen it ended on**, after: wait 1.5 s
 
-**The screen it ended on**
-
-<img src="final.png" width="480" alt="Markdown and code are read as text: the final screen">
+<img src="final.png" width="512" alt="Markdown and code are read as text: the final screen">

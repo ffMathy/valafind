@@ -39,62 +39,62 @@ Then the recording is listed above the picture and the note
 
 **Steps** (18)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Documents/item-a.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/item-a.txt” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Remember to water the tomato plants eve…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Remember to water the tomato plants eve…” into “Contents”">
+2. after: type “Documents/item-a.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/item-a.txt” into “Path in the home folder, such as Docume…”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “Remember to water the tomato plants eve…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Remember to water the tomato plants eve…” into “Contents”">
 
-4. before: choose “Save a picture” in “Tool to run”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: choose “Save a picture” in “Tool to run”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: type “Pictures/item-b.png” into “Path in the home folder, such as Pictur…”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “Pictures/item-b.png” into “Path in the home folder, such as Pictur…”">
+5. after: choose “Save a picture” in “Tool to run”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: choose “Save a picture” in “Tool to run”">
 
-6. before: type “a red circle” into “What it shows: a red circle, a blue squ…”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “a red circle” into “What it shows: a red circle, a blue squ…”">
+6. after: type “Pictures/item-b.png” into “Path in the home folder, such as Pictur…”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Pictures/item-b.png” into “Path in the home folder, such as Pictur…”">
 
-7. before: click “Run tool”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Run tool”">
+7. after: type “a red circle” into “What it shows: a red circle, a blue squ…”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “a red circle” into “What it shows: a red circle, a blue squ…”">
 
-8. before: wait 2 s<br>
-   <img src="step-08.png" width="320" alt="step 8: before: wait 2 s">
+8. after: click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. before: choose “Make a recording” in “Tool to run”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: choose “Make a recording” in “Tool to run”">
+9. after: wait 2 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 2 s">
 
-10. before: type “Music/item-c.wav” into “Path in the home folder, such as Music/…”<br>
-   <img src="step-10.png" width="320" alt="step 10: before: type “Music/item-c.wav” into “Path in the home folder, such as Music/…”">
+10. after: choose “Make a recording” in “Tool to run”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: choose “Make a recording” in “Tool to run”">
 
-11. before: type “the forecast” into “What it holds: a steady tone, the forec…”<br>
-   <img src="step-11.png" width="320" alt="step 11: before: type “the forecast” into “What it holds: a steady tone, the forec…”">
+11. after: type “Music/item-c.wav” into “Path in the home folder, such as Music/…”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “Music/item-c.wav” into “Path in the home folder, such as Music/…”">
 
-12. before: click “Run tool”<br>
-   <img src="step-12.png" width="320" alt="step 12: before: click “Run tool”">
+12. after: type “the forecast” into “What it holds: a steady tone, the forec…”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: type “the forecast” into “What it holds: a steady tone, the forec…”">
 
-13. before: wait 2 s<br>
-   <img src="step-13.png" width="320" alt="step 13: before: wait 2 s">
+13. after: click “Run tool”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Run tool”">
 
-14. before: wait 3 s<br>
-   <img src="step-14.png" width="320" alt="step 14: before: wait 3 s">
+14. after: wait 2 s<br>
+   <img src="step-14.png" width="512" alt="step 14: after: wait 2 s">
 
-15. before: wait 1.5 s<br>
-   <img src="step-15.png" width="320" alt="step 15: before: wait 1.5 s">
+15. after: wait 3 s<br>
+   <img src="step-15.png" width="512" alt="step 15: after: wait 3 s">
 
-16. before: type “a red circle” into “Search files by meaning”<br>
-   <img src="step-16.png" width="320" alt="step 16: before: type “a red circle” into “Search files by meaning”">
+16. after: wait 1.5 s<br>
+   <img src="step-16.png" width="512" alt="step 16: after: wait 1.5 s">
 
-17. before: wait 1.5 s<br>
-   <img src="step-17.png" width="320" alt="step 17: before: wait 1.5 s">
+17. after: type “a red circle” into “Search files by meaning”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: type “a red circle” into “Search files by meaning”">
 
-18. before: wait 1.5 s<br>
-   <img src="step-18.png" width="320" alt="step 18: before: wait 1.5 s">
+18. after: wait 1.5 s<br>
+   <img src="step-18.png" width="512" alt="step 18: after: wait 1.5 s">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 1.5 s
 
-<img src="final.png" width="480" alt="a question finds files of every kind by what they hold: the final screen">
+<img src="final.png" width="512" alt="a question finds files of every kind by what they hold: the final screen">

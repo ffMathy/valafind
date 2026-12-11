@@ -28,44 +28,44 @@ Then "built-<id>.txt" is not listed
 
 **Steps** (12)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Web-k7q2/package.json” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Web-k7q2/package.json” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “{"name": "web-k7q2", "version": "1.0.0"}” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “{&quot;name&quot;: &quot;web-k7q2&quot;, &quot;version&quot;: &quot;1.0.0&quot;}” into “Contents”">
+2. after: type “Web-k7q2/package.json” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Web-k7q2/package.json” into “Path in the home folder, such as Docume…”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “{"name": "web-k7q2", "version": "1.0.0"}” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “{&quot;name&quot;: &quot;web-k7q2&quot;, &quot;version&quot;: &quot;1.0.0&quot;}” into “Contents”">
 
-4. before: type “Web-k7q2/dist/built-k7q2.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “Web-k7q2/dist/built-k7q2.txt” into “Path in the home folder, such as Docume…”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: type “a recipe for blueberry pancakes” into “Contents”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “a recipe for blueberry pancakes” into “Contents”">
+5. after: type “Web-k7q2/dist/built-k7q2.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Web-k7q2/dist/built-k7q2.txt” into “Path in the home folder, such as Docume…”">
 
-6. before: click “Run tool”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: click “Run tool”">
+6. after: type “a recipe for blueberry pancakes” into “Contents”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “a recipe for blueberry pancakes” into “Contents”">
 
-7. before: wait 1 s<br>
-   <img src="step-07.png" width="320" alt="step 7: before: wait 1 s">
+7. after: click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. before: type “Notes-k7q2/dist/notes-k7q2.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: type “Notes-k7q2/dist/notes-k7q2.txt” into “Path in the home folder, such as Docume…”">
+8. after: wait 1 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1 s">
 
-9. before: click “Run tool”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: click “Run tool”">
+9. after: type “Notes-k7q2/dist/notes-k7q2.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “Notes-k7q2/dist/notes-k7q2.txt” into “Path in the home folder, such as Docume…”">
 
-10. before: wait 1 s<br>
-   <img src="step-10.png" width="320" alt="step 10: before: wait 1 s">
+10. after: click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
 
-11. before: type “blueberry pancakes recipe” into “Search files by meaning”<br>
-   <img src="step-11.png" width="320" alt="step 11: before: type “blueberry pancakes recipe” into “Search files by meaning”">
+11. after: wait 1 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 1 s">
 
-12. before: wait 2 s<br>
-   <img src="step-12.png" width="320" alt="step 12: before: wait 2 s">
+12. after: type “blueberry pancakes recipe” into “Search files by meaning”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: type “blueberry pancakes recipe” into “Search files by meaning”">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 2 s
 
-<img src="final.png" width="480" alt="build output next to a project file is skipped, a folder of the same name elsewhere is not: the final screen">
+<img src="final.png" width="512" alt="build output next to a project file is skipped, a folder of the same name elsewhere is not: the final screen">

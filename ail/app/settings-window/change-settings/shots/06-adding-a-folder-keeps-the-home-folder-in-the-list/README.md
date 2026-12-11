@@ -22,77 +22,77 @@ Then the card shows "Your home folder" again, as the default with no "Remove"
 
 **Steps** (23)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: click “Tray icon”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: click “Tray icon”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: click “Add folder…”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: click “Add folder…”">
+2. after: click “Tray icon”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click “Tray icon”">
 
-3. before: wait 1.5 s<br>
-   <img src="step-03.png" width="320" alt="step 3: before: wait 1.5 s">
+3. after: click “Add folder…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Add folder…”">
 
-4. before: click “Close”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: click “Close”">
+4. after: wait 1.5 s<br>
+   <img src="step-04.png" width="512" alt="step 4: after: wait 1.5 s">
 
-5. before: click “Add folder…”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: click “Add folder…”">
+5. after: click “Close”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Close”">
 
-6. before: wait 2 s<br>
-   <img src="step-06.png" width="320" alt="step 6: before: wait 2 s">
+6. after: click “Add folder…”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Add folder…”">
 
-7. before: click “Desktop”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Desktop”">
+7. after: wait 2 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 2 s">
 
-8. before: type “Projects/notes.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: type “Projects/notes.txt” into “Path in the home folder, such as Docume…”">
+8. after: click “Desktop”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Desktop”">
 
-9. before: click “Run tool”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: click “Run tool”">
+9. after: type “Projects/notes.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “Projects/notes.txt” into “Path in the home folder, such as Docume…”">
 
-10. before: type “Research”<br>
-   <img src="step-10.png" width="320" alt="step 10: before: type “Research”">
+10. after: click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
 
-11. before: click “Projects”<br>
-   <img src="step-11.png" width="320" alt="step 11: before: click “Projects”">
+11. after: type “Research”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “Research”">
 
-12. before: click “Create”<br>
-   <img src="step-12.png" width="320" alt="step 12: before: click “Create”">
+12. after: click “Projects”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Projects”">
 
-13. before: click “Select”<br>
-   <img src="step-13.png" width="320" alt="step 13: before: click “Select”">
+13. after: click “Create”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Create”">
 
-14. before: click “Create Folder”<br>
-   <img src="step-14.png" width="320" alt="step 14: before: click “Create Folder”">
+14. after: click “Select”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Select”">
 
-15. before: click “Select”<br>
-   <img src="step-15.png" width="320" alt="step 15: before: click “Select”">
+15. after: click “Create Folder”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Create Folder”">
 
-16. before: press Escape<br>
-   <img src="step-16.png" width="320" alt="step 16: before: press Escape">
+16. after: click “Select”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Select”">
 
-17. before: click “Select”<br>
-   <img src="step-17.png" width="320" alt="step 17: before: click “Select”">
+17. after: press Escape<br>
+   <img src="step-17.png" width="512" alt="step 17: after: press Escape">
 
-18. before: wait 2 s<br>
-   <img src="step-18.png" width="320" alt="step 18: before: wait 2 s">
+18. after: click “Select”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click “Select”">
 
-19. before: click “Home”<br>
-   <img src="step-19.png" width="320" alt="step 19: before: click “Home”">
+19. after: wait 2 s<br>
+   <img src="step-19.png" width="512" alt="step 19: after: wait 2 s">
 
-20. before: click “Home”<br>
-   <img src="step-20.png" width="320" alt="step 20: before: click “Home”">
+20. after: click “Home”<br>
+   <img src="step-20.png" width="512" alt="step 20: after: click “Home”">
 
-21. before: click “Select”<br>
-   <img src="step-21.png" width="320" alt="step 21: before: click “Select”">
+21. after: click “Home”<br>
+   <img src="step-21.png" width="512" alt="step 21: after: click “Home”">
 
-22. before: wait 1.5 s<br>
-   <img src="step-22.png" width="320" alt="step 22: before: wait 1.5 s">
+22. after: click “Select”<br>
+   <img src="step-22.png" width="512" alt="step 22: after: click “Select”">
 
-23. before: click “Remove”<br>
-   <img src="step-23.png" width="320" alt="step 23: before: click “Remove”">
+23. after: wait 1.5 s<br>
+   <img src="step-23.png" width="512" alt="step 23: after: wait 1.5 s">
 
-**The screen it ended on**
+**The screen it ended on**, after: click “Remove”
 
-<img src="final.png" width="480" alt="adding a folder keeps the home folder in the list: the final screen">
+<img src="final.png" width="512" alt="adding a folder keeps the home folder in the list: the final screen">

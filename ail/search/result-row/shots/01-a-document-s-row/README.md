@@ -27,35 +27,35 @@ And at the right its match with two decimals in bold, above a bar filled as far 
 
 **Steps** (9)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Lease agreement for the apartment in Bo…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Lease agreement for the apartment in Bo…” into “Contents”">
+2. after: type “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “Lease agreement for the apartment in Bo…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Lease agreement for the apartment in Bo…” into “Contents”">
 
-4. before: choose “Change a file's date” in “Tool to run”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: choose “Change a file's date” in “Tool to run”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: type “Documents/Bolig/scan_0042.txt” into “Path in the home folder”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “Documents/Bolig/scan_0042.txt” into “Path in the home folder”">
+5. after: choose “Change a file's date” in “Tool to run”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: choose “Change a file's date” in “Tool to run”">
 
-6. before: type “today 20:30” into “Date and time, such as 2020-03-03 10:00…”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “today 20:30” into “Date and time, such as 2020-03-03 10:00…”">
+6. after: type “Documents/Bolig/scan_0042.txt” into “Path in the home folder”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Documents/Bolig/scan_0042.txt” into “Path in the home folder”">
 
-7. before: click “Run tool”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Run tool”">
+7. after: type “today 20:30” into “Date and time, such as 2020-03-03 10:00…”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “today 20:30” into “Date and time, such as 2020-03-03 10:00…”">
 
-8. before: wait 1.5 s<br>
-   <img src="step-08.png" width="320" alt="step 8: before: wait 1.5 s">
+8. after: click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. before: wait 2 s<br>
-   <img src="step-09.png" width="320" alt="step 9: before: wait 2 s">
+9. after: wait 1.5 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 1.5 s">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 2 s
 
-<img src="final.png" width="480" alt="a document's row: the final screen">
+<img src="final.png" width="512" alt="a document's row: the final screen">

@@ -34,80 +34,80 @@ Then their rows read "Today 09:12", "Yesterday" and "3 Mar 2020"
 
 **Steps** (24)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Documents/dates/tractor_today.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/dates/tractor_today.txt” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Line 1 lists tractor parts for the work…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Line 1 lists tractor parts for the work…” into “Contents”">
+2. after: type “Documents/dates/tractor_today.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/dates/tractor_today.txt” into “Path in the home folder, such as Docume…”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “Line 1 lists tractor parts for the work…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Line 1 lists tractor parts for the work…” into “Contents”">
 
-4. before: type “Documents/dates/tractor_yesterday.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “Documents/dates/tractor_yesterday.txt” into “Path in the home folder, such as Docume…”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: type “Line 2 lists tractor parts for the work…” into “Contents”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “Line 2 lists tractor parts for the work…” into “Contents”">
+5. after: type “Documents/dates/tractor_yesterday.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/dates/tractor_yesterday.txt” into “Path in the home folder, such as Docume…”">
 
-6. before: click “Run tool”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: click “Run tool”">
+6. after: type “Line 2 lists tractor parts for the work…” into “Contents”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Line 2 lists tractor parts for the work…” into “Contents”">
 
-7. before: click “Run tool”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Run tool”">
+7. after: click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. before: type “Documents/dates/tractor_2020.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: type “Documents/dates/tractor_2020.txt” into “Path in the home folder, such as Docume…”">
+8. after: click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. before: type “Line 3 lists tractor parts for the work…” into “Contents”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: type “Line 3 lists tractor parts for the work…” into “Contents”">
+9. after: type “Documents/dates/tractor_2020.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “Documents/dates/tractor_2020.txt” into “Path in the home folder, such as Docume…”">
 
-10. before: click “Run tool”<br>
-   <img src="step-10.png" width="320" alt="step 10: before: click “Run tool”">
+10. after: type “Line 3 lists tractor parts for the work…” into “Contents”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “Line 3 lists tractor parts for the work…” into “Contents”">
 
-11. before: wait 1.5 s<br>
-   <img src="step-11.png" width="320" alt="step 11: before: wait 1.5 s">
+11. after: click “Run tool”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
 
-12. before: choose “Change a file's date” in “Tool to run”<br>
-   <img src="step-12.png" width="320" alt="step 12: before: choose “Change a file's date” in “Tool to run”">
+12. after: wait 1.5 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 1.5 s">
 
-13. before: type “Documents/dates/tractor_today.txt” into “Path in the home folder”<br>
-   <img src="step-13.png" width="320" alt="step 13: before: type “Documents/dates/tractor_today.txt” into “Path in the home folder”">
+13. after: choose “Change a file's date” in “Tool to run”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: choose “Change a file's date” in “Tool to run”">
 
-14. before: type “today 09:12” into “Date and time, such as 2020-03-03 10:00…”<br>
-   <img src="step-14.png" width="320" alt="step 14: before: type “today 09:12” into “Date and time, such as 2020-03-03 10:00…”">
+14. after: type “Documents/dates/tractor_today.txt” into “Path in the home folder”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “Documents/dates/tractor_today.txt” into “Path in the home folder”">
 
-15. before: click “Run tool”<br>
-   <img src="step-15.png" width="320" alt="step 15: before: click “Run tool”">
+15. after: type “today 09:12” into “Date and time, such as 2020-03-03 10:00…”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: type “today 09:12” into “Date and time, such as 2020-03-03 10:00…”">
 
-16. before: type “Documents/dates/tractor_yesterday.txt” into “Path in the home folder”<br>
-   <img src="step-16.png" width="320" alt="step 16: before: type “Documents/dates/tractor_yesterday.txt” into “Path in the home folder”">
+16. after: click “Run tool”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Run tool”">
 
-17. before: type “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”<br>
-   <img src="step-17.png" width="320" alt="step 17: before: type “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”">
+17. after: type “Documents/dates/tractor_yesterday.txt” into “Path in the home folder”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: type “Documents/dates/tractor_yesterday.txt” into “Path in the home folder”">
 
-18. before: click “Run tool”<br>
-   <img src="step-18.png" width="320" alt="step 18: before: click “Run tool”">
+18. after: type “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: type “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”">
 
-19. before: wait 1.5 s<br>
-   <img src="step-19.png" width="320" alt="step 19: before: wait 1.5 s">
+19. after: click “Run tool”<br>
+   <img src="step-19.png" width="512" alt="step 19: after: click “Run tool”">
 
-20. before: type “Documents/dates/tractor_2020.txt” into “Path in the home folder”<br>
-   <img src="step-20.png" width="320" alt="step 20: before: type “Documents/dates/tractor_2020.txt” into “Path in the home folder”">
+20. after: wait 1.5 s<br>
+   <img src="step-20.png" width="512" alt="step 20: after: wait 1.5 s">
 
-21. before: type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”<br>
-   <img src="step-21.png" width="320" alt="step 21: before: type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”">
+21. after: type “Documents/dates/tractor_2020.txt” into “Path in the home folder”<br>
+   <img src="step-21.png" width="512" alt="step 21: after: type “Documents/dates/tractor_2020.txt” into “Path in the home folder”">
 
-22. before: click “Run tool”<br>
-   <img src="step-22.png" width="320" alt="step 22: before: click “Run tool”">
+22. after: type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”<br>
+   <img src="step-22.png" width="512" alt="step 22: after: type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”">
 
-23. before: wait 1.5 s<br>
-   <img src="step-23.png" width="320" alt="step 23: before: wait 1.5 s">
+23. after: click “Run tool”<br>
+   <img src="step-23.png" width="512" alt="step 23: after: click “Run tool”">
 
-24. before: wait 2 s<br>
-   <img src="step-24.png" width="320" alt="step 24: before: wait 2 s">
+24. after: wait 1.5 s<br>
+   <img src="step-24.png" width="512" alt="step 24: after: wait 1.5 s">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 2 s
 
-<img src="final.png" width="480" alt="the dates: the final screen">
+<img src="final.png" width="512" alt="the dates: the final screen">

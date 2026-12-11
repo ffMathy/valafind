@@ -29,85 +29,85 @@ Subject…” into “Contents”
 
 **Steps** (25)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: choose “Save a long text file” in “Tool to run”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: choose “Save a long text file” in “Tool to run”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: choose “Save a text file” in “Tool to run”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: choose “Save a text file” in “Tool to run”">
+2. after: choose “Save a long text file” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “Save a long text file” in “Tool to run”">
 
-3. before: type “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: type “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as Docume…”">
+3. after: choose “Save a text file” in “Tool to run”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: choose “Save a text file” in “Tool to run”">
 
-4. before: type “From - Tue Dec 08 09:00:00 2026
+4. after: type “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as Docume…”">
+
+5. after: type “From - Tue Dec 08 09:00:00 2026
 Subject…” into “Contents”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “From - Tue Dec 08 09:00:00 2026
+   <img src="step-05.png" width="512" alt="step 5: after: type “From - Tue Dec 08 09:00:00 2026
 Subject…” into “Contents”">
 
-5. before: click “Run tool”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: click “Run tool”">
+6. after: click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-6. before: type “when do I see the dentist” into “Search files by meaning”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “when do I see the dentist” into “Search files by meaning”">
+7. after: type “when do I see the dentist” into “Search files by meaning”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “when do I see the dentist” into “Search files by meaning”">
 
-7. before: wait 3 s<br>
-   <img src="step-07.png" width="320" alt="step 7: before: wait 3 s">
+8. after: wait 3 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 3 s">
 
-8. before: type “when do I see the dentist” into “Search files by meaning”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: type “when do I see the dentist” into “Search files by meaning”">
+9. after: type “when do I see the dentist” into “Search files by meaning”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “when do I see the dentist” into “Search files by meaning”">
 
-9. before: choose “Show a file of the home folder” in “Tool to run”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: choose “Show a file of the home folder” in “Tool to run”">
+10. after: choose “Show a file of the home folder” in “Tool to run”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: choose “Show a file of the home folder” in “Tool to run”">
 
-10. before: type “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as .confi…”<br>
-   <img src="step-10.png" width="320" alt="step 10: before: type “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as .confi…”">
+11. after: type “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as .confi…”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as .confi…”">
 
-11. before: click “Run tool”<br>
-   <img src="step-11.png" width="320" alt="step 11: before: click “Run tool”">
+12. after: click “Run tool”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Run tool”">
 
-12. before: wait 1.5 s<br>
-   <img src="step-12.png" width="320" alt="step 12: before: wait 1.5 s">
+13. after: wait 1.5 s<br>
+   <img src="step-13.png" width="512" alt="step 13: after: wait 1.5 s">
 
-13. before: click “Index status and preferences”<br>
-   <img src="step-13.png" width="320" alt="step 13: before: click “Index status and preferences”">
+14. after: click “Index status and preferences”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Index status and preferences”">
 
-14. before: click “Index status and preferences”<br>
-   <img src="step-14.png" width="320" alt="step 14: before: click “Index status and preferences”">
+15. after: click “Index status and preferences”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Index status and preferences”">
 
-15. before: click “Cancel”<br>
-   <img src="step-15.png" width="320" alt="step 15: before: click “Cancel”">
+16. after: click “Cancel”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Cancel”">
 
-16. before: wait 1.5 s<br>
-   <img src="step-16.png" width="320" alt="step 16: before: wait 1.5 s">
+17. after: wait 1.5 s<br>
+   <img src="step-17.png" width="512" alt="step 17: after: wait 1.5 s">
 
-17. before: choose “Restart Valafind” in “Tool to run”<br>
-   <img src="step-17.png" width="320" alt="step 17: before: choose “Restart Valafind” in “Tool to run”">
+18. after: choose “Restart Valafind” in “Tool to run”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: choose “Restart Valafind” in “Tool to run”">
 
-18. before: click “Run tool”<br>
-   <img src="step-18.png" width="320" alt="step 18: before: click “Run tool”">
+19. after: click “Run tool”<br>
+   <img src="step-19.png" width="512" alt="step 19: after: click “Run tool”">
 
-19. before: wait 3 s<br>
-   <img src="step-19.png" width="320" alt="step 19: before: wait 3 s">
+20. after: wait 3 s<br>
+   <img src="step-20.png" width="512" alt="step 20: after: wait 3 s">
 
-20. before: click “Tray icon”<br>
-   <img src="step-20.png" width="320" alt="step 20: before: click “Tray icon”">
+21. after: click “Tray icon”<br>
+   <img src="step-21.png" width="512" alt="step 21: after: click “Tray icon”">
 
-21. before: wait 3 s<br>
-   <img src="step-21.png" width="320" alt="step 21: before: wait 3 s">
+22. after: wait 3 s<br>
+   <img src="step-22.png" width="512" alt="step 22: after: wait 3 s">
 
-22. before: wait 3 s<br>
-   <img src="step-22.png" width="320" alt="step 22: before: wait 3 s">
+23. after: wait 3 s<br>
+   <img src="step-23.png" width="512" alt="step 23: after: wait 3 s">
 
-23. before: choose “List the home folder” in “Tool to run”<br>
-   <img src="step-23.png" width="320" alt="step 23: before: choose “List the home folder” in “Tool to run”">
+24. after: choose “List the home folder” in “Tool to run”<br>
+   <img src="step-24.png" width="512" alt="step 24: after: choose “List the home folder” in “Tool to run”">
 
-24. before: click “Run tool”<br>
-   <img src="step-24.png" width="320" alt="step 24: before: click “Run tool”">
+25. after: click “Run tool”<br>
+   <img src="step-25.png" width="512" alt="step 25: after: click “Run tool”">
 
-25. before: wait 1.5 s<br>
-   <img src="step-25.png" width="320" alt="step 25: before: wait 1.5 s">
+**The screen it ended on**, after: wait 1.5 s
 
-**The screen it ended on**
-
-<img src="final.png" width="480" alt="a message in Thunderbird is found: the final screen">
+<img src="final.png" width="512" alt="a message in Thunderbird is found: the final screen">

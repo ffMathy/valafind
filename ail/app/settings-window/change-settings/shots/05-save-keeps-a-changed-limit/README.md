@@ -19,80 +19,80 @@ Then when the settings open again, Maximum disk busy reads 35%
 
 **Steps** (24)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: click “Index status and preferences”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: click “Index status and preferences”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: click “Maximum disk busy percent”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: click “Maximum disk busy percent”">
+2. after: click “Index status and preferences”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click “Index status and preferences”">
 
-3. before: press ArrowRight on “Maximum disk busy percent”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: press ArrowRight on “Maximum disk busy percent”">
+3. after: click “Maximum disk busy percent”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Maximum disk busy percent”">
 
-4. before: click “Cancel”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: click “Cancel”">
+4. after: press ArrowRight on “Maximum disk busy percent”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: press ArrowRight on “Maximum disk busy percent”">
 
-5. before: wait 1 s<br>
-   <img src="step-05.png" width="320" alt="step 5: before: wait 1 s">
+5. after: click “Cancel”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Cancel”">
 
-6. before: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+6. after: wait 1 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 1 s">
 
-7. before: click “Tap”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Tap”">
+7. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
 
-8. before: wait 1.5 s<br>
-   <img src="step-08.png" width="320" alt="step 8: before: wait 1.5 s">
+8. after: click “Tap”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Tap”">
 
-9. before: click “Index status and preferences”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: click “Index status and preferences”">
+9. after: wait 1.5 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 1.5 s">
 
-10. before: wait 1.5 s<br>
-   <img src="step-10.png" width="320" alt="step 10: before: wait 1.5 s">
+10. after: click “Index status and preferences”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Index status and preferences”">
 
-11. before: press ArrowUp on “Maximum disk busy percent”<br>
-   <img src="step-11.png" width="320" alt="step 11: before: press ArrowUp on “Maximum disk busy percent”">
+11. after: wait 1.5 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 1.5 s">
 
-12. before: press ArrowUp on “Maximum disk busy percent”<br>
-   <img src="step-12.png" width="320" alt="step 12: before: press ArrowUp on “Maximum disk busy percent”">
+12. after: press ArrowUp on “Maximum disk busy percent”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: press ArrowUp on “Maximum disk busy percent”">
 
-13. before: click “Save”<br>
-   <img src="step-13.png" width="320" alt="step 13: before: click “Save”">
+13. after: press ArrowUp on “Maximum disk busy percent”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: press ArrowUp on “Maximum disk busy percent”">
 
-14. before: wait 1.5 s<br>
-   <img src="step-14.png" width="320" alt="step 14: before: wait 1.5 s">
+14. after: click “Save”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Save”">
 
-15. before: click “Tap”<br>
-   <img src="step-15.png" width="320" alt="step 15: before: click “Tap”">
+15. after: wait 1.5 s<br>
+   <img src="step-15.png" width="512" alt="step 15: after: wait 1.5 s">
 
-16. before: wait 1.5 s<br>
-   <img src="step-16.png" width="320" alt="step 16: before: wait 1.5 s">
+16. after: click “Tap”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Tap”">
 
-17. before: click “Index status and preferences”<br>
-   <img src="step-17.png" width="320" alt="step 17: before: click “Index status and preferences”">
+17. after: wait 1.5 s<br>
+   <img src="step-17.png" width="512" alt="step 17: after: wait 1.5 s">
 
-18. before: wait 1.5 s<br>
-   <img src="step-18.png" width="320" alt="step 18: before: wait 1.5 s">
+18. after: click “Index status and preferences”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click “Index status and preferences”">
 
-19. before: wait 1 s<br>
-   <img src="step-19.png" width="320" alt="step 19: before: wait 1 s">
+19. after: wait 1.5 s<br>
+   <img src="step-19.png" width="512" alt="step 19: after: wait 1.5 s">
 
-20. before: wait 1.5 s<br>
-   <img src="step-20.png" width="320" alt="step 20: before: wait 1.5 s">
+20. after: wait 1 s<br>
+   <img src="step-20.png" width="512" alt="step 20: after: wait 1 s">
 
-21. before: click “Tap”<br>
-   <img src="step-21.png" width="320" alt="step 21: before: click “Tap”">
+21. after: wait 1.5 s<br>
+   <img src="step-21.png" width="512" alt="step 21: after: wait 1.5 s">
 
-22. before: wait 1.5 s<br>
-   <img src="step-22.png" width="320" alt="step 22: before: wait 1.5 s">
+22. after: click “Tap”<br>
+   <img src="step-22.png" width="512" alt="step 22: after: click “Tap”">
 
-23. before: click “Index status and preferences”<br>
-   <img src="step-23.png" width="320" alt="step 23: before: click “Index status and preferences”">
+23. after: wait 1.5 s<br>
+   <img src="step-23.png" width="512" alt="step 23: after: wait 1.5 s">
 
-24. before: wait 1.5 s<br>
-   <img src="step-24.png" width="320" alt="step 24: before: wait 1.5 s">
+24. after: click “Index status and preferences”<br>
+   <img src="step-24.png" width="512" alt="step 24: after: click “Index status and preferences”">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 1.5 s
 
-<img src="final.png" width="480" alt="Save keeps a changed limit: the final screen">
+<img src="final.png" width="512" alt="Save keeps a changed limit: the final screen">

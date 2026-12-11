@@ -24,59 +24,59 @@ And the settings window is titled "إعدادات Valafind", its labels on the r
 
 **Steps** (17)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: choose “Run Valafind from a terminal” in “Tool to run”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: choose “Run Valafind from a terminal” in “Tool to run”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “LANG=ar_EG.UTF-8 LANGUAGE=ar” into “Options, such as --toggle”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “LANG=ar_EG.UTF-8 LANGUAGE=ar” into “Options, such as --toggle”">
+2. after: choose “Run Valafind from a terminal” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “Run Valafind from a terminal” in “Tool to run”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “LANG=ar_EG.UTF-8 LANGUAGE=ar” into “Options, such as --toggle”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “LANG=ar_EG.UTF-8 LANGUAGE=ar” into “Options, such as --toggle”">
 
 4. 👁 watched, 1 s after click “Run tool”<br>
-   <img src="step-04.png" width="320" alt="step 4: 👁 watched, 1 s after click “Run tool”">
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1 s after click “Run tool”">
 
 5. 👁 watched, 2 s after click “Run tool”<br>
-   <img src="step-05.png" width="320" alt="step 5: 👁 watched, 2 s after click “Run tool”">
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 2 s after click “Run tool”">
 
 6. 👁 watched, 3 s after click “Run tool”<br>
-   <img src="step-06.png" width="320" alt="step 6: 👁 watched, 3 s after click “Run tool”">
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 3 s after click “Run tool”">
 
 7. 👁 watched, choose “Restart Valafind” in “Tool to run”<br>
-   <img src="step-07.png" width="320" alt="step 7: 👁 watched, choose “Restart Valafind” in “Tool to run”">
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, choose “Restart Valafind” in “Tool to run”">
 
-8. before: type “with the system language Arabic” into “How it starts: as normal, without the m…”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: type “with the system language Arabic” into “How it starts: as normal, without the m…”">
+8. after: click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. before: click “Run tool”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: click “Run tool”">
+9. after: type “with the system language Arabic” into “How it starts: as normal, without the m…”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “with the system language Arabic” into “How it starts: as normal, without the m…”">
 
 10. 👁 watched, 1 s after click “Run tool”<br>
-   <img src="step-10.png" width="320" alt="step 10: 👁 watched, 1 s after click “Run tool”">
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1 s after click “Run tool”">
 
 11. 👁 watched, 2 s after click “Run tool”<br>
-   <img src="step-11.png" width="320" alt="step 11: 👁 watched, 2 s after click “Run tool”">
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2 s after click “Run tool”">
 
 12. 👁 watched, 3 s after click “Run tool”<br>
-   <img src="step-12.png" width="320" alt="step 12: 👁 watched, 3 s after click “Run tool”">
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 3 s after click “Run tool”">
 
 13. 👁 watched, 4 s after click “Run tool”<br>
-   <img src="step-13.png" width="320" alt="step 13: 👁 watched, 4 s after click “Run tool”">
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 4 s after click “Run tool”">
 
 14. 👁 watched, 5 s after click “Run tool”<br>
-   <img src="step-14.png" width="320" alt="step 14: 👁 watched, 5 s after click “Run tool”">
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 5 s after click “Run tool”">
 
 15. 👁 watched, click “Tray icon”<br>
-   <img src="step-15.png" width="320" alt="step 15: 👁 watched, click “Tray icon”">
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, click “Tray icon”">
 
-16. before: wait 1.5 s<br>
-   <img src="step-16.png" width="320" alt="step 16: before: wait 1.5 s">
+16. after: click “Run tool”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Run tool”">
 
-17. before: wait 1.5 s<br>
-   <img src="step-17.png" width="320" alt="step 17: before: wait 1.5 s">
+17. after: wait 1.5 s<br>
+   <img src="step-17.png" width="512" alt="step 17: after: wait 1.5 s">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 1.5 s
 
-<img src="final.png" width="480" alt="Arabic reads from right to left: the final screen">
+<img src="final.png" width="512" alt="Arabic reads from right to left: the final screen">

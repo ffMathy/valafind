@@ -27,41 +27,41 @@ Then the presentation is listed with a passage that ends in its notes
 
 **Steps** (11)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: choose “Make a document” in “Tool to run”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: choose “Make a document” in “Tool to run”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “pptx” into “Format: docx, xlsx, pptx, odt, epub, rt…”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “pptx” into “Format: docx, xlsx, pptx, odt, epub, rt…”">
+2. after: choose “Make a document” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “Make a document” in “Tool to run”">
 
-3. before: type “Documents/Quarterly review 7Q4K.pptx” into “Path in the home folder”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: type “Documents/Quarterly review 7Q4K.pptx” into “Path in the home folder”">
+3. after: type “pptx” into “Format: docx, xlsx, pptx, odt, epub, rt…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “pptx” into “Format: docx, xlsx, pptx, odt, epub, rt…”">
 
-4. before: type “Quarterly review|Agenda|Remind everyone…” into “Paragraphs, separated by |”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “Quarterly review|Agenda|Remind everyone…” into “Paragraphs, separated by |”">
+4. after: type “Documents/Quarterly review 7Q4K.pptx” into “Path in the home folder”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “Documents/Quarterly review 7Q4K.pptx” into “Path in the home folder”">
 
-5. before: click “Run tool”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: click “Run tool”">
+5. after: type “Quarterly review|Agenda|Remind everyone…” into “Paragraphs, separated by |”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Quarterly review|Agenda|Remind everyone…” into “Paragraphs, separated by |”">
 
-6. before: wait 1.5 s<br>
-   <img src="step-06.png" width="320" alt="step 6: before: wait 1.5 s">
+6. after: click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. before: choose “Show a file of the home folder” in “Tool to run”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: choose “Show a file of the home folder” in “Tool to run”">
+7. after: wait 1.5 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
 
-8. before: type “Documents/Quarterly review 7Q4K.pptx” into “Path in the home folder, such as .confi…”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: type “Documents/Quarterly review 7Q4K.pptx” into “Path in the home folder, such as .confi…”">
+8. after: choose “Show a file of the home folder” in “Tool to run”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: choose “Show a file of the home folder” in “Tool to run”">
 
-9. before: click “Run tool”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: click “Run tool”">
+9. after: type “Documents/Quarterly review 7Q4K.pptx” into “Path in the home folder, such as .confi…”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “Documents/Quarterly review 7Q4K.pptx” into “Path in the home folder, such as .confi…”">
 
-10. before: wait 1.5 s<br>
-   <img src="step-10.png" width="320" alt="step 10: before: wait 1.5 s">
+10. after: click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
 
-11. before: wait 2 s<br>
-   <img src="step-11.png" width="320" alt="step 11: before: wait 2 s">
+11. after: wait 1.5 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 1.5 s">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 2 s
 
-<img src="final.png" width="480" alt="a PowerPoint presentation is found by its slides and speaker notes: the final screen">
+<img src="final.png" width="512" alt="a PowerPoint presentation is found by its slides and speaker notes: the final screen">

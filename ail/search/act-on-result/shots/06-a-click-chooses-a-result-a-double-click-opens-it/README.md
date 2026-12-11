@@ -31,71 +31,71 @@ Then it is opened and the launcher closes
 
 **Steps** (21)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “The lease for the flat on Elm Street, w…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “The lease for the flat on Elm Street, w…” into “Contents”">
+2. after: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “The lease for the flat on Elm Street, w…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “The lease for the flat on Elm Street, w…” into “Contents”">
 
-4. before: type “Documents/lease-renewal.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “Documents/lease-renewal.txt” into “Path in the home folder, such as Docume…”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: type “Renewal of the flat lease on Elm Street…” into “Contents”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “Renewal of the flat lease on Elm Street…” into “Contents”">
+5. after: type “Documents/lease-renewal.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/lease-renewal.txt” into “Path in the home folder, such as Docume…”">
 
-6. before: click “Run tool”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: click “Run tool”">
+6. after: type “Renewal of the flat lease on Elm Street…” into “Contents”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Renewal of the flat lease on Elm Street…” into “Contents”">
 
-7. before: type “Documents/deposit-refund.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: type “Documents/deposit-refund.txt” into “Path in the home folder, such as Docume…”">
+7. after: click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. before: type “Refund of the deposit for the flat on E…” into “Contents”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: type “Refund of the deposit for the flat on E…” into “Contents”">
+8. after: type “Documents/deposit-refund.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “Documents/deposit-refund.txt” into “Path in the home folder, such as Docume…”">
 
-9. before: click “Run tool”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: click “Run tool”">
+9. after: type “Refund of the deposit for the flat on E…” into “Contents”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “Refund of the deposit for the flat on E…” into “Contents”">
 
-10. before: wait 1.5 s<br>
-   <img src="step-10.png" width="320" alt="step 10: before: wait 1.5 s">
+10. after: click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
 
-11. before: wait 2 s<br>
-   <img src="step-11.png" width="320" alt="step 11: before: wait 2 s">
+11. after: wait 1.5 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 1.5 s">
 
-12. before: click “deposit-refund.txt”<br>
-   <img src="step-12.png" width="320" alt="step 12: before: click “deposit-refund.txt”">
+12. after: wait 2 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 2 s">
 
-13. before: click “Refund of the deposit for the flat on E…”<br>
-   <img src="step-13.png" width="320" alt="step 13: before: click “Refund of the deposit for the flat on E…”">
+13. after: click “deposit-refund.txt”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “deposit-refund.txt”">
 
-14. before: click “Double-click the next click”<br>
-   <img src="step-14.png" width="320" alt="step 14: before: click “Double-click the next click”">
+14. after: click “Refund of the deposit for the flat on E…”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Refund of the deposit for the flat on E…”">
 
-15. before: click “Refund of the deposit for the flat on E…”<br>
-   <img src="step-15.png" width="320" alt="step 15: before: click “Refund of the deposit for the flat on E…”">
+15. after: click “Double-click the next click”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Double-click the next click”">
 
 16. 👁 watched, 0.5 s after click “Refund of the deposit for the flat on E…”<br>
-   <img src="step-16.png" width="320" alt="step 16: 👁 watched, 0.5 s after click “Refund of the deposit for the flat on E…”">
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 0.5 s after click “Refund of the deposit for the flat on E…”">
 
 17. 👁 watched, 1 s after click “Refund of the deposit for the flat on E…”<br>
-   <img src="step-17.png" width="320" alt="step 17: 👁 watched, 1 s after click “Refund of the deposit for the flat on E…”">
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1 s after click “Refund of the deposit for the flat on E…”">
 
 18. 👁 watched, 1.5 s after click “Refund of the deposit for the flat on E…”<br>
-   <img src="step-18.png" width="320" alt="step 18: 👁 watched, 1.5 s after click “Refund of the deposit for the flat on E…”">
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 1.5 s after click “Refund of the deposit for the flat on E…”">
 
 19. 👁 watched, 2 s after click “Refund of the deposit for the flat on E…”<br>
-   <img src="step-19.png" width="320" alt="step 19: 👁 watched, 2 s after click “Refund of the deposit for the flat on E…”">
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 2 s after click “Refund of the deposit for the flat on E…”">
 
 20. 👁 watched, 2.5 s after click “Refund of the deposit for the flat on E…”<br>
-   <img src="step-20.png" width="320" alt="step 20: 👁 watched, 2.5 s after click “Refund of the deposit for the flat on E…”">
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 2.5 s after click “Refund of the deposit for the flat on E…”">
 
 21. 👁 watched, 3 s after click “Refund of the deposit for the flat on E…”<br>
-   <img src="step-21.png" width="320" alt="step 21: 👁 watched, 3 s after click “Refund of the deposit for the flat on E…”">
+   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 3 s after click “Refund of the deposit for the flat on E…”">
 
-**The screen it ended on**
+**The screen it ended on**, after: click “Refund of the deposit for the flat on E…”
 
-<img src="final.png" width="480" alt="a click chooses a result, a double click opens it: the final screen">
+<img src="final.png" width="512" alt="a click chooses a result, a double click opens it: the final screen">

@@ -20,29 +20,29 @@ Then a window titled "Valafind" appears, and what the user types next goes into 
 
 **Steps** (7)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: press Escape on “Search files by meaning”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: press Escape on “Search files by meaning”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+2. after: press Escape on “Search files by meaning”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: press Escape on “Search files by meaning”">
 
-3. before: click “Tap”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Tap”">
+3. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
 
-4. before: wait 1.5 s<br>
-   <img src="step-04.png" width="320" alt="step 4: before: wait 1.5 s">
+4. after: click “Tap”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Tap”">
 
-5. before: type “l” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “l” into “Keys to hold, such as ctrl+v”">
+5. after: wait 1.5 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
 
-6. before: click “Tap”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: click “Tap”">
+6. after: type “l” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “l” into “Keys to hold, such as ctrl+v”">
 
-7. before: wait 1 s<br>
-   <img src="step-07.png" width="320" alt="step 7: before: wait 1 s">
+7. after: click “Tap”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Tap”">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 1 s
 
-<img src="final.png" width="480" alt="Ctrl+Alt+Space opens the launcher, ready to type into: the final screen">
+<img src="final.png" width="512" alt="Ctrl+Alt+Space opens the launcher, ready to type into: the final screen">

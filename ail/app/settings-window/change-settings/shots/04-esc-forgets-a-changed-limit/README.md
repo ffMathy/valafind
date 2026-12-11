@@ -19,53 +19,53 @@ And when the settings open again, Maximum CPU reads 30%
 
 **Steps** (15)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: click “Index status and preferences”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: click “Index status and preferences”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: click “Maximum CPU percent”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: click “Maximum CPU percent”">
+2. after: click “Index status and preferences”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click “Index status and preferences”">
 
-3. before: press ArrowRight on “Maximum CPU percent”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: press ArrowRight on “Maximum CPU percent”">
+3. after: click “Maximum CPU percent”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Maximum CPU percent”">
 
-4. before: press ArrowLeft on “Maximum CPU percent”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: press ArrowLeft on “Maximum CPU percent”">
+4. after: press ArrowRight on “Maximum CPU percent”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: press ArrowRight on “Maximum CPU percent”">
 
-5. before: press ArrowLeft on “Maximum CPU percent”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: press ArrowLeft on “Maximum CPU percent”">
+5. after: press ArrowLeft on “Maximum CPU percent”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: press ArrowLeft on “Maximum CPU percent”">
 
-6. before: press Escape on “Maximum CPU percent”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: press Escape on “Maximum CPU percent”">
+6. after: press ArrowLeft on “Maximum CPU percent”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: press ArrowLeft on “Maximum CPU percent”">
 
-7. before: wait 1 s<br>
-   <img src="step-07.png" width="320" alt="step 7: before: wait 1 s">
+7. after: press Escape on “Maximum CPU percent”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: press Escape on “Maximum CPU percent”">
 
-8. before: wait 1.5 s<br>
-   <img src="step-08.png" width="320" alt="step 8: before: wait 1.5 s">
+8. after: wait 1 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 1 s">
 
-9. before: press ArrowRight on “Maximum CPU percent”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: press ArrowRight on “Maximum CPU percent”">
+9. after: wait 1.5 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 1.5 s">
 
-10. before: press ArrowRight on “Maximum CPU percent”<br>
-   <img src="step-10.png" width="320" alt="step 10: before: press ArrowRight on “Maximum CPU percent”">
+10. after: press ArrowRight on “Maximum CPU percent”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: press ArrowRight on “Maximum CPU percent”">
 
-11. before: press Escape on “Maximum CPU percent”<br>
-   <img src="step-11.png" width="320" alt="step 11: before: press Escape on “Maximum CPU percent”">
+11. after: press ArrowRight on “Maximum CPU percent”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: press ArrowRight on “Maximum CPU percent”">
 
-12. before: wait 1.5 s<br>
-   <img src="step-12.png" width="320" alt="step 12: before: wait 1.5 s">
+12. after: press Escape on “Maximum CPU percent”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: press Escape on “Maximum CPU percent”">
 
-13. before: wait 1 s<br>
-   <img src="step-13.png" width="320" alt="step 13: before: wait 1 s">
+13. after: wait 1.5 s<br>
+   <img src="step-13.png" width="512" alt="step 13: after: wait 1.5 s">
 
-14. before: click “Index status and preferences”<br>
-   <img src="step-14.png" width="320" alt="step 14: before: click “Index status and preferences”">
+14. after: wait 1 s<br>
+   <img src="step-14.png" width="512" alt="step 14: after: wait 1 s">
 
-15. before: wait 1.5 s<br>
-   <img src="step-15.png" width="320" alt="step 15: before: wait 1.5 s">
+15. after: click “Index status and preferences”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Index status and preferences”">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 1.5 s
 
-<img src="final.png" width="480" alt="Esc forgets a changed limit: the final screen">
+<img src="final.png" width="512" alt="Esc forgets a changed limit: the final screen">

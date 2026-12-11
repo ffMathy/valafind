@@ -25,53 +25,53 @@ Then searching for "volcano eruption" lists "after-<id>.txt" and no longer "befo
 
 **Steps** (15)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Field notes on the volcano eruption: la…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Field notes on the volcano eruption: la…” into “Contents”">
+2. after: type “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder, such as Docume…”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “Field notes on the volcano eruption: la…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Field notes on the volcano eruption: la…” into “Contents”">
 
-4. before: type “volcano eruption” into “Search files by meaning”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “volcano eruption” into “Search files by meaning”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: wait 5 s<br>
-   <img src="step-05.png" width="320" alt="step 5: before: wait 5 s">
+5. after: type “volcano eruption” into “Search files by meaning”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “volcano eruption” into “Search files by meaning”">
 
-6. before: type “” into “Search files by meaning”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “” into “Search files by meaning”">
+6. after: wait 5 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 5 s">
 
-7. before: press Backspace on “Search files by meaning”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: press Backspace on “Search files by meaning”">
+7. after: type “” into “Search files by meaning”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “” into “Search files by meaning”">
 
-8. before: press Delete on “Search files by meaning”<br>
-   <img src="step-08.png" width="320" alt="step 8: before: press Delete on “Search files by meaning”">
+8. after: press Backspace on “Search files by meaning”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: press Backspace on “Search files by meaning”">
 
-9. before: choose “Rename a file” in “Tool to run”<br>
-   <img src="step-09.png" width="320" alt="step 9: before: choose “Rename a file” in “Tool to run”">
+9. after: press Delete on “Search files by meaning”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: press Delete on “Search files by meaning”">
 
-10. before: type “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder”<br>
-   <img src="step-10.png" width="320" alt="step 10: before: type “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder”">
+10. after: choose “Rename a file” in “Tool to run”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: choose “Rename a file” in “Tool to run”">
 
-11. before: type “Inbox/r7k2/after-r7k2.txt” into “New path in the home folder”<br>
-   <img src="step-11.png" width="320" alt="step 11: before: type “Inbox/r7k2/after-r7k2.txt” into “New path in the home folder”">
+11. after: type “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder”">
 
-12. before: click “Run tool”<br>
-   <img src="step-12.png" width="320" alt="step 12: before: click “Run tool”">
+12. after: type “Inbox/r7k2/after-r7k2.txt” into “New path in the home folder”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: type “Inbox/r7k2/after-r7k2.txt” into “New path in the home folder”">
 
-13. before: wait 2 s<br>
-   <img src="step-13.png" width="320" alt="step 13: before: wait 2 s">
+13. after: click “Run tool”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Run tool”">
 
-14. before: type “volcano eruption” into “Search files by meaning”<br>
-   <img src="step-14.png" width="320" alt="step 14: before: type “volcano eruption” into “Search files by meaning”">
+14. after: wait 2 s<br>
+   <img src="step-14.png" width="512" alt="step 14: after: wait 2 s">
 
-15. before: wait 3 s<br>
-   <img src="step-15.png" width="320" alt="step 15: before: wait 3 s">
+15. after: type “volcano eruption” into “Search files by meaning”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: type “volcano eruption” into “Search files by meaning”">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 3 s
 
-<img src="final.png" width="480" alt="a renamed file is found under its new name only: the final screen">
+<img src="final.png" width="512" alt="a renamed file is found under its new name only: the final screen">

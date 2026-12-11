@@ -29,110 +29,110 @@ Then the pane is back, showing the chosen result
 
 **Steps** (34)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Documents/travel-budget.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/travel-budget.txt” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Travel budget for the summer trip: flig…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Travel budget for the summer trip: flig…” into “Contents”">
+2. after: type “Documents/travel-budget.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/travel-budget.txt” into “Path in the home folder, such as Docume…”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “Travel budget for the summer trip: flig…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Travel budget for the summer trip: flig…” into “Contents”">
 
-4. before: type “travel budget” into “Search files by meaning”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “travel budget” into “Search files by meaning”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: wait 3 s<br>
-   <img src="step-05.png" width="320" alt="step 5: before: wait 3 s">
+5. after: type “travel budget” into “Search files by meaning”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “travel budget” into “Search files by meaning”">
 
-6. before: wait 1.5 s<br>
-   <img src="step-06.png" width="320" alt="step 6: before: wait 1.5 s">
+6. after: wait 3 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 3 s">
 
-7. before: press Tab on “Search files by meaning”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: press Tab on “Search files by meaning”">
+7. after: wait 1.5 s<br>
+   <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
 
 8. 👁 watched, 0.5 s after press Tab on “Search files by meaning”<br>
-   <img src="step-08.png" width="320" alt="step 8: 👁 watched, 0.5 s after press Tab on “Search files by meaning”">
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.5 s after press Tab on “Search files by meaning”">
 
 9. 👁 watched, 1.1 s after press Tab on “Search files by meaning”<br>
-   <img src="step-09.png" width="320" alt="step 9: 👁 watched, 1.1 s after press Tab on “Search files by meaning”">
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after press Tab on “Search files by meaning”">
 
 10. 👁 watched, 1.5 s after press Tab on “Search files by meaning”<br>
-   <img src="step-10.png" width="320" alt="step 10: 👁 watched, 1.5 s after press Tab on “Search files by meaning”">
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.5 s after press Tab on “Search files by meaning”">
 
 11. 👁 watched, choose “Save a long text file” in “Tool to run”<br>
-   <img src="step-11.png" width="320" alt="step 11: 👁 watched, choose “Save a long text file” in “Tool to run”">
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, choose “Save a long text file” in “Tool to run”">
 
-12. before: type “Documents/travel-plan.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-12.png" width="320" alt="step 12: before: type “Documents/travel-plan.txt” into “Path in the home folder, such as Docume…”">
+12. after: press Tab on “Search files by meaning”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: press Tab on “Search files by meaning”">
 
-13. before: type “2000” into “Characters of filler before the ending,…”<br>
-   <img src="step-13.png" width="320" alt="step 13: before: type “2000” into “Characters of filler before the ending,…”">
+13. after: type “Documents/travel-plan.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “Documents/travel-plan.txt” into “Path in the home folder, such as Docume…”">
 
-14. before: type “Travel budget for the summer trip: flig…” into “The ending, a sentence”<br>
-   <img src="step-14.png" width="320" alt="step 14: before: type “Travel budget for the summer trip: flig…” into “The ending, a sentence”">
+14. after: type “2000” into “Characters of filler before the ending,…”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “2000” into “Characters of filler before the ending,…”">
 
-15. before: click “Run tool”<br>
-   <img src="step-15.png" width="320" alt="step 15: before: click “Run tool”">
+15. after: type “Travel budget for the summer trip: flig…” into “The ending, a sentence”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: type “Travel budget for the summer trip: flig…” into “The ending, a sentence”">
 
-16. before: wait 2 s<br>
-   <img src="step-16.png" width="320" alt="step 16: before: wait 2 s">
+16. after: click “Run tool”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Run tool”">
 
-17. before: type “travel budget summer trip” into “Search files by meaning”<br>
-   <img src="step-17.png" width="320" alt="step 17: before: type “travel budget summer trip” into “Search files by meaning”">
+17. after: wait 2 s<br>
+   <img src="step-17.png" width="512" alt="step 17: after: wait 2 s">
 
-18. before: wait 2.5 s<br>
-   <img src="step-18.png" width="320" alt="step 18: before: wait 2.5 s">
+18. after: type “travel budget summer trip” into “Search files by meaning”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: type “travel budget summer trip” into “Search files by meaning”">
 
-19. before: wait 4 s<br>
-   <img src="step-19.png" width="320" alt="step 19: before: wait 4 s">
+19. after: wait 2.5 s<br>
+   <img src="step-19.png" width="512" alt="step 19: after: wait 2.5 s">
 
-20. before: wait 5 s<br>
-   <img src="step-20.png" width="320" alt="step 20: before: wait 5 s">
+20. after: wait 4 s<br>
+   <img src="step-20.png" width="512" alt="step 20: after: wait 4 s">
 
-21. before: wait 8 s<br>
-   <img src="step-21.png" width="320" alt="step 21: before: wait 8 s">
+21. after: wait 5 s<br>
+   <img src="step-21.png" width="512" alt="step 21: after: wait 5 s">
 
-22. before: press Tab on “Search files by meaning”<br>
-   <img src="step-22.png" width="320" alt="step 22: before: press Tab on “Search files by meaning”">
+22. after: wait 8 s<br>
+   <img src="step-22.png" width="512" alt="step 22: after: wait 8 s">
 
 23. 👁 watched, 0.5 s after press Tab on “Search files by meaning”<br>
-   <img src="step-23.png" width="320" alt="step 23: 👁 watched, 0.5 s after press Tab on “Search files by meaning”">
+   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 0.5 s after press Tab on “Search files by meaning”">
 
 24. 👁 watched, 1 s after press Tab on “Search files by meaning”<br>
-   <img src="step-24.png" width="320" alt="step 24: 👁 watched, 1 s after press Tab on “Search files by meaning”">
+   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 1 s after press Tab on “Search files by meaning”">
 
 25. 👁 watched, press Tab on “Search files by meaning”<br>
-   <img src="step-25.png" width="320" alt="step 25: 👁 watched, press Tab on “Search files by meaning”">
+   <img src="step-25.png" width="512" alt="step 25: 👁 watched, press Tab on “Search files by meaning”">
 
 26. 👁 watched, 0.5 s after press Tab on “Search files by meaning”<br>
-   <img src="step-26.png" width="320" alt="step 26: 👁 watched, 0.5 s after press Tab on “Search files by meaning”">
+   <img src="step-26.png" width="512" alt="step 26: 👁 watched, 0.5 s after press Tab on “Search files by meaning”">
 
 27. 👁 watched, 1 s after press Tab on “Search files by meaning”<br>
-   <img src="step-27.png" width="320" alt="step 27: 👁 watched, 1 s after press Tab on “Search files by meaning”">
+   <img src="step-27.png" width="512" alt="step 27: 👁 watched, 1 s after press Tab on “Search files by meaning”">
 
 28. 👁 watched, wait 10 s<br>
-   <img src="step-28.png" width="320" alt="step 28: 👁 watched, wait 10 s">
+   <img src="step-28.png" width="512" alt="step 28: 👁 watched, wait 10 s">
 
-29. before: choose “Restart Valafind” in “Tool to run”<br>
-   <img src="step-29.png" width="320" alt="step 29: before: choose “Restart Valafind” in “Tool to run”">
+29. after: press Tab on “Search files by meaning”<br>
+   <img src="step-29.png" width="512" alt="step 29: after: press Tab on “Search files by meaning”">
 
-30. before: click “Run tool”<br>
-   <img src="step-30.png" width="320" alt="step 30: before: click “Run tool”">
+30. after: choose “Restart Valafind” in “Tool to run”<br>
+   <img src="step-30.png" width="512" alt="step 30: after: choose “Restart Valafind” in “Tool to run”">
 
-31. before: wait 4 s<br>
-   <img src="step-31.png" width="320" alt="step 31: before: wait 4 s">
+31. after: click “Run tool”<br>
+   <img src="step-31.png" width="512" alt="step 31: after: click “Run tool”">
 
-32. before: click “Tray icon”<br>
-   <img src="step-32.png" width="320" alt="step 32: before: click “Tray icon”">
+32. after: wait 4 s<br>
+   <img src="step-32.png" width="512" alt="step 32: after: wait 4 s">
 
-33. before: wait 3 s<br>
-   <img src="step-33.png" width="320" alt="step 33: before: wait 3 s">
+33. after: click “Tray icon”<br>
+   <img src="step-33.png" width="512" alt="step 33: after: click “Tray icon”">
 
-34. before: type “travel budget summer trip” into “Search files by meaning”<br>
-   <img src="step-34.png" width="320" alt="step 34: before: type “travel budget summer trip” into “Search files by meaning”">
+34. after: wait 3 s<br>
+   <img src="step-34.png" width="512" alt="step 34: after: wait 3 s">
 
-**The screen it ended on**
+**The screen it ended on**, after: type “travel budget summer trip” into “Search files by meaning”
 
-<img src="final.png" width="480" alt="Tab hides the details pane and shows it again: the final screen">
+<img src="final.png" width="512" alt="Tab hides the details pane and shows it again: the final screen">

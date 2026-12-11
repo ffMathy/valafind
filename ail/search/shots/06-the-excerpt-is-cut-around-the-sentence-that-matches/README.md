@@ -24,23 +24,23 @@ Then its excerpt starts with "…Sentence number 8" and goes on to the pineapple
 
 **Steps** (5)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: type “Documents/farm.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: type “Documents/farm.txt” into “Path in the home folder, such as Docume…”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Sentence number 1 talks about the weath…” into “Contents”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Sentence number 1 talks about the weath…” into “Contents”">
+2. after: type “Documents/farm.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/farm.txt” into “Path in the home folder, such as Docume…”">
 
-3. before: click “Run tool”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: click “Run tool”">
+3. after: type “Sentence number 1 talks about the weath…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Sentence number 1 talks about the weath…” into “Contents”">
 
-4. before: type “pineapple” into “Search files by meaning”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: type “pineapple” into “Search files by meaning”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. before: wait 3 s<br>
-   <img src="step-05.png" width="320" alt="step 5: before: wait 3 s">
+5. after: type “pineapple” into “Search files by meaning”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “pineapple” into “Search files by meaning”">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 3 s
 
-<img src="final.png" width="480" alt="the excerpt is cut around the sentence that matches: the final screen">
+<img src="final.png" width="512" alt="the excerpt is cut around the sentence that matches: the final screen">

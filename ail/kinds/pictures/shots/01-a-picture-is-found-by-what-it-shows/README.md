@@ -29,47 +29,47 @@ Then the blue square is listed above the red circle
 
 **Steps** (13)
 
-_Each screen is the app just before the agent's action, or what it showed while the agent watched._
+_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
-1. before: choose “Save a picture” in “Tool to run”<br>
-   <img src="step-01.png" width="320" alt="step 1: before: choose “Save a picture” in “Tool to run”">
+1. at the start<br>
+   <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. before: type “Pictures/qx7.png” into “Path in the home folder, such as Pictur…”<br>
-   <img src="step-02.png" width="320" alt="step 2: before: type “Pictures/qx7.png” into “Path in the home folder, such as Pictur…”">
+2. after: choose “Save a picture” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “Save a picture” in “Tool to run”">
 
-3. before: type “a red circle” into “What it shows: a red circle, a blue squ…”<br>
-   <img src="step-03.png" width="320" alt="step 3: before: type “a red circle” into “What it shows: a red circle, a blue squ…”">
+3. after: type “Pictures/qx7.png” into “Path in the home folder, such as Pictur…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Pictures/qx7.png” into “Path in the home folder, such as Pictur…”">
 
-4. before: click “Run tool”<br>
-   <img src="step-04.png" width="320" alt="step 4: before: click “Run tool”">
+4. after: type “a red circle” into “What it shows: a red circle, a blue squ…”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “a red circle” into “What it shows: a red circle, a blue squ…”">
 
-5. before: type “Pictures/zk2.png” into “Path in the home folder, such as Pictur…”<br>
-   <img src="step-05.png" width="320" alt="step 5: before: type “Pictures/zk2.png” into “Path in the home folder, such as Pictur…”">
+5. after: click “Run tool”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. before: type “a blue square” into “What it shows: a red circle, a blue squ…”<br>
-   <img src="step-06.png" width="320" alt="step 6: before: type “a blue square” into “What it shows: a red circle, a blue squ…”">
+6. after: type “Pictures/zk2.png” into “Path in the home folder, such as Pictur…”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Pictures/zk2.png” into “Path in the home folder, such as Pictur…”">
 
-7. before: click “Run tool”<br>
-   <img src="step-07.png" width="320" alt="step 7: before: click “Run tool”">
+7. after: type “a blue square” into “What it shows: a red circle, a blue squ…”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “a blue square” into “What it shows: a red circle, a blue squ…”">
 
-8. before: wait 2 s<br>
-   <img src="step-08.png" width="320" alt="step 8: before: wait 2 s">
+8. after: click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. before: wait 3 s<br>
-   <img src="step-09.png" width="320" alt="step 9: before: wait 3 s">
+9. after: wait 2 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 2 s">
 
-10. before: wait 5 s<br>
-   <img src="step-10.png" width="320" alt="step 10: before: wait 5 s">
+10. after: wait 3 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 3 s">
 
-11. before: wait 2 s<br>
-   <img src="step-11.png" width="320" alt="step 11: before: wait 2 s">
+11. after: wait 5 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 5 s">
 
-12. before: type “a blue square” into “Search files by meaning”<br>
-   <img src="step-12.png" width="320" alt="step 12: before: type “a blue square” into “Search files by meaning”">
+12. after: wait 2 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 2 s">
 
-13. before: wait 2 s<br>
-   <img src="step-13.png" width="320" alt="step 13: before: wait 2 s">
+13. after: type “a blue square” into “Search files by meaning”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “a blue square” into “Search files by meaning”">
 
-**The screen it ended on**
+**The screen it ended on**, after: wait 2 s
 
-<img src="final.png" width="480" alt="a picture is found by what it shows: the final screen">
+<img src="final.png" width="512" alt="a picture is found by what it shows: the final screen">

@@ -23,4 +23,4 @@ The agent took no action: it judged the screen the app opened on.
 
 **The screen it ended on**
 
-<img src="final.png" width="480" alt="the model is noticed without a restart: the final screen">
+<img src="final.png" width="646" alt="the model is noticed without a restart: the final screen">
