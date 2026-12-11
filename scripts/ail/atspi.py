@@ -13,7 +13,7 @@ import pyatspi
 # Elements whose name is only the class of the control that draws them (Avalonia names an unnamed one after its type).
 TYPE_NAME = re.compile(r"^[A-Z][A-Za-z0-9]*$")
 # A list item bound to a view model without a name of its own is named after the model's type: Shapeshifter.Desktop.ViewModels.X.
-DOTTED_TYPE = re.compile(r"^[A-Za-z_][\w`]*(\.[A-Za-z_][\w`]*)+(\[.*\])?$")
+DOTTED_TYPE = re.compile(r"^[A-Z][\w`]*(\.[A-Z][\w`]*){2,}(\[.*\])?$")  # three capitalised parts or more: "lease_alpha.txt" is a name
 CONTROL_TYPES = {"TextBox", "TextBlock", "SelectableTextBlock", "Button", "ToggleButton", "RepeatButton", "CheckBox",
                  "RadioButton", "ComboBox", "ComboBoxItem", "ListBox", "ListBoxItem", "ItemsControl", "ContentControl",
                  "ContentPresenter", "Image", "Border", "Grid", "StackPanel", "DockPanel", "Panel", "Canvas", "Viewbox",
@@ -87,7 +87,8 @@ def tree():
             entry = {"role": role, "name": "" if name in CONTROL_TYPES or DOTTED_TYPE.match(name) or (role in STRUCTURE and TYPE_NAME.match(name)) else name,
                      "x": x, "y": y, "w": w, "h": h, "app": app, "depth": depth, "win": win,
                      "states": [s for k, s in STATES.items() if states.contains(k)]}
-            if role in ("text", "entry", "password text", "paragraph", "terminal", "document text", "editbar"):
+            # A label whose words are runs (a file name with the question's words in bold) has no name, only text.
+            if role in ("text", "entry", "password text", "paragraph", "terminal", "document text", "editbar") or (role == "label" and not entry["name"]):
                 entry["text"] = text_of(acc)
             if role in ("slider", "spin button", "progress bar", "scroll bar"):
                 entry["value"] = value_of(acc)
