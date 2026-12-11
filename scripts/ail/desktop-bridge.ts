@@ -319,7 +319,9 @@ const json = (v: unknown, status = 200) => new Response(JSON.stringify(v), { sta
 
 async function serve(req: Request): Promise<Response> {
   const url = new URL(req.url);
-  if (url.pathname === "/ready") return slots.some((s) => s.state === "ready") ? new Response("ready") : new Response("starting", { status: 503 });
+  // Ready once every desktop is: AIL starts a check for each at once, and a page kept waiting for a desktop still
+  // starting gives up after 30 s. A desktop whose app failed to start is reset when claimed, so it does not hold this up.
+  if (url.pathname === "/ready") return slots.every((s) => s.state === "ready" || s.state === "failed") && slots.some((s) => s.state === "ready") ? new Response("ready") : new Response("starting", { status: 503 });
   if (url.pathname === "/favicon.ico") return new Response(null, { status: 204 });
   let slot = slotOf(req);
   if (req.method === "GET" && !url.pathname.startsWith("/api/")) {

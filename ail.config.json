@@ -8,7 +8,8 @@
       "cwd": ".",
       "ready": "http://127.0.0.1:4791/ready",
       "url": "http://127.0.0.1:4791/",
-      "timeout": 900
+      "timeout": 900,
+      "actions": 60
     }
   }
 }

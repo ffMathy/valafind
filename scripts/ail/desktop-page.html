@@ -183,6 +183,11 @@ function render(elements) {
       el.setAttribute("role", ROLES[e.role] ?? "group");
       // The panel's notification area names no icon: on these desktops the only one is the app's.
       if (!e.name && e.app === "xfce4-panel" && ROLES[e.role] === "button") e.name = "Tray icon";
+      // Only what is on the screen is listed: a scroll bar says what its window has out of view, to scroll to.
+      if (!e.name && e.role === "scroll bar" && e.value && e.value.max > e.value.min) {
+        const more = [e.value.now > e.value.min && "more above", e.value.now < e.value.max && "more below"].filter(Boolean);
+        if (more.length) e.name = `Scroll bar: ${more.join(" and ")} (scroll with the wheel over the window to see it)`;
+      }
       if (e.name) el.setAttribute("aria-label", e.name);
       if (e.value && e.role === "progress bar") el.setAttribute("aria-valuenow", e.value.now);
     }
