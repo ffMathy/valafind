@@ -146,7 +146,8 @@
       "spec": "07bf90d9899dfc33378a2d26b1f01dcba6b89b4e7a756ac2c07e78af76800dc6",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "0b0c3f4614b95027951e85e153ad03f0d6fb061a2cf8104e8edff6c17d577cf7"
     },
     "FileDiscovery": {
       "hash": "07f47dc79f307b4a8c4aaa8ad44cdf1606da36ee8d0443aedddd1723affaa916",
@@ -298,7 +299,8 @@
       "spec": "5c66b2c77b86a549438ba9bc3a4121358aca4972e37408aec98cb0027d7aed2b",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "f58ad3feedccf4e083d55c3cf2453437f987bc68978a9c2cbdb94c145f489449"
     },
     "MailStores": {
       "hash": "efd3abdb75d8354cfb54418f75dedcf0e2d76c7cce8d6f12c6bdc4f5511ae845",
@@ -483,14 +485,16 @@
       "spec": "b1b5a71eb99aca31fc0d1b4cdcf732218789130ce7a97d299afd8b373452019c",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "f066331aed676ee34e827993e764dd9239586f5663e97a9341dc9ece1f9e1729"
     },
     "SearchRules": {
       "hash": "ba051bd80c273280063189d3abf07c38257e8bb23e7ea14e771e3d021ddf8403",
       "spec": "87034e5f0fd1f1afcaf142bfdfd7d65031d4dd93002e176e0f28ff0657fdd2ce",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "4df3d866e1cb6be26ea34dacb0986c3e762c81a9b2c34e3af602c42e62199e5e"
     },
     "SelfInstall": {
       "hash": "8b13931d07864dcbde10765ff5e8d1ae9fdb82a804bc68bcbef31468ef0cd8c9",
@@ -638,7 +642,8 @@
       "spec": "fbe683bd86153522b437941a42b6126821d373d09ef12a5fbc7e01dde4d1cd0d",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "64813cf88fc992694e2cc195570160f247d8aed03602236c4d91169008641740"
     },
     "VectorSearch": {
       "hash": "60666dc0b28008cd42ecb3110493cf0b8e466e089394ddde096d043871707041",
@@ -683,7 +688,8 @@
       "spec": "53d32b01bee5f7e11fc073484a7ddc70e4088fb996b21e7c50c033faa9592c8c",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "aa8f69fa20657c9e1af0b4a60c5ddac0333c35d80e23e03604f60342b9873b2e"
     }
   },
   "glue": {},
