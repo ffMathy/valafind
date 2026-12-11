@@ -33,7 +33,7 @@ public static class FileKinds
         [".org"] = FileKind.Text, [".tex"] = FileKind.Text, [".log"] = FileKind.Text, [".html"] = FileKind.Text,
         [".htm"] = FileKind.Text, [".xml"] = FileKind.Text, [".json"] = FileKind.Text, [".yaml"] = FileKind.Text,
         [".yml"] = FileKind.Text, [".toml"] = FileKind.Text, [".ini"] = FileKind.Text,
-        [".eml"] = FileKind.Mail, [".msg"] = FileKind.Mail, [".mbox"] = FileKind.Mail, [".emlx"] = FileKind.Mail,
+        [".eml"] = FileKind.Mail, [".msg"] = FileKind.Mail, [".mbox"] = FileKind.Mail, [".emlx"] = FileKind.Mail, [".pst"] = FileKind.Mail, [".ost"] = FileKind.Mail,
         [".olk15MsgSource"] = FileKind.Mail,
         [".ipynb"] = FileKind.Notebook,
         [".cs"] = FileKind.Code, [".fs"] = FileKind.Code, [".vb"] = FileKind.Code, [".py"] = FileKind.Code,

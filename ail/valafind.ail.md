@@ -29,7 +29,7 @@ target
   path.flow    src/Valafind.App/Ail/{dir}/{name}.cs
   path.view    src/Valafind.App/Ail/{dir}/{name}.axaml
   path.system  src/Valafind.App/Ail/Program.cs
-  generated    src/Valafind.Core/Ail/**, src/Valafind.App/Ail/**
+  generated    src/Valafind.Core/Ail/**, src/Valafind.App/Ail/**, tests/Valafind.Core.Tests/Ail/**, tests/Valafind.App.Tests/Ail/**
   tests        xUnit v3 on Microsoft.Testing.Platform; end-to-end checks are bun tests that drive the desktop with xdotool and read it with tesseract
   checks.path  tests/Valafind.Core.Tests/Ail/{dir}/{name}Tests.cs
   checks.run   dotnet test --project tests/Valafind.Core.Tests -- --filter-class "Valafind.Core.Tests.Ail.{name}Tests"
@@ -131,7 +131,7 @@ node Valafind : system   level: product
     15. A downloaded release installs itself for the user without administrator rights, starts at login and updates itself.   refined-by: SelfInstall, AutoUpdate
     16. A build without the model shows the command that installs it, and notices the model without a restart.   refined-by: ModelSetup
     17. It speaks 21 languages, and has a launcher design for Windows, Mac and Linux.   refined-by: Languages, UiFlavours
-    18. E-mail in Apple Mail, Outlook for Mac, Thunderbird, Evolution and KMail is found by what it says, without saving it first.   refined-by: MailApps
+    18. E-mail in classic Outlook (Windows), Apple Mail, Outlook for Mac, Thunderbird, Evolution and KMail is found by what it says, without saving it first.   refined-by: MailApps
   entry     SearchFiles
   children  SearchFiles, Indexing, KindsOfFiles, ModelAndIndex, AppShell
   sources

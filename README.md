@@ -161,13 +161,15 @@ The desktop recognizes the app through the desktop entry the installer writes.
 - **Text:** text, Markdown, code, HTML/JSON/XML/YAML, PDF, Word/Excel/PowerPoint, OpenDocument, EPUB, RTF, e-mail
   (`.eml`, `.mbox`) and Jupyter notebooks, embedded by their text. Each document contributes up to its first ~32,000
   characters.
-- **Your mail apps:** the mail that **Apple Mail** and **Outlook for Mac** (the classic one) keep on a Mac,
+- **Your mail apps:** the mail that classic **Outlook** keeps on Windows (its `.ost`/`.pst` data files, and any
+  `.pst` archive in your folders), **Apple Mail** and **Outlook for Mac** (the classic one) keep on a Mac,
   **Thunderbird** keeps on Windows, macOS and Linux, and **Evolution** and **KMail** keep on Linux is found by what it
-  says, without exporting anything. Each Apple Mail, Outlook for Mac, Evolution and KMail message is a result of its
-  own; a Thunderbird folder (Inbox, Sent, …) is one result, read from its newest messages. On a Mac, give Valafind
-  *Full Disk Access* in System Settings → Privacy & Security for this. Not yet: classic Outlook's `.pst`/`.ost`
-  files on Windows. Not planned: the new Outlook (Windows and Mac) keeps no readable copy of your mail on the computer,
-  and Valafind won't sign in to Microsoft to fetch it.
+  says, without exporting anything. Each Outlook, Apple Mail, Outlook for Mac, Evolution and KMail message is a result
+  of its own (opening an Outlook message opens it as an e-mail file); a Thunderbird folder (Inbox, Sent, …) is one
+  result, read from its newest messages. Outlook holds its data files while it runs, so new Outlook mail is picked up
+  once Outlook is closed. On a Mac, give Valafind *Full Disk Access* in System Settings → Privacy & Security for this.
+  Not planned: the new Outlook (Windows and Mac) keeps no readable copy of your mail on the computer, and Valafind
+  won't sign in to Microsoft to fetch it.
 - **Pictures** (PNG, JPEG, GIF, BMP, WebP; HEIC/HEIF and TIFF on macOS): what they show, including text in them.
 - **Audio** (WAV everywhere; MP3, AAC/M4A, FLAC, … through the system's codecs): what is said or heard, as up to four
   30-second clips, spread over the file when it is longer than two minutes.

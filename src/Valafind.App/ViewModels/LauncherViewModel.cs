@@ -482,7 +482,7 @@ public sealed partial class LauncherViewModel : ObservableObject, IDisposable
     private async Task CopyPath()
     {
         if (CurrentOrFirst() is { } item && Actions is not null)
-            await Actions.CopyTextAsync(item.Path).ConfigureAwait(true);
+            await Actions.CopyTextAsync(Valafind.Core.Indexing.MailItemPath.DataFileOf(item.Path) ?? item.Path).ConfigureAwait(true);
     }
 
     [RelayCommand]

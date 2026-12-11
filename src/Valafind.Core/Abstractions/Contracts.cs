@@ -160,7 +160,10 @@ public sealed record FileFingerprint(long Size, DateTimeOffset ModifiedUtc);
 
 /// <param name="ContentPending">The file was online-only (a cloud placeholder) and could not be downloaded, so it is
 /// indexed by name only; its content is indexed once it can be read.</param>
-public sealed record FileEntry(string Path, long Size, DateTimeOffset ModifiedUtc, FileKind Kind, IndexPhase Phase, bool ContentPending = false);
+/// <param name="Title">What results show instead of the file name, for an entry that is not a file of its own (the
+/// subject of a message inside an Outlook data file); null for files.</param>
+public sealed record FileEntry(string Path, long Size, DateTimeOffset ModifiedUtc, FileKind Kind, IndexPhase Phase, bool ContentPending = false,
+    string? Title = null);
 
 public sealed record ChunkRecord(int Index, int Start, int Length, string Text, float[] Vector);
 
@@ -170,8 +173,9 @@ public sealed record SearchFilter(IReadOnlySet<FileKind>? Kinds = null, DateTime
 }
 
 /// <summary>A raw vector hit, aggregated per file (best chunk wins).</summary>
+/// <param name="Title">The entry's title when it has one (<see cref="FileEntry.Title"/>).</param>
 public sealed record StoreHit(string Path, FileKind Kind, long Size, DateTimeOffset ModifiedUtc,
-    float Score, int ChunkIndex, string ChunkText);
+    float Score, int ChunkIndex, string ChunkText, string? Title = null);
 
 public sealed record IndexStats(long Files, long Chunks, long FilesByPhaseFrequent, long FilesByPhaseAll);
 

@@ -24,6 +24,10 @@
     <PackageVersion Include="PdfPig" Version="0.1.16" />
     <PackageVersion Include="DocumentFormat.OpenXml" Version="3.5.1" />
     <PackageVersion Include="MimeKit" Version="5.0.0" />
+    <!-- Outlook .pst/.ost files (Ms-PL). Its System.Security.Cryptography.Pkcs 6.0.1 has a known vulnerability, so a
+         fixed version is referenced directly. -->
+    <PackageVersion Include="XstReader.Api" Version="1.0.6" />
+    <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="10.0.15" />
     <!-- Storage / infra -->
     <PackageVersion Include="Microsoft.Data.Sqlite" Version="10.0.15" />
     <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="10.0.15" />

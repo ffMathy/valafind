@@ -5,6 +5,7 @@ using Avalonia.Platform;
 using SkiaSharp;
 using Valafind.Core.Abstractions;
 using Valafind.Core.Extraction;
+using Valafind.Core.Indexing;
 
 namespace Valafind.App.Services;
 
@@ -108,6 +109,8 @@ public sealed class FilePreviewService : IFilePreviewService, IDisposable
     {
         if (kind is FileKind.Audio or FileKind.Video or FileKind.Archive)
             return FilePreview.None;
+        if (MailItemPath.DataFileOf(path) is { } dataFile)
+            return await LoadMessagePreviewAsync(path, dataFile, cancellationToken).ConfigureAwait(false);
         var key = CacheKey(path);
         if (key is null)
             return FilePreview.None;
@@ -129,6 +132,31 @@ public sealed class FilePreviewService : IFilePreviewService, IDisposable
             preview = text.Length == 0 ? FilePreview.None : new FilePreview(null, text, IsMonospace(path, kind));
         }
 
+        _previews.Add(key, preview);
+        return preview;
+    }
+
+    /// <summary>The text of a message inside an Outlook data file, read from the file (nothing while Outlook has it open).</summary>
+    private async Task<FilePreview> LoadMessagePreviewAsync(string path, string dataFile, CancellationToken cancellationToken)
+    {
+        if (CacheKey(dataFile) is not { } fileKey)
+            return FilePreview.None;
+        var key = fileKey + "|" + path;
+        if (_previews.TryGet(key, out var cached))
+            return cached;
+        var text = await Task.Run(() =>
+        {
+            try
+            {
+                return OutlookDataFile.ReadItem(path, (file, message) => file.ReadText(message, MaxPreviewChars * 2), cancellationToken);
+            }
+            catch (Exception e) when (e is IOException or InvalidDataException or UnauthorizedAccessException)
+            {
+                return null;
+            }
+        }, cancellationToken).ConfigureAwait(false);
+        var excerpt = text is null ? string.Empty : Excerpt(text);
+        var preview = excerpt.Length == 0 ? FilePreview.None : new FilePreview(null, excerpt, false);
         _previews.Add(key, preview);
         return preview;
     }

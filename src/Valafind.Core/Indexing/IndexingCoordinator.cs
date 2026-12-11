@@ -876,7 +876,10 @@ public sealed partial class IndexingCoordinator : IIndexingService
                 rootAvailable[root] = available = IsRootAvailable(root);
             if (!available)
                 return false;
-            return !File.Exists(path) || _discovery.IsExcluded(path);
+            // A message inside an Outlook data file stays as long as the data file does; the data file's own pass removes
+            // messages that left it.
+            var onDisk = MailItemPath.DataFileOf(path) ?? path;
+            return !File.Exists(onDisk) || _discovery.IsExcluded(onDisk);
         }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException or ArgumentException)
         {
@@ -1367,7 +1370,10 @@ public sealed partial class IndexingCoordinator : IIndexingService
             var info = new FileInfo(path);
             if (!info.Exists)
             {
-                TryStore(() => _store.RemoveFile(path), "remove");
+                if (OutlookDataFile.IsDataFile(path))
+                    RemovePath(path); // and its messages
+                else
+                    TryStore(() => _store.RemoveFile(path), "remove");
                 return null;
             }
             size = info.Length;
@@ -1457,6 +1463,10 @@ public sealed partial class IndexingCoordinator : IIndexingService
     private bool Index(PreparedFile file, IndexPhase phase, bool contentPending, CancellationToken cancellationToken)
     {
         var (path, size, modified, fingerprint, _) = file;
+        // An Outlook data file: each message is its own entry. The file's own entry (by name) is written after them, so
+        // until every message is in, the file counts as changed and the next pass carries on where this one stopped.
+        if (!contentPending && OutlookDataFile.IsDataFile(path) && !IndexMessages(path, phase, cancellationToken))
+            return false;
         ExtractedText? extracted;
         if (contentPending)
         {
@@ -1492,12 +1502,22 @@ public sealed partial class IndexingCoordinator : IIndexingService
             return false;
         }
 
+        var media = !contentPending && kind is FileKind.Image or FileKind.Audio or FileKind.Video && (extracted is null || string.IsNullOrWhiteSpace(extracted.Text));
+        return EmbedAndStore(new FileEntry(path, size, modified, kind, phase, contentPending), extracted?.Text, Path.GetFileName(path), NameOnlyText(path), media, cancellationToken);
+    }
+
+    /// <summary>Chunks and embeds <paramref name="text"/> (or, when there is none, <paramref name="nameText"/>), adds the
+    /// content vectors of a picture, audio or video when <paramref name="media"/>, and stores the result as
+    /// <paramref name="entry"/>. False when the model failed or the store refused the write.</summary>
+    private bool EmbedAndStore(FileEntry entry, string? text, string title, string nameText, bool media, CancellationToken cancellationToken)
+    {
+        var path = entry.Path;
         IReadOnlyList<TextChunk> chunks = [];
-        if (extracted is not null && !string.IsNullOrWhiteSpace(extracted.Text))
+        if (!string.IsNullOrWhiteSpace(text))
         {
             try
             {
-                chunks = _chunker.Chunk(extracted.Text);
+                chunks = _chunker.Chunk(text);
             }
             catch (Exception e) when (e is not OperationCanceledException)
             {
@@ -1506,12 +1526,11 @@ public sealed partial class IndexingCoordinator : IIndexingService
             }
         }
 
-        var title = Path.GetFileName(path);
         List<DocumentText> documents;
         if (chunks.Count == 0)
         {
             chunks = [new TextChunk(0, 0, 0, string.Empty)];
-            documents = [new DocumentText(title, NameOnlyText(path))];
+            documents = [new DocumentText(title, nameText)];
         }
         else
         {
@@ -1539,13 +1558,13 @@ public sealed partial class IndexingCoordinator : IIndexingService
             records.Add(new ChunkRecord(chunks[i].Index, chunks[i].Start, chunks[i].Length, chunks[i].Text, vectors[i]));
 
         // Pictures, audio and video: vectors of their content next to the name vector.
-        if (!contentPending && kind is FileKind.Image or FileKind.Audio or FileKind.Video && (extracted is null || string.IsNullOrWhiteSpace(extracted.Text)))
+        if (media)
         {
-            foreach (var media in EmbedMedia(path, kind, cancellationToken))
-                records.Add(media with { Index = records.Count });
+            foreach (var record in EmbedMedia(path, entry.Kind, cancellationToken))
+                records.Add(record with { Index = records.Count });
         }
 
-        return TryStore(() => _store.UpsertFile(new FileEntry(path, size, modified, kind, phase, contentPending), records), "write");
+        return TryStore(() => _store.UpsertFile(entry, records), "write");
     }
 
     /// <summary>Same size and same mtime. A difference below 2 s is tolerated only when one side has whole-second

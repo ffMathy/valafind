@@ -12,8 +12,8 @@ node MailAndNotebooks : flow   level: experience
       body: the plain text when it has one, otherwise its web-page body as text. Attachments are not read.
     A mailbox gives its messages one after another, up to 500 messages or the 32,000 characters.
     Outlook's .msg files are found by their name only.
-    The mail that Apple Mail, Outlook for Mac, Thunderbird, Evolution and KMail keep on the computer is found the same
-      way, without saving it as a file first (see mail apps).
+    The mail that classic Outlook, Apple Mail, Outlook for Mac, Thunderbird, Evolution and KMail keep on the computer
+      is found the same way, without saving it as a file first (see mail apps).
     A notebook gives the text of its Markdown, code and raw cells in order, a blank line apart; what the cells
       printed or drew is left out.
     Scenario: an e-mail is found by its subject and body
