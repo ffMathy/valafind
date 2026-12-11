@@ -20,7 +20,8 @@
       "spec": "08c4c7f86a63bd50a93b9b8b23cb29dfe9c3adc42a94df386e6fb6d0a057ee58",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "970f5be22d63777593c47b22469733ca5094311303f8be063141046ae16ea5c6"
     },
     "Audio": {
       "hash": "ba511d620c7d7339c97bfe6771f59e5f4ef78bb1bb8e90ee4d8f3dd2c84cf6b7",
