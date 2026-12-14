@@ -7,37 +7,37 @@
       "file": "01-the-meters-mark-the-targets-of-the-defau/final.png",
       "doc": "01-the-meters-mark-the-targets-of-the-defau/README.md",
       "ok": true,
-      "why": "Settings showed the starting limits of 30 % CPU and 25 % disk. After saving 300 notes, the launcher showed the index panel indexing in the background. Pointing at the CPU meter showed the tooltip \"Target 27%\". Pointing at the Disk meter shows the tooltip \"Target 22%\".",
+      "why": "Settings showed the starting limits of 30 % CPU and 25 % disk. With 300 new notes being indexed (\"Indexing in the background\", Phase 2 \"18 of 20 · indexing\"), the launcher showed the index panel. Pointing at the CPU meter showed a tooltip reading \"Target 27%\". Pointing at the Disk meter now shows a tooltip reading \"Target 22%\".",
       "data": [
         "chose “Save many text files” in “Tool to run”",
-        "typed “Pacing” into “Folder in the home folder, such as Notes”",
+        "typed “PaceNotes” into “Folder in the home folder, such as Notes”",
         "typed “300” into “How many, such as 200”",
         "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-        "300 new text notes saved in the home folder's \"Pacing\" folder to start indexing"
+        "300 new text files saved in ~/PaceNotes to start indexing"
       ],
       "steps": [
         {
-          "action": "click “Index status and preferences”",
+          "action": "choose “Save many text files” in “Tool to run”",
           "file": "01-the-meters-mark-the-targets-of-the-defau/step-01.png"
         },
         {
-          "action": "click “Cancel”",
+          "action": "type “PaceNotes” into “Folder in the home folder, such as Notes”",
           "file": "01-the-meters-mark-the-targets-of-the-defau/step-02.png"
         },
         {
-          "action": "choose “Save many text files” in “Tool to run”",
+          "action": "type “300” into “How many, such as 200”",
           "file": "01-the-meters-mark-the-targets-of-the-defau/step-03.png"
         },
         {
-          "action": "type “Pacing” into “Folder in the home folder, such as Notes”",
+          "action": "click “Run tool”",
           "file": "01-the-meters-mark-the-targets-of-the-defau/step-04.png"
         },
         {
-          "action": "type “300” into “How many, such as 200”",
+          "action": "click “Index status and preferences”",
           "file": "01-the-meters-mark-the-targets-of-the-defau/step-05.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "click “Cancel”",
           "file": "01-the-meters-mark-the-targets-of-the-defau/step-06.png"
         },
         {
@@ -55,25 +55,6 @@
         {
           "action": "hover over “Disk”",
           "file": "01-the-meters-mark-the-targets-of-the-defau/step-10.png"
-        },
-        {
-          "action": "hover over “Disk”",
-          "file": "01-the-meters-mark-the-targets-of-the-defau/step-11.png"
-        },
-        {
-          "action": "0.6 s after hover over “Disk”",
-          "file": "01-the-meters-mark-the-targets-of-the-defau/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after hover over “Disk”",
-          "file": "01-the-meters-mark-the-targets-of-the-defau/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after hover over “Disk”",
-          "file": "01-the-meters-mark-the-targets-of-the-defau/step-14.png",
-          "watched": true
         }
       ]
     },
@@ -83,25 +64,26 @@
       "file": "02-a-higher-processor-limit-moves-the-cpu-t/final.png",
       "doc": "02-a-higher-processor-limit-moves-the-cpu-t/README.md",
       "ok": true,
-      "why": "The index panel shows indexing under way (Phase 2, Documents 19 of 21, \"Indexing now\"). Pointing at the CPU progress bar shows a tooltip reading \"Target 45%\". That is the target for a 50 % limit (50 minus 5). Note: in Settings, \"Maximum CPU\" reached 50 % after three right-arrow presses, not four. One press seemed to move it 10 % (the screen and the accessibility tree disagreed about its value between presses), so the slider's 5 %-per-press step may be worth checking.",
+      "why": "After saving Maximum CPU at 50 % and saving 300 notes, I pointed at the progress bar \"CPU\" in the index panel while it read \"Indexing in the background\" (Documents: Indexing now, 19 of 20). A tooltip reads \"Target 45%\".",
       "data": [
         "chose “Save many text files” in “Tool to run”",
         "typed “PacingNotes” into “Folder in the home folder, such as Notes”",
         "typed “300” into “How many, such as 200”",
-        "Settings: Maximum CPU saved at 50 % (was 30 %)",
-        "300 new notes saved in ~/PacingNotes"
+        "typed “alt+space” into “Keys to hold, such as ctrl+v”",
+        "Maximum CPU in Settings raised from 30 % to 50 % (four right-arrow presses) and saved",
+        "300 text notes saved in ~/PacingNotes"
       ],
       "steps": [
         {
-          "action": "click “Index status and preferences”",
+          "action": "click “Main menu”",
           "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-01.png"
         },
         {
-          "action": "click “Index status and preferences”",
+          "action": "click “Preferences”",
           "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-02.png"
         },
         {
-          "action": "press ArrowRight on “Maximum CPU”",
+          "action": "press ArrowRight on “Maximum CPU percent”",
           "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-03.png"
         },
         {
@@ -113,32 +95,40 @@
           "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-05.png"
         },
         {
-          "action": "click “Save”",
+          "action": "press ArrowRight on “Maximum CPU percent”",
           "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-06.png"
         },
         {
-          "action": "choose “Save many text files” in “Tool to run”",
+          "action": "click “Save”",
           "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-07.png"
         },
         {
-          "action": "type “PacingNotes” into “Folder in the home folder, such as Notes”",
+          "action": "choose “Save many text files” in “Tool to run”",
           "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-08.png"
         },
         {
-          "action": "type “300” into “How many, such as 200”",
+          "action": "type “PacingNotes” into “Folder in the home folder, such as Notes”",
           "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-09.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “300” into “How many, such as 200”",
           "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-10.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "click “Run tool”",
           "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-11.png"
         },
         {
-          "action": "hover over “CPU”",
+          "action": "type “alt+space” into “Keys to hold, such as ctrl+v”",
           "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-12.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-13.png"
+        },
+        {
+          "action": "hover over “CPU”",
+          "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-14.png"
         }
       ]
     },
@@ -148,12 +138,12 @@
       "file": "03-pausing-from-the-launcher-s-menu-holds-n/final.png",
       "doc": "03-pausing-from-the-launcher-s-menu-holds-n/README.md",
       "ok": true,
-      "why": "While paused the banner read \"Indexing paused — … of your files are searchable\" with a \"Resume\" button, and the index panel's state read \"Paused by you\". I then saved ~/Paused/q7k2/held-q7k2.txt about an apple orchard. Searching \"apple orchard\" for 30 s did not list held-q7k2.txt. After I pressed Resume and cleared the search box, the footer read \"Up to date\". Searching \"apple orchard\" now lists held-q7k2.txt (1 result, match 0.77, ~/Paused/q7k2).",
+      "why": "After \"Pause indexing\" the banner read \"Indexing paused — … of your files are searchable\" with a \"Resume\" button, and the index panel's state read \"Paused by you\". Paused/k7q2/held-k7q2.txt was saved, and searching \"apple orchard\" for 30 s showed 0 results. After Resume, clearing the search box and the footer reading \"Up to date\", the search \"apple orchard\" lists held-k7q2.txt (1 result, 0.78).",
       "data": [
-        "typed “Paused/q7k2/held-q7k2.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Notes from our apple orchard: the rows …” into “Contents”",
+        "typed “Paused/k7q2/held-k7q2.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Notes from our orchard: forty apple tre…” into “Contents”",
         "typed “apple orchard” into “Search files by meaning”",
-        "a text file ~/Paused/q7k2/held-q7k2.txt about an apple orchard, saved while indexing was paused"
+        "a text file ~/Paused/k7q2/held-k7q2.txt about an orchard of forty apple trees, saved while indexing was paused"
       ],
       "steps": [
         {
@@ -165,11 +155,11 @@
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-02.png"
         },
         {
-          "action": "type “Paused/q7k2/held-q7k2.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Paused/k7q2/held-k7q2.txt” into “Path in the home folder, such as Docume…”",
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-03.png"
         },
         {
-          "action": "type “Notes from our apple orchard: the rows …” into “Contents”",
+          "action": "type “Notes from our orchard: forty apple tre…” into “Contents”",
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-04.png"
         },
         {
@@ -181,19 +171,19 @@
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-06.png"
         },
         {
-          "action": "wait 30 s",
+          "action": "wait 15 s, not the 30 s asked for: a wait is at most 15 s, so a longer one takes several",
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-07.png"
         },
         {
-          "action": "click “Resume”",
+          "action": "wait 15 s",
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-08.png"
         },
         {
-          "action": "type “” into “Search files by meaning”",
+          "action": "click “Resume”",
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-09.png"
         },
         {
-          "action": "press Control+a on “Search files by meaning”",
+          "action": "type “” into “Search files by meaning”",
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-10.png"
         },
         {
@@ -201,15 +191,15 @@
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-11.png"
         },
         {
-          "action": "press Backspace on “Search files by meaning”",
+          "action": "press Control+a on “Search files by meaning”",
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-12.png"
         },
         {
-          "action": "type “apple orchard” into “Search files by meaning”",
+          "action": "press Backspace on “Search files by meaning”",
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-13.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "type “apple orchard” into “Search files by meaning”",
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-14.png"
         }
       ]

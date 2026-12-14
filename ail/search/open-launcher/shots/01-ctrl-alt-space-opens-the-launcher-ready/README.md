@@ -1,6 +1,6 @@
 # OpenLauncher · Ctrl+Alt+Space opens the launcher, ready to type into
 
-✅ **Holds.** After Esc closed the launcher, tapping Ctrl+Alt+Space made a window titled "Valafind" appear. Tapping "l" right after put "l" into its "Search files by meaning" box, which shows "l".
+✅ **Holds.** After Esc closed the launcher, tapping Ctrl+Alt+Space brought up the window "Window: Valafind". The next key typed, "l", appears in its "Search files by meaning" box, which shows "l", without the box being clicked.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,39 +15,31 @@ Then a window titled "Valafind" appears, and what the user types next goes into 
 
 **Test data**
 
+- typed “escape” into “Keys to hold, such as ctrl+v”
 - typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
 - typed “l” into “Keys to hold, such as ctrl+v”
 
-**Steps** (9)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: press Escape on “Search files by meaning”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: press Escape on “Search files by meaning”">
+2. after: type “escape” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “escape” into “Keys to hold, such as ctrl+v”">
 
-3. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+3. after: click “Tap”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Tap”">
 
-4. 👁 watched, 0.6 s after click “Tap”<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 0.6 s after click “Tap”">
+4. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
 
-5. 👁 watched, 1.2 s after click “Tap”<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1.2 s after click “Tap”">
+5. after: click “Tap”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Tap”">
 
-6. 👁 watched, 1.6 s after click “Tap”<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.6 s after click “Tap”">
-
-7. 👁 watched, 2.1 s after click “Tap”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.1 s after click “Tap”">
-
-8. after: click “Tap”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “Tap”">
-
-9. after: type “l” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “l” into “Keys to hold, such as ctrl+v”">
+6. after: type “l” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “l” into “Keys to hold, such as ctrl+v”">
 
 **The screen it ended on**, after: click “Tap”
 

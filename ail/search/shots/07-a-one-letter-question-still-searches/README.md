@@ -1,6 +1,6 @@
 # SearchFiles · a one-letter question still searches
 
-✅ **Holds.** After typing "a" the launcher lists 3 results under "Best matches by meaning" ("3 results · 922 ms"), each with a score: recipe.txt 0.67, garden.txt 0.67, notes.txt 0.66. None of the excerpts or the "Why it matched" text has a light-blue highlight behind semibold words. The footer reads "Up to date".
+✅ **Holds.** Before typing, the footer read "Up to date". After typing "a", the launcher lists 2 results under "Best matches by meaning" ("2 results · 486 ms"): garden.txt scores 0.67 and lease.txt scores 0.62, each with its score bar. No word in the excerpts, "Why it matched" or the preview has a light-blue highlight or semibold text; all of it is plain.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,15 +17,12 @@ semibold text; the coloured edges of smoothed text are not one)
 **Test data**
 
 - typed “Documents/garden.txt” into “Path in the home folder, such as Docume…”
-- typed “The tomatoes in the garden need water e…” into “Contents”
-- typed “Documents/recipe.txt” into “Path in the home folder, such as Docume…”
-- typed “Bake the bread at two hundred degrees f…” into “Contents”
-- typed “Documents/notes.txt” into “Path in the home folder, such as Docume…”
-- typed “Call the plumber on Monday about the le…” into “Contents”
+- typed “Tomatoes need full sun and steady water…” into “Contents”
+- typed “Documents/lease.txt” into “Path in the home folder, such as Docume…”
+- typed “The tenant pays a deposit equal to thre…” into “Contents”
 - typed “a” into “Search files by meaning”
-- ~/Documents/garden.txt: "The tomatoes in the garden need water every morning in summer."
-- ~/Documents/recipe.txt: "Bake the bread at two hundred degrees for forty minutes, then let it cool."
-- ~/Documents/notes.txt: "Call the plumber on Monday about the leaking kitchen sink."
+- ~/Documents/garden.txt: "Tomatoes need full sun and steady watering through the summer."
+- ~/Documents/lease.txt: "The tenant pays a deposit equal to three months of rent, 36,000 kr in total."
 
 **Steps** (11)
 
@@ -37,33 +34,33 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “Documents/garden.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “Documents/garden.txt” into “Path in the home folder, such as Docume…”">
 
-3. after: type “The tomatoes in the garden need water e…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “The tomatoes in the garden need water e…” into “Contents”">
+3. after: type “Tomatoes need full sun and steady water…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Tomatoes need full sun and steady water…” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: type “Documents/recipe.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/recipe.txt” into “Path in the home folder, such as Docume…”">
+5. after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”">
 
-6. after: type “Bake the bread at two hundred degrees f…” into “Contents”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “Bake the bread at two hundred degrees f…” into “Contents”">
+6. after: type “The tenant pays a deposit equal to thre…” into “Contents”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “The tenant pays a deposit equal to thre…” into “Contents”">
 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: type “Documents/notes.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “Documents/notes.txt” into “Path in the home folder, such as Docume…”">
+8. after: wait 3 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 3 s">
 
-9. after: type “Call the plumber on Monday about the le…” into “Contents”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “Call the plumber on Monday about the le…” into “Contents”">
+9. 👁 watched, 1.1 s after type “a” into “Search files by meaning”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after type “a” into “Search files by meaning”">
 
-10. after: click “Run tool”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
+10. 👁 watched, 2.1 s after type “a” into “Search files by meaning”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.1 s after type “a” into “Search files by meaning”">
 
-11. after: wait 2 s<br>
-   <img src="step-11.png" width="512" alt="step 11: after: wait 2 s">
+11. 👁 watched, 3.1 s after type “a” into “Search files by meaning”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3.1 s after type “a” into “Search files by meaning”">
 
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: type “a” into “Search files by meaning”
 
 <img src="final.png" width="512" alt="a one-letter question still searches: the final screen">

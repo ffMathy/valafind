@@ -1,6 +1,6 @@
 # WhatGetsIndexed · hidden folders, installed packages and version control are skipped
 
-✅ **Holds.** After searching "blueberry pancakes recipe", the launcher lists only "kept-q7k2.txt" (~/Kitchen/q7k2, "1 result") with the footer "Up to date". "hidden-q7k2.txt", "package-q7k2.txt" and "git-q7k2.txt" are not listed.
+✅ **Holds.** Searching "blueberry pancakes recipe" shows "1 result": kept-q7k2.txt under ~/Kitchen/q7k2. hidden-q7k2.txt, package-q7k2.txt and git-q7k2.txt are not listed, and the footer reads "Up to date".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,9 +22,9 @@ Then none of the other three is listed
 - typed “node_modules/q7k2/package-q7k2.txt” into “Path in the home folder, such as Docume…”
 - typed “.git/q7k2/git-q7k2.txt” into “Path in the home folder, such as Docume…”
 - typed “blueberry pancakes recipe” into “Search files by meaning”
-- four copies of "a recipe for blueberry pancakes": ~/Kitchen/q7k2/kept-q7k2.txt, ~/.hidden-q7k2/hidden-q7k2.txt, ~/node_modules/q7k2/package-q7k2.txt, ~/.git/q7k2/git-q7k2.txt
+- the text "a recipe for blueberry pancakes" saved in the home folder as Kitchen/q7k2/kept-q7k2.txt, .hidden-q7k2/hidden-q7k2.txt, node_modules/q7k2/package-q7k2.txt and .git/q7k2/git-q7k2.txt
 
-**Steps** (11)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -58,9 +58,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: click “Run tool”<br>
    <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
 
-11. after: type “blueberry pancakes recipe” into “Search files by meaning”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: type “blueberry pancakes recipe” into “Search files by meaning”">
-
-**The screen it ended on**, after: wait 3 s
+**The screen it ended on**, after: type “blueberry pancakes recipe” into “Search files by meaning”
 
 <img src="final.png" width="512" alt="hidden folders, installed packages and version control are skipped: the final screen">

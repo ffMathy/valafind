@@ -7,26 +7,27 @@
       "file": "01-a-question-finds-files-of-every-kind-by/final.png",
       "doc": "01-a-question-finds-files-of-every-kind-by/README.md",
       "ok": true,
-      "why": "Searching \"looking after the vegetable garden\" listed item-a.txt (the note) first at 0.67, above item-c.wav (0.58) and item-b.png (0.54). Searching \"a red circle\" listed item-b.png (the picture) first at 0.76, above item-a.txt (0.65) and item-c.wav (0.59). Searching \"a weather forecast\" lists item-c.wav (the recording) first at 0.76, above item-a.txt (0.61) and item-b.png (0.59). The file names say nothing about what the files hold.",
+      "why": "Searching \"looking after the vegetable garden\" listed file_a.txt (the note, 0.66) above file_c.wav (0.58) and file_b.png (0.55). Searching \"a red circle\" listed file_b.png (the picture, 0.76) above file_a.txt (0.64) and file_c.wav (0.59). Searching \"a weather forecast\" now lists file_c.wav (the recording, 0.76) above file_a.txt (0.61) and file_b.png (0.60), with the index Up to date.",
       "data": [
-        "typed “Documents/item-a.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Documents/file_a.txt” into “Path in the home folder, such as Docume…”",
         "typed “Remember to water the tomato plants eve…” into “Contents”",
         "chose “Save a picture” in “Tool to run”",
-        "typed “Pictures/item-b.png” into “Path in the home folder, such as Pictur…”",
+        "typed “Pictures/file_b.png” into “Path in the home folder, such as Pictur…”",
         "typed “a red circle” into “What it shows: a red circle, a blue squ…”",
         "chose “Make a recording” in “Tool to run”",
-        "typed “Music/item-c.wav” into “Path in the home folder, such as Music/…”",
+        "typed “Music/file_c.wav” into “Path in the home folder, such as Music/…”",
         "typed “the forecast” into “What it holds: a steady tone, the forec…”",
         "typed “looking after the vegetable garden” into “Search files by meaning”",
+        "typed “looking after the vegetable garden ” into “Search files by meaning”",
         "typed “a red circle” into “Search files by meaning”",
         "typed “a weather forecast” into “Search files by meaning”",
-        "a note ~/Documents/item-a.txt saying \"Remember to water the tomato plants every morning before work.\"",
-        "a picture ~/Pictures/item-b.png of a red circle",
-        "a recording ~/Music/item-c.wav of a weather forecast read out"
+        "~/Documents/file_a.txt: a note saying \"Remember to water the tomato plants every morning before work.\"",
+        "~/Pictures/file_b.png: a picture of a red circle",
+        "~/Music/file_c.wav: a recording of a weather forecast read out"
       ],
       "steps": [
         {
-          "action": "type “Documents/item-a.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/file_a.txt” into “Path in the home folder, such as Docume…”",
           "file": "01-a-question-finds-files-of-every-kind-by/step-01.png"
         },
         {
@@ -42,7 +43,7 @@
           "file": "01-a-question-finds-files-of-every-kind-by/step-04.png"
         },
         {
-          "action": "type “Pictures/item-b.png” into “Path in the home folder, such as Pictur…”",
+          "action": "type “Pictures/file_b.png” into “Path in the home folder, such as Pictur…”",
           "file": "01-a-question-finds-files-of-every-kind-by/step-05.png"
         },
         {
@@ -58,7 +59,7 @@
           "file": "01-a-question-finds-files-of-every-kind-by/step-08.png"
         },
         {
-          "action": "type “Music/item-c.wav” into “Path in the home folder, such as Music/…”",
+          "action": "type “Music/file_c.wav” into “Path in the home folder, such as Music/…”",
           "file": "01-a-question-finds-files-of-every-kind-by/step-09.png"
         },
         {
@@ -70,15 +71,15 @@
           "file": "01-a-question-finds-files-of-every-kind-by/step-11.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "type “looking after the vegetable garden” into “Search files by meaning”",
           "file": "01-a-question-finds-files-of-every-kind-by/step-12.png"
         },
         {
-          "action": "type “looking after the vegetable garden” into “Search files by meaning”",
+          "action": "wait 5 s",
           "file": "01-a-question-finds-files-of-every-kind-by/step-13.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "type “looking after the vegetable garden ” into “Search files by meaning”",
           "file": "01-a-question-finds-files-of-every-kind-by/step-14.png"
         },
         {
@@ -86,16 +87,8 @@
           "file": "01-a-question-finds-files-of-every-kind-by/step-15.png"
         },
         {
-          "action": "wait 2 s",
-          "file": "01-a-question-finds-files-of-every-kind-by/step-16.png"
-        },
-        {
           "action": "type “a weather forecast” into “Search files by meaning”",
-          "file": "01-a-question-finds-files-of-every-kind-by/step-17.png"
-        },
-        {
-          "action": "wait 2 s",
-          "file": "01-a-question-finds-files-of-every-kind-by/step-18.png"
+          "file": "01-a-question-finds-files-of-every-kind-by/step-16.png"
         }
       ]
     }

@@ -1,6 +1,6 @@
 # SearchFiles · the excerpt is cut around the sentence that matches
 
-✅ **Holds.** Searching "pineapple" lists farm.txt (1 result · 24 ms). Its excerpt in the result row and under "Why it matched" reads "…Sentence number 8 talks about the weather in the north of the country and nothing else. The pineapple harvest failed in June because of the frost. Line 1 lists tractor parts for the workshop. Line 2 lists tractor parts for the workshop.…". So it starts with "…Sentence number 8" and goes on through the pineapple sentence to "Line 2 lists tractor parts".
+✅ **Holds.** The farm.txt excerpt (result row and "Why it matched") reads "…Sentence number 8 talks about the weather in the north of the country and nothing else. The pineapple harvest failed in June because of the frost. Line 1 lists tractor parts for the workshop. Line 2 lists tractor parts for the workshop.…". It starts with "…Sentence number 8" and goes on to the pineapple sentence and "Line 2 lists tractor parts".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,7 +20,7 @@ Then its excerpt starts with "…Sentence number 8" and goes on to the pineapple
 - typed “Documents/farm.txt” into “Path in the home folder, such as Docume…”
 - typed “Sentence number 1 talks about the weath…” into “Contents”
 - typed “pineapple” into “Search files by meaning”
-- ~/Documents/farm.txt: on one line, eight 'Sentence number N talks about the weather in the north of the country and nothing else.' sentences, then 'The pineapple harvest failed in June because of the frost.', then four 'Line N lists tractor parts for the workshop.' sentences
+- ~/Documents/farm.txt: eight 'Sentence number N talks about the weather…' sentences, the pineapple sentence, then four 'Line N lists tractor parts for the workshop.' sentences, all on one line
 
 **Steps** (7)
 
@@ -44,9 +44,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: wait 5 s<br>
    <img src="step-06.png" width="512" alt="step 6: after: wait 5 s">
 
-7. after: type “pineapple” into “Search files by meaning”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “pineapple” into “Search files by meaning”">
+7. after: type “” into “Search files by meaning”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “” into “Search files by meaning”">
 
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**, after: type “pineapple” into “Search files by meaning”
 
 <img src="final.png" width="512" alt="the excerpt is cut around the sentence that matches: the final screen">

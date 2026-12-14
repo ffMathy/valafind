@@ -1,6 +1,6 @@
 # NarrowResults · a kind chip keeps only files of that kind
 
-✅ **Holds.** After clicking "Code", the Code chip was shaded and only pears.py was listed (1 result); pears.txt was gone. After clicking "All", the All chip is shaded, the heading reads "2 results · 1 ms", and both pears.txt (~/Documents) and pears.py (~/Code) are listed again.
+✅ **Holds.** With "Code" chosen, the list showed only "pears.py" and not "pears.txt". After clicking "All", which is now highlighted, the list shows both pears.txt and pears.py again, and the heading reads "2 results · 1 ms".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,14 +18,15 @@ Then both are listed again
 **Test data**
 
 - typed “Documents/pears.txt” into “Path in the home folder, such as Docume…”
-- typed “Notes about pears: ripe pears are sweet…” into “Contents”
-- typed “Code/pears.py” into “Path in the home folder, such as Docume…”
-- typed “# Script about pears: sort ripe pears b…” into “Contents”
+- typed “Notes about pears: ripe pears are soft …” into “Contents”
+- typed “Documents/pears.py” into “Path in the home folder, such as Docume…”
+- typed “# Sort pears by ripeness
+def ripe_pears…” into “Contents”
 - typed “pears” into “Search files by meaning”
-- a note ~/Documents/pears.txt: "Notes about pears: ripe pears are sweet and juicy, best picked in late summer."
-- a script ~/Code/pears.py about sorting ripe pears by sweetness
+- ~/Documents/pears.txt: a note about pears (ripe pears soft near the stem, Conference pears keep in a cellar)
+- ~/Documents/pears.py: a Python script that sorts pears by ripeness
 
-**Steps** (11)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -35,33 +36,29 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “Documents/pears.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “Documents/pears.txt” into “Path in the home folder, such as Docume…”">
 
-3. after: type “Notes about pears: ripe pears are sweet…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Notes about pears: ripe pears are sweet…” into “Contents”">
+3. after: type “Notes about pears: ripe pears are soft …” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Notes about pears: ripe pears are soft …” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: type “Code/pears.py” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Code/pears.py” into “Path in the home folder, such as Docume…”">
+5. after: type “Documents/pears.py” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/pears.py” into “Path in the home folder, such as Docume…”">
 
-6. after: type “# Script about pears: sort ripe pears b…” into “Contents”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “# Script about pears: sort ripe pears b…” into “Contents”">
+6. after: type “# Sort pears by ripeness
+def ripe_pears…” into “Contents”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “# Sort pears by ripeness
+def ripe_pears…” into “Contents”">
 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: wait 1.5 s<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 1.5 s">
+8. after: type “pears” into “Search files by meaning”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “pears” into “Search files by meaning”">
 
-9. after: wait 1.5 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 1.5 s">
+9. after: click “Code”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Code”">
 
-10. after: click “Code”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Code”">
-
-11. after: click “All”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “All”">
-
-**The screen it ended on**, after: wait 1 s
+**The screen it ended on**, after: click “All”
 
 <img src="final.png" width="512" alt="a kind chip keeps only files of that kind: the final screen">

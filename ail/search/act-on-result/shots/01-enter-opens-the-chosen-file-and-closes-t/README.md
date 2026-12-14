@@ -1,6 +1,6 @@
 # ActOnResult · Enter opens the chosen file and closes the launcher
 
-✅ **Holds.** With the second result (lease-renewal.txt) chosen, pressing Enter opened it through the system: the desktop tools report "Opened by the app: /home/user/valafind/.ail/desktop/2/state/home/Documents/lease-renewal.txt". The launcher window then closed, and only the xfce4-panel window is left on the desktop.
+✅ **Holds.** After searching "deposit" and moving to the second result (lease-agreement.txt) with ArrowDown, pressing Enter closed the launcher: only the desktop and its panel remain. The desktop reports "Opened by the app: /home/user/valafind/.ail/desktop/1/state/home/Documents/lease-agreement.txt", so the second result's file was handed to the system's default opener.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,59 +15,72 @@ Then the second result's file is opened with the system's default app, and the l
 
 **Test data**
 
-- typed “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”
-- typed “Residential lease agreement. The tenant…” into “Contents”
-- typed “Documents/lease-renewal.txt” into “Path in the home folder, such as Docume…”
-- typed “the lease where we negotiated the depos…” into “Search files by meaning”
-- ~/Documents/lease-deposit.txt: a residential lease about the deposit
-- ~/Documents/lease-renewal.txt: a residential lease where the security deposit was negotiated down to one month's rent
-- a search for "the lease where we negotiated the deposit…" that listed both files, with lease-renewal.txt second
+- typed “lease deposit” into “Search files by meaning”
+- typed “Documents/lease-agreement.txt” into “Path in the home folder, such as Docume…”
+- typed “Lease agreement for the flat on Elm Str…” into “Contents”
+- typed “Documents/deposit-receipt.txt” into “Path in the home folder, such as Docume…”
+- typed “Receipt for the security deposit paid t…” into “Contents”
+- typed “deposit” into “Search files by meaning”
+- ~/Documents/lease-agreement.txt, a lease agreement for a flat on Elm Street
+- ~/Documents/deposit-receipt.txt, a receipt for the security deposit on the Elm Street flat
 
-**Steps** (14)
+**Steps** (18)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”">
+2. after: type “lease deposit” into “Search files by meaning”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “lease deposit” into “Search files by meaning”">
 
-3. after: type “Residential lease agreement. The tenant…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Residential lease agreement. The tenant…” into “Contents”">
+3. after: type “Documents/lease-agreement.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Documents/lease-agreement.txt” into “Path in the home folder, such as Docume…”">
 
-4. after: click “Run tool”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
+4. after: type “Lease agreement for the flat on Elm Str…” into “Contents”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “Lease agreement for the flat on Elm Str…” into “Contents”">
 
-5. after: type “Documents/lease-renewal.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/lease-renewal.txt” into “Path in the home folder, such as Docume…”">
+5. after: click “Run tool”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: click “Run tool”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
+6. after: type “Documents/deposit-receipt.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Documents/deposit-receipt.txt” into “Path in the home folder, such as Docume…”">
 
-7. after: wait 1.5 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 1.5 s">
+7. after: type “Receipt for the security deposit paid t…” into “Contents”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “Receipt for the security deposit paid t…” into “Contents”">
 
-8. after: type “the lease where we negotiated the depos…” into “Search files by meaning”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “the lease where we negotiated the depos…” into “Search files by meaning”">
+8. after: click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. after: wait 2 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 2 s">
+9. after: wait 5 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 5 s">
 
-10. after: click “lease-renewal.txt”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “lease-renewal.txt”">
+10. after: wait 10 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 10 s">
 
-11. 👁 watched, 1.1 s after press Enter on “Search files by meaning”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.1 s after press Enter on “Search files by meaning”">
+11. after: wait 15 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 15 s">
 
-12. 👁 watched, 2.1 s after press Enter on “Search files by meaning”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.1 s after press Enter on “Search files by meaning”">
+12. after: wait 15 s, not the 20 s asked for: a wait is at most 15 s, so a longer one takes several<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 15 s, not the 20 s asked for: a wait is at most 15 s, so a longer one takes several">
 
-13. 👁 watched, 3.1 s after press Enter on “Search files by meaning”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 3.1 s after press Enter on “Search files by meaning”">
+13. after: wait 15 s<br>
+   <img src="step-13.png" width="512" alt="step 13: after: wait 15 s">
 
-14. 👁 watched, 4.1 s after press Enter on “Search files by meaning”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 4.1 s after press Enter on “Search files by meaning”">
+14. after: type “deposit” into “Search files by meaning”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “deposit” into “Search files by meaning”">
+
+15. after: press ArrowDown on “Search files by meaning”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: press ArrowDown on “Search files by meaning”">
+
+16. 👁 watched, 1 s after press Enter on “Search files by meaning”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1 s after press Enter on “Search files by meaning”">
+
+17. 👁 watched, 2.1 s after press Enter on “Search files by meaning”<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 2.1 s after press Enter on “Search files by meaning”">
+
+18. 👁 watched, 3 s after press Enter on “Search files by meaning”<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 3 s after press Enter on “Search files by meaning”">
 
 **The screen it ended on**, after: press Enter on “Search files by meaning”
 

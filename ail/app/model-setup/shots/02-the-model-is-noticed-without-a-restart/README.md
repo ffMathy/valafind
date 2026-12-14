@@ -1,6 +1,6 @@
 # ModelSetup · the model is noticed without a restart
 
-✅ **Holds.** Before the install the launcher showed "EmbeddingGemma 2 model not installed". After the tool put the model into data/models/embeddinggemma-2 (without restarting Valafind), the launcher showed "Loading EmbeddingGemma 2…" at 4.6 s and "Search your files by meaning" in its place at 7.6 s, within about ten seconds.
+✅ **Holds.** The launcher first showed "EmbeddingGemma 2 model not installed". I ran the tool that installs the model into data/models/embeddinggemma-2 while Valafind runs; the tool's status confirms Valafind was not restarted. Within about 4.6 s the launcher showed "Loading EmbeddingGemma 2…". By 6.1 s it showed "Search your files by meaning" instead, and the current screen still shows it, well within ten seconds.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ Then within about ten seconds the launcher shows "Search your files by meaning" 
 - typed “without the model, as on its first start” into “How it starts: as normal, without the m…”
 - chose “Install the model while Valafind runs” in “Tool to run”
 - Valafind restarted without the model, as on its first start with an empty data folder
-- the EmbeddingGemma 2 model installed into data/models/embeddinggemma-2 of Valafind's data folder while it ran
+- the model then installed into data/models/embeddinggemma-2 while Valafind ran
 
 **Steps** (12)
 
@@ -43,8 +43,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: choose “Install the model while Valafind runs” in “Tool to run”<br>
    <img src="step-06.png" width="512" alt="step 6: after: choose “Install the model while Valafind runs” in “Tool to run”">
 
-7. 👁 watched, 1.6 s after click “Run tool”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.6 s after click “Run tool”">
+7. 👁 watched, 1.5 s after click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.5 s after click “Run tool”">
 
 8. 👁 watched, 3.1 s after click “Run tool”<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 3.1 s after click “Run tool”">
@@ -55,11 +55,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. 👁 watched, 6.1 s after click “Run tool”<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 6.1 s after click “Run tool”">
 
-11. 👁 watched, 7.6 s after click “Run tool”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 7.6 s after click “Run tool”">
+11. 👁 watched, 7.5 s after click “Run tool”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 7.5 s after click “Run tool”">
 
-12. 👁 watched, 9.1 s after click “Run tool”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 9.1 s after click “Run tool”">
+12. 👁 watched, 9 s after click “Run tool”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 9 s after click “Run tool”">
 
 **The screen it ended on**, after: click “Run tool”
 

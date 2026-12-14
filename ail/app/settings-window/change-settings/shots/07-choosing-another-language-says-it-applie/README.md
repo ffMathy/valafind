@@ -1,6 +1,6 @@
 # ChangeSettings · choosing another language says it applies at the next start
 
-✅ **Holds.** After choosing Deutsch, the Language combobox reads "Deutsch". Directly under the "Language" label the paragraph "Takes effect the next time Valafind starts." is shown, still in English.
+✅ **Holds.** After choosing "Deutsch" the Language combobox reads Deutsch. Under "Language" the hint "Takes effect the next time Valafind starts." appears, and it is still in English.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,7 +14,7 @@ Then "Takes effect the next time Valafind starts." appears under "Language", sti
 
 **Test data**
 
-- chose “Deutsch” in “Language”
+- nothing typed or made beyond what the steps below show
 
 **Steps** (4)
 

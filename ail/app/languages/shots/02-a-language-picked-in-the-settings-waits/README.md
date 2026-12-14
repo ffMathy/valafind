@@ -1,6 +1,6 @@
 # Languages · a language picked in the settings waits for the next start
 
-✅ **Holds.** I picked "Deutsch" and saved. The open windows stayed in English: the launcher and the reopened settings still say "General", "Language", "Save" and "Cancel". The hint by Language reads "Takes effect the next time Valafind starts." One thing I couldn't fully confirm: when I re-picked Deutsch (the saved value) the hint didn't show, and it shows now that the picker holds an unsaved English. So I think the hint appears when the pick differs from the saved value, and I didn't see it at the moment I first picked Deutsch. The last pick of English is unsaved; Deutsch is still the saved language.
+✅ **Holds.** I picked "Deutsch" under General &gt; Language and clicked Save. The app stayed in English. The tray menu and the reopened settings window show English texts ("General", "Start Valafind when I log in", "Check for updates", "Save"). The hint under Language reads "Takes effect the next time Valafind starts." The Language box now shows English only because I chose it again without saving.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,7 @@ Then the open windows stay in English, the hint having said "Takes effect the ne
 
 **Test data**
 
-- chose “Deutsch” in “Language”
-- the Language setting saved as "Deutsch" (a later pick of English was not saved)
+- the Language setting saved as Deutsch (with no restart)
 
 **Steps** (12)
 

@@ -1,6 +1,6 @@
 # UiFlavours · the Mac design
 
-✅ **Holds.** After restarting with the Mac design and tapping ctrl+alt+space, a floating panel near the top shows the large placeholder "Describe what you are looking for" with the filters under it. The welcome reads "Summon Valafind from anywhere with ⌃⌥Space." and the foot ends with a "⌃⌥Space" keycap. The foot shows "Up to date" on the left and "↑↓ Navigate", "↵ Open", "⌘↵ Reveal" on the right.
+✅ **Holds.** After restarting Valafind with VALAFIND_UI=mac as on its first start, I opened the launcher from the tray icon. It is a rounded floating panel near the top of the screen. The search line shows a large "Describe what you are looking for", with the filter chips (All in blue, Documents, PDFs, Spreadsheets, Slides, Mail, Code, Images) and "Any time" under it. The welcome says "Summon Valafind from anywhere with ⌃⌥Space." and the foot shows a "⌃⌥Space" keycap. The foot has "Up to date" on the left, and "↑↓ Navigate", "↵ Open" and "⌘↵ Reveal" on the right.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,10 +19,9 @@ And the foot shows "Up to date" on the leading side and "Navigate", "Open" and "
 
 - chose “Run Valafind from a terminal” in “Tool to run”
 - chose “Restart Valafind (also without the mode…” in “Tool to run”
-- typed “with the Mac design” into “How it starts: as normal, without the m…”
-- typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
+- typed “with the Mac design, as on its first st…” into “How it starts: as normal, without the m…”
 
-**Steps** (7)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -35,18 +34,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: choose “Restart Valafind (also without the mode…” in “Tool to run”<br>
    <img src="step-03.png" width="512" alt="step 3: after: choose “Restart Valafind (also without the mode…” in “Tool to run”">
 
-4. after: type “with the Mac design” into “How it starts: as normal, without the m…”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “with the Mac design” into “How it starts: as normal, without the m…”">
+4. after: type “with the Mac design, as on its first st…” into “How it starts: as normal, without the m…”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “with the Mac design, as on its first st…” into “How it starts: as normal, without the m…”">
 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: wait 3 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 3 s">
-
-7. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
-
-**The screen it ended on**, after: click “Tap”
+**The screen it ended on**, after: click “Tray icon”
 
 <img src="final.png" width="512" alt="the Mac design: the final screen">

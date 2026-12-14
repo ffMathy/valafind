@@ -1,6 +1,6 @@
 # ChangeSettings · a shortcut that cannot be used keeps the window open with the reason
 
-✅ **Holds.** After pressing Ctrl+Escape in the shortcut box and clicking "Save", the Settings window stayed open. Its box reads "Ctrl+Escape" and under it the window says "Escape cannot be used as a global shortcut key." Tapping Ctrl+Alt+Space then opened the launcher, which shows the search box with the hint "Ctrl+Alt+Space" in front of the still-open settings window.
+✅ **Holds.** After pressing Ctrl+Escape in the shortcut box and clicking "Save", the Valafind Settings window stayed open. It showed "Escape cannot be used as a global shortcut key." under the box, which reads Ctrl+Escape. Opening settings had hidden the launcher, and tapping Ctrl+Alt+Space brought it up again with its search box focused and its hint naming Ctrl+Alt+Space.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

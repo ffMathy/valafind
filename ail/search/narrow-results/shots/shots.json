@@ -7,15 +7,15 @@
       "file": "01-a-kind-chip-keeps-only-files-of-that-kin/final.png",
       "doc": "01-a-kind-chip-keeps-only-files-of-that-kin/README.md",
       "ok": true,
-      "why": "After clicking \"Code\", the Code chip was shaded and only pears.py was listed (1 result); pears.txt was gone. After clicking \"All\", the All chip is shaded, the heading reads \"2 results · 1 ms\", and both pears.txt (~/Documents) and pears.py (~/Code) are listed again.",
+      "why": "With \"Code\" chosen, the list showed only \"pears.py\" and not \"pears.txt\". After clicking \"All\", which is now highlighted, the list shows both pears.txt and pears.py again, and the heading reads \"2 results · 1 ms\".",
       "data": [
         "typed “Documents/pears.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Notes about pears: ripe pears are sweet…” into “Contents”",
-        "typed “Code/pears.py” into “Path in the home folder, such as Docume…”",
-        "typed “# Script about pears: sort ripe pears b…” into “Contents”",
+        "typed “Notes about pears: ripe pears are soft …” into “Contents”",
+        "typed “Documents/pears.py” into “Path in the home folder, such as Docume…”",
+        "typed “# Sort pears by ripeness\ndef ripe_pears…” into “Contents”",
         "typed “pears” into “Search files by meaning”",
-        "a note ~/Documents/pears.txt: \"Notes about pears: ripe pears are sweet and juicy, best picked in late summer.\"",
-        "a script ~/Code/pears.py about sorting ripe pears by sweetness"
+        "~/Documents/pears.txt: a note about pears (ripe pears soft near the stem, Conference pears keep in a cellar)",
+        "~/Documents/pears.py: a Python script that sorts pears by ripeness"
       ],
       "steps": [
         {
@@ -23,7 +23,7 @@
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-01.png"
         },
         {
-          "action": "type “Notes about pears: ripe pears are sweet…” into “Contents”",
+          "action": "type “Notes about pears: ripe pears are soft …” into “Contents”",
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-02.png"
         },
         {
@@ -31,11 +31,11 @@
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-03.png"
         },
         {
-          "action": "type “Code/pears.py” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/pears.py” into “Path in the home folder, such as Docume…”",
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-04.png"
         },
         {
-          "action": "type “# Script about pears: sort ripe pears b…” into “Contents”",
+          "action": "type “# Sort pears by ripeness\ndef ripe_pears…” into “Contents”",
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-05.png"
         },
         {
@@ -43,24 +43,16 @@
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-06.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "type “pears” into “Search files by meaning”",
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-07.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click “Code”",
           "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-08.png"
         },
         {
-          "action": "click “Code”",
-          "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-09.png"
-        },
-        {
           "action": "click “All”",
-          "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-10.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-11.png"
+          "file": "01-a-kind-chip-keeps-only-files-of-that-kin/step-09.png"
         }
       ]
     },
@@ -70,18 +62,27 @@
       "file": "02-a-kind-with-no-files-shows-no-matching-f/final.png",
       "doc": "02-a-kind-with-no-files-shows-no-matching-f/README.md",
       "ok": true,
-      "why": "After searching \"pears\" and clicking \"Spreadsheets\", the Spreadsheets chip is highlighted. The list shows \"No matching files\" and the heading row reads \"0 results · 6 ms\". I created no spreadsheet; the empty result is the only evidence that none is indexed.",
+      "why": "After searching \"budget for the garden\" and clicking \"Spreadsheets\" (now highlighted), the list shows \"No matching files\" and the heading row reads \"0 results · 3 ms\".",
       "data": [
-        "typed “pears” into “Search files by meaning”"
+        "typed “budget for the garden” into “Search files by meaning”",
+        "chose “List the home folder” in “Tool to run”"
       ],
       "steps": [
         {
-          "action": "type “pears” into “Search files by meaning”",
+          "action": "type “budget for the garden” into “Search files by meaning”",
           "file": "02-a-kind-with-no-files-shows-no-matching-f/step-01.png"
         },
         {
           "action": "click “Spreadsheets”",
           "file": "02-a-kind-with-no-files-shows-no-matching-f/step-02.png"
+        },
+        {
+          "action": "choose “List the home folder” in “Tool to run”",
+          "file": "02-a-kind-with-no-files-shows-no-matching-f/step-03.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-a-kind-with-no-files-shows-no-matching-f/step-04.png"
         }
       ]
     },
@@ -91,16 +92,18 @@
       "file": "03-the-time-menu-keeps-only-recent-files/final.png",
       "doc": "03-the-time-menu-keeps-only-recent-files/README.md",
       "ok": true,
-      "why": "With \"Past week\" picked, the menu's button read \"Past week\" and the heading said 1 result: only new-notes.txt was listed, not old-notes.txt. After picking \"Any time\" the button reads \"Any time\" and the heading says \"2 results · 2 ms\". \"old-notes.txt\" is listed again with \"~/Documents · 3 Mar 2020\", alongside new-notes.txt.",
+      "why": "After picking \"Past week\" the button read \"Past week\" and only new-notes.txt was listed (old-notes.txt was not). After picking \"Any time\" the list shows 2 results again: new-notes.txt and old-notes.txt, which is dated \"~/Documents · 3 Mar 2020\".",
       "data": [
         "typed “Documents/old-notes.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Notes about plums: the plum tree in the…” into “Contents”",
-        "typed “Documents/new-notes.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Notes on the plum trees in the orchard:…” into “Contents”",
         "chose “Change a file's date” in “Tool to run”",
         "typed “Documents/old-notes.txt” into “Path in the home folder”",
         "typed “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
+        "chose “Save a text file” in “Tool to run”",
+        "typed “Documents/new-notes.txt” into “Path in the home folder, such as Docume…”",
+        "typed “More notes on the plum trees: the plums…” into “Contents”",
         "typed “plums” into “Search files by meaning”",
-        "~/Documents/old-notes.txt, a note about plums, its date set to 2020-03-03 10:00",
+        "~/Documents/old-notes.txt, a note about plums, with its date set to 3 March 2020 10:00",
         "~/Documents/new-notes.txt, a note about plums, saved today"
       ],
       "steps": [
@@ -109,7 +112,7 @@
           "file": "03-the-time-menu-keeps-only-recent-files/step-01.png"
         },
         {
-          "action": "type “Notes about plums: the plum tree in the…” into “Contents”",
+          "action": "type “Notes on the plum trees in the orchard:…” into “Contents”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-02.png"
         },
         {
@@ -117,43 +120,43 @@
           "file": "03-the-time-menu-keeps-only-recent-files/step-03.png"
         },
         {
-          "action": "type “Documents/new-notes.txt” into “Path in the home folder, such as Docume…”",
+          "action": "choose “Change a file's date” in “Tool to run”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-04.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Documents/old-notes.txt” into “Path in the home folder”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-05.png"
         },
         {
-          "action": "choose “Change a file's date” in “Tool to run”",
+          "action": "type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-06.png"
         },
         {
-          "action": "type “Documents/old-notes.txt” into “Path in the home folder”",
+          "action": "click “Run tool”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-07.png"
         },
         {
-          "action": "type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
+          "action": "choose “Save a text file” in “Tool to run”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-08.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Documents/new-notes.txt” into “Path in the home folder, such as Docume…”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-09.png"
         },
         {
-          "action": "type “plums” into “Search files by meaning”",
+          "action": "type “More notes on the plum trees: the plums…” into “Contents”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-10.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "click “Run tool”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-11.png"
         },
         {
-          "action": "click “Any time”",
+          "action": "type “plums” into “Search files by meaning”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-12.png"
         },
         {
-          "action": "click “Past week”",
+          "action": "click “Any time”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-13.png"
         },
         {
@@ -161,8 +164,12 @@
           "file": "03-the-time-menu-keeps-only-recent-files/step-14.png"
         },
         {
-          "action": "click “Any time”",
+          "action": "click “Past week”",
           "file": "03-the-time-menu-keeps-only-recent-files/step-15.png"
+        },
+        {
+          "action": "click “Any time”",
+          "file": "03-the-time-menu-keeps-only-recent-files/step-16.png"
         }
       ]
     },
@@ -172,16 +179,16 @@
       "file": "04-the-filters-are-kept-until-the-user-chan/final.png",
       "doc": "04-the-filters-are-kept-until-the-user-chan/README.md",
       "ok": true,
-      "why": "I reopened the launcher with Ctrl+Alt+Space and searched \"pears\" again. The \"Code\" chip is still shaded as chosen, and the heading row reads \"1 result · 9 ms\". The only file listed is pears.py; pears.txt is not shown.",
+      "why": "After closing with \"Code\" chosen, reopening with Ctrl+Alt+Space and searching \"pears\" again, the \"Code\" chip is still highlighted (filled blue). The list shows \"1 result\" with only pears.py (PY); pears.txt is not listed.",
       "data": [
         "typed “Documents/pears.py” into “Path in the home folder, such as Docume…”",
-        "typed “# Sort the pears from the orchard by ri…” into “Contents”",
+        "typed “def ripe_pears(pears):\n    # pick the p…” into “Contents”",
         "typed “Documents/pears.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Note to self: the pears in the orchard …” into “Contents”",
+        "typed “Shopping note: buy ripe pears at the ma…” into “Contents”",
         "typed “pears” into “Search files by meaning”",
         "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-        "~/Documents/pears.py, a Python script about sorting pears",
-        "~/Documents/pears.txt, a text note about the pears in the orchard"
+        "~/Documents/pears.py, a Python script about picking ripe pears",
+        "~/Documents/pears.txt, a shopping note about buying ripe pears"
       ],
       "steps": [
         {
@@ -189,7 +196,7 @@
           "file": "04-the-filters-are-kept-until-the-user-chan/step-01.png"
         },
         {
-          "action": "type “# Sort the pears from the orchard by ri…” into “Contents”",
+          "action": "type “def ripe_pears(pears):\n    # pick the p…” into “Contents”",
           "file": "04-the-filters-are-kept-until-the-user-chan/step-02.png"
         },
         {
@@ -201,7 +208,7 @@
           "file": "04-the-filters-are-kept-until-the-user-chan/step-04.png"
         },
         {
-          "action": "type “Note to self: the pears in the orchard …” into “Contents”",
+          "action": "type “Shopping note: buy ripe pears at the ma…” into “Contents”",
           "file": "04-the-filters-are-kept-until-the-user-chan/step-05.png"
         },
         {
@@ -209,47 +216,28 @@
           "file": "04-the-filters-are-kept-until-the-user-chan/step-06.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "type “pears” into “Search files by meaning”",
           "file": "04-the-filters-are-kept-until-the-user-chan/step-07.png"
         },
         {
-          "action": "type “pears” into “Search files by meaning”",
+          "action": "click “Code”",
           "file": "04-the-filters-are-kept-until-the-user-chan/step-08.png"
         },
         {
-          "action": "click “Code”",
+          "action": "click “Close”",
           "file": "04-the-filters-are-kept-until-the-user-chan/step-09.png"
         },
         {
-          "action": "1.1 s after click “Code”",
-          "file": "04-the-filters-are-kept-until-the-user-chan/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Code”",
-          "file": "04-the-filters-are-kept-until-the-user-chan/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click “Code”",
-          "file": "04-the-filters-are-kept-until-the-user-chan/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "click “Close”",
-          "file": "04-the-filters-are-kept-until-the-user-chan/step-13.png"
-        },
-        {
           "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-          "file": "04-the-filters-are-kept-until-the-user-chan/step-14.png"
+          "file": "04-the-filters-are-kept-until-the-user-chan/step-10.png"
         },
         {
           "action": "click “Tap”",
-          "file": "04-the-filters-are-kept-until-the-user-chan/step-15.png"
+          "file": "04-the-filters-are-kept-until-the-user-chan/step-11.png"
         },
         {
           "action": "type “pears” into “Search files by meaning”",
-          "file": "04-the-filters-are-kept-until-the-user-chan/step-16.png"
+          "file": "04-the-filters-are-kept-until-the-user-chan/step-12.png"
         }
       ]
     }

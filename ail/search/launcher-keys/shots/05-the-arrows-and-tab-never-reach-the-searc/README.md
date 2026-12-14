@@ -1,6 +1,6 @@
 # LauncherKeys · the arrows and Tab never reach the search box
 
-✅ **Holds.** After pressing Up, Down and Tab in the search box, the textbox "Search files by meaning" still reads "travel budget". It still shows its blue focus ring with the caret at the end of "budget", so the keys never reached the question and the search box keeps the keyboard.
+✅ **Holds.** After pressing Up, Down and Tab with the caret at the end of "travel budget", the search box still reads "travel budget" and still has the keyboard: its blue focus ring is still there, and no other control took focus.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

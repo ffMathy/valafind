@@ -7,16 +7,16 @@
       "file": "01-a-document-s-row/final.png",
       "doc": "01-a-document-s-row/README.md",
       "ok": true,
-      "why": "The row for scan_0042.txt shows a document icon, \"scan_0042.txt\" in bold, and \"~/Documents/Bolig · Today 20:30\" under it. Under that is the start of the excerpt (\"Lease agreement for the apartment at Bolig street 12, where we negotiated the deposit…\"), cut with \"…\" at the row's end. At the right is the match \"0.80\" in bold, above a blue bar filled about 80 % on a light grey track.",
+      "why": "The scan_0042.txt row shows a file icon with a document glyph, \"scan_0042.txt\" in bold, \"~/Documents/Bolig · Today 20:30\" under it, and the excerpt \"Scanned lease agreement for the apartment on Bolig street, signed by both tenants, wit…\" cut with \"…\" at the row's end. At the right it shows \"0.79\" in bold above a blue bar filled about 79 %. The match is the model's and differs slightly from 0.77.",
       "data": [
         "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Lease agreement for the apartment at Bo…” into “Contents”",
+        "typed “Scanned lease agreement for the apartme…” into “Contents”",
         "chose “Change a file's date” in “Tool to run”",
         "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder”",
         "typed “today 20:30” into “Date and time, such as 2020-03-03 10:00…”",
-        "typed “lease where we negotiated the deposit” into “Search files by meaning”",
-        "a text file ~/Documents/Bolig/scan_0042.txt holding a lease agreement text, its date changed to today 20:30",
-        "a search for \"lease where we negotiated the deposit\", which gave it as the one result with match 0.80"
+        "typed “lease agreement for the apartment with …” into “Search files by meaning”",
+        "a text file ~/Documents/Bolig/scan_0042.txt about a lease agreement for an apartment on Bolig street, dated today 20:30",
+        "a search for \"lease agreement for the apartment with the deposit\""
       ],
       "steps": [
         {
@@ -24,7 +24,7 @@
           "file": "01-a-document-s-row/step-01.png"
         },
         {
-          "action": "type “Lease agreement for the apartment at Bo…” into “Contents”",
+          "action": "type “Scanned lease agreement for the apartme…” into “Contents”",
           "file": "01-a-document-s-row/step-02.png"
         },
         {
@@ -48,16 +48,12 @@
           "file": "01-a-document-s-row/step-07.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "type “lease agreement for the apartment with …” into “Search files by meaning”",
           "file": "01-a-document-s-row/step-08.png"
         },
         {
-          "action": "type “lease where we negotiated the deposit” into “Search files by meaning”",
+          "action": "wait 3 s",
           "file": "01-a-document-s-row/step-09.png"
-        },
-        {
-          "action": "wait 2 s",
-          "file": "01-a-document-s-row/step-10.png"
         }
       ]
     },
@@ -67,32 +63,29 @@
       "file": "02-the-dates/final.png",
       "doc": "02-the-dates/README.md",
       "ok": true,
-      "why": "Searching \"orchard apple harvest notes\" lists the three files. orchard_2020.txt reads \"~/Documents/Datecheck · 3 Mar 2020\", orchard_yesterday.txt reads \"~/Documents/Datecheck · Yesterday\", and orchard_today.txt reads \"~/Documents/Datecheck · Today 09:12\". These match \"3 Mar 2020\", \"Yesterday\" and \"Today 09:12\".",
+      "why": "The three result rows read \"~/Documents/Dates · Today 09:12\" (today_heron.txt), \"~/Documents/Dates · Yesterday\" (yesterday_heron.txt) and \"~/Documents/Dates · 3 Mar 2020\" (old_heron.txt), matching the scenario's three dates.",
       "data": [
-        "typed “Documents/Datecheck/orchard_today.txt” into “Path in the home folder, such as Docume…”",
-        "typed “The orchard apple harvest notes: we pic…” into “Contents”",
-        "typed “Documents/Datecheck/orchard_yesterday.t…” into “Path in the home folder, such as Docume…”",
-        "typed “Documents/Datecheck/orchard_2020.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Documents/Dates/today_heron.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Notes about grey herons standing by the…” into “Contents”",
+        "typed “Documents/Dates/yesterday_heron.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Documents/Dates/old_heron.txt” into “Path in the home folder, such as Docume…”",
         "chose “Change a file's date” in “Tool to run”",
-        "typed “Documents/Datecheck/orchard_today.txt” into “Path in the home folder”",
+        "typed “Documents/Dates/today_heron.txt” into “Path in the home folder”",
         "typed “today 09:12” into “Date and time, such as 2020-03-03 10:00…”",
-        "typed “Documents/Datecheck/orchard_yesterday.t…” into “Path in the home folder”",
+        "typed “Documents/Dates/yesterday_heron.txt” into “Path in the home folder”",
         "typed “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”",
-        "typed “Documents/Datecheck/orchard_2020.txt” into “Path in the home folder”",
+        "typed “Documents/Dates/old_heron.txt” into “Path in the home folder”",
         "typed “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
-        "typed “orchard apple harvest notes” into “Search files by meaning”",
-        "~/Documents/Datecheck/orchard_today.txt, changed today at 09:12",
-        "~/Documents/Datecheck/orchard_yesterday.txt, changed yesterday at 14:00",
-        "~/Documents/Datecheck/orchard_2020.txt, changed 2020-03-03 10:00",
-        "all three hold \"The orchard apple harvest notes: we picked apples in the orchard today.\""
+        "typed “notes about grey herons by the lake” into “Search files by meaning”",
+        "three text files about grey herons in ~/Documents/Dates: today_heron.txt dated today 09:12, yesterday_heron.txt dated yesterday 14:00, old_heron.txt dated 2020-03-03 10:00"
       ],
       "steps": [
         {
-          "action": "type “Documents/Datecheck/orchard_today.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/Dates/today_heron.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-the-dates/step-01.png"
         },
         {
-          "action": "type “The orchard apple harvest notes: we pic…” into “Contents”",
+          "action": "type “Notes about grey herons standing by the…” into “Contents”",
           "file": "02-the-dates/step-02.png"
         },
         {
@@ -100,7 +93,7 @@
           "file": "02-the-dates/step-03.png"
         },
         {
-          "action": "type “Documents/Datecheck/orchard_yesterday.t…” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/Dates/yesterday_heron.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-the-dates/step-04.png"
         },
         {
@@ -108,7 +101,7 @@
           "file": "02-the-dates/step-05.png"
         },
         {
-          "action": "type “Documents/Datecheck/orchard_2020.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/Dates/old_heron.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-the-dates/step-06.png"
         },
         {
@@ -120,7 +113,7 @@
           "file": "02-the-dates/step-08.png"
         },
         {
-          "action": "type “Documents/Datecheck/orchard_today.txt” into “Path in the home folder”",
+          "action": "type “Documents/Dates/today_heron.txt” into “Path in the home folder”",
           "file": "02-the-dates/step-09.png"
         },
         {
@@ -132,44 +125,32 @@
           "file": "02-the-dates/step-11.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "type “Documents/Dates/yesterday_heron.txt” into “Path in the home folder”",
           "file": "02-the-dates/step-12.png"
         },
         {
-          "action": "type “Documents/Datecheck/orchard_yesterday.t…” into “Path in the home folder”",
+          "action": "type “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”",
           "file": "02-the-dates/step-13.png"
         },
         {
-          "action": "type “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”",
+          "action": "click “Run tool”",
           "file": "02-the-dates/step-14.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Documents/Dates/old_heron.txt” into “Path in the home folder”",
           "file": "02-the-dates/step-15.png"
         },
         {
-          "action": "type “Documents/Datecheck/orchard_2020.txt” into “Path in the home folder”",
+          "action": "type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
           "file": "02-the-dates/step-16.png"
         },
         {
-          "action": "type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
+          "action": "click “Run tool”",
           "file": "02-the-dates/step-17.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “notes about grey herons by the lake” into “Search files by meaning”",
           "file": "02-the-dates/step-18.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "02-the-dates/step-19.png"
-        },
-        {
-          "action": "type “orchard apple harvest notes” into “Search files by meaning”",
-          "file": "02-the-dates/step-20.png"
-        },
-        {
-          "action": "wait 1 s",
-          "file": "02-the-dates/step-21.png"
         }
       ]
     },
@@ -179,20 +160,20 @@
       "file": "03-the-chosen-row/final.png",
       "doc": "03-the-chosen-row/README.md",
       "ok": true,
-      "why": "The chosen row \"lease_notes.txt\" (~/Documents · Today 13:38, 0.86) has a light blue background. The details pane beside the list shows that same file: \"lease_notes.txt\", \"~/Documents\", \"TXT · 102 B · Modified Today 13:38\", match 0.86, and its preview.",
+      "why": "After clicking the result, the lease_notes.txt row (~/Documents/Bolig · Today 08:40, 0.88) has a light blue background. The details pane beside the list shows that same file: \"lease_notes.txt\", \"~/Documents/Bolig\", \"TXT · 107 B · Modified Today 08:40\", match 0.88, and its preview.",
       "data": [
-        "typed “Documents/lease_notes.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Notes on the apartment lease: we negoti…” into “Contents”",
-        "typed “lease where we negotiated the deposit” into “Search files by meaning”",
-        "a text file ~/Documents/lease_notes.txt about negotiating the lease deposit, found by searching \"lease where we negotiated the deposit\""
+        "typed “Documents/Bolig/lease_notes.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Notes on the lease for the flat: we neg…” into “Contents”",
+        "typed “the lease where we negotiated the depos…” into “Search files by meaning”",
+        "a text file ~/Documents/Bolig/lease_notes.txt about negotiating the lease deposit, found by searching \"the lease where we negotiated the deposit\""
       ],
       "steps": [
         {
-          "action": "type “Documents/lease_notes.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/Bolig/lease_notes.txt” into “Path in the home folder, such as Docume…”",
           "file": "03-the-chosen-row/step-01.png"
         },
         {
-          "action": "type “Notes on the apartment lease: we negoti…” into “Contents”",
+          "action": "type “Notes on the lease for the flat: we neg…” into “Contents”",
           "file": "03-the-chosen-row/step-02.png"
         },
         {
@@ -200,15 +181,15 @@
           "file": "03-the-chosen-row/step-03.png"
         },
         {
-          "action": "type “lease where we negotiated the deposit” into “Search files by meaning”",
+          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-the-chosen-row/step-04.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "wait 3 s",
           "file": "03-the-chosen-row/step-05.png"
         },
         {
-          "action": "click “lease_notes.txt”",
+          "action": "click “Notes on the lease for the flat: we neg…”",
           "file": "03-the-chosen-row/step-06.png"
         }
       ]
@@ -219,14 +200,14 @@
       "file": "04-a-picture-s-row/final.png",
       "doc": "04-a-picture-s-row/README.md",
       "ok": true,
-      "why": "The red_apple.png row shows a small copy of the picture (a red circle) in the 38×38 icon place instead of a kind glyph. Under the name there is only \"~/Pictures · Today 13:39\" and no excerpt line, though the tree has an empty element named \"HighlightedTextBlock\".",
+      "why": "The row for sunset_beach.png shows a small 38-square copy of the picture (a red circle on white, matching the preview pane) in place of a kind icon. Under the name and \"~/Pictures · Today 08:41\" no excerpt text is shown. The tree's \"HighlightedTextBlock\" is an empty element that draws nothing.",
       "data": [
         "chose “Save a picture” in “Tool to run”",
-        "typed “Pictures/red_apple.png” into “Path in the home folder, such as Pictur…”",
+        "typed “Pictures/sunset_beach.png” into “Path in the home folder, such as Pictur…”",
         "typed “a red circle” into “What it shows: a red circle, a blue squ…”",
         "typed “a red circle” into “Search files by meaning”",
-        "typed “red circle” into “Search files by meaning”",
-        "a picture ~/Pictures/red_apple.png showing a red circle, saved today at 13:39"
+        "typed “red circle picture” into “Search files by meaning”",
+        "a picture ~/Pictures/sunset_beach.png showing a red circle, saved with the desktop tool and found by searching \"red circle picture\""
       ],
       "steps": [
         {
@@ -234,7 +215,7 @@
           "file": "04-a-picture-s-row/step-01.png"
         },
         {
-          "action": "type “Pictures/red_apple.png” into “Path in the home folder, such as Pictur…”",
+          "action": "type “Pictures/sunset_beach.png” into “Path in the home folder, such as Pictur…”",
           "file": "04-a-picture-s-row/step-02.png"
         },
         {
@@ -250,16 +231,12 @@
           "file": "04-a-picture-s-row/step-05.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "wait 8 s",
           "file": "04-a-picture-s-row/step-06.png"
         },
         {
-          "action": "type “red circle” into “Search files by meaning”",
+          "action": "type “red circle picture” into “Search files by meaning”",
           "file": "04-a-picture-s-row/step-07.png"
-        },
-        {
-          "action": "click “Images”",
-          "file": "04-a-picture-s-row/step-08.png"
         }
       ]
     }

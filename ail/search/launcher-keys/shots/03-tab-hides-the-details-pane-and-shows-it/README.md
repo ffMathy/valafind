@@ -1,6 +1,6 @@
 # LauncherKeys · Tab hides the details pane and shows it again
 
-✅ **Holds.** Before the first Tab the details pane showed travel-budget.txt beside a narrow row whose excerpt ended "food and…". After Tab the pane was gone, the row filled the window's width and its excerpt ran to "…food and transport 300 euros." After Tab again the pane is back showing travel-budget.txt (Match 0.81, Why it matched, Preview, Open / Show in Files / Copy Path) and the row is narrow again.
+✅ **Holds.** With results shown and the details pane visible, Tab hid the pane. The travel-budget.txt row then filled the width, and its excerpt ran to the full sentence instead of being cut at "local tr…". Tab again brought the pane back, showing travel-budget.txt (~/Documents, TXT · 108 B, Match 0.83, Why it matched, Preview), the chosen result. The proof shows a clean cycle (steps 16 and 17) after earlier presses that only aligned the starting state.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,13 +19,10 @@ Then the pane is back, showing the chosen result
 
 - typed “travel budget” into “Search files by meaning”
 - typed “Documents/travel-budget.txt” into “Path in the home folder, such as Docume…”
-- typed “Travel budget for the summer trip to Li…” into “Contents”
-- chose “Install the model while Valafind runs” in “Tool to run”
-- chose “Restart Valafind (also without the mode…” in “Tool to run”
-- typed “as normal” into “How it starts: as normal, without the m…”
-- a text file ~/Documents/travel-budget.txt reading "Travel budget for the summer trip to Lisbon: flights 420 euros, hotel 610 euros, food and transport 300 euros."
+- typed “Travel budget for the summer trip: flig…” into “Contents”
+- a text file ~/Documents/travel-budget.txt reading "Travel budget for the summer trip: flights 420 euros, hotel 600 euros, meals and local transport 300 euros.", found by the question "travel budget"
 
-**Steps** (24)
+**Steps** (17)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -38,8 +35,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: type “Documents/travel-budget.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “Documents/travel-budget.txt” into “Path in the home folder, such as Docume…”">
 
-4. after: type “Travel budget for the summer trip to Li…” into “Contents”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “Travel budget for the summer trip to Li…” into “Contents”">
+4. after: type “Travel budget for the summer trip: flig…” into “Contents”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “Travel budget for the summer trip: flig…” into “Contents”">
 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
@@ -50,56 +47,35 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: wait 5 s<br>
    <img src="step-07.png" width="512" alt="step 7: after: wait 5 s">
 
-8. after: wait 10 s<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 10 s">
+8. after: wait 8 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 8 s">
 
-9. after: wait 15 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 15 s">
+9. after: wait 10 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 10 s">
 
-10. after: type “travel budget” into “Search files by meaning”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “travel budget” into “Search files by meaning”">
+10. after: wait 15 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 15 s">
 
-11. after: wait 20 s<br>
-   <img src="step-11.png" width="512" alt="step 11: after: wait 20 s">
+11. after: wait 15 s, not the 20 s asked for: a wait is at most 15 s, so a longer one takes several<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 15 s, not the 20 s asked for: a wait is at most 15 s, so a longer one takes several">
 
-12. after: choose “Install the model while Valafind runs” in “Tool to run”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: choose “Install the model while Valafind runs” in “Tool to run”">
+12. after: type “travel budget” into “Search files by meaning”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: type “travel budget” into “Search files by meaning”">
 
-13. after: click “Run tool”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Run tool”">
+13. after: press Tab on “Search files by meaning”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: press Tab on “Search files by meaning”">
 
-14. after: wait 10 s<br>
-   <img src="step-14.png" width="512" alt="step 14: after: wait 10 s">
+14. after: press Tab on “Search files by meaning”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: press Tab on “Search files by meaning”">
 
-15. after: choose “Restart Valafind (also without the mode…” in “Tool to run”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: choose “Restart Valafind (also without the mode…” in “Tool to run”">
+15. after: press Tab on “Search files by meaning”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: press Tab on “Search files by meaning”">
 
-16. after: type “as normal” into “How it starts: as normal, without the m…”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: type “as normal” into “How it starts: as normal, without the m…”">
+16. after: press Tab on “Search files by meaning”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: press Tab on “Search files by meaning”">
 
-17. after: click “Run tool”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click “Run tool”">
-
-18. after: wait 5 s<br>
-   <img src="step-18.png" width="512" alt="step 18: after: wait 5 s">
-
-19. after: click “Tray icon”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click “Tray icon”">
-
-20. after: type “travel budget” into “Search files by meaning”<br>
-   <img src="step-20.png" width="512" alt="step 20: after: type “travel budget” into “Search files by meaning”">
-
-21. after: wait 5 s<br>
-   <img src="step-21.png" width="512" alt="step 21: after: wait 5 s">
-
-22. after: press Tab on “Search files by meaning”<br>
-   <img src="step-22.png" width="512" alt="step 22: after: press Tab on “Search files by meaning”">
-
-23. after: press Tab on “Search files by meaning”<br>
-   <img src="step-23.png" width="512" alt="step 23: after: press Tab on “Search files by meaning”">
-
-24. after: press Tab on “Search files by meaning”<br>
-   <img src="step-24.png" width="512" alt="step 24: after: press Tab on “Search files by meaning”">
+17. after: press Tab on “Search files by meaning”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: press Tab on “Search files by meaning”">
 
 **The screen it ended on**, after: press Tab on “Search files by meaning”
 

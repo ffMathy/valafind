@@ -1,6 +1,6 @@
 # UiFlavours · the Linux design
 
-✅ **Holds.** After restarting Valafind as normal (no VALAFIND_UI) and opening the launcher with Ctrl+Alt+Space, a GNOME-style window fills most of the screen. Its grey header bar has a settings button on the left ("Index status and preferences"). In the middle is the search entry showing "Describe what you are looking for", with the shortcut "Ctrl+Alt+Space" in a badge. On the right are a menu button ("Main menu") and a round close button. "Best matches by meaning" heads the white results card. The filters (All, Documents, PDFs, Spreadsheets, Slides, Mail, Code, Images) and "Any time" sit at the bottom. The foot shows "Up to date" and "↑↓ navigate", "↵ open", "Ctrl+↵ show in Files", "Tab preview" in lower case.
+✅ **Holds.** On this Linux machine the launcher first opened as a GNOME-style window covering most of the desktop. Its grey header bar has a settings button ("Index status and preferences") on the left. The search entry sits in the middle with the "Ctrl+Alt+Space" badge, followed by a menu button ("Main menu") and a round close button. "Best matches by meaning" heads the white results card. The filter pills (All … Images) and "Any time" are at the bottom. The foot shows "Up to date" and, in lower case, "↑↓ navigate", "↵ open", "Ctrl+↵ show in Files" and "Tab preview".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,32 +18,12 @@ And the foot shows "Up to date" and "navigate", "open", "show in Files" and "pre
 
 **Test data**
 
-- chose “Restart Valafind (also without the mode…” in “Tool to run”
-- typed “as normal” into “How it starts: as normal, without the m…”
-- typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
+- none: the scenario starts from the app as it opens
 
-**Steps** (6)
+**Steps** (0)
 
-_Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
+The agent took no action: it judged the screen the app opened on.
 
-1. at the start<br>
-   <img src="step-01.png" width="512" alt="step 1: at the start">
-
-2. after: choose “Restart Valafind (also without the mode…” in “Tool to run”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: choose “Restart Valafind (also without the mode…” in “Tool to run”">
-
-3. after: type “as normal” into “How it starts: as normal, without the m…”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “as normal” into “How it starts: as normal, without the m…”">
-
-4. after: click “Run tool”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
-
-5. after: wait 3 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 3 s">
-
-6. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
-
-**The screen it ended on**, after: click “Tap”
+**The screen it ended on**
 
 <img src="final.png" width="512" alt="the Linux design: the final screen">

@@ -1,6 +1,6 @@
 # Pacing · a higher processor limit moves the CPU target
 
-✅ **Holds.** The index panel shows indexing under way (Phase 2, Documents 19 of 21, "Indexing now"). Pointing at the CPU progress bar shows a tooltip reading "Target 45%". That is the target for a 50 % limit (50 minus 5). Note: in Settings, "Maximum CPU" reached 50 % after three right-arrow presses, not four. One press seemed to move it 10 % (the screen and the accessibility tree disagreed about its value between presses), so the slider's 5 %-per-press step may be worth checking.
+✅ **Holds.** After saving Maximum CPU at 50 % and saving 300 notes, I pointed at the progress bar "CPU" in the index panel while it read "Indexing in the background" (Documents: Indexing now, 19 of 20). A tooltip reads "Target 45%".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,24 +20,25 @@ Then a tooltip reads "Target 45%"
 - chose “Save many text files” in “Tool to run”
 - typed “PacingNotes” into “Folder in the home folder, such as Notes”
 - typed “300” into “How many, such as 200”
-- Settings: Maximum CPU saved at 50 % (was 30 %)
-- 300 new notes saved in ~/PacingNotes
+- typed “alt+space” into “Keys to hold, such as ctrl+v”
+- Maximum CPU in Settings raised from 30 % to 50 % (four right-arrow presses) and saved
+- 300 text notes saved in ~/PacingNotes
 
-**Steps** (12)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click “Index status and preferences”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click “Index status and preferences”">
+2. after: click “Main menu”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click “Main menu”">
 
-3. after: click “Index status and preferences”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click “Index status and preferences”">
+3. after: click “Preferences”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Preferences”">
 
-4. after: press ArrowRight on “Maximum CPU”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: press ArrowRight on “Maximum CPU”">
+4. after: press ArrowRight on “Maximum CPU percent”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: press ArrowRight on “Maximum CPU percent”">
 
 5. after: press ArrowRight on “Maximum CPU percent”<br>
    <img src="step-05.png" width="512" alt="step 5: after: press ArrowRight on “Maximum CPU percent”">
@@ -45,23 +46,29 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: press ArrowRight on “Maximum CPU percent”<br>
    <img src="step-06.png" width="512" alt="step 6: after: press ArrowRight on “Maximum CPU percent”">
 
-7. after: click “Save”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Save”">
+7. after: press ArrowRight on “Maximum CPU percent”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: press ArrowRight on “Maximum CPU percent”">
 
-8. after: choose “Save many text files” in “Tool to run”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: choose “Save many text files” in “Tool to run”">
+8. after: click “Save”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Save”">
 
-9. after: type “PacingNotes” into “Folder in the home folder, such as Notes”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “PacingNotes” into “Folder in the home folder, such as Notes”">
+9. after: choose “Save many text files” in “Tool to run”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: choose “Save many text files” in “Tool to run”">
 
-10. after: type “300” into “How many, such as 200”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “300” into “How many, such as 200”">
+10. after: type “PacingNotes” into “Folder in the home folder, such as Notes”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “PacingNotes” into “Folder in the home folder, such as Notes”">
 
-11. after: click “Run tool”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
+11. after: type “300” into “How many, such as 200”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “300” into “How many, such as 200”">
 
-12. after: click “Tray icon”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click “Tray icon”">
+12. after: click “Run tool”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Run tool”">
+
+13. after: type “alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “alt+space” into “Keys to hold, such as ctrl+v”">
+
+14. after: click “Tray icon”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Tray icon”">
 
 **The screen it ended on**, after: hover over “CPU”
 

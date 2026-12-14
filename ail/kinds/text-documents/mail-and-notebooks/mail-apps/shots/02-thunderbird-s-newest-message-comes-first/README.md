@@ -1,6 +1,6 @@
 # MailApps · Thunderbird's newest message comes first
 
-✅ **Holds.** Searching "chess competition" lists one result, "Inbox" (~/.thunderbird/t3st1ng.default-release/Mail/Local Folders), at 0.67. Its passage holds the code: "…Tournament From: Club &lt;club@example.com&gt; … The chess tournament CHX-5873 starts at noon. Subject: Weekend plans …". The Preview of that Inbox text starts "Subject: Tournament From: Club … The chess tournament CHX-5873 starts at noon." and the older fence message comes after it, so the newest message comes first. Caveat: the list's snippet is cut at the front ("…Tournament"), so only the Preview shows the passage starting with "Subject:".
+✅ **Holds.** Searching "chess competition" lists one result, "Inbox" (~/.thunderbird/x1y2z3.default-release/Mail/Local Folders). Its Preview reads "Subject: Tournament news From: Club &lt;club@example.com&gt; To: me@example.com Date: 2026-12-13 10:00 +00:00 The chess tournament K7Q2 starts at noon. Subject: Weekend plans …". So the passage starts "Subject:", holds the code K7Q2, and puts the newer message before the older fence message. The "Why it matched" snippet shows the same passage, trimmed at its start ("…Tournament news …").
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,33 +16,41 @@ Then the Inbox is listed with a passage that starts "Subject:" and holds the cod
 
 **Test data**
 
-- typed “.thunderbird/t3st1ng.default-release/Ma…” into “Path in the home folder, such as Docume…”
-- typed “From - Sat Dec 05 09:00:00 2026
-Subject…” into “Contents”
+- typed “.thunderbird/x1y2z3.default-release/Mai…” into “Path in the home folder, such as Docume…”
+- typed “From - Mon Dec 07 09:00:00 2026
+From: A…” into “Contents”
+- chose “Show a file of the home folder” in “Tool to run”
+- typed “.thunderbird/x1y2z3.default-release/Mai…” into “Path in the home folder, such as .confi…”
 - typed “chess competition” into “Search files by meaning”
-- Thunderbird Inbox mbox at ~/.thunderbird/t3st1ng.default-release/Mail/Local Folders/Inbox with two messages: 'Weekend plans' (Dec 5, "We should paint the fence green this weekend.") then the newer 'Tournament' (Dec 9, "The chess tournament CHX-5873 starts at noon.")
+- a Thunderbird Inbox mbox at ~/.thunderbird/x1y2z3.default-release/Mail/Local Folders/Inbox with two messages: "Weekend plans" (Ann, 2026-12-07: "We should paint the fence green this weekend.") and the newer "Tournament news" (Club, 2026-12-13: "The chess tournament K7Q2 starts at noon.")
 
-**Steps** (5)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “.thunderbird/t3st1ng.default-release/Ma…” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “.thunderbird/t3st1ng.default-release/Ma…” into “Path in the home folder, such as Docume…”">
+2. after: type “.thunderbird/x1y2z3.default-release/Mai…” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “.thunderbird/x1y2z3.default-release/Mai…” into “Path in the home folder, such as Docume…”">
 
-3. after: type “From - Sat Dec 05 09:00:00 2026
-Subject…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “From - Sat Dec 05 09:00:00 2026
-Subject…” into “Contents”">
+3. after: type “From - Mon Dec 07 09:00:00 2026
+From: A…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “From - Mon Dec 07 09:00:00 2026
+From: A…” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: type “chess competition” into “Search files by meaning”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “chess competition” into “Search files by meaning”">
+5. after: choose “Show a file of the home folder” in “Tool to run”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: choose “Show a file of the home folder” in “Tool to run”">
 
-**The screen it ended on**, after: wait 4 s
+6. after: type “.thunderbird/x1y2z3.default-release/Mai…” into “Path in the home folder, such as .confi…”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “.thunderbird/x1y2z3.default-release/Mai…” into “Path in the home folder, such as .confi…”">
+
+7. after: click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
+
+**The screen it ended on**, after: type “chess competition” into “Search files by meaning”
 
 <img src="final.png" width="512" alt="Thunderbird's newest message comes first: the final screen">
