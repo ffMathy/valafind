@@ -1,0 +1,88 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Inbox/k7q2/deleted-k7q2.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "A polar bear walks slowly across the sea ice, hunting for seals near a breathing hole in the frozen Arctic ocean. The white bear rests on the ice floe under the pale sun."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "polar bear ice"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": ""
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": ""
+ },
+ {
+  "do": "press",
+  "key": "Control+a",
+  "role": "textbox",
+  "name": "Search files by meaning"
+ },
+ {
+  "do": "press",
+  "key": "Backspace",
+  "role": "textbox",
+  "name": "Search files by meaning"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Delete a file"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder",
+  "value": "Inbox/k7q2/deleted-k7q2.txt"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 60000
+ },
+ {
+  "do": "wait",
+  "ms": 15000
+ },
+ {
+  "do": "wait",
+  "ms": 15000
+ },
+ {
+  "do": "wait",
+  "ms": 15000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "polar bear ice"
+ }
+]

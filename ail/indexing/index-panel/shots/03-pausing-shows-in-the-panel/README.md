@@ -1,6 +1,6 @@
 # IndexPanel · pausing shows in the panel
 
-✅ **Holds.** After choosing "Pause indexing" in the Main menu, the Index panel's header state reads "Paused by you" with an amber dot. Phase 2 · Home folder's caption reads "0 of 0 · paused".
+✅ **Holds.** After choosing "Pause indexing" in the main menu, the Index panel's state reads "Paused by you" (amber dot), and Phase 2's caption reads "0 of 0 · paused", ending "· paused".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

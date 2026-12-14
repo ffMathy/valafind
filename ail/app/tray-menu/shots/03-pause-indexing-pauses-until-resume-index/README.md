@@ -1,6 +1,6 @@
 # TrayMenu · Pause indexing pauses until Resume indexing
 
-✅ **Holds.** After "Pause indexing" in the tray menu, the launcher showed "Indexing paused" and "Paused by you" with a "Resume" button. The tray menu then offered "Resume indexing" where "Pause indexing" had been. After choosing it, the launcher no longer says "Indexing paused"; its status bar reads "Up to date".
+✅ **Holds.** Choosing "Pause indexing" in the tray menu put the launcher into the paused state ("Indexing paused", "Paused by you", with a "Resume" button), shown on the screen saved before step 4. The reopened tray menu then offered "Resume indexing", which I chose. The launcher now shows "Up to date" and no longer says "Indexing paused".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

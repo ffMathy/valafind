@@ -1,0 +1,96 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a picture"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Pictures/beach.jpg",
+  "value": "Pictures/qx7f2.png"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "What it shows: a red circle, a blue square, or a word to write",
+  "value": "a red circle"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Pictures/beach.jpg",
+  "value": "Pictures/qx7f2.jpg"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Pictures/beach.jpg",
+  "value": "Pictures/qx7f2.gif"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Pictures/beach.jpg",
+  "value": "Pictures/qx7f2.bmp"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Pictures/beach.jpg",
+  "value": "Pictures/qx7f2.webp"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Pictures/beach.jpg",
+  "value": "Pictures/zr9k4.png"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "What it shows: a red circle, a blue square, or a word to write",
+  "value": "a blue square"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "a red circle"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
+ }
+]

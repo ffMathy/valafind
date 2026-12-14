@@ -1,0 +1,67 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Make a recording"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Music/a.wav (.wav, .mp3, .flac or .ogg)",
+  "value": "Music/rec_4471.mp3"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "What it holds: a steady tone, the forecast, or 150 seconds of silence, then the forecast",
+  "value": "the forecast"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Music/a.wav (.wav, .mp3, .flac or .ogg)",
+  "value": "Music/rec_8812.flac"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Music/a.wav (.wav, .mp3, .flac or .ogg)",
+  "value": "Music/rec_2093.wav"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "What it holds: a steady tone, the forecast, or 150 seconds of silence, then the forecast",
+  "value": "a steady tone"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
+ },
+ {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "a weather forecast"
+ }
+]

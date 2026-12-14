@@ -1,0 +1,52 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/Bolig/scan_0042.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Lease agreement for the flat on Nørrebrogade. The landlord and tenant negotiated the deposit down to three months of rent. Heating and water are paid monthly in advance. Notice period is three months. Signed copy scanned for the housing records."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Change a file's date"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder",
+  "value": "Documents/Bolig/scan_0042.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Date and time, such as 2020-03-03 10:00 or yesterday 14:00",
+  "value": "today 20:30"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "the lease where we negotiated the deposit"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
+ }
+]

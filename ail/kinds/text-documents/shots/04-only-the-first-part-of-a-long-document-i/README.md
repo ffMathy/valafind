@@ -1,6 +1,6 @@
 # TextDocuments · only the first part of a long document is searched
 
-✅ **Holds.** After indexing (footer "Up to date"), searching "an astronaut repairing a solar panel" lists notes-a17.txt (0.53). Its passage, its "Why it matched" text and its whole preview show only the filler text "Plain filler words follow here, carrying nothing in particular." The preview was scrolled to its end, where the scroll bar says only "more above", and it ends truncated with "…". The code KP4831 from the file's final sentence is not shown anywhere.
+✅ **Holds.** With the footer reading "Up to date", searching "an astronaut repairing a solar panel" lists qzv-notes-7.txt (0.52). The list passage, "Why it matched" and the Preview all show only "Plain filler words follow here…" text. The code "ASTRO-4417" and the astronaut sentence appear nowhere on screen.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,13 +17,13 @@ Then the code is not shown anywhere
 **Test data**
 
 - chose “Save a long text file” in “Tool to run”
-- typed “Documents/notes-a17.txt” into “Path in the home folder, such as Docume…”
+- typed “Documents/qzv-notes-7.txt” into “Path in the home folder, such as Docume…”
 - typed “40000” into “Characters of filler before the ending,…”
 - typed “The astronaut floated outside the space…” into “The ending, a sentence”
 - typed “an astronaut repairing a solar panel” into “Search files by meaning”
-- ~/Documents/notes-a17.txt: 40,000 characters of filler ending "The astronaut floated outside the space station to repair a solar panel, mission KP4831." (40,090 characters in all)
+- ~/Documents/qzv-notes-7.txt: 40,000 characters of filler ending "The astronaut floated outside the space station to repair a solar panel, mission ASTRO-4417."
 
-**Steps** (15)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -33,8 +33,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: choose “Save a long text file” in “Tool to run”<br>
    <img src="step-02.png" width="512" alt="step 2: after: choose “Save a long text file” in “Tool to run”">
 
-3. after: type “Documents/notes-a17.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Documents/notes-a17.txt” into “Path in the home folder, such as Docume…”">
+3. after: type “Documents/qzv-notes-7.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Documents/qzv-notes-7.txt” into “Path in the home folder, such as Docume…”">
 
 4. after: type “40000” into “Characters of filler before the ending,…”<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “40000” into “Characters of filler before the ending,…”">
@@ -57,21 +57,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: type “an astronaut repairing a solar panel” into “Search files by meaning”<br>
    <img src="step-10.png" width="512" alt="step 10: after: type “an astronaut repairing a solar panel” into “Search files by meaning”">
 
-11. after: wait 3 s<br>
-   <img src="step-11.png" width="512" alt="step 11: after: wait 3 s">
-
-12. after: press End on “Position”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: press End on “Position”">
-
-13. after: click “Page down”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Page down”">
-
-14. after: click “Page down”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click “Page down”">
-
-15. after: click “Page down”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click “Page down”">
-
-**The screen it ended on**, after: click “Page down”
+**The screen it ended on**, after: wait 3 s
 
 <img src="final.png" width="512" alt="only the first part of a long document is searched: the final screen">

@@ -1,0 +1,131 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "deposit"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/rental-deposit.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "The rental deposit of 1200 euros for the flat is returned when the tenant moves out."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
+  "do": "wait",
+  "ms": 8000
+ },
+ {
+  "do": "wait",
+  "ms": 10000
+ },
+ {
+  "do": "wait",
+  "ms": 15000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "deposit"
+ },
+ {
+  "do": "wait",
+  "ms": 20000
+ },
+ {
+  "do": "wait",
+  "ms": 15000
+ },
+ {
+  "do": "wait",
+  "ms": 15000
+ },
+ {
+  "do": "wait",
+  "ms": 15000
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Restart Valafind (also without the model, or as on its first start with an empty data folder)"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "deposit"
+ },
+ {
+  "do": "press",
+  "key": "Control+c",
+  "role": "textbox",
+  "name": "Search files by meaning"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Read the clipboard"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "press",
+  "key": "Control+a",
+  "role": "textbox",
+  "name": "Search files by meaning"
+ },
+ {
+  "do": "press",
+  "key": "Control+c",
+  "role": "textbox",
+  "name": "Search files by meaning"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ }
+]

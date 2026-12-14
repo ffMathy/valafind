@@ -1,0 +1,56 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/pears.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Notes on pears: the Conference pears in the orchard ripen in late September; pick them firm and let them soften indoors."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/pears.py"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "# pears.py: sort the pear harvest by ripeness\npears = ['Conference', 'Williams', 'Comice']\nfor pear in pears:\n    print('Ripe pear:', pear)\n"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "pears"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Code"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "All"
+ },
+ {
+  "do": "wait",
+  "ms": 1000
+ }
+]

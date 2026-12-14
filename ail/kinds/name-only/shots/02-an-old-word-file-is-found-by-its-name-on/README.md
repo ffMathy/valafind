@@ -1,6 +1,6 @@
 # NameOnly · an old Word file is found by its name only
 
-✅ **Holds.** Searching "board meeting minutes" lists "minutes-of-the-board-meeting-q7k4.doc" (~/Documents, match 0.78, 1 result). Its row and preview show only the name, folder, "DOC · 55 B · Modified Today 14:48" and the match bar, with no excerpt. The other code ZEBRA5821 appears nowhere in the Valafind window.
+✅ **Holds.** Searching "board meeting minutes" lists one result, "minutes-of-the-board-meeting-K7Q2X.doc" (~/Documents, 0.78). Its detail pane shows only the name, folder, "DOC · 55 B · Modified Today 12:39" and the match bar, with no excerpt or preview. "ZEBRA4471" appears nowhere in Valafind's window; it is only in the desktop tool's Contents box, which is outside the app.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,35 +17,30 @@ And the other code is not shown anywhere
 
 **Test data**
 
-- chose “Make a document or a zip archive” in “Tool to run”
-- chose “Save a text file” in “Tool to run”
 - typed “Documents/minutes-of-the-board-meeting-…” into “Path in the home folder, such as Docume…”
-- typed “The elephant parade ZEBRA5821 passed th…” into “Contents”
+- typed “The elephant parade ZEBRA4471 passed th…” into “Contents”
 - typed “board meeting minutes” into “Search files by meaning”
-- a file ~/Documents/minutes-of-the-board-meeting-q7k4.doc holding the text "The elephant parade ZEBRA5821 passed the castle gates."
+- ~/Documents/minutes-of-the-board-meeting-K7Q2X.doc holding "The elephant parade ZEBRA4471 passed the castle gates."
 
-**Steps** (6)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: choose “Make a document or a zip archive” in “Tool to run”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: choose “Make a document or a zip archive” in “Tool to run”">
+2. after: type “Documents/minutes-of-the-board-meeting-…” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/minutes-of-the-board-meeting-…” into “Path in the home folder, such as Docume…”">
 
-3. after: choose “Save a text file” in “Tool to run”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: choose “Save a text file” in “Tool to run”">
+3. after: type “The elephant parade ZEBRA4471 passed th…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “The elephant parade ZEBRA4471 passed th…” into “Contents”">
 
-4. after: type “Documents/minutes-of-the-board-meeting-…” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “Documents/minutes-of-the-board-meeting-…” into “Path in the home folder, such as Docume…”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: type “The elephant parade ZEBRA5821 passed th…” into “Contents”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “The elephant parade ZEBRA5821 passed th…” into “Contents”">
+5. after: type “board meeting minutes” into “Search files by meaning”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “board meeting minutes” into “Search files by meaning”">
 
-6. after: click “Run tool”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
-
-**The screen it ended on**, after: type “board meeting minutes” into “Search files by meaning”
+**The screen it ended on**, after: wait 3 s
 
 <img src="final.png" width="512" alt="an old Word file is found by its name only: the final screen">

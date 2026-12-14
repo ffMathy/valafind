@@ -1,6 +1,6 @@
 # Languages · a language picked in the settings waits for the next start
 
-✅ **Holds.** I picked "Deutsch" and saved. The open windows stayed in English: the launcher and the reopened settings still say "General", "Language", "Save" and "Cancel". The hint by Language reads "Takes effect the next time Valafind starts." One thing I couldn't fully confirm: when I re-picked Deutsch (the saved value) the hint didn't show, and it shows now that the picker holds an unsaved English. So I think the hint appears when the pick differs from the saved value, and I didn't see it at the moment I first picked Deutsch. The last pick of English is unsaved; Deutsch is still the saved language.
+✅ **Holds.** After picking "Deutsch" and pressing Save, the windows stayed in English: the tray menu and the reopened settings window ("Embedding model", "General", "Language", "Cancel", "Save"). The Language row shows the hint "Takes effect the next time Valafind starts." The drop-down now shows "English" only because I picked it again to look at the hint; that pick is not saved.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,9 @@ Then the open windows stay in English, the hint having said "Takes effect the ne
 
 **Test data**
 
-- chose “Deutsch” in “Language”
-- the Language setting saved as "Deutsch" (a later pick of English was not saved)
+- nothing typed or made beyond what the steps below show
 
-**Steps** (12)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -51,12 +50,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 10. after: click “Language”<br>
    <img src="step-10.png" width="512" alt="step 10: after: click “Language”">
-
-11. after: click “Deutsch”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Deutsch”">
-
-12. after: click “Language”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click “Language”">
 
 **The screen it ended on**, after: click “English”
 

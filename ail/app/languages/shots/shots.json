@@ -7,10 +7,13 @@
       "file": "01-arabic-reads-from-right-to-left/final.png",
       "doc": "01-arabic-reads-from-right-to-left/README.md",
       "ok": true,
-      "why": "After restarting with LANG=ar_SA, the launcher's texts were in Arabic and mirrored. The close (\"إغلاق\") and menu (\"القائمة الرئيسية\") buttons sat on the left and the settings button (\"حالة الفهرس والتفضيلات\") on the right. The filters ran from the right starting with \"الكل\". The settings window it opened is titled \"إعدادات Valafind\". Its labels (\"اختصار عام\", \"المجلدات المفهرسة\", \"الحد الأقصى للمعالج\" …) are on the right, and its controls (\"إعادة تعيين\", \"إزالة\", \"إضافة مجلد…\", the slider values) are on the left.",
+      "why": "After restarting with the system language Arabic, the launcher opened in Arabic and laid out right to left, as checked in step 13. The settings window, opened from the launcher's settings button, is titled \"إعدادات Valafind\". Its labels (\"اختصار عام\", \"المجلدات المفهرسة\", \"الحد الأقصى للمعالج\" and the others) are on the right. Its controls are on the left: the \"إعادة تعيين\" and \"إزالة\" buttons, \"إضافة مجلد…\", the percentages, and \"حفظ\"/\"إلغاء\" at the bottom left. The path shows the expected quirk \"(home/user/…/home/)\".",
       "data": [
         "chose “Restart Valafind (also without the mode…” in “Tool to run”",
-        "typed “with the system language Arabic” into “How it starts: as normal, without the m…”"
+        "typed “with the system language Arabic” into “How it starts: as normal, without the m…”",
+        "typed “alt+space” into “Keys to hold, such as ctrl+v”",
+        "chose “Run Valafind from a terminal” in “Tool to run”",
+        "typed “--toggle” into “Options, such as --toggle”"
       ],
       "steps": [
         {
@@ -26,12 +29,28 @@
           "file": "01-arabic-reads-from-right-to-left/step-03.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "type “alt+space” into “Keys to hold, such as ctrl+v”",
           "file": "01-arabic-reads-from-right-to-left/step-04.png"
         },
         {
-          "action": "click “حالة الفهرس والتفضيلات”",
+          "action": "click “Tap”",
           "file": "01-arabic-reads-from-right-to-left/step-05.png"
+        },
+        {
+          "action": "choose “Run Valafind from a terminal” in “Tool to run”",
+          "file": "01-arabic-reads-from-right-to-left/step-06.png"
+        },
+        {
+          "action": "type “--toggle” into “Options, such as --toggle”",
+          "file": "01-arabic-reads-from-right-to-left/step-07.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-arabic-reads-from-right-to-left/step-08.png"
+        },
+        {
+          "action": "click “حالة الفهرس والتفضيلات”",
+          "file": "01-arabic-reads-from-right-to-left/step-09.png"
         }
       ]
     },
@@ -41,11 +60,7 @@
       "file": "02-a-language-picked-in-the-settings-waits/final.png",
       "doc": "02-a-language-picked-in-the-settings-waits/README.md",
       "ok": true,
-      "why": "I picked \"Deutsch\" and saved. The open windows stayed in English: the launcher and the reopened settings still say \"General\", \"Language\", \"Save\" and \"Cancel\". The hint by Language reads \"Takes effect the next time Valafind starts.\" One thing I couldn't fully confirm: when I re-picked Deutsch (the saved value) the hint didn't show, and it shows now that the picker holds an unsaved English. So I think the hint appears when the pick differs from the saved value, and I didn't see it at the moment I first picked Deutsch. The last pick of English is unsaved; Deutsch is still the saved language.",
-      "data": [
-        "chose “Deutsch” in “Language”",
-        "the Language setting saved as \"Deutsch\" (a later pick of English was not saved)"
-      ],
+      "why": "After picking \"Deutsch\" and pressing Save, the windows stayed in English: the tray menu and the reopened settings window (\"Embedding model\", \"General\", \"Language\", \"Cancel\", \"Save\"). The Language row shows the hint \"Takes effect the next time Valafind starts.\" The drop-down now shows \"English\" only because I picked it again to look at the hint; that pick is not saved.",
       "steps": [
         {
           "action": "click “Index status and preferences”",
@@ -84,16 +99,8 @@
           "file": "02-a-language-picked-in-the-settings-waits/step-09.png"
         },
         {
-          "action": "click “Deutsch”",
-          "file": "02-a-language-picked-in-the-settings-waits/step-10.png"
-        },
-        {
-          "action": "click “Language”",
-          "file": "02-a-language-picked-in-the-settings-waits/step-11.png"
-        },
-        {
           "action": "click “English”",
-          "file": "02-a-language-picked-in-the-settings-waits/step-12.png"
+          "file": "02-a-language-picked-in-the-settings-waits/step-10.png"
         }
       ]
     },
@@ -103,7 +110,7 @@
       "file": "03-a-parent-language-stands-in-for-the-syst/final.png",
       "doc": "03-a-parent-language-stands-in-for-the-syst/README.md",
       "ok": true,
-      "why": "After restarting with system language de-AT (status: \"restarting Valafind LANG=de_AT.UTF-8 LANGUAGE=de LC_ALL=de_AT.UTF-8\"), the launcher's texts are German: placeholder \"Beschreibe, wonach du suchst\", \"Beste Treffer nach Bedeutung\", \"Dateien nach Bedeutung durchsuchen\", filters \"Alle, Dokumente, PDFs, Tabellen…\", footer \"↑↓ navigieren\", \"↵ öffnen\". The layout is left to right: the settings button is at the far left, the menu and close buttons are at the right, and the filters start from the left with \"Alle\".",
+      "why": "After restarting Valafind with the system language de-AT (LANG=de_AT.UTF-8), the launcher is in German: the placeholder reads \"Beschreibe, wonach du suchst\", the filters read \"Alle\", \"Dokumente\", \"Tabellen\" and \"Folien\", and the buttons are \"Schließen\" and \"Hauptmenü\". It is laid out left to right: the search icon and placeholder are on the left, the shortcut badge on the right, the filters start from the left with \"Alle\", and the menu and close buttons are on the right.",
       "data": [
         "chose “Run Valafind from a terminal” in “Tool to run”",
         "chose “Restart Valafind (also without the mode…” in “Tool to run”",

@@ -1,0 +1,29 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/minutes-of-the-board-meeting-K7Q2X.doc"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "The elephant parade ZEBRA4471 passed the castle gates."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "board meeting minutes"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
+ }
+]

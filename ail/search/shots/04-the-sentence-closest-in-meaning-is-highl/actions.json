@@ -1,0 +1,31 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/budget.md"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "# Quarterly budget meeting\n\nWe agreed to cut the travel budget by twenty percent next quarter.\n\nMarketing keeps its spend, but the conference booth is cancelled.\n"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "the travel budget was cut"
+ },
+ {
+  "do": "wait",
+  "ms": 1000,
+  "watch": 4000,
+  "every": 1000
+ }
+]

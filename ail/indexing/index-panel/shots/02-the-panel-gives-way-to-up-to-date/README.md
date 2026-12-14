@@ -1,6 +1,6 @@
 # IndexPanel · the panel gives way to "Up to date"
 
-✅ **Holds.** After 5 notes were saved in ~/Notes, the Index panel showed while they were indexed. With the search box kept empty, the panel is now gone: between the results and the filter chips there is only the empty results card and the chips. The footer at the bottom left reads "Up to date" with a check mark.
+✅ **Holds.** After saving 5 notes, the Index panel showed while they were indexed ("1 of 3", indexing). With the search box left empty, the panel has now gone from under the results, and the footer reads "Up to date" with a check mark.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -48,21 +48,21 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. 👁 watched, 4 s after click “Run tool”<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 4 s after click “Run tool”">
 
-9. 👁 watched, 5.1 s after click “Run tool”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 5.1 s after click “Run tool”">
+9. 👁 watched, 5 s after click “Run tool”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 5 s after click “Run tool”">
 
-10. 👁 watched, 6.1 s after click “Run tool”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 6.1 s after click “Run tool”">
+10. 👁 watched, 6 s after click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 6 s after click “Run tool”">
 
 11. after: click “Run tool”<br>
    <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
 
-12. 👁 watched, 5.1 s after wait 5 s<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 5.1 s after wait 5 s">
+12. 👁 watched, 5 s after wait 1 s<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 5 s after wait 1 s">
 
-13. 👁 watched, 10 s after wait 5 s<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 10 s after wait 5 s">
+13. 👁 watched, 10.1 s after wait 1 s<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 10.1 s after wait 1 s">
 
-**The screen it ended on**, after: wait 5 s
+**The screen it ended on**, after: wait 1 s
 
 <img src="final.png" width="512" alt="the panel gives way to &quot;Up to date&quot;: the final screen">

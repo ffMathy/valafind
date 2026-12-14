@@ -1,6 +1,6 @@
 # NarrowResults · the time menu keeps only recent files
 
-✅ **Holds.** With "Past week" picked, the menu's button read "Past week" and the heading said 1 result: only new-notes.txt was listed, not old-notes.txt. After picking "Any time" the button reads "Any time" and the heading says "2 results · 2 ms". "old-notes.txt" is listed again with "~/Documents · 3 Mar 2020", alongside new-notes.txt.
+✅ **Holds.** After 'Past week' was picked, the time button read "Past week" and only new-notes.txt was listed (the screen before step 13). After picking "Any time" the list shows 2 results: old-notes.txt is listed again, dated "~/Documents · 3 Mar 2020", alongside new-notes.txt (Today 12:08).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -24,10 +24,10 @@ Then "old-notes.txt" is listed again, dated "3 Mar 2020"
 - typed “Documents/old-notes.txt” into “Path in the home folder”
 - typed “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”
 - typed “plums” into “Search files by meaning”
-- ~/Documents/old-notes.txt, a note about plums, its date set to 2020-03-03 10:00
-- ~/Documents/new-notes.txt, a note about plums, saved today
+- ~/Documents/old-notes.txt about plums, its date changed to 2020-03-03 10:00
+- ~/Documents/new-notes.txt about plums, saved today
 
-**Steps** (15)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -64,17 +64,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. after: type “plums” into “Search files by meaning”<br>
    <img src="step-11.png" width="512" alt="step 11: after: type “plums” into “Search files by meaning”">
 
-12. after: wait 2 s<br>
-   <img src="step-12.png" width="512" alt="step 12: after: wait 2 s">
+12. after: click “Any time”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Any time”">
 
-13. after: click “Any time”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Any time”">
+13. after: click “Past week”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Past week”">
 
 14. after: click “Past week”<br>
    <img src="step-14.png" width="512" alt="step 14: after: click “Past week”">
-
-15. after: click “Past week”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click “Past week”">
 
 **The screen it ended on**, after: click “Any time”
 

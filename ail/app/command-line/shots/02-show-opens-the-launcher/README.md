@@ -1,6 +1,6 @@
 # CommandLine · --show opens the launcher
 
-✅ **Holds.** With the launcher closed (step 1), running "valafind --show" from the terminal tool reported "exit code 0", and the Valafind launcher window is now open with its search box "Describe what you are looking for" and the "Search your files by meaning" panel.
+✅ **Holds.** With the launcher closed, running `valafind --show` (status: "valafind --show: exit code 0") made the Valafind launcher window appear. It shows the "Search files by meaning" box and the "Best matches by meaning" pane, and it is still open on the screen now.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -40,8 +40,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. 👁 watched, 2.1 s after click “Run tool”<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2.1 s after click “Run tool”">
 
-7. 👁 watched, 3 s after click “Run tool”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3 s after click “Run tool”">
+7. 👁 watched, 3.1 s after click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3.1 s after click “Run tool”">
 
 **The screen it ended on**, after: click “Run tool”
 

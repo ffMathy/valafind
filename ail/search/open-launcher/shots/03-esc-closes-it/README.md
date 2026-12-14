@@ -1,6 +1,6 @@
 # OpenLauncher · Esc closes it
 
-✅ **Holds.** Before the step the launcher was open, with its "Search files by meaning" box focused. One Esc press there closed it: the desktop now shows only the xfce4-panel window and its tray icon, and no Valafind window is on screen.
+✅ **Holds.** Before the action the launcher was open: its search box "Search files by meaning" had focus and took the Esc press. After the one Esc press the screen shows only the empty desktop and the xfce4-panel, and the accessibility tree has no Valafind window, so the launcher closed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

@@ -7,7 +7,7 @@
       "file": "01-without-the-model-the-launcher-shows-the/final.png",
       "doc": "01-without-the-model-the-launcher-shows-the/README.md",
       "ok": true,
-      "why": "I restarted the app without the model and as on its first start. The launcher opened with \"EmbeddingGemma 2 model not installed\" under a warning icon, followed by the exact body text. It shows the command \"bash '…/tools/fetch-model.sh' '…/state/data/models/embeddinggemma-2'\" with a copy icon button. Under \"It installs into:\" it shows \"/home/user/valafind/.ail/desktop/0/state/data/models/embeddinggemma-2\", which is models/embeddinggemma-2 in the data folder, also with a copy icon button. A \"Check again\" button is there, and the index panel says \"Model unavailable\".",
+      "why": "After restarting Valafind without the model and with an empty data folder, the launcher shows the card \"EmbeddingGemma 2 model not installed\". Under it is the exact body text \"This build of Valafind comes without the model and does not download it by itself. Install it once by running this command in a terminal:\". The command reads \"bash '/home/user/valafind/src/Valafind.App/bin/Release/net10.0/tools/fetch-model.sh' ...\" with a copy button at its end. \"It installs into:\" shows /home/user/valafind/.ail/desktop/0/state/data/models/embeddinggemma-2, in the data folder, with a copy button. A \"Check again\" button is there. The index panel says \"Model unavailable\".",
       "data": [
         "chose “Restart Valafind (also without the mode…” in “Tool to run”",
         "typed “without the model, as on its first start” into “How it starts: as normal, without the m…”"
@@ -37,13 +37,13 @@
       "file": "02-the-model-is-noticed-without-a-restart/final.png",
       "doc": "02-the-model-is-noticed-without-a-restart/README.md",
       "ok": true,
-      "why": "Before the install the launcher showed \"EmbeddingGemma 2 model not installed\". After the tool put the model into data/models/embeddinggemma-2 (without restarting Valafind), the launcher showed \"Loading EmbeddingGemma 2…\" at 4.6 s and \"Search your files by meaning\" in its place at 7.6 s, within about ten seconds.",
+      "why": "Before the install the launcher showed \"EmbeddingGemma 2 model not installed\" (screens 1–2). The tool installed the model into data/models/embeddinggemma-2 without restarting Valafind. By screen 3 (6.1 s) it showed \"Loading EmbeddingGemma 2…\", and by screen 4 (8.1 s) it showed \"Search your files by meaning\" in place of the card. That is within about ten seconds, with no restart.",
       "data": [
         "chose “Restart Valafind (also without the mode…” in “Tool to run”",
         "typed “without the model, as on its first start” into “How it starts: as normal, without the m…”",
         "chose “Install the model while Valafind runs” in “Tool to run”",
         "Valafind restarted without the model, as on its first start with an empty data folder",
-        "the EmbeddingGemma 2 model installed into data/models/embeddinggemma-2 of Valafind's data folder while it ran"
+        "the model installed into data/models/embeddinggemma-2 while Valafind ran"
       ],
       "steps": [
         {
@@ -71,33 +71,28 @@
           "file": "02-the-model-is-noticed-without-a-restart/step-06.png"
         },
         {
-          "action": "1.6 s after click “Run tool”",
+          "action": "2.1 s after click “Run tool”",
           "file": "02-the-model-is-noticed-without-a-restart/step-07.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click “Run tool”",
+          "action": "4.1 s after click “Run tool”",
           "file": "02-the-model-is-noticed-without-a-restart/step-08.png",
           "watched": true
         },
         {
-          "action": "4.6 s after click “Run tool”",
+          "action": "6.1 s after click “Run tool”",
           "file": "02-the-model-is-noticed-without-a-restart/step-09.png",
           "watched": true
         },
         {
-          "action": "6.1 s after click “Run tool”",
+          "action": "8.1 s after click “Run tool”",
           "file": "02-the-model-is-noticed-without-a-restart/step-10.png",
           "watched": true
         },
         {
-          "action": "7.6 s after click “Run tool”",
+          "action": "10 s after click “Run tool”",
           "file": "02-the-model-is-noticed-without-a-restart/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "9.1 s after click “Run tool”",
-          "file": "02-the-model-is-noticed-without-a-restart/step-12.png",
           "watched": true
         }
       ]

@@ -1,0 +1,77 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/old-notes.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Notes about plums: the plum tree in the garden gave ripe purple plums, and we made plum jam."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/new-notes.txt"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Change a file's date"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder",
+  "value": "Documents/old-notes.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Date and time, such as 2020-03-03 10:00 or yesterday 14:00",
+  "value": "2020-03-03 10:00"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "plums"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Any time"
+ },
+ {
+  "do": "click",
+  "text": "Past week"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Past week"
+ },
+ {
+  "do": "click",
+  "text": "Any time"
+ }
+]

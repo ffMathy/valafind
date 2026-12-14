@@ -1,6 +1,6 @@
 # OpenLauncher · opened with the shortcut, it closes when the user clicks another window
 
-✅ **Holds.** The launcher was open after I tapped Ctrl+Alt+Space, and the Xmessage window was also on screen. I waited 0.8 s, past the 300 ms grace period, and clicked the Xmessage window. The Valafind window has disappeared and only "Another app: a window of another app" remains, so the launcher closed.
+✅ **Holds.** The launcher was opened with Ctrl+Alt+Space after the other app's window was put on screen. I then clicked that window's text "Another app: a window of another app". The Valafind window is gone from the screen now; only the other app's window and the panel remain. It was still showing 0.5, 1 and 1.5 s after the click and gone on the next look.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ Then the launcher closes
 - chose “Open another app's window” in “Tool to run”
 - typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
 
-**Steps** (8)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -40,11 +40,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click “Tap”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Tap”">
 
-7. after: wait 0.8 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 0.8 s">
+7. after: click “Tap”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Tap”">
 
-8. after: click “Tap”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “Tap”">
+8. 👁 watched, 0.5 s after click “Another app: a window of another app”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.5 s after click “Another app: a window of another app”">
+
+9. 👁 watched, 1 s after click “Another app: a window of another app”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1 s after click “Another app: a window of another app”">
+
+10. 👁 watched, 1.5 s after click “Another app: a window of another app”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.5 s after click “Another app: a window of another app”">
 
 **The screen it ended on**, after: click “Another app: a window of another app”
 

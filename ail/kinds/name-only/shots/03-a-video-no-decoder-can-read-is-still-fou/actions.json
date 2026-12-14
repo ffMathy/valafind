@@ -1,0 +1,37 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save an encoded or binary file"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Logs/run.log",
+  "value": "Documents/sailing-trip-to-norway-k7q2.mp4"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Encoding: utf-16le, utf-16be, utf-16 with BOM, latin-1, utf-8 with BOM, or random bytes",
+  "value": "random bytes"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text (for random bytes: how many, such as 4096)",
+  "value": "4096"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "sailing trip to Norway"
+ }
+]

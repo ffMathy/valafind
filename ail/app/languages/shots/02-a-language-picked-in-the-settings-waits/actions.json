@@ -1,0 +1,52 @@
+[
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Index status and preferences"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Page down"
+ },
+ {
+  "do": "click",
+  "role": "combobox",
+  "name": "Language"
+ },
+ {
+  "do": "click",
+  "role": "listitem",
+  "name": "Deutsch"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Save"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Index status and preferences"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Page down"
+ },
+ {
+  "do": "click",
+  "role": "combobox",
+  "name": "Language"
+ },
+ {
+  "do": "click",
+  "role": "listitem",
+  "name": "English"
+ }
+]

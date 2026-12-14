@@ -7,12 +7,12 @@
       "file": "01-an-e-mail-is-found-by-its-subject-and-bo/final.png",
       "doc": "01-an-e-mail-is-found-by-its-subject-and-bo/README.md",
       "ok": true,
-      "why": "Searching \"when do I see the dentist\" lists dentist.eml (match 0.77). Its passage in the list and under \"Why it matched\" reads \"Subject: Dentist appointment From: clinic@example.com To: me@example.com Date: 2026-12-07 10:00 +00:00 Your teeth cleaning QZ-7741 is booked for Tuesday at nine.\" So it starts with the subject and holds the code QZ-7741.",
+      "why": "The search \"when do I see the dentist\" lists dentist.eml (1 result, match 0.76). Its passage, both in the list and under \"Why it matched\", reads \"Subject: Dentist appointment From: Smile Dental … To: Mathias … Date: … Your teeth cleaning ZK4-7193 is booked for Tuesday at nine.\" So it starts with \"Subject: Dentist appointment\" and holds the code ZK4-7193.",
       "data": [
         "typed “Documents/dentist.eml” into “Path in the home folder, such as Docume…”",
-        "typed “Subject: Dentist appointment\nFrom: clin…” into “Contents”",
+        "typed “Subject: Dentist appointment\nFrom: Smil…” into “Contents”",
         "typed “when do I see the dentist” into “Search files by meaning”",
-        "~/Documents/dentist.eml: a plain-text e-mail \"Dentist appointment\" from clinic@example.com whose body says \"Your teeth cleaning QZ-7741 is booked for Tuesday at nine.\""
+        "~/Documents/dentist.eml, an e-mail with Subject \"Dentist appointment\" from Smile Dental, whose plain-text body says \"Your teeth cleaning ZK4-7193 is booked for Tuesday at nine.\""
       ],
       "steps": [
         {
@@ -20,7 +20,7 @@
           "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-01.png"
         },
         {
-          "action": "type “Subject: Dentist appointment\nFrom: clin…” into “Contents”",
+          "action": "type “Subject: Dentist appointment\nFrom: Smil…” into “Contents”",
           "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-02.png"
         },
         {
@@ -32,7 +32,7 @@
           "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-04.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "wait 2 s",
           "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-05.png"
         }
       ]
@@ -43,12 +43,12 @@
       "file": "02-every-message-in-a-mailbox-file-is-searc/final.png",
       "doc": "02-every-message-in-a-mailbox-file-is-searc/README.md",
       "ok": true,
-      "why": "Searching \"chess competition\" lists club.mbox (~/Documents, match 0.61) as the only result. Its passage in the list and in \"Why it matched\" holds the second message: \"Subject: Club news From: Bob … The chess tournament QX-4471 starts at noon.\" (\"chess\" is highlighted). So the second message of the mailbox was searched and shown.",
+      "why": "Searching \"chess competition\" lists club.mbox (~/Documents, match 0.61). Its passage and \"Why it matched\" include the second message: \"Subject: Club news From: Bob … The chess tournament ZX47Q starts at noon.\" with \"chess\" highlighted.",
       "data": [
         "typed “Documents/club.mbox” into “Path in the home folder, such as Docume…”",
-        "typed “From alice@example.com Sat Mar  2 09:00…” into “Contents”",
+        "typed “From alice@example.com Sat Mar 01 10:00…” into “Contents”",
         "typed “chess competition” into “Search files by meaning”",
-        "~/Documents/club.mbox, a mailbox of two messages: \"Weekend chores\" from Alice saying \"We should paint the fence green this weekend.\", then \"Club news\" from Bob saying \"The chess tournament QX-4471 starts at noon.\""
+        "a two-message mailbox ~/Documents/club.mbox: Alice's \"Weekend chores\" (\"We should paint the fence green this weekend.\") then Bob's \"Club news\" (\"The chess tournament ZX47Q starts at noon.\")"
       ],
       "steps": [
         {
@@ -56,7 +56,7 @@
           "file": "02-every-message-in-a-mailbox-file-is-searc/step-01.png"
         },
         {
-          "action": "type “From alice@example.com Sat Mar  2 09:00…” into “Contents”",
+          "action": "type “From alice@example.com Sat Mar 01 10:00…” into “Contents”",
           "file": "02-every-message-in-a-mailbox-file-is-searc/step-02.png"
         },
         {
@@ -68,7 +68,7 @@
           "file": "02-every-message-in-a-mailbox-file-is-searc/step-04.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "wait 4 s",
           "file": "02-every-message-in-a-mailbox-file-is-searc/step-05.png"
         }
       ]
@@ -79,12 +79,12 @@
       "file": "03-a-notebook-is-searched-by-its-cells-not/final.png",
       "doc": "03-a-notebook-is-searched-by-its-cells-not/README.md",
       "ok": true,
-      "why": "Searching \"teaching a computer to recognise cats\" lists cat-training.ipynb (0.81) with the passage \"# Training ZK47: a neural network that recognises cats model.fit(images, labels)\". The same text is under \"Why it matched\" and in the Preview. The output's code \"QX93\" appears nowhere in the launcher's list, \"Why it matched\" or Preview. It is only in the desktop tool's Contents box, outside the app.",
+      "why": "Searching \"teaching a computer to recognise cats\" lists cat-training.ipynb (0.81). Its passage reads \"# Training QX7731: a neural network that recognises cats model.fit(images, labels)\": the Markdown and code cells. The output \"accuracy report ZR4402\" is not in the list, in \"Why it matched\" or in the Preview.",
       "data": [
         "typed “Documents/cat-training.ipynb” into “Path in the home folder, such as Docume…”",
-        "typed “{\"cells\": [{\"cell_type\": \"markdown\", \"m…” into “Contents”",
+        "typed “{\"cells\":[{\"cell_type\":\"markdown\",\"meta…” into “Contents”",
         "typed “teaching a computer to recognise cats” into “Search files by meaning”",
-        "a notebook ~/Documents/cat-training.ipynb with a Markdown cell \"# Training ZK47: a neural network that recognises cats\", a code cell \"model.fit(images, labels)\" and its stdout output \"accuracy report QX93\""
+        "~/Documents/cat-training.ipynb: a Markdown cell \"# Training QX7731: a neural network that recognises cats\" and a code cell \"model.fit(images, labels)\" whose stdout output is \"accuracy report ZR4402\""
       ],
       "steps": [
         {
@@ -92,7 +92,7 @@
           "file": "03-a-notebook-is-searched-by-its-cells-not/step-01.png"
         },
         {
-          "action": "type “{\"cells\": [{\"cell_type\": \"markdown\", \"m…” into “Contents”",
+          "action": "type “{\"cells\":[{\"cell_type\":\"markdown\",\"meta…” into “Contents”",
           "file": "03-a-notebook-is-searched-by-its-cells-not/step-02.png"
         },
         {
@@ -104,7 +104,7 @@
           "file": "03-a-notebook-is-searched-by-its-cells-not/step-04.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 3 s",
           "file": "03-a-notebook-is-searched-by-its-cells-not/step-05.png"
         }
       ]

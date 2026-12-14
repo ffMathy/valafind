@@ -1,0 +1,56 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a picture"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Pictures/beach.jpg",
+  "value": "Pictures/qx7f2.png"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "What it shows: a red circle, a blue square, or a word to write",
+  "value": "BANANA"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Pictures/beach.jpg",
+  "value": "Pictures/zm4k9.png"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "What it shows: a red circle, a blue square, or a word to write",
+  "value": "TRACTOR"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 4000
+ },
+ {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "a sign that says banana"
+ }
+]

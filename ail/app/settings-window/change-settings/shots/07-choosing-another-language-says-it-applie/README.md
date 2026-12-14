@@ -1,6 +1,6 @@
 # ChangeSettings · choosing another language says it applies at the next start
 
-✅ **Holds.** After choosing Deutsch, the Language combobox reads "Deutsch". Directly under the "Language" label the paragraph "Takes effect the next time Valafind starts." is shown, still in English.
+✅ **Holds.** After choosing "Deutsch", the Language combobox reads Deutsch and "Takes effect the next time Valafind starts." appears directly under "Language". The hint and the rest of the window are still in English.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,9 +14,9 @@ Then "Takes effect the next time Valafind starts." appears under "Language", sti
 
 **Test data**
 
-- chose “Deutsch” in “Language”
+- nothing typed or made beyond what the steps below show
 
-**Steps** (4)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -26,11 +26,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click “Index status and preferences”<br>
    <img src="step-02.png" width="512" alt="step 2: after: click “Index status and preferences”">
 
-3. after: click “Page down”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click “Page down”">
+3. after: wait 1.5 s<br>
+   <img src="step-03.png" width="512" alt="step 3: after: wait 1.5 s">
 
-4. after: click “Language”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click “Language”">
+4. after: click “Page down”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Page down”">
+
+5. after: click “Language”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Language”">
 
 **The screen it ended on**, after: click “Deutsch”
 

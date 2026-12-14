@@ -1,0 +1,27 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Inbox/k7q3/added-k7q3.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "A harbour full of sailing boats, their white sails and wooden masts rocking gently at the quay as the evening tide comes in."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "harbour sailing boats",
+  "watch": 6000,
+  "every": 1500
+ }
+]

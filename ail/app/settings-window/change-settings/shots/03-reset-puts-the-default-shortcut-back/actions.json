@@ -1,0 +1,27 @@
+[
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Index status and preferences"
+ },
+ {
+  "do": "wait",
+  "ms": 1000
+ },
+ {
+  "do": "click",
+  "role": "textbox",
+  "name": "Global shortcut"
+ },
+ {
+  "do": "press",
+  "key": "Control+Alt+k",
+  "role": "textbox",
+  "name": "Global shortcut"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Reset"
+ }
+]

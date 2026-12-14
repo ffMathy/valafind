@@ -1,6 +1,6 @@
 # Languages · a parent language stands in for the system's own
 
-✅ **Holds.** After restarting with system language de-AT (status: "restarting Valafind LANG=de_AT.UTF-8 LANGUAGE=de LC_ALL=de_AT.UTF-8"), the launcher's texts are German: placeholder "Beschreibe, wonach du suchst", "Beste Treffer nach Bedeutung", "Dateien nach Bedeutung durchsuchen", filters "Alle, Dokumente, PDFs, Tabellen…", footer "↑↓ navigieren", "↵ öffnen". The layout is left to right: the settings button is at the far left, the menu and close buttons are at the right, and the filters start from the left with "Alle".
+✅ **Holds.** After restarting Valafind with the system language de-AT (LANG=de_AT.UTF-8), the launcher is in German: the placeholder reads "Beschreibe, wonach du suchst", the filters read "Alle", "Dokumente", "Tabellen" and "Folien", and the buttons are "Schließen" and "Hauptmenü". It is laid out left to right: the search icon and placeholder are on the left, the shortcut badge on the right, the filters start from the left with "Alle", and the menu and close buttons are on the right.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

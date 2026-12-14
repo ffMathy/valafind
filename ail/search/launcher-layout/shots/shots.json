@@ -7,7 +7,7 @@
       "file": "01-the-launcher-at-rest/final.png",
       "doc": "01-the-launcher-at-rest/README.md",
       "ok": true,
-      "why": "With nothing typed, the search box shows the placeholder \"Describe what you are looking for\" and a grey \"Ctrl+Alt+Space\" pill at its right end. \"Best matches by meaning\" heads the hint under the header. The chips All, Documents, PDFs, Spreadsheets, Slides, Mail, Code, Images are at the bottom left with \"All\" chosen in dark blue, and \"Any time\" is at the bottom right. The footer shows a green tick and \"Up to date\" on the left, and \"↑↓ navigate ↵ open Ctrl+↵ show in Files Tab preview\" on the right."
+      "why": "The launcher is open with nothing typed. The search box shows \"Describe what you are looking for\" with a \"Ctrl+Alt+Space\" pill at its right end. Under the header, \"Best matches by meaning\" heads the hint (\"Search your files by meaning\"). The chips All, Documents, PDFs, Spreadsheets, Slides, Mail, Code and Images sit at the bottom left, with \"All\" filled dark blue (chosen), and \"Any time\" is at the bottom right. The footer shows a green tick with \"Up to date\" on the left and \"↑↓ navigate  ↵ open  Ctrl+↵ show in Files  Tab preview\" on the right."
     },
     {
       "test": "while indexing, the index panel takes the place of \"Up to date\"",
@@ -15,12 +15,12 @@
       "file": "02-while-indexing-the-index-panel-takes-the/final.png",
       "doc": "02-while-indexing-the-index-panel-takes-the/README.md",
       "ok": true,
-      "why": "While indexing (\"Indexing in the background\", Phase 2 \"1 of 3 · indexing\", Documents \"Indexing now\"), the Index panel sits between the list card and the chips row. The footer shows only \"↑↓ navigate ↵ open Ctrl+↵ show in Files Tab preview\", with no \"Up to date\". Before the run, the footer did read \"✓ Up to date\".",
+      "why": "While files are being indexed, the \"Index\" panel (\"Indexing in the background\", Phase 2 · Home folder, the Documents/Pictures/Audio/Video stages) shows between the hint card and the chips row (\"All\" … \"Images\", \"Any time\"). The footer reads only \"↑↓ navigate  ↵ open  Ctrl+↵ show in Files  Tab preview\", with no \"Up to date\".",
       "data": [
         "chose “Save many text files” in “Tool to run”",
         "typed “Notes” into “Folder in the home folder, such as Notes”",
-        "typed “200” into “How many, such as 200”",
-        "200 text notes saved in ~/Notes with the desktop tool, so the index started indexing them"
+        "typed “300” into “How many, such as 200”",
+        "300 text notes saved in ~/Notes so that indexing runs"
       ],
       "steps": [
         {
@@ -32,7 +32,7 @@
           "file": "02-while-indexing-the-index-panel-takes-the/step-02.png"
         },
         {
-          "action": "type “200” into “How many, such as 200”",
+          "action": "type “300” into “How many, such as 200”",
           "file": "02-while-indexing-the-index-panel-takes-the/step-03.png"
         },
         {
@@ -40,43 +40,33 @@
           "file": "02-while-indexing-the-index-panel-takes-the/step-04.png"
         },
         {
-          "action": "0.8 s after click “Run tool”",
+          "action": "1 s after click “Run tool”",
           "file": "02-while-indexing-the-index-panel-takes-the/step-05.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Run tool”",
+          "action": "2.1 s after click “Run tool”",
           "file": "02-while-indexing-the-index-panel-takes-the/step-06.png",
           "watched": true
         },
         {
-          "action": "2.3 s after click “Run tool”",
+          "action": "3.1 s after click “Run tool”",
           "file": "02-while-indexing-the-index-panel-takes-the/step-07.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click “Run tool”",
+          "action": "4.1 s after click “Run tool”",
           "file": "02-while-indexing-the-index-panel-takes-the/step-08.png",
           "watched": true
         },
         {
-          "action": "3.8 s after click “Run tool”",
+          "action": "5 s after click “Run tool”",
           "file": "02-while-indexing-the-index-panel-takes-the/step-09.png",
           "watched": true
         },
         {
-          "action": "4.6 s after click “Run tool”",
-          "file": "02-while-indexing-the-index-panel-takes-the/step-10.png",
-          "watched": true
-        },
-        {
-          "action": "5.4 s after click “Run tool”",
-          "file": "02-while-indexing-the-index-panel-takes-the/step-11.png",
-          "watched": true
-        },
-        {
           "action": "6.1 s after click “Run tool”",
-          "file": "02-while-indexing-the-index-panel-takes-the/step-12.png",
+          "file": "02-while-indexing-the-index-panel-takes-the/step-10.png",
           "watched": true
         }
       ]
@@ -87,13 +77,13 @@
       "file": "03-while-indexing-a-yellow-notice-under-the/final.png",
       "doc": "03-while-indexing-a-yellow-notice-under-the/README.md",
       "ok": true,
-      "why": "While indexing ran (the index panel showed 'Indexing in the background', Phase 2 at 60%), searching showed a pale yellow notice right under the header reading \"Indexing isn’t finished yet, so results may be incomplete · 60% of your files are searchable\". The percent matched the share at that moment and had risen from earlier screens. The notice sat above the results, and still sits above \"No matching files\" now that the Mail chip, which none of the files has, is chosen. The hint shown before anything was typed had no notice.",
+      "why": "While indexing ran, I searched \"notes about the workshop\". A yellow notice appeared right under the header, above the results: \"Indexing isn’t finished yet, so results may be incomplete · 60% of your files are searchable\". The 60% matches the index panel at that moment. With the Slides chip chosen, the same notice still shows above \"No matching files\". Before anything was asked, the hint showed without the notice.",
       "data": [
         "chose “Save many text files” in “Tool to run”",
-        "typed “Bulk” into “Folder in the home folder, such as Notes”",
+        "typed “Notes” into “Folder in the home folder, such as Notes”",
         "typed “400” into “How many, such as 200”",
-        "typed “notes about tractor parts” into “Search files by meaning”",
-        "400 text notes saved in ~/Bulk to start indexing"
+        "typed “notes about the workshop” into “Search files by meaning”",
+        "400 text notes saved in ~/Notes with the desktop tool, so indexing was running during the search"
       ],
       "steps": [
         {
@@ -101,7 +91,7 @@
           "file": "03-while-indexing-a-yellow-notice-under-the/step-01.png"
         },
         {
-          "action": "type “Bulk” into “Folder in the home folder, such as Notes”",
+          "action": "type “Notes” into “Folder in the home folder, such as Notes”",
           "file": "03-while-indexing-a-yellow-notice-under-the/step-02.png"
         },
         {
@@ -113,72 +103,47 @@
           "file": "03-while-indexing-a-yellow-notice-under-the/step-04.png"
         },
         {
-          "action": "type “notes about tractor parts” into “Search files by meaning”",
-          "file": "03-while-indexing-a-yellow-notice-under-the/step-05.png"
+          "action": "0.6 s after click “Run tool”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-05.png",
+          "watched": true
         },
         {
-          "action": "0.6 s after type “notes about tractor parts” into “Search files by meaning”",
+          "action": "1.1 s after click “Run tool”",
           "file": "03-while-indexing-a-yellow-notice-under-the/step-06.png",
           "watched": true
         },
         {
-          "action": "1.1 s after type “notes about tractor parts” into “Search files by meaning”",
+          "action": "1.5 s after click “Run tool”",
           "file": "03-while-indexing-a-yellow-notice-under-the/step-07.png",
           "watched": true
         },
         {
-          "action": "1.6 s after type “notes about tractor parts” into “Search files by meaning”",
+          "action": "2.1 s after click “Run tool”",
           "file": "03-while-indexing-a-yellow-notice-under-the/step-08.png",
           "watched": true
         },
         {
-          "action": "2.1 s after type “notes about tractor parts” into “Search files by meaning”",
-          "file": "03-while-indexing-a-yellow-notice-under-the/step-09.png",
-          "watched": true
+          "action": "type “notes about the workshop” into “Search files by meaning”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-09.png"
         },
         {
-          "action": "2.6 s after type “notes about tractor parts” into “Search files by meaning”",
+          "action": "0.6 s after type “notes about the workshop” into “Search files by meaning”",
           "file": "03-while-indexing-a-yellow-notice-under-the/step-10.png",
           "watched": true
         },
         {
-          "action": "3.1 s after type “notes about tractor parts” into “Search files by meaning”",
+          "action": "1 s after type “notes about the workshop” into “Search files by meaning”",
           "file": "03-while-indexing-a-yellow-notice-under-the/step-11.png",
           "watched": true
         },
         {
-          "action": "3.6 s after type “notes about tractor parts” into “Search files by meaning”",
+          "action": "1.6 s after type “notes about the workshop” into “Search files by meaning”",
           "file": "03-while-indexing-a-yellow-notice-under-the/step-12.png",
           "watched": true
         },
         {
-          "action": "4.1 s after type “notes about tractor parts” into “Search files by meaning”",
-          "file": "03-while-indexing-a-yellow-notice-under-the/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "click “Mail”",
-          "file": "03-while-indexing-a-yellow-notice-under-the/step-14.png"
-        },
-        {
-          "action": "0.6 s after click “Mail”",
-          "file": "03-while-indexing-a-yellow-notice-under-the/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Mail”",
-          "file": "03-while-indexing-a-yellow-notice-under-the/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Mail”",
-          "file": "03-while-indexing-a-yellow-notice-under-the/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Mail”",
-          "file": "03-while-indexing-a-yellow-notice-under-the/step-18.png",
-          "watched": true
+          "action": "click “Slides”",
+          "file": "03-while-indexing-a-yellow-notice-under-the/step-13.png"
         }
       ]
     },
@@ -188,13 +153,13 @@
       "file": "04-the-notice-goes-once-every-file-is-searc/final.png",
       "doc": "04-the-notice-goes-once-every-file-is-searc/README.md",
       "ok": true,
-      "why": "While indexing ran, the yellow notice showed over the results for \"notes about the garden\" (66% searchable). I cleared the box and waited 5 s, then asked the same question again. Now \"Best matches by meaning\" sits right under the header with no yellow notice, 10 results show, and the footer reads \"✓ Up to date\" on the left.",
+      "why": "I asked \"notes about the workshop\" again after clearing the box and letting indexing finish. The screen shows \"Best matches by meaning\" over 10 results with no yellow \"Indexing isn’t finished yet…\" notice under the header, and the footer reads \"✓ Up to date\" on the left. Earlier, while indexing was running, the notice had shown at 66% over the results of the same question.",
       "data": [
         "chose “Save many text files” in “Tool to run”",
         "typed “Notes” into “Folder in the home folder, such as Notes”",
         "typed “10” into “How many, such as 200”",
-        "typed “notes about the garden” into “Search files by meaning”",
-        "10 notes (note-1.txt to note-10.txt, about the garden, the weather and the week ahead) saved in ~/Notes with the desktop tool, so indexing was running"
+        "typed “notes about the workshop” into “Search files by meaning”",
+        "10 notes saved in ~/Notes with the desktop tool (note-1.txt … note-10.txt), indexed while the question \"notes about the workshop\" was asked"
       ],
       "steps": [
         {
@@ -214,7 +179,7 @@
           "file": "04-the-notice-goes-once-every-file-is-searc/step-04.png"
         },
         {
-          "action": "type “notes about the garden” into “Search files by meaning”",
+          "action": "type “notes about the workshop” into “Search files by meaning”",
           "file": "04-the-notice-goes-once-every-file-is-searc/step-05.png"
         },
         {
@@ -226,28 +191,20 @@
           "file": "04-the-notice-goes-once-every-file-is-searc/step-07.png"
         },
         {
-          "action": "press Backspace on “Search files by meaning”",
+          "action": "press Control+a on “Search files by meaning”",
           "file": "04-the-notice-goes-once-every-file-is-searc/step-08.png"
         },
         {
-          "action": "press Control+a on “Search files by meaning”",
+          "action": "press Backspace on “Search files by meaning”",
           "file": "04-the-notice-goes-once-every-file-is-searc/step-09.png"
         },
         {
-          "action": "press Backspace on “Search files by meaning”",
+          "action": "wait 5 s",
           "file": "04-the-notice-goes-once-every-file-is-searc/step-10.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "type “notes about the workshop” into “Search files by meaning”",
           "file": "04-the-notice-goes-once-every-file-is-searc/step-11.png"
-        },
-        {
-          "action": "type “notes about the garden” into “Search files by meaning”",
-          "file": "04-the-notice-goes-once-every-file-is-searc/step-12.png"
-        },
-        {
-          "action": "wait 2 s",
-          "file": "04-the-notice-goes-once-every-file-is-searc/step-13.png"
         }
       ]
     },
@@ -257,13 +214,13 @@
       "file": "05-while-paused-the-paused-banner-takes-the/final.png",
       "doc": "05-while-paused-the-paused-banner-takes-the/README.md",
       "ok": true,
-      "why": "Indexing was paused with only part of the files searchable, then I searched for \"notes about tractor parts\". The 6 results are shown. Right under the header the paused banner reads \"Indexing paused — 75% of your files are searchable\" with a Resume button. The yellow notice (\"Indexing isn’t finished yet, so results may be incomplete …\") is not anywhere on the screen.",
+      "why": "With indexing paused at 75% and the question \"notes about tractor parts\" asked, results show under a banner reading \"Indexing paused — 75% of your files are searchable\" with a Resume button. No yellow \"Indexing isn’t finished yet, so results may be incomplete\" notice is anywhere on the screen.",
       "data": [
         "chose “Save many text files” in “Tool to run”",
-        "typed “Notes” into “Folder in the home folder, such as Notes”",
-        "typed “200” into “How many, such as 200”",
+        "typed “Bulk” into “Folder in the home folder, such as Notes”",
+        "typed “300” into “How many, such as 200”",
         "typed “notes about tractor parts” into “Search files by meaning”",
-        "200 text notes saved in ~/Notes, with indexing paused by the user from the Main menu while they were being indexed (75% searchable)"
+        "300 text notes saved in ~/Bulk, indexing paused from the main menu while Phase 2 was at 6 of 8 documents"
       ],
       "steps": [
         {
@@ -271,11 +228,11 @@
           "file": "05-while-paused-the-paused-banner-takes-the/step-01.png"
         },
         {
-          "action": "type “Notes” into “Folder in the home folder, such as Notes”",
+          "action": "type “Bulk” into “Folder in the home folder, such as Notes”",
           "file": "05-while-paused-the-paused-banner-takes-the/step-02.png"
         },
         {
-          "action": "type “200” into “How many, such as 200”",
+          "action": "type “300” into “How many, such as 200”",
           "file": "05-while-paused-the-paused-banner-takes-the/step-03.png"
         },
         {
@@ -293,10 +250,6 @@
         {
           "action": "type “notes about tractor parts” into “Search files by meaning”",
           "file": "05-while-paused-the-paused-banner-takes-the/step-07.png"
-        },
-        {
-          "action": "wait 2 s",
-          "file": "05-while-paused-the-paused-banner-takes-the/step-08.png"
         }
       ]
     },
@@ -306,12 +259,12 @@
       "file": "06-a-tip-on-up-to-date-says-how-many-files/final.png",
       "doc": "06-a-tip-on-up-to-date-says-how-many-files/README.md",
       "ok": true,
-      "why": "Resting the pointer on \"Up to date\" in the footer shows a tip reading \"Index up to date · 1 files searchable\", with \"Documents 1\" under it, giving the count of each kind of file.",
+      "why": "Resting the pointer on \"Up to date\" shows a tip reading \"Index up to date · 1 files searchable\", and under it the files of each kind, \"Documents 1\".",
       "data": [
-        "typed “Documents/lease-notes.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Notes on the lease: we negotiated the d…” into “Contents”",
-        "typed “Documents/budget-notes.txt” into “Path in the home folder, such as Docume…”",
-        "a text file ~/Documents/lease-notes.txt about negotiating the lease deposit, saved so the index has one document"
+        "typed “Documents/garden-plan.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Garden plan: tomatoes along the south f…” into “Contents”",
+        "typed “Code/hello.py” into “Path in the home folder, such as Docume…”",
+        "a text file ~/Documents/garden-plan.txt (a garden plan), indexed so the tip has a kind to count"
       ],
       "steps": [
         {
@@ -319,20 +272,50 @@
           "file": "06-a-tip-on-up-to-date-says-how-many-files/step-01.png"
         },
         {
-          "action": "type “Documents/lease-notes.txt” into “Path in the home folder, such as Docume…”",
-          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-02.png"
+          "action": "0.6 s after hover over “Up to date”",
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-02.png",
+          "watched": true
         },
         {
-          "action": "type “Notes on the lease: we negotiated the d…” into “Contents”",
-          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-03.png"
+          "action": "1 s after hover over “Up to date”",
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after hover over “Up to date”",
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after hover over “Up to date”",
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after hover over “Up to date”",
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after hover over “Up to date”",
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "type “Documents/garden-plan.txt” into “Path in the home folder, such as Docume…”",
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-08.png"
+        },
+        {
+          "action": "type “Garden plan: tomatoes along the south f…” into “Contents”",
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-09.png"
         },
         {
           "action": "click “Run tool”",
-          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-04.png"
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-10.png"
         },
         {
-          "action": "type “Documents/budget-notes.txt” into “Path in the home folder, such as Docume…”",
-          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-05.png"
+          "action": "type “Code/hello.py” into “Path in the home folder, such as Docume…”",
+          "file": "06-a-tip-on-up-to-date-says-how-many-files/step-11.png"
         }
       ]
     }

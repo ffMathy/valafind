@@ -1,0 +1,48 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save many text files"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Folder in the home folder, such as Notes",
+  "value": "Notes"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "How many, such as 200",
+  "value": "300"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Index status and preferences",
+  "watch": 3000,
+  "every": 500
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Cancel"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
+ },
+ {
+  "do": "wait",
+  "ms": 1000,
+  "watch": 6000,
+  "every": 1000
+ }
+]

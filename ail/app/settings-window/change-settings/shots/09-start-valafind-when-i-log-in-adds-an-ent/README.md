@@ -1,6 +1,6 @@
 # ChangeSettings · Start Valafind when I log in adds an entry that starts it at sign-in
 
-✅ **Holds.** With "Start Valafind when I log in" on and saved, ~/.config/autostart/valafind.desktop existed and its Exec line started Valafind with --background. After turning it off and clicking Save, showing that file reports "there is no ~/.config/autostart/valafind.desktop", so the entry is gone.
+✅ **Holds.** With "Start Valafind when I log in" on and saved, ~/.config/autostart held valafind.desktop, and its Exec line starts Valafind with --background. With the switch off and saved, the tool reports "there is no ~/.config/autostart/valafind.desktop", so the entry is gone.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

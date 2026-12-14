@@ -1,6 +1,6 @@
 # ChangeSettings · Save keeps a changed limit
 
-✅ **Holds.** I moved Maximum disk busy up to 35% and clicked "Save". When I opened the settings again from the launcher's "Index status and preferences" button, Maximum disk busy read "35%" (slider at 35%), so the saved limit was kept.
+✅ **Holds.** Maximum disk busy started at 25%. I moved it up two steps to 35% and clicked Save. I then opened the settings again from the tray, and Maximum disk busy reads "35%" (slider value 35).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

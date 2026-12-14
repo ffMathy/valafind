@@ -1,0 +1,68 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Make a video"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Videos/clip.mp4",
+  "value": "Videos/VID_20240612_A.mp4"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "What it holds: a red circle, a blue square, black with the forecast read out, or black with a steady tone",
+  "value": "black with the forecast read out"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Videos/clip.mp4",
+  "value": "Videos/VID_20240612_B.mp4"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "What it holds: a red circle, a blue square, black with the forecast read out, or black with a steady tone",
+  "value": "black with a steady tone"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
+  "do": "wait",
+  "ms": 10000
+ },
+ {
+  "do": "wait",
+  "ms": 15000
+ },
+ {
+  "do": "wait",
+  "ms": 20000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "a weather forecast"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
+ }
+]

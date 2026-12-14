@@ -7,7 +7,7 @@
       "file": "01-the-hint/final.png",
       "doc": "01-the-hint/README.md",
       "ok": true,
-      "why": "With the search box blank and the status reading \"Up to date\", the list's card shows \"Search your files by meaning\", \"Describe what you are looking for in your own words — “the lease where we negotiated the deposit”. Everything runs on this computer.\" and \"Summon Valafind from anywhere with Ctrl+Alt+Space.\", exactly as the scenario states."
+      "why": "The question is blank and the list's card shows \"Search your files by meaning\", \"Describe what you are looking for in your own words — “the lease where we negotiated the deposit”. Everything runs on this computer.\" and \"Summon Valafind from anywhere with Ctrl+Alt+Space.\". The status bar reads \"Up to date\", so the model is ready."
     },
     {
       "test": "nothing matched",
@@ -15,17 +15,17 @@
       "file": "02-nothing-matched/final.png",
       "doc": "02-nothing-matched/README.md",
       "ok": true,
-      "why": "After searching \"tractor parts for the workshop\" with the All filter, no indexed file matched. The list shows \"No matching files\" and \"Try describing it differently, pick another filter, or wait for indexing to cover more of your files.\" The heading row above still reads \"0 results · 841 ms\"; the spec's \"or so\" and its \"0 results · … ms\" note allow any timing.",
+      "why": "With the Slides filter chosen and the question \"quarterly budget for the garden project\", the list shows \"No matching files\" and \"Try describing it differently, pick another filter, or wait for indexing to cover more of your files.\" The heading row above it still reads \"0 results · 1 ms\".",
       "data": [
-        "typed “tractor parts for the workshop” into “Search files by meaning”"
+        "typed “quarterly budget for the garden project” into “Search files by meaning”"
       ],
       "steps": [
         {
-          "action": "type “tractor parts for the workshop” into “Search files by meaning”",
+          "action": "type “quarterly budget for the garden project” into “Search files by meaning”",
           "file": "02-nothing-matched/step-01.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "click “Slides”",
           "file": "02-nothing-matched/step-02.png"
         }
       ]
@@ -36,13 +36,16 @@
       "file": "03-a-search-on-the-way-from-the-hint/final.png",
       "doc": "03-a-search-on-the-way-from-the-hint/README.md",
       "ok": true,
-      "why": "With the hint shown and the box empty, I typed \"notes about the flat deposit\". In the screens watched at 2.9 s and 3.1 s, the hint's title reads \"Searching…\" while the hint body and summon line stay below it. The results then replaced it: lease-notes.txt, \"1 result · 1026 ms\".",
+      "why": "Watched screens 10–12: after typing, the hint's title read \"Searching…\" over the hint body and summon line, while no results had come yet. The results then replaced it: \"2 results · 485 ms\", with lease-notes.txt (0.87) and garden-plan.txt (0.59).",
       "data": [
         "typed “Documents/lease-notes.txt” into “Path in the home folder, such as Docume…”",
         "typed “Notes on the flat lease: we negotiated …” into “Contents”",
+        "typed “Documents/garden-plan.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Garden plan for spring: tomatoes along …” into “Contents”",
         "typed “the lease where we negotiated the depos…” into “Search files by meaning”",
-        "typed “notes about the flat deposit” into “Search files by meaning”",
-        "~/Documents/lease-notes.txt containing \"Notes on the flat lease: we negotiated the deposit down to two months' rent with the landlord.\", indexed so the search reads the question with the model"
+        "~/Documents/lease-notes.txt, about negotiating the flat lease deposit",
+        "~/Documents/garden-plan.txt, a spring garden plan",
+        "both indexed (status \"Up to date\") before the search"
       ],
       "steps": [
         {
@@ -58,66 +61,63 @@
           "file": "03-a-search-on-the-way-from-the-hint/step-03.png"
         },
         {
-          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "type “Documents/garden-plan.txt” into “Path in the home folder, such as Docume…”",
           "file": "03-a-search-on-the-way-from-the-hint/step-04.png"
         },
         {
+          "action": "type “Garden plan for spring: tomatoes along …” into “Contents”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-05.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-06.png"
+        },
+        {
+          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-07.png"
+        },
+        {
           "action": "0.3 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "0.5 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "0.7 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "0.9 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-08.png",
           "watched": true
         },
         {
-          "action": "1.1 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "0.6 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-09.png",
           "watched": true
         },
         {
-          "action": "1.3 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "0.8 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-10.png",
           "watched": true
         },
         {
-          "action": "1.4 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "1 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-11.png",
           "watched": true
         },
         {
-          "action": "1.7 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "1.3 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-12.png",
           "watched": true
         },
         {
-          "action": "1.8 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "1.5 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-13.png",
           "watched": true
         },
         {
-          "action": "2 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "1.8 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-14.png",
           "watched": true
         },
         {
-          "action": "2.3 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "2.1 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-15.png",
           "watched": true
         },
         {
-          "action": "2.5 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "2.3 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-16.png",
           "watched": true
         },
@@ -127,108 +127,13 @@
           "watched": true
         },
         {
-          "action": "2.9 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "2.8 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-18.png",
           "watched": true
         },
         {
           "action": "3.1 s after type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-19.png",
-          "watched": true
-        },
-        {
-          "action": "type “” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-20.png"
-        },
-        {
-          "action": "press Backspace on “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-21.png"
-        },
-        {
-          "action": "press Control+a on “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-22.png"
-        },
-        {
-          "action": "press Backspace on “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-23.png"
-        },
-        {
-          "action": "type “notes about the flat deposit” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-24.png"
-        },
-        {
-          "action": "0.2 s after type “notes about the flat deposit” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "0.4 s after type “notes about the flat deposit” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after type “notes about the flat deposit” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "0.8 s after type “notes about the flat deposit” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after type “notes about the flat deposit” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "1.2 s after type “notes about the flat deposit” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "1.4 s after type “notes about the flat deposit” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "1.7 s after type “notes about the flat deposit” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "1.9 s after type “notes about the flat deposit” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after type “notes about the flat deposit” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "2.3 s after type “notes about the flat deposit” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after type “notes about the flat deposit” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "2.7 s after type “notes about the flat deposit” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "2.9 s after type “notes about the flat deposit” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-38.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after type “notes about the flat deposit” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-39.png",
           "watched": true
         }
       ]

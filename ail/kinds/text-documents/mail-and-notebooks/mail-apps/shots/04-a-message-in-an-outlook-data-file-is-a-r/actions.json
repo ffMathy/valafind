@@ -1,0 +1,34 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save an Outlook data file"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/Outlook Files/archive.pst",
+  "value": "Documents/Outlook Files/archive.pst"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "message sent automatically by Outlook while testing"
+ },
+ {
+  "do": "wait",
+  "ms": 4000
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Open"
+ }
+]

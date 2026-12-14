@@ -1,6 +1,6 @@
 # ModelSetup · without the model the launcher shows the command that installs it
 
-✅ **Holds.** I restarted the app without the model and as on its first start. The launcher opened with "EmbeddingGemma 2 model not installed" under a warning icon, followed by the exact body text. It shows the command "bash '…/tools/fetch-model.sh' '…/state/data/models/embeddinggemma-2'" with a copy icon button. Under "It installs into:" it shows "/home/user/valafind/.ail/desktop/0/state/data/models/embeddinggemma-2", which is models/embeddinggemma-2 in the data folder, also with a copy icon button. A "Check again" button is there, and the index panel says "Model unavailable".
+✅ **Holds.** After restarting Valafind without the model and with an empty data folder, the launcher shows the card "EmbeddingGemma 2 model not installed". Under it is the exact body text "This build of Valafind comes without the model and does not download it by itself. Install it once by running this command in a terminal:". The command reads "bash '/home/user/valafind/src/Valafind.App/bin/Release/net10.0/tools/fetch-model.sh' ..." with a copy button at its end. "It installs into:" shows /home/user/valafind/.ail/desktop/0/state/data/models/embeddinggemma-2, in the data folder, with a copy button. A "Check again" button is there. The index panel says "Model unavailable".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

@@ -1,0 +1,42 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/lease-deposit.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "The lease agreement where we negotiated the deposit down to one month's rent."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "lease deposit"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
+ },
+ {
+  "do": "click",
+  "text": "lease-deposit.txt",
+  "nth": 0
+ },
+ {
+  "do": "press",
+  "key": "Control+Enter",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "watch": 6000,
+  "every": 1000
+ }
+]

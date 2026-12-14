@@ -1,0 +1,41 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save an encoded or binary file"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Logs/run.log",
+  "value": "Logs/greenhouse-night-7341"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Encoding: utf-16le, utf-16be, utf-16 with BOM, latin-1, utf-8 with BOM, or random bytes",
+  "value": "utf-16le"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text (for random bytes: how many, such as 4096)",
+  "value": "Night 5582: the greenhouse heater switched on because frost was coming."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "frost in the greenhouse"
+ },
+ {
+  "do": "wait",
+  "ms": 5000
+ }
+]

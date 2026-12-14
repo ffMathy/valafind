@@ -1,0 +1,29 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/cat-training.ipynb"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "{\"cells\":[{\"cell_type\":\"markdown\",\"metadata\":{},\"source\":[\"# Training QX7731: a neural network that recognises cats\"]},{\"cell_type\":\"code\",\"execution_count\":1,\"metadata\":{},\"outputs\":[{\"name\":\"stdout\",\"output_type\":\"stream\",\"text\":[\"accuracy report ZR4402\"]}],\"source\":[\"model.fit(images, labels)\"]}],\"metadata\":{\"kernelspec\":{\"display_name\":\"Python 3\",\"language\":\"python\",\"name\":\"python3\"}},\"nbformat\":4,\"nbformat_minor\":5}"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "teaching a computer to recognise cats"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
+ }
+]

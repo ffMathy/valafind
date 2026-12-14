@@ -1,0 +1,29 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/xq7_b19.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Logbook Q4R7Z: the lighthouse keeper repaired the foghorn before the winter storm arrived."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "who looks after the lighthouse"
+ },
+ {
+  "do": "wait",
+  "ms": 1500
+ }
+]

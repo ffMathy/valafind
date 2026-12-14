@@ -1,6 +1,6 @@
 # IndexPanel · the panel shows while new files are indexed
 
-✅ **Holds.** With nothing typed, the launcher shows the "Index" panel. It has the tabs "Phase 1 · Frequently used" (0 of 0 · done) and "Phase 2 · Home folder" with "83%", the green-dot state "Indexing in the background", and the CPU meter (71%) and Disk meter (0.6 MB/s). I did not check that Valafind was up to date before saving the notes. Phase 2's Documents stage counts "10 of 12", which looks low for 300 new notes, but the scenario states no counts.
+✅ **Holds.** With the launcher reopened and the search box empty, the "Index" panel shows the tabs "Phase 1 · Frequently used" and "Phase 2 · Home folder" (marked "Now", 81%). The state reads "Indexing in the background" next to a green dot, followed by the CPU meter (56%) and the Disk meter (1.2 MB/s).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,7 +20,7 @@ the state "Indexing in the background" with the CPU and Disk meters
 - typed “Notes” into “Folder in the home folder, such as Notes”
 - typed “300” into “How many, such as 200”
 - typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
-- 300 new text notes saved in ~/Notes with the "Save many text files" tool
+- 300 new text notes saved in ~/Notes with the desktop tool "Save many text files"
 
 **Steps** (7)
 

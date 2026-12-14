@@ -1,6 +1,6 @@
 # ActOnResult · Copy Path copies the full path and the launcher stays open
 
-✅ **Holds.** After clicking "Copy Path" with lease-notes.txt chosen (highlighted, shown in the details pane), reading the clipboard gives "/home/user/valafind/.ail/desktop/2/state/home/Documents/lease-notes.txt". That is the file's full absolute path; the app shows it as ~/Documents. The Valafind window is still open with the search "lease deposit" and its result.
+✅ **Holds.** After clicking "Copy Path" with lease-notes.txt chosen, reading the clipboard gives the full path "/home/user/valafind/.ail/desktop/0/state/home/Documents/lease-notes.txt" (the app's home folder is that state/home directory). The Valafind window is still open, still showing the search "deposit" with lease-notes.txt chosen.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,12 +16,12 @@ Then the clipboard holds the file's full path, and the launcher stays open
 **Test data**
 
 - typed “Documents/lease-notes.txt” into “Path in the home folder, such as Docume…”
-- typed “Notes on the apartment lease: we negoti…” into “Contents”
-- typed “lease deposit” into “Search files by meaning”
+- typed “Lease notes: we negotiated the deposit …” into “Contents”
+- typed “deposit” into “Search files by meaning”
 - chose “Read the clipboard” in “Tool to run”
-- a text file ~/Documents/lease-notes.txt about negotiating the apartment lease's security deposit
+- a text file ~/Documents/lease-notes.txt reading "Lease notes: we negotiated the deposit down to one month's rent with the landlord."
 
-**Steps** (8)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -31,23 +31,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “Documents/lease-notes.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “Documents/lease-notes.txt” into “Path in the home folder, such as Docume…”">
 
-3. after: type “Notes on the apartment lease: we negoti…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Notes on the apartment lease: we negoti…” into “Contents”">
+3. after: type “Lease notes: we negotiated the deposit …” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Lease notes: we negotiated the deposit …” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: type “lease deposit” into “Search files by meaning”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “lease deposit” into “Search files by meaning”">
+5. after: type “deposit” into “Search files by meaning”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “deposit” into “Search files by meaning”">
 
-6. after: wait 3 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 3 s">
+6. after: click “Copy Path”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Copy Path”">
 
-7. after: click “Copy Path”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Copy Path”">
-
-8. after: choose “Read the clipboard” in “Tool to run”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: choose “Read the clipboard” in “Tool to run”">
+7. after: choose “Read the clipboard” in “Tool to run”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: choose “Read the clipboard” in “Tool to run”">
 
 **The screen it ended on**, after: click “Run tool”
 
