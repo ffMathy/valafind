@@ -7,79 +7,48 @@
       "file": "01-the-first-result-is-chosen-as-the-result/final.png",
       "doc": "01-the-first-result-is-chosen-as-the-result/README.md",
       "ok": true,
-      "why": "After searching \"lecture notes\", 2 results came. The first row, lecture-notes.txt, is highlighted as chosen. The details pane shows lecture-notes.txt (~/Documents, TXT · 94 B, Match 0.80, Why it matched, Preview). It showed this from the first screen with results on.",
+      "why": "As soon as the results came (watched screen 4, still so now), the first row \"travel-budget.txt\" is highlighted as chosen. The details pane shows the same file: \"travel-budget.txt\", \"~/Documents\", \"TXT · 105 B · Modified Today 12:02\", Match 0.83, Why it matched and its Preview, with Open / Show in Files / Copy Path. No key was pressed after searching.",
       "data": [
-        "typed “notes” into “Search files by meaning”",
-        "typed “Documents/meeting-notes.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Meeting notes: we agreed on the project…” into “Contents”",
-        "typed “Documents/lecture-notes.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Lecture notes: the professor explained …” into “Contents”",
-        "typed “lecture notes” into “Search files by meaning”",
-        "~/Documents/meeting-notes.txt containing \"Meeting notes: we agreed on the project timeline and assigned action items for next week.\"",
-        "~/Documents/lecture-notes.txt containing \"Lecture notes: the professor explained photosynthesis and the light reactions in plant cells.\""
+        "typed “Documents/travel-budget.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Travel budget for the summer trip: flig…” into “Contents”",
+        "typed “travel budget” into “Search files by meaning”",
+        "a text file ~/Documents/travel-budget.txt reading \"Travel budget for the summer trip: flights 420 euros, hotel 610 euros, food and train tickets 300 euros.\""
       ],
       "steps": [
         {
-          "action": "type “notes” into “Search files by meaning”",
+          "action": "type “Documents/travel-budget.txt” into “Path in the home folder, such as Docume…”",
           "file": "01-the-first-result-is-chosen-as-the-result/step-01.png"
         },
         {
-          "action": "type “Documents/meeting-notes.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Travel budget for the summer trip: flig…” into “Contents”",
           "file": "01-the-first-result-is-chosen-as-the-result/step-02.png"
         },
         {
-          "action": "type “Meeting notes: we agreed on the project…” into “Contents”",
+          "action": "click “Run tool”",
           "file": "01-the-first-result-is-chosen-as-the-result/step-03.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “travel budget” into “Search files by meaning”",
           "file": "01-the-first-result-is-chosen-as-the-result/step-04.png"
         },
         {
-          "action": "type “Documents/lecture-notes.txt” into “Path in the home folder, such as Docume…”",
-          "file": "01-the-first-result-is-chosen-as-the-result/step-05.png"
-        },
-        {
-          "action": "type “Lecture notes: the professor explained …” into “Contents”",
-          "file": "01-the-first-result-is-chosen-as-the-result/step-06.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "01-the-first-result-is-chosen-as-the-result/step-07.png"
-        },
-        {
-          "action": "wait 5 s",
-          "file": "01-the-first-result-is-chosen-as-the-result/step-08.png"
-        },
-        {
-          "action": "wait 10 s",
-          "file": "01-the-first-result-is-chosen-as-the-result/step-09.png"
-        },
-        {
-          "action": "wait 15 s",
-          "file": "01-the-first-result-is-chosen-as-the-result/step-10.png"
-        },
-        {
-          "action": "wait 15 s, not the 20 s asked for: a wait is at most 15 s, so a longer one takes several",
-          "file": "01-the-first-result-is-chosen-as-the-result/step-11.png"
-        },
-        {
-          "action": "type “lecture notes” into “Search files by meaning”",
-          "file": "01-the-first-result-is-chosen-as-the-result/step-12.png"
-        },
-        {
-          "action": "1.1 s after type “lecture notes” into “Search files by meaning”",
-          "file": "01-the-first-result-is-chosen-as-the-result/step-13.png",
+          "action": "1 s after type “travel budget” into “Search files by meaning”",
+          "file": "01-the-first-result-is-chosen-as-the-result/step-05.png",
           "watched": true
         },
         {
-          "action": "2 s after type “lecture notes” into “Search files by meaning”",
-          "file": "01-the-first-result-is-chosen-as-the-result/step-14.png",
+          "action": "2 s after type “travel budget” into “Search files by meaning”",
+          "file": "01-the-first-result-is-chosen-as-the-result/step-06.png",
           "watched": true
         },
         {
-          "action": "3.1 s after type “lecture notes” into “Search files by meaning”",
-          "file": "01-the-first-result-is-chosen-as-the-result/step-15.png",
+          "action": "3.1 s after type “travel budget” into “Search files by meaning”",
+          "file": "01-the-first-result-is-chosen-as-the-result/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after type “travel budget” into “Search files by meaning”",
+          "file": "01-the-first-result-is-chosen-as-the-result/step-08.png",
           "watched": true
         }
       ]
@@ -90,31 +59,28 @@
       "file": "02-down-and-up-move-through-the-results-sto/final.png",
       "doc": "02-down-and-up-move-through-the-results-sto/README.md",
       "ok": true,
-      "why": "With three results (garden-notes, compost-guide, tomato-planting), three Down presses chose the third row, tomato-planting.txt, and the details pane showed it. Three Up presses then chose the first row again: garden-notes.txt is highlighted and the pane shows garden-notes.txt (0.76).",
+      "why": "After Down three times the third result, travel-budget-tokyo.txt, was chosen and the details pane showed it (Down 3 stayed on Tokyo, so it stops at the end). After Up three times the first row, travel-budget-lisbon.txt, is highlighted again and the pane shows travel-budget-lisbon.txt with its preview (Up 3 stayed on Lisbon, so it stops at the top).",
       "data": [
-        "typed “notes” into “Search files by meaning”",
-        "typed “Documents/garden-notes.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Garden notes: watering the vegetable ga…” into “Contents”",
-        "typed “Documents/tomato-planting.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Tomato planting: sow tomato seeds indoo…” into “Contents”",
-        "typed “Documents/compost-guide.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Compost guide: layer kitchen scraps and…” into “Contents”",
-        "typed “vegetable garden” into “Search files by meaning”",
-        "chose “List the home folder” in “Tool to run”",
-        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
-        "three text files in ~/Documents: garden-notes.txt, compost-guide.txt and tomato-planting.txt, all about gardening, found by the query \"vegetable garden\""
+        "typed “travel budget” into “Search files by meaning”",
+        "typed “Documents/travel-budget-lisbon.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Travel budget for Lisbon: flights 320 e…” into “Contents”",
+        "typed “Documents/travel-budget-rome.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Travel budget for Rome: flights 280 eur…” into “Contents”",
+        "typed “Documents/travel-budget-tokyo.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Travel budget for Tokyo: flights 750 eu…” into “Contents”",
+        "three text files in ~/Documents matching \"travel budget\": travel-budget-lisbon.txt, travel-budget-rome.txt, travel-budget-tokyo.txt"
       ],
       "steps": [
         {
-          "action": "type “notes” into “Search files by meaning”",
+          "action": "type “travel budget” into “Search files by meaning”",
           "file": "02-down-and-up-move-through-the-results-sto/step-01.png"
         },
         {
-          "action": "type “Documents/garden-notes.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/travel-budget-lisbon.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-down-and-up-move-through-the-results-sto/step-02.png"
         },
         {
-          "action": "type “Garden notes: watering the vegetable ga…” into “Contents”",
+          "action": "type “Travel budget for Lisbon: flights 320 e…” into “Contents”",
           "file": "02-down-and-up-move-through-the-results-sto/step-03.png"
         },
         {
@@ -122,11 +88,11 @@
           "file": "02-down-and-up-move-through-the-results-sto/step-04.png"
         },
         {
-          "action": "type “Documents/tomato-planting.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/travel-budget-rome.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-down-and-up-move-through-the-results-sto/step-05.png"
         },
         {
-          "action": "type “Tomato planting: sow tomato seeds indoo…” into “Contents”",
+          "action": "type “Travel budget for Rome: flights 280 eur…” into “Contents”",
           "file": "02-down-and-up-move-through-the-results-sto/step-06.png"
         },
         {
@@ -134,11 +100,11 @@
           "file": "02-down-and-up-move-through-the-results-sto/step-07.png"
         },
         {
-          "action": "type “Documents/compost-guide.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/travel-budget-tokyo.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-down-and-up-move-through-the-results-sto/step-08.png"
         },
         {
-          "action": "type “Compost guide: layer kitchen scraps and…” into “Contents”",
+          "action": "type “Travel budget for Tokyo: flights 750 eu…” into “Contents”",
           "file": "02-down-and-up-move-through-the-results-sto/step-09.png"
         },
         {
@@ -146,31 +112,27 @@
           "file": "02-down-and-up-move-through-the-results-sto/step-10.png"
         },
         {
-          "action": "type “vegetable garden” into “Search files by meaning”",
+          "action": "wait 5 s",
           "file": "02-down-and-up-move-through-the-results-sto/step-11.png"
         },
         {
-          "action": "1 s after type “vegetable garden” into “Search files by meaning”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-12.png",
-          "watched": true
+          "action": "wait 8 s",
+          "file": "02-down-and-up-move-through-the-results-sto/step-12.png"
         },
         {
-          "action": "2.1 s after type “vegetable garden” into “Search files by meaning”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-13.png",
-          "watched": true
+          "action": "wait 10 s",
+          "file": "02-down-and-up-move-through-the-results-sto/step-13.png"
         },
         {
-          "action": "3.1 s after type “vegetable garden” into “Search files by meaning”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-14.png",
-          "watched": true
+          "action": "type “travel budget” into “Search files by meaning”",
+          "file": "02-down-and-up-move-through-the-results-sto/step-14.png"
         },
         {
-          "action": "4 s after type “vegetable garden” into “Search files by meaning”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-15.png",
-          "watched": true
+          "action": "wait 10 s",
+          "file": "02-down-and-up-move-through-the-results-sto/step-15.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "type “travel budget” into “Search files by meaning”",
           "file": "02-down-and-up-move-through-the-results-sto/step-16.png"
         },
         {
@@ -178,125 +140,28 @@
           "file": "02-down-and-up-move-through-the-results-sto/step-17.png"
         },
         {
-          "action": "2.5 s after wait 10 s",
-          "file": "02-down-and-up-move-through-the-results-sto/step-18.png",
-          "watched": true
+          "action": "type “travel budget” into “Search files by meaning”",
+          "file": "02-down-and-up-move-through-the-results-sto/step-18.png"
         },
         {
-          "action": "5 s after wait 10 s",
-          "file": "02-down-and-up-move-through-the-results-sto/step-19.png",
-          "watched": true
+          "action": "press ArrowDown on “Search files by meaning”",
+          "file": "02-down-and-up-move-through-the-results-sto/step-19.png"
         },
         {
-          "action": "7.5 s after wait 10 s",
-          "file": "02-down-and-up-move-through-the-results-sto/step-20.png",
-          "watched": true
+          "action": "press ArrowDown on “Search files by meaning”",
+          "file": "02-down-and-up-move-through-the-results-sto/step-20.png"
         },
         {
-          "action": "10 s after wait 10 s",
-          "file": "02-down-and-up-move-through-the-results-sto/step-21.png",
-          "watched": true
+          "action": "press ArrowUp on “Search files by meaning”",
+          "file": "02-down-and-up-move-through-the-results-sto/step-21.png"
         },
         {
-          "action": "wait 15 s, not the 20 s asked for: a wait is at most 15 s, so a longer one takes several",
+          "action": "press ArrowUp on “Search files by meaning”",
           "file": "02-down-and-up-move-through-the-results-sto/step-22.png"
         },
         {
-          "action": "5 s after wait 15 s, not the 20 s asked for: a wait is at most 15 s, so a longer one takes several",
-          "file": "02-down-and-up-move-through-the-results-sto/step-23.png",
-          "watched": true
-        },
-        {
-          "action": "10 s after wait 15 s, not the 20 s asked for: a wait is at most 15 s, so a longer one takes several",
-          "file": "02-down-and-up-move-through-the-results-sto/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "choose “List the home folder” in “Tool to run”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-25.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-26.png"
-        },
-        {
-          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-27.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-28.png"
-        },
-        {
-          "action": "2.1 s after click “Run tool”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "4 s after click “Run tool”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "6 s after click “Run tool”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "click “Tray icon”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Tray icon”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Tray icon”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "type “vegetable garden” into “Search files by meaning”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after type “vegetable garden” into “Search files by meaning”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after type “vegetable garden” into “Search files by meaning”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after type “vegetable garden” into “Search files by meaning”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-38.png",
-          "watched": true
-        },
-        {
-          "action": "press ArrowDown on “Search files by meaning”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-39.png",
-          "watched": true
-        },
-        {
-          "action": "press ArrowDown on “Search files by meaning”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-40.png"
-        },
-        {
           "action": "press ArrowUp on “Search files by meaning”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-41.png"
-        },
-        {
-          "action": "press ArrowUp on “Search files by meaning”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-42.png"
-        },
-        {
-          "action": "press ArrowUp on “Search files by meaning”",
-          "file": "02-down-and-up-move-through-the-results-sto/step-43.png"
+          "file": "02-down-and-up-move-through-the-results-sto/step-23.png"
         }
       ]
     },
@@ -306,32 +171,37 @@
       "file": "03-tab-hides-the-details-pane-and-shows-it/final.png",
       "doc": "03-tab-hides-the-details-pane-and-shows-it/README.md",
       "ok": true,
-      "why": "With results shown and the details pane visible, Tab hid the pane. The travel-budget.txt row then filled the width, and its excerpt ran to the full sentence instead of being cut at \"local tr…\". Tab again brought the pane back, showing travel-budget.txt (~/Documents, TXT · 108 B, Match 0.83, Why it matched, Preview), the chosen result. The proof shows a clean cycle (steps 16 and 17) after earlier presses that only aligned the starting state.",
+      "why": "After the first Tab the details pane was gone, the rows filled the width and their excerpts showed in full (the screen saved before the second Tab). After the second Tab the details pane is back, showing \"meeting-notes.txt\", the chosen and highlighted first row, and the row excerpts are cut short again with \"the r…\".",
       "data": [
-        "typed “travel budget” into “Search files by meaning”",
-        "typed “Documents/travel-budget.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Travel budget for the summer trip: flig…” into “Contents”",
-        "a text file ~/Documents/travel-budget.txt reading \"Travel budget for the summer trip: flights 420 euros, hotel 600 euros, meals and local transport 300 euros.\", found by the question \"travel budget\""
+        "typed “notes” into “Search files by meaning”",
+        "typed “Documents/meeting-notes.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Meeting notes from the Monday planning …” into “Contents”",
+        "typed “Documents/lecture-notes.txt” into “Path in the home folder, such as Docume…”",
+        "typed “meeting notes” into “Search files by meaning”",
+        "chose “Install the model while Valafind runs” in “Tool to run”",
+        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
+        "~/Documents/meeting-notes.txt and ~/Documents/lecture-notes.txt, each containing \"Meeting notes from the Monday planning session: we agreed on the travel budget, the release dates and who takes the notes next week.\"",
+        "the model installed and Valafind restarted so the files were indexed"
       ],
       "steps": [
         {
-          "action": "type “travel budget” into “Search files by meaning”",
+          "action": "type “Documents/meeting-notes.txt” into “Path in the home folder, such as Docume…”",
           "file": "03-tab-hides-the-details-pane-and-shows-it/step-01.png"
         },
         {
-          "action": "type “Documents/travel-budget.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Meeting notes from the Monday planning …” into “Contents”",
           "file": "03-tab-hides-the-details-pane-and-shows-it/step-02.png"
         },
         {
-          "action": "type “Travel budget for the summer trip: flig…” into “Contents”",
+          "action": "click “Run tool”",
           "file": "03-tab-hides-the-details-pane-and-shows-it/step-03.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Documents/lecture-notes.txt” into “Path in the home folder, such as Docume…”",
           "file": "03-tab-hides-the-details-pane-and-shows-it/step-04.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "click “Run tool”",
           "file": "03-tab-hides-the-details-pane-and-shows-it/step-05.png"
         },
         {
@@ -339,48 +209,68 @@
           "file": "03-tab-hides-the-details-pane-and-shows-it/step-06.png"
         },
         {
-          "action": "wait 8 s",
+          "action": "wait 10 s",
           "file": "03-tab-hides-the-details-pane-and-shows-it/step-07.png"
         },
         {
-          "action": "wait 10 s",
+          "action": "wait 15 s",
           "file": "03-tab-hides-the-details-pane-and-shows-it/step-08.png"
         },
         {
-          "action": "wait 15 s",
+          "action": "type “meeting notes” into “Search files by meaning”",
           "file": "03-tab-hides-the-details-pane-and-shows-it/step-09.png"
         },
         {
-          "action": "wait 15 s, not the 20 s asked for: a wait is at most 15 s, so a longer one takes several",
+          "action": "wait 15 s, not the 30 s asked for: a wait is at most 15 s, so a longer one takes several",
           "file": "03-tab-hides-the-details-pane-and-shows-it/step-10.png"
         },
         {
-          "action": "type “travel budget” into “Search files by meaning”",
+          "action": "wait 15 s",
           "file": "03-tab-hides-the-details-pane-and-shows-it/step-11.png"
         },
         {
-          "action": "press Tab on “Search files by meaning”",
+          "action": "choose “Install the model while Valafind runs” in “Tool to run”",
           "file": "03-tab-hides-the-details-pane-and-shows-it/step-12.png"
         },
         {
-          "action": "press Tab on “Search files by meaning”",
+          "action": "click “Run tool”",
           "file": "03-tab-hides-the-details-pane-and-shows-it/step-13.png"
         },
         {
-          "action": "press Tab on “Search files by meaning”",
+          "action": "wait 15 s",
           "file": "03-tab-hides-the-details-pane-and-shows-it/step-14.png"
         },
         {
-          "action": "press Tab on “Search files by meaning”",
+          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
           "file": "03-tab-hides-the-details-pane-and-shows-it/step-15.png"
         },
         {
-          "action": "press Tab on “Search files by meaning”",
+          "action": "click “Run tool”",
           "file": "03-tab-hides-the-details-pane-and-shows-it/step-16.png"
         },
         {
-          "action": "press Tab on “Search files by meaning”",
+          "action": "wait 8 s",
           "file": "03-tab-hides-the-details-pane-and-shows-it/step-17.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "03-tab-hides-the-details-pane-and-shows-it/step-18.png"
+        },
+        {
+          "action": "type “meeting notes” into “Search files by meaning”",
+          "file": "03-tab-hides-the-details-pane-and-shows-it/step-19.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "03-tab-hides-the-details-pane-and-shows-it/step-20.png"
+        },
+        {
+          "action": "press Tab on “Search files by meaning”",
+          "file": "03-tab-hides-the-details-pane-and-shows-it/step-21.png"
+        },
+        {
+          "action": "press Tab on “Search files by meaning”",
+          "file": "03-tab-hides-the-details-pane-and-shows-it/step-22.png"
         }
       ]
     },
@@ -390,7 +280,7 @@
       "file": "04-the-footer-shows-the-keys/final.png",
       "doc": "04-the-footer-shows-the-keys/README.md",
       "ok": true,
-      "why": "With the launcher open, the footer reads \"↑↓ navigate\", \"↵ open\", \"Ctrl+↵ show in Files\" and \"Tab preview\", both on screen and in the accessibility tree."
+      "why": "With the launcher open, the footer reads \"↑↓ navigate\", \"↵ open\", \"Ctrl+↵ show in Files\" and \"Tab preview\" (bottom right of the window, next to \"Up to date\"), as the scenario states."
     },
     {
       "test": "the arrows and Tab never reach the search box",
@@ -398,7 +288,7 @@
       "file": "05-the-arrows-and-tab-never-reach-the-searc/final.png",
       "doc": "05-the-arrows-and-tab-never-reach-the-searc/README.md",
       "ok": true,
-      "why": "After pressing Up, Down and Tab with the caret at the end of \"travel budget\", the search box still reads \"travel budget\" and still has the keyboard: its blue focus ring is still there, and no other control took focus.",
+      "why": "After pressing Up, Down and Tab in the search box, it still reads \"travel budget\" and still has the keyboard: it keeps its blue focus ring with the caret after \"budget\", and no other control took the focus.",
       "data": [
         "typed “travel budget” into “Search files by meaning”"
       ],
@@ -408,8 +298,16 @@
           "file": "05-the-arrows-and-tab-never-reach-the-searc/step-01.png"
         },
         {
-          "action": "press Tab on “Search files by meaning”",
+          "action": "press ArrowUp on “Search files by meaning”",
           "file": "05-the-arrows-and-tab-never-reach-the-searc/step-02.png"
+        },
+        {
+          "action": "press ArrowDown on “Search files by meaning”",
+          "file": "05-the-arrows-and-tab-never-reach-the-searc/step-03.png"
+        },
+        {
+          "action": "press Tab on “Search files by meaning”",
+          "file": "05-the-arrows-and-tab-never-reach-the-searc/step-04.png"
         }
       ]
     }

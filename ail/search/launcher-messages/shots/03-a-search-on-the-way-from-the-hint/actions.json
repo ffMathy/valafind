@@ -1,0 +1,44 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/lease-notes.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Notes on the flat lease: we negotiated the deposit down to one month's rent and the landlord agreed to repaint."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/garden-plan.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Garden plan for spring: tomatoes along the south fence, herbs by the kitchen door, and a new compost bin behind the shed."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "the lease where we negotiated the deposit",
+  "watch": 3000,
+  "every": 250
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "zqxjvw kplmrt"
+ },
+ {
+  "do": "press",
+  "key": "Enter",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "watch": 3000,
+  "every": 1000
+ }
+]

@@ -1,6 +1,6 @@
 # MailApps · a message in an Outlook data file is a result of its own and opens as an e-mail
 
-✅ **Holds.** Searching "message sent automatically by Outlook while testing" listed a result named "Microsoft Outlook Test Message" in the data file archive.pst › Inbox. Opening it hid the launcher and opened an e-mail file named after the subject: the desktop reports "Opened by the app: …/opened-mail/Microsoft Outlook Test Message (55a4d72e67d1ba3c).eml".
+✅ **Holds.** Searching showed the result "Microsoft Outlook Test Message" with archive.pst › Inbox as its place. After clicking Open, the launcher hid and the desktop tools report "Opened by the app: …/opened-mail/Microsoft Outlook Test Message (55a4d72e67d1ba3c).eml": an e-mail file named after the subject.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,9 +21,9 @@ Then an e-mail file named after the subject opens
 - chose “Save an Outlook data file” in “Tool to run”
 - typed “Documents/Outlook Files/archive.pst” into “Path in the home folder, such as Docume…”
 - typed “message sent automatically by Outlook w…” into “Search files by meaning”
-- an Outlook data file ~/Documents/Outlook Files/archive.pst, made with the desktop tool, whose Inbox holds the "Microsoft Outlook Test Message"
+- an Outlook data file ~/Documents/Outlook Files/archive.pst whose Inbox holds the message "Microsoft Outlook Test Message"
 
-**Steps** (10)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -42,20 +42,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: type “message sent automatically by Outlook w…” into “Search files by meaning”<br>
    <img src="step-05.png" width="512" alt="step 5: after: type “message sent automatically by Outlook w…” into “Search files by meaning”">
 
-6. after: wait 5 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 5 s">
-
-7. 👁 watched, 1 s after click “Open”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1 s after click “Open”">
-
-8. 👁 watched, 2 s after click “Open”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Open”">
-
-9. 👁 watched, 3 s after click “Open”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 3 s after click “Open”">
-
-10. 👁 watched, 4 s after click “Open”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 4 s after click “Open”">
+6. after: wait 4 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 4 s">
 
 **The screen it ended on**, after: click “Open”
 

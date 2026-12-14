@@ -1,0 +1,25 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": ".thunderbird/k3p9x2ab.default-release/Mail/Local Folders/Inbox"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "From - Sat Dec 12 09:00:00 2026\nSubject: Weekend plans\nFrom: Anna <anna@example.com>\nTo: me@example.com\nDate: Sat, 12 Dec 2026 09:00:00 +0000\n\nWe should paint the fence green this weekend.\n\nFrom - Mon Dec 14 10:00:00 2026\nSubject: Tournament\nFrom: Club <club@example.com>\nTo: me@example.com\nDate: Mon, 14 Dec 2026 10:00:00 +0000\n\nThe chess tournament CHX-7429 starts at noon.\n"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "chess competition"
+ }
+]

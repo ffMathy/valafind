@@ -1,6 +1,6 @@
 # TrayMenu · Open Valafind opens the launcher
 
-✅ **Holds.** I closed the launcher, right-clicked the tray icon and chose "Open Valafind" (screen 1 shows the menu with it highlighted). Within a second the Valafind launcher window opened, with the search box "Describe what you are looking for", the "Search your files by meaning" panel and the type filters.
+✅ **Holds.** I closed the launcher, right-clicked the tray icon and chose "Open Valafind" in its menu. The launcher window "Valafind" is open again, with the search box "Describe what you are looking for" and "Search your files by meaning".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then the launcher opens
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (8)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -31,18 +31,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 4. after: click “Tray icon”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Tray icon”">
-
-5. 👁 watched, 0.5 s after click “Open Valafind”<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.5 s after click “Open Valafind”">
-
-6. 👁 watched, 1 s after click “Open Valafind”<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1 s after click “Open Valafind”">
-
-7. 👁 watched, 1.5 s after click “Open Valafind”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.5 s after click “Open Valafind”">
-
-8. 👁 watched, 2 s after click “Open Valafind”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Open Valafind”">
 
 **The screen it ended on**, after: click “Open Valafind”
 

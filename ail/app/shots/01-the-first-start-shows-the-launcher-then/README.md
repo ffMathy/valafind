@@ -1,6 +1,6 @@
 # AppShell · the first start shows the launcher, then the shortcut hides and shows it
 
-✅ **Holds.** After a first-start restart, the launcher showed on its own. Its textbox is named "Search files by meaning" and shows the placeholder "Describe what you are looking for", and the xfce4-panel tray holds a "Tray icon" button. The first Ctrl+Alt+Space tap hid the launcher and the tray icon stayed. The second tap brought the "Window: Valafind" launcher back with its search box, and the tray icon is still there.
+✅ **Holds.** After the first-start restart, the launcher showed by itself. Its search box "Search files by meaning" showed "Describe what you are looking for", and the xfce4-panel held the "Tray icon" button. After the first Ctrl+Alt+Space the launcher was gone: watched screen 1, 0.5 s after the second tap, still shows an empty desktop with no launcher. The tray icon stayed. After the second Ctrl+Alt+Space the launcher is shown again, with the same search box and placeholder.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,8 +22,9 @@ Then the launcher is shown again
 - chose “Restart Valafind (also without the mode…” in “Tool to run”
 - typed “as on its first start” into “How it starts: as normal, without the m…”
 - typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
+- Valafind restarted as on its first start, with an empty data folder
 
-**Steps** (7)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -47,6 +48,18 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 7. after: click “Tap”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Tap”">
+
+8. 👁 watched, 0.5 s after click “Tap”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.5 s after click “Tap”">
+
+9. 👁 watched, 1 s after click “Tap”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1 s after click “Tap”">
+
+10. 👁 watched, 1.5 s after click “Tap”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.5 s after click “Tap”">
+
+11. 👁 watched, 2 s after click “Tap”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2 s after click “Tap”">
 
 **The screen it ended on**, after: click “Tap”
 

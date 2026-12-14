@@ -1,0 +1,40 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save many text files"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Folder in the home folder, such as Notes",
+  "value": "Notes"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "How many, such as 200",
+  "value": "400"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 2000,
+  "every": 500
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "notes about the workshop",
+  "watch": 1500,
+  "every": 500
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Slides"
+ }
+]

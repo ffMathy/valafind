@@ -1,0 +1,12 @@
+[
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Index status and preferences"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Page down"
+ }
+]

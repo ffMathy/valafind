@@ -1,0 +1,60 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Make a video"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Videos/clip.mp4",
+  "value": "Videos/clip_7q3k.mp4"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "What it holds: a red circle, a blue square, black with the forecast read out, or black with a steady tone",
+  "value": "a red circle"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Videos/clip.mp4",
+  "value": "Videos/clip_m2x9.mp4"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "What it holds: a red circle, a blue square, black with the forecast read out, or black with a steady tone",
+  "value": "a blue square"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
+  "do": "wait",
+  "ms": 8000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "a red circle"
+ }
+]

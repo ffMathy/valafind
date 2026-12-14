@@ -1,6 +1,6 @@
 # Pacing · a higher processor limit moves the CPU target
 
-✅ **Holds.** After saving Maximum CPU at 50 % and saving 300 notes, I pointed at the progress bar "CPU" in the index panel while it read "Indexing in the background" (Documents: Indexing now, 19 of 20). A tooltip reads "Target 45%".
+✅ **Holds.** After Maximum CPU was raised to 50 % and saved, and 300 notes were saved, the launcher shows the index panel with "Indexing in the background" and Phase 2 "18 of 20 · indexing". Pointing at the CPU progress bar shows a tooltip reading "Target 45%".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,11 +18,11 @@ Then a tooltip reads "Target 45%"
 **Test data**
 
 - chose “Save many text files” in “Tool to run”
-- typed “PacingNotes” into “Folder in the home folder, such as Notes”
+- typed “Notes300” into “Folder in the home folder, such as Notes”
 - typed “300” into “How many, such as 200”
-- typed “alt+space” into “Keys to hold, such as ctrl+v”
-- Maximum CPU in Settings raised from 30 % to 50 % (four right-arrow presses) and saved
-- 300 text notes saved in ~/PacingNotes
+- typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
+- Maximum CPU limit raised from 30 % to 50 % in Settings and saved
+- 300 new text notes saved in the home folder's Notes300 folder
 
 **Steps** (14)
 
@@ -55,8 +55,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: choose “Save many text files” in “Tool to run”<br>
    <img src="step-09.png" width="512" alt="step 9: after: choose “Save many text files” in “Tool to run”">
 
-10. after: type “PacingNotes” into “Folder in the home folder, such as Notes”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “PacingNotes” into “Folder in the home folder, such as Notes”">
+10. after: type “Notes300” into “Folder in the home folder, such as Notes”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “Notes300” into “Folder in the home folder, such as Notes”">
 
 11. after: type “300” into “How many, such as 200”<br>
    <img src="step-11.png" width="512" alt="step 11: after: type “300” into “How many, such as 200”">
@@ -64,11 +64,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 12. after: click “Run tool”<br>
    <img src="step-12.png" width="512" alt="step 12: after: click “Run tool”">
 
-13. after: type “alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: type “alt+space” into “Keys to hold, such as ctrl+v”">
+13. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
 
-14. after: click “Tray icon”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click “Tray icon”">
+14. after: click “Tap”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Tap”">
 
 **The screen it ended on**, after: hover over “CPU”
 

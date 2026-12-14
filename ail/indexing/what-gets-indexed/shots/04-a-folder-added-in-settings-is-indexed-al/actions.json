@@ -1,0 +1,81 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "../Shelf-k7q2/shelf-k7q2.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Notes on the old lighthouse on the rocky headland: its keeper climbed the spiral stairs each night to light the lamp and warn ships away from the cliffs."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Index status and preferences"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Add folder…"
+ },
+ {
+  "do": "click",
+  "text": "Home"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+l"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Text field of dotnet",
+  "value": "~/../Shelf-k7q2/"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "enter"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Save"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "lighthouse keeper on the rocky headland"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
+ }
+]

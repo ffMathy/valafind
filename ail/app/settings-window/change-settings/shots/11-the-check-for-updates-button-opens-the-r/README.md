@@ -1,6 +1,6 @@
 # ChangeSettings · the Check for updates button opens the releases page when this copy cannot update itself
 
-✅ **Holds.** This copy cannot update itself: the settings show "Updates are turned off (VALAFIND_NO_UPDATE)". After clicking "Check for updates", the desktop reports "Opened by the app: https://github.com/ffMathy/valafind/releases", the project's releases page on GitHub.
+✅ **Holds.** This copy cannot update itself: the settings say "Updates are turned off (VALAFIND_NO_UPDATE)". After clicking "Check for updates", the desktop tools report "Opened by the app: https://github.com/ffMathy/valafind/releases". That is the project's releases page on GitHub, handed to the browser.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -30,14 +30,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: click “Page down”<br>
    <img src="step-03.png" width="512" alt="step 3: after: click “Page down”">
 
-4. 👁 watched, 1 s after click “Check for updates”<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1 s after click “Check for updates”">
+4. 👁 watched, 1.1 s after click “Check for updates”<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1.1 s after click “Check for updates”">
 
 5. 👁 watched, 2 s after click “Check for updates”<br>
    <img src="step-05.png" width="512" alt="step 5: 👁 watched, 2 s after click “Check for updates”">
 
-6. 👁 watched, 3.1 s after click “Check for updates”<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 3.1 s after click “Check for updates”">
+6. 👁 watched, 3 s after click “Check for updates”<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 3 s after click “Check for updates”">
 
 7. 👁 watched, 4 s after click “Check for updates”<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, 4 s after click “Check for updates”">

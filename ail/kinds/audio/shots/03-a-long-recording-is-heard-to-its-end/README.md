@@ -1,6 +1,6 @@
 # Audio · a long recording is heard to its end
 
-✅ **Holds.** After searching "a weather forecast", the long recording rec_8841.wav (150 s of silence, then the forecast) is listed first with 0.75, above the steady tone rec_2207.wav with 0.58. The footer read "Up to date" before the search was typed.
+✅ **Holds.** After searching "a weather forecast", the results list rec_8841.wav (150 seconds of silence, then the forecast) first at 0.75, above rec_3307.wav (the steady tone) at 0.58. The footer reads "Up to date".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,13 +19,13 @@ Then the long recording is listed above the tone
 - chose “Make a recording” in “Tool to run”
 - typed “Music/rec_8841.wav” into “Path in the home folder, such as Music/…”
 - typed “150 seconds of silence, then the foreca…” into “What it holds: a steady tone, the forec…”
-- typed “Music/rec_2207.wav” into “Path in the home folder, such as Music/…”
+- typed “Music/rec_3307.wav” into “Path in the home folder, such as Music/…”
 - typed “a steady tone” into “What it holds: a steady tone, the forec…”
 - typed “a weather forecast” into “Search files by meaning”
-- ~/Music/rec_8841.wav: 150 seconds of silence, then the weather forecast read out
-- ~/Music/rec_2207.wav: 5 seconds of a steady 440 Hz tone
+- ~/Music/rec_8841.wav: a WAV of 150 seconds of silence followed by a spoken weather forecast
+- ~/Music/rec_3307.wav: a WAV of 5 seconds of a steady 440 Hz tone
 
-**Steps** (12)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -44,8 +44,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: type “Music/rec_2207.wav” into “Path in the home folder, such as Music/…”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “Music/rec_2207.wav” into “Path in the home folder, such as Music/…”">
+6. after: type “Music/rec_3307.wav” into “Path in the home folder, such as Music/…”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Music/rec_3307.wav” into “Path in the home folder, such as Music/…”">
 
 7. after: type “a steady tone” into “What it holds: a steady tone, the forec…”<br>
    <img src="step-07.png" width="512" alt="step 7: after: type “a steady tone” into “What it holds: a steady tone, the forec…”">
@@ -62,9 +62,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. after: wait 15 s<br>
    <img src="step-11.png" width="512" alt="step 11: after: wait 15 s">
 
-12. after: type “a weather forecast” into “Search files by meaning”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “a weather forecast” into “Search files by meaning”">
-
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**, after: type “a weather forecast” into “Search files by meaning”
 
 <img src="final.png" width="512" alt="a long recording is heard to its end: the final screen">

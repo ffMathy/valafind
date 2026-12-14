@@ -1,0 +1,66 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a picture"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Pictures/beach.jpg",
+  "value": "Pictures/qz7-k4m.png"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "What it shows: a red circle, a blue square, or a word to write",
+  "value": "a red circle"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Pictures/beach.jpg",
+  "value": "Pictures/wv2-p9x.png"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "What it shows: a red circle, a blue square, or a word to write",
+  "value": "a blue square"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 4000
+ },
+ {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "a red circle"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "a blue square"
+ }
+]

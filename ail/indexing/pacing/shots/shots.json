@@ -7,13 +7,13 @@
       "file": "01-the-meters-mark-the-targets-of-the-defau/final.png",
       "doc": "01-the-meters-mark-the-targets-of-the-defau/README.md",
       "ok": true,
-      "why": "Settings showed the starting limits of 30 % CPU and 25 % disk. With 300 new notes being indexed (\"Indexing in the background\", Phase 2 \"18 of 20 · indexing\"), the launcher showed the index panel. Pointing at the CPU meter showed a tooltip reading \"Target 27%\". Pointing at the Disk meter now shows a tooltip reading \"Target 22%\".",
+      "why": "While indexing was under way (Phase 2, 21 of 23), with Settings confirmed at 30% CPU and 25% disk: pointing at the CPU meter showed the tooltip \"Target 27%\". Pointing at the Disk meter now shows the tooltip \"Target 22%\".",
       "data": [
         "chose “Save many text files” in “Tool to run”",
         "typed “PaceNotes” into “Folder in the home folder, such as Notes”",
         "typed “300” into “How many, such as 200”",
         "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-        "300 new text files saved in ~/PaceNotes to start indexing"
+        "300 text files saved in the home folder's PaceNotes folder, so indexing would run"
       ],
       "steps": [
         {
@@ -64,14 +64,14 @@
       "file": "02-a-higher-processor-limit-moves-the-cpu-t/final.png",
       "doc": "02-a-higher-processor-limit-moves-the-cpu-t/README.md",
       "ok": true,
-      "why": "After saving Maximum CPU at 50 % and saving 300 notes, I pointed at the progress bar \"CPU\" in the index panel while it read \"Indexing in the background\" (Documents: Indexing now, 19 of 20). A tooltip reads \"Target 45%\".",
+      "why": "After Maximum CPU was raised to 50 % and saved, and 300 notes were saved, the launcher shows the index panel with \"Indexing in the background\" and Phase 2 \"18 of 20 · indexing\". Pointing at the CPU progress bar shows a tooltip reading \"Target 45%\".",
       "data": [
         "chose “Save many text files” in “Tool to run”",
-        "typed “PacingNotes” into “Folder in the home folder, such as Notes”",
+        "typed “Notes300” into “Folder in the home folder, such as Notes”",
         "typed “300” into “How many, such as 200”",
-        "typed “alt+space” into “Keys to hold, such as ctrl+v”",
-        "Maximum CPU in Settings raised from 30 % to 50 % (four right-arrow presses) and saved",
-        "300 text notes saved in ~/PacingNotes"
+        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+        "Maximum CPU limit raised from 30 % to 50 % in Settings and saved",
+        "300 new text notes saved in the home folder's Notes300 folder"
       ],
       "steps": [
         {
@@ -107,7 +107,7 @@
           "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-08.png"
         },
         {
-          "action": "type “PacingNotes” into “Folder in the home folder, such as Notes”",
+          "action": "type “Notes300” into “Folder in the home folder, such as Notes”",
           "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-09.png"
         },
         {
@@ -119,11 +119,11 @@
           "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-11.png"
         },
         {
-          "action": "type “alt+space” into “Keys to hold, such as ctrl+v”",
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
           "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-12.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "click “Tap”",
           "file": "02-a-higher-processor-limit-moves-the-cpu-t/step-13.png"
         },
         {
@@ -138,12 +138,12 @@
       "file": "03-pausing-from-the-launcher-s-menu-holds-n/final.png",
       "doc": "03-pausing-from-the-launcher-s-menu-holds-n/README.md",
       "ok": true,
-      "why": "After \"Pause indexing\" the banner read \"Indexing paused — … of your files are searchable\" with a \"Resume\" button, and the index panel's state read \"Paused by you\". Paused/k7q2/held-k7q2.txt was saved, and searching \"apple orchard\" for 30 s showed 0 results. After Resume, clearing the search box and the footer reading \"Up to date\", the search \"apple orchard\" lists held-k7q2.txt (1 result, 0.78).",
+      "why": "After \"Pause indexing\" a banner read \"Indexing paused — … of your files are searchable\" with a \"Resume\" button, and the index panel's state read \"Paused by you\". With that in place I saved ~/Paused/k7q2/held-k7q2.txt about an apple orchard. Searching \"apple orchard\" did not list it for over half a minute. I then pressed \"Resume\", cleared the search box, and the footer read \"Up to date\". Searching \"apple orchard\" again now lists \"held-k7q2.txt\" (~/Paused/k7q2, match 0.78).",
       "data": [
         "typed “Paused/k7q2/held-k7q2.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Notes from our orchard: forty apple tre…” into “Contents”",
+        "typed “Notes from our visit to the orchard: ro…” into “Contents”",
         "typed “apple orchard” into “Search files by meaning”",
-        "a text file ~/Paused/k7q2/held-k7q2.txt about an orchard of forty apple trees, saved while indexing was paused"
+        "a text file ~/Paused/k7q2/held-k7q2.txt about a visit to an apple orchard, saved while indexing was paused"
       ],
       "steps": [
         {
@@ -159,7 +159,7 @@
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-03.png"
         },
         {
-          "action": "type “Notes from our orchard: forty apple tre…” into “Contents”",
+          "action": "type “Notes from our visit to the orchard: ro…” into “Contents”",
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-04.png"
         },
         {
@@ -171,36 +171,89 @@
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-06.png"
         },
         {
-          "action": "wait 15 s, not the 30 s asked for: a wait is at most 15 s, so a longer one takes several",
+          "action": "wait 1 s",
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-07.png"
         },
         {
-          "action": "wait 15 s",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-08.png"
+          "action": "10 s after wait 1 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-08.png",
+          "watched": true
         },
         {
-          "action": "click “Resume”",
+          "action": "wait 1 s",
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-09.png"
         },
         {
-          "action": "type “” into “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-10.png"
+          "action": "5.6 s after wait 1 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-10.png",
+          "watched": true
         },
         {
-          "action": "press Backspace on “Search files by meaning”",
+          "action": "wait 1 s",
           "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-11.png"
         },
         {
+          "action": "5.1 s after wait 1 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "10.1 s after wait 1 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-14.png"
+        },
+        {
+          "action": "10.1 s after wait 1 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "click “Resume”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-16.png"
+        },
+        {
+          "action": "type “” into “Search files by meaning”",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-17.png"
+        },
+        {
           "action": "press Control+a on “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-12.png"
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-18.png"
         },
         {
           "action": "press Backspace on “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-13.png"
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-19.png"
         },
         {
           "action": "type “apple orchard” into “Search files by meaning”",
-          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-14.png"
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-20.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-21.png"
+        },
+        {
+          "action": "1.6 s after wait 3 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after wait 3 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "4.5 s after wait 3 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "6 s after wait 3 s",
+          "file": "03-pausing-from-the-launcher-s-menu-holds-n/step-25.png",
+          "watched": true
         }
       ]
     }

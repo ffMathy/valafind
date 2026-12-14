@@ -1,0 +1,93 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "deposit"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/lease-deposit.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "The lease deposit of 1200 euros is returned when the tenant moves out."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/bank-deposit.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Bank statement: a cash deposit of 300 euros was made to the savings account on Monday."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/deposit-receipt.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Receipt: the landlord received the security deposit of 1200 euros on 3 March."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
+  "do": "wait",
+  "ms": 10000
+ },
+ {
+  "do": "wait",
+  "ms": 15000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "deposit"
+ },
+ {
+  "do": "click",
+  "text": "bank-deposit.txt"
+ },
+ {
+  "do": "click",
+  "role": "checkbox",
+  "name": "Double-click the next click"
+ },
+ {
+  "do": "click",
+  "text": "bank-deposit.txt",
+  "nth": 0,
+  "watch": 3000,
+  "every": 1000
+ }
+]

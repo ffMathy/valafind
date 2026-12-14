@@ -1,6 +1,6 @@
 # ChangeSettings · choosing other dimensions warns that every file is indexed again
 
-✅ **Holds.** After choosing 256 in the Dimensions list, the box reads "256" and the warning "Changing the dimensions re-indexes all files." appears under it.
+✅ **Holds.** After choosing 256 in "Embedding dimensions", the box reads "256" and a yellow warning appears under it: "Changing the dimensions re-indexes all files."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,7 +14,7 @@ Then "Changing the dimensions re-indexes all files." appears
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- chose “256” in “Embedding dimensions”
 
 **Steps** (4)
 

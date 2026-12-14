@@ -1,6 +1,6 @@
 # Pacing · the meters mark the targets of the default limits
 
-✅ **Holds.** Settings showed the starting limits of 30 % CPU and 25 % disk. With 300 new notes being indexed ("Indexing in the background", Phase 2 "18 of 20 · indexing"), the launcher showed the index panel. Pointing at the CPU meter showed a tooltip reading "Target 27%". Pointing at the Disk meter now shows a tooltip reading "Target 22%".
+✅ **Holds.** While indexing was under way (Phase 2, 21 of 23), with Settings confirmed at 30% CPU and 25% disk: pointing at the CPU meter showed the tooltip "Target 27%". Pointing at the Disk meter now shows the tooltip "Target 22%".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,7 +22,7 @@ Then a tooltip reads "Target 22%"
 - typed “PaceNotes” into “Folder in the home folder, such as Notes”
 - typed “300” into “How many, such as 200”
 - typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
-- 300 new text files saved in ~/PaceNotes to start indexing
+- 300 text files saved in the home folder's PaceNotes folder, so indexing would run
 
 **Steps** (10)
 

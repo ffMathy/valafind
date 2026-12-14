@@ -1,0 +1,95 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "../Shelf-q7m4/shelf-q7m4.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Notes on the old lighthouse keeper who tended the lamp on the rocky headland every stormy night."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "List folders in Valafind's settings"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Folders, one per line: paths in the home folder, such as \".\" for the home folder itself or \"../Shelf\" for a folder next to it; empty for none",
+  "value": ".\n../Shelf-q7m4"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "lighthouse keeper"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Main menu"
+ },
+ {
+  "do": "click",
+  "role": "menuitem",
+  "name": "Preferences"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Remove",
+  "nth": 0
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Remove",
+  "nth": 0
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Save"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "lighthouse keeper notes"
+ }
+]

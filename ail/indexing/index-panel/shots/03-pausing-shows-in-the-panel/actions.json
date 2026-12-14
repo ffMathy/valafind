@@ -1,0 +1,12 @@
+[
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Main menu"
+ },
+ {
+  "do": "click",
+  "role": "menuitem",
+  "name": "Pause indexing"
+ }
+]

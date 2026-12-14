@@ -1,6 +1,6 @@
 # Pacing · pausing from the launcher's menu holds new files back until the user resumes
 
-✅ **Holds.** After "Pause indexing" the banner read "Indexing paused — … of your files are searchable" with a "Resume" button, and the index panel's state read "Paused by you". Paused/k7q2/held-k7q2.txt was saved, and searching "apple orchard" for 30 s showed 0 results. After Resume, clearing the search box and the footer reading "Up to date", the search "apple orchard" lists held-k7q2.txt (1 result, 0.78).
+✅ **Holds.** After "Pause indexing" a banner read "Indexing paused — … of your files are searchable" with a "Resume" button, and the index panel's state read "Paused by you". With that in place I saved ~/Paused/k7q2/held-k7q2.txt about an apple orchard. Searching "apple orchard" did not list it for over half a minute. I then pressed "Resume", cleared the search box, and the footer read "Up to date". Searching "apple orchard" again now lists "held-k7q2.txt" (~/Paused/k7q2, match 0.78).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,11 +21,11 @@ Then searching for "apple orchard" lists "held-<id>.txt"
 **Test data**
 
 - typed “Paused/k7q2/held-k7q2.txt” into “Path in the home folder, such as Docume…”
-- typed “Notes from our orchard: forty apple tre…” into “Contents”
+- typed “Notes from our visit to the orchard: ro…” into “Contents”
 - typed “apple orchard” into “Search files by meaning”
-- a text file ~/Paused/k7q2/held-k7q2.txt about an orchard of forty apple trees, saved while indexing was paused
+- a text file ~/Paused/k7q2/held-k7q2.txt about a visit to an apple orchard, saved while indexing was paused
 
-**Steps** (14)
+**Steps** (25)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -41,8 +41,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: type “Paused/k7q2/held-k7q2.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “Paused/k7q2/held-k7q2.txt” into “Path in the home folder, such as Docume…”">
 
-5. after: type “Notes from our orchard: forty apple tre…” into “Contents”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Notes from our orchard: forty apple tre…” into “Contents”">
+5. after: type “Notes from our visit to the orchard: ro…” into “Contents”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Notes from our visit to the orchard: ro…” into “Contents”">
 
 6. after: click “Run tool”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
@@ -50,27 +50,60 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: type “apple orchard” into “Search files by meaning”<br>
    <img src="step-07.png" width="512" alt="step 7: after: type “apple orchard” into “Search files by meaning”">
 
-8. after: wait 15 s, not the 30 s asked for: a wait is at most 15 s, so a longer one takes several<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 15 s, not the 30 s asked for: a wait is at most 15 s, so a longer one takes several">
+8. 👁 watched, 10 s after wait 1 s<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 10 s after wait 1 s">
 
-9. after: wait 15 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 15 s">
+9. after: wait 1 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 1 s">
 
-10. after: click “Resume”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Resume”">
+10. 👁 watched, 5.6 s after wait 1 s<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 5.6 s after wait 1 s">
 
-11. after: type “” into “Search files by meaning”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: type “” into “Search files by meaning”">
+11. after: wait 1 s<br>
+   <img src="step-11.png" width="512" alt="step 11: after: wait 1 s">
 
-12. after: press Backspace on “Search files by meaning”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: press Backspace on “Search files by meaning”">
+12. 👁 watched, 5.1 s after wait 1 s<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 5.1 s after wait 1 s">
 
-13. after: press Control+a on “Search files by meaning”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: press Control+a on “Search files by meaning”">
+13. 👁 watched, 10.1 s after wait 1 s<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 10.1 s after wait 1 s">
 
-14. after: press Backspace on “Search files by meaning”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: press Backspace on “Search files by meaning”">
+14. after: wait 1 s<br>
+   <img src="step-14.png" width="512" alt="step 14: after: wait 1 s">
 
-**The screen it ended on**, after: type “apple orchard” into “Search files by meaning”
+15. 👁 watched, 10.1 s after wait 1 s<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 10.1 s after wait 1 s">
+
+16. after: wait 1 s<br>
+   <img src="step-16.png" width="512" alt="step 16: after: wait 1 s">
+
+17. after: click “Resume”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: click “Resume”">
+
+18. after: type “” into “Search files by meaning”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: type “” into “Search files by meaning”">
+
+19. after: press Control+a on “Search files by meaning”<br>
+   <img src="step-19.png" width="512" alt="step 19: after: press Control+a on “Search files by meaning”">
+
+20. after: press Backspace on “Search files by meaning”<br>
+   <img src="step-20.png" width="512" alt="step 20: after: press Backspace on “Search files by meaning”">
+
+21. after: type “apple orchard” into “Search files by meaning”<br>
+   <img src="step-21.png" width="512" alt="step 21: after: type “apple orchard” into “Search files by meaning”">
+
+22. 👁 watched, 1.6 s after wait 3 s<br>
+   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 1.6 s after wait 3 s">
+
+23. 👁 watched, 3 s after wait 3 s<br>
+   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 3 s after wait 3 s">
+
+24. 👁 watched, 4.5 s after wait 3 s<br>
+   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 4.5 s after wait 3 s">
+
+25. 👁 watched, 6 s after wait 3 s<br>
+   <img src="step-25.png" width="512" alt="step 25: 👁 watched, 6 s after wait 3 s">
+
+**The screen it ended on**, after: wait 3 s
 
 <img src="final.png" width="512" alt="pausing from the launcher's menu holds new files back until the user resumes: the final screen">

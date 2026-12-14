@@ -1,6 +1,6 @@
 # WatchChanges · an edited file is found by its new text
 
-✅ **Holds.** After the file was overwritten and the search box was left empty for 60 s, searching "mushroom risotto" lists edited-k7q2.txt (~/Inbox/k7q2) with the excerpt "a recipe for mushroom risotto with parmesan", where "mushroom risotto" is highlighted.
+✅ **Holds.** After the file was overwritten and the search box was left empty for about a minute, searching "mushroom risotto" lists "edited-k7q2.txt" (~/Inbox/k7q2, 1 result, match 0.81). Its excerpt reads "a recipe for mushroom risotto with parmesan" with "mushroom risotto" highlighted.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,7 +21,7 @@ Then searching for "mushroom risotto" lists "edited-<id>.txt" with "mushroom ris
 - typed “chess tournament” into “Search files by meaning”
 - typed “a recipe for mushroom risotto with parm…” into “Contents”
 - typed “mushroom risotto” into “Search files by meaning”
-- ~/Inbox/k7q2/edited-k7q2.txt, first saved with "notes about a chess tournament" (listed for "chess tournament"), then overwritten with "a recipe for mushroom risotto with parmesan"
+- ~/Inbox/k7q2/edited-k7q2.txt, first saved with "notes about a chess tournament" and listed for "chess tournament", then overwritten with "a recipe for mushroom risotto with parmesan"
 
 **Steps** (13)
 
@@ -42,20 +42,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: type “chess tournament” into “Search files by meaning”<br>
    <img src="step-05.png" width="512" alt="step 5: after: type “chess tournament” into “Search files by meaning”">
 
-6. after: type “” into “Search files by meaning”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “” into “Search files by meaning”">
+6. after: type “a recipe for mushroom risotto with parm…” into “Contents”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “a recipe for mushroom risotto with parm…” into “Contents”">
 
-7. after: press Control+a on “Search files by meaning”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: press Control+a on “Search files by meaning”">
+7. after: click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: press Backspace on “Search files by meaning”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: press Backspace on “Search files by meaning”">
+8. after: type “” into “Search files by meaning”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “” into “Search files by meaning”">
 
-9. after: type “a recipe for mushroom risotto with parm…” into “Contents”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “a recipe for mushroom risotto with parm…” into “Contents”">
+9. after: press Control+a on “Search files by meaning”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: press Control+a on “Search files by meaning”">
 
-10. after: click “Run tool”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
+10. after: press Backspace on “Search files by meaning”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: press Backspace on “Search files by meaning”">
 
 11. after: wait 15 s, not the 60 s asked for: a wait is at most 15 s, so a longer one takes several<br>
    <img src="step-11.png" width="512" alt="step 11: after: wait 15 s, not the 60 s asked for: a wait is at most 15 s, so a longer one takes several">

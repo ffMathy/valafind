@@ -1,6 +1,6 @@
 # NarrowResults · the filters are kept until the user changes them
 
-✅ **Holds.** After closing with "Code" chosen, reopening with Ctrl+Alt+Space and searching "pears" again, the "Code" chip is still highlighted (filled blue). The list shows "1 result" with only pears.py (PY); pears.txt is not listed.
+✅ **Holds.** After closing and reopening with Ctrl+Alt+Space and searching "pears" again, the "Code" chip is still shaded as chosen. The heading row reads "1 result · 2 ms", and only pears.py (~/Code) is listed; pears.txt is not.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,15 +15,14 @@ Then "Code" is still chosen and only code is listed
 
 **Test data**
 
-- typed “Documents/pears.py” into “Path in the home folder, such as Docume…”
-- typed “def ripe_pears(pears):
-    # pick the p…” into “Contents”
 - typed “Documents/pears.txt” into “Path in the home folder, such as Docume…”
-- typed “Shopping note: buy ripe pears at the ma…” into “Contents”
+- typed “A note about pears: ripe pears from the…” into “Contents”
+- typed “Code/pears.py” into “Path in the home folder, such as Docume…”
+- typed “# pears.py: count ripe pears in the orc…” into “Contents”
 - typed “pears” into “Search files by meaning”
 - typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
-- ~/Documents/pears.py, a Python script about picking ripe pears
-- ~/Documents/pears.txt, a shopping note about buying ripe pears
+- a note Documents/pears.txt about ripe pears
+- a script Code/pears.py that counts ripe pears
 
 **Steps** (12)
 
@@ -32,22 +31,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Documents/pears.py” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/pears.py” into “Path in the home folder, such as Docume…”">
+2. after: type “Documents/pears.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/pears.txt” into “Path in the home folder, such as Docume…”">
 
-3. after: type “def ripe_pears(pears):
-    # pick the p…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “def ripe_pears(pears):
-    # pick the p…” into “Contents”">
+3. after: type “A note about pears: ripe pears from the…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “A note about pears: ripe pears from the…” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: type “Documents/pears.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/pears.txt” into “Path in the home folder, such as Docume…”">
+5. after: type “Code/pears.py” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Code/pears.py” into “Path in the home folder, such as Docume…”">
 
-6. after: type “Shopping note: buy ripe pears at the ma…” into “Contents”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “Shopping note: buy ripe pears at the ma…” into “Contents”">
+6. after: type “# pears.py: count ripe pears in the orc…” into “Contents”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “# pears.py: count ripe pears in the orc…” into “Contents”">
 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">

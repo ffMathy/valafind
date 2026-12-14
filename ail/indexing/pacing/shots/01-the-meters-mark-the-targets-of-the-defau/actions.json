@@ -1,0 +1,56 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save many text files"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Folder in the home folder, such as Notes",
+  "value": "PaceNotes"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "How many, such as 200",
+  "value": "300"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Index status and preferences"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Cancel"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+alt+space"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "hover",
+  "role": "progressbar",
+  "name": "CPU"
+ },
+ {
+  "do": "hover",
+  "role": "progressbar",
+  "name": "Disk"
+ }
+]

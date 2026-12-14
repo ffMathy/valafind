@@ -1,0 +1,53 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a long text file"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/long.txt",
+  "value": "Documents/qzv-notes-7.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Characters of filler before the ending, such as 40000",
+  "value": "40000"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "The ending, a sentence",
+  "value": "The astronaut floated outside the space station to repair a solar panel, mission ASTRO-4417."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
+  "do": "wait",
+  "ms": 10000
+ },
+ {
+  "do": "wait",
+  "ms": 15000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "an astronaut repairing a solar panel"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
+ }
+]

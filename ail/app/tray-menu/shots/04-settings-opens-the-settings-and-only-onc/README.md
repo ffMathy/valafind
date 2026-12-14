@@ -1,6 +1,6 @@
 # TrayMenu · Settings… opens the settings, and only once
 
-✅ **Holds.** The first "Settings…" from the tray menu opened the "Valafind Settings" window. The second "Settings…" left that window in front, and the desktop shows only one region "Window: Valafind Settings", so no second window opened.
+✅ **Holds.** The first "Settings…" opened the "Valafind Settings" window. After choosing "Settings…" from the tray menu again, the desktop shows only one 'Window: Valafind Settings' region, and it is in front. No second settings window opened.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

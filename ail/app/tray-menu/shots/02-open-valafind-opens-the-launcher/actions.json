@@ -17,8 +17,6 @@
  {
   "do": "click",
   "role": "menuitem",
-  "name": "Open Valafind",
-  "watch": 2000,
-  "every": 500
+  "name": "Open Valafind"
  }
 ]

@@ -1,6 +1,6 @@
 # ChangeSettings · Reset puts the default shortcut back
 
-✅ **Holds.** After pressing Ctrl+Alt+K in the shortcut box and clicking "Reset", the "Global shortcut" box reads "Ctrl+Alt+Space" again, matching "Default: Ctrl+Alt+Space".
+✅ **Holds.** After I pressed Ctrl+Alt+K in the shortcut box it read "Ctrl+Alt+K". After clicking "Reset" the box reads "Ctrl+Alt+Space" again, which is also the default shown under it.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,24 +17,21 @@ Then the box reads "Ctrl+Alt+Space" again
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (5)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click “Main menu”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click “Main menu”">
+2. after: click “Index status and preferences”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click “Index status and preferences”">
 
-3. after: click “Preferences”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click “Preferences”">
+3. after: click “Global shortcut”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Global shortcut”">
 
-4. after: click “Global shortcut”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click “Global shortcut”">
-
-5. after: press Control+Alt+k on “Global shortcut”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: press Control+Alt+k on “Global shortcut”">
+4. after: press Control+Alt+k on “Global shortcut”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: press Control+Alt+k on “Global shortcut”">
 
 **The screen it ended on**, after: click “Reset”
 

@@ -1,0 +1,13 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "quarterly budget for the garden project"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Slides"
+ }
+]

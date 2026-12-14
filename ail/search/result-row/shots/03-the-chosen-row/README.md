@@ -1,6 +1,6 @@
 # ResultRow · the chosen row
 
-✅ **Holds.** After clicking the result, the lease_notes.txt row (~/Documents/Bolig · Today 08:40, 0.88) has a light blue background. The details pane beside the list shows that same file: "lease_notes.txt", "~/Documents/Bolig", "TXT · 107 B · Modified Today 08:40", match 0.88, and its preview.
+✅ **Holds.** After clicking the row, the chosen row "lease_deposit.txt" (~/Documents/Bolig · Today 12:02, 0.86) has a light blue background. The details pane beside the list shows that file: "lease_deposit.txt", "~/Documents/Bolig", "TXT · 107 B · Modified Today 12:02", Match 0.86, and its preview.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -13,10 +13,10 @@ Then the chosen row has a light blue background, and the details pane beside the
 
 **Test data**
 
-- typed “Documents/Bolig/lease_notes.txt” into “Path in the home folder, such as Docume…”
-- typed “Notes on the lease for the flat: we neg…” into “Contents”
+- typed “Documents/Bolig/lease_deposit.txt” into “Path in the home folder, such as Docume…”
+- typed “Lease agreement for the apartment. We n…” into “Contents”
 - typed “the lease where we negotiated the depos…” into “Search files by meaning”
-- a text file ~/Documents/Bolig/lease_notes.txt about negotiating the lease deposit, found by searching "the lease where we negotiated the deposit"
+- a text file ~/Documents/Bolig/lease_deposit.txt about negotiating a lease deposit, found by searching "the lease where we negotiated the deposit"
 
 **Steps** (6)
 
@@ -25,11 +25,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Documents/Bolig/lease_notes.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/Bolig/lease_notes.txt” into “Path in the home folder, such as Docume…”">
+2. after: type “Documents/Bolig/lease_deposit.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/Bolig/lease_deposit.txt” into “Path in the home folder, such as Docume…”">
 
-3. after: type “Notes on the lease for the flat: we neg…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Notes on the lease for the flat: we neg…” into “Contents”">
+3. after: type “Lease agreement for the apartment. We n…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Lease agreement for the apartment. We n…” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
@@ -40,6 +40,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: wait 3 s<br>
    <img src="step-06.png" width="512" alt="step 6: after: wait 3 s">
 
-**The screen it ended on**, after: click “Notes on the lease for the flat: we neg…”
+**The screen it ended on**, after: click “lease_deposit.txt”
 
 <img src="final.png" width="512" alt="the chosen row: the final screen">

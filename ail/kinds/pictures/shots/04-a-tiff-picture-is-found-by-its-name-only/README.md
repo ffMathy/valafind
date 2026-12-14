@@ -1,6 +1,6 @@
 # Pictures · a TIFF picture is found by its name only, except on a Mac
 
-✅ **Holds.** Searching "lighthouse" listed lighthouse-q7k3.tiff. Searching "a red circle" now lists zx81-ph.png (0.76, red circle thumbnail) above lighthouse-q7k3.tiff (0.61, purple picture icon), so the PNG is above the TIFF, which on Linux is found by its name only.
+✅ **Holds.** Searching "lighthouse" listed lighthouse-7k3q.tiff. Searching "a red circle" now lists qz81.png first at 0.76, with its red-circle thumbnail, above lighthouse-7k3q.tiff at 0.60, which shows the purple picture icon because it was found by its name only on Linux.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,13 +18,13 @@ Then the PNG is listed above the TIFF
 **Test data**
 
 - chose “Save a picture” in “Tool to run”
-- typed “Pictures/lighthouse-q7k3.tiff” into “Path in the home folder, such as Pictur…”
+- typed “Pictures/lighthouse-7k3q.tiff” into “Path in the home folder, such as Pictur…”
 - typed “a red circle” into “What it shows: a red circle, a blue squ…”
-- typed “Pictures/zx81-ph.png” into “Path in the home folder, such as Pictur…”
+- typed “Pictures/qz81.png” into “Path in the home folder, such as Pictur…”
 - typed “lighthouse” into “Search files by meaning”
 - typed “a red circle” into “Search files by meaning”
-- ~/Pictures/lighthouse-q7k3.tiff: a red circle saved as TIFF
-- ~/Pictures/zx81-ph.png: the same red circle saved as PNG
+- ~/Pictures/lighthouse-7k3q.tiff: a red circle saved as TIFF
+- ~/Pictures/qz81.png: the same red circle saved as PNG
 
 **Steps** (9)
 
@@ -36,8 +36,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: choose “Save a picture” in “Tool to run”<br>
    <img src="step-02.png" width="512" alt="step 2: after: choose “Save a picture” in “Tool to run”">
 
-3. after: type “Pictures/lighthouse-q7k3.tiff” into “Path in the home folder, such as Pictur…”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Pictures/lighthouse-q7k3.tiff” into “Path in the home folder, such as Pictur…”">
+3. after: type “Pictures/lighthouse-7k3q.tiff” into “Path in the home folder, such as Pictur…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Pictures/lighthouse-7k3q.tiff” into “Path in the home folder, such as Pictur…”">
 
 4. after: type “a red circle” into “What it shows: a red circle, a blue squ…”<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “a red circle” into “What it shows: a red circle, a blue squ…”">
@@ -45,8 +45,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: type “Pictures/zx81-ph.png” into “Path in the home folder, such as Pictur…”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “Pictures/zx81-ph.png” into “Path in the home folder, such as Pictur…”">
+6. after: type “Pictures/qz81.png” into “Path in the home folder, such as Pictur…”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Pictures/qz81.png” into “Path in the home folder, such as Pictur…”">
 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
@@ -54,8 +54,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: type “lighthouse” into “Search files by meaning”<br>
    <img src="step-08.png" width="512" alt="step 8: after: type “lighthouse” into “Search files by meaning”">
 
-9. after: wait 1.5 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 1.5 s">
+9. after: wait 3 s<br>
+   <img src="step-09.png" width="512" alt="step 9: after: wait 3 s">
 
 **The screen it ended on**, after: type “a red circle” into “Search files by meaning”
 

@@ -7,7 +7,7 @@
       "file": "01-clicking-the-tray-icon-opens-the-launche/final.png",
       "doc": "01-clicking-the-tray-icon-opens-the-launche/README.md",
       "ok": true,
-      "why": "After I closed the launcher, one click on the tray icon in the xfce4-panel brought the launcher back. It shows the search box \"Describe what you are looking for\", \"Best matches by meaning\", the type filters and \"Up to date\".",
+      "why": "After closing the launcher and clicking the tray icon in the panel, the Valafind launcher window is open again, with the search box \"Describe what you are looking for\" and the \"Search your files by meaning\" welcome.",
       "steps": [
         {
           "action": "click “Close”",
@@ -25,7 +25,7 @@
       "file": "02-open-valafind-opens-the-launcher/final.png",
       "doc": "02-open-valafind-opens-the-launcher/README.md",
       "ok": true,
-      "why": "I closed the launcher, right-clicked the tray icon and chose \"Open Valafind\" (screen 1 shows the menu with it highlighted). Within a second the Valafind launcher window opened, with the search box \"Describe what you are looking for\", the \"Search your files by meaning\" panel and the type filters.",
+      "why": "I closed the launcher, right-clicked the tray icon and chose \"Open Valafind\" in its menu. The launcher window \"Valafind\" is open again, with the search box \"Describe what you are looking for\" and \"Search your files by meaning\".",
       "steps": [
         {
           "action": "click “Close”",
@@ -42,26 +42,6 @@
         {
           "action": "click “Open Valafind”",
           "file": "02-open-valafind-opens-the-launcher/step-04.png"
-        },
-        {
-          "action": "0.5 s after click “Open Valafind”",
-          "file": "02-open-valafind-opens-the-launcher/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Open Valafind”",
-          "file": "02-open-valafind-opens-the-launcher/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Open Valafind”",
-          "file": "02-open-valafind-opens-the-launcher/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Open Valafind”",
-          "file": "02-open-valafind-opens-the-launcher/step-08.png",
-          "watched": true
         }
       ]
     },
@@ -71,7 +51,7 @@
       "file": "03-pause-indexing-pauses-until-resume-index/final.png",
       "doc": "03-pause-indexing-pauses-until-resume-index/README.md",
       "ok": true,
-      "why": "After \"Pause indexing\" the launcher showed \"Indexing paused\" and \"Paused by you\" with a \"Resume\" button (screen before step 4), and the reopened tray menu offered \"Resume indexing\" instead of \"Pause indexing\" (screen before step 6). After choosing \"Resume indexing\" the launcher's status reads \"Up to date\" and no longer says \"Indexing paused\".",
+      "why": "Choosing \"Pause indexing\" in the tray menu put the launcher into the paused state (\"Indexing paused\", \"Paused by you\", with a \"Resume\" button), shown on the screen saved before step 4. The reopened tray menu then offered \"Resume indexing\", which I chose. The launcher now shows \"Up to date\" and no longer says \"Indexing paused\".",
       "steps": [
         {
           "action": "click “Right-click the next click”",
@@ -105,7 +85,7 @@
       "file": "04-settings-opens-the-settings-and-only-onc/final.png",
       "doc": "04-settings-opens-the-settings-and-only-onc/README.md",
       "ok": true,
-      "why": "The first \"Settings…\" from the tray menu opened the \"Valafind Settings\" window. The second \"Settings…\" left that window in front, and the desktop shows only one region \"Window: Valafind Settings\", so no second window opened.",
+      "why": "The first \"Settings…\" opened the \"Valafind Settings\" window. After choosing \"Settings…\" from the tray menu again, the desktop shows only one 'Window: Valafind Settings' region, and it is in front. No second settings window opened.",
       "steps": [
         {
           "action": "click “Right-click the next click”",
@@ -139,7 +119,7 @@
       "file": "05-check-for-updates-opens-the-releases-pag/final.png",
       "doc": "05-check-for-updates-opens-the-releases-pag/README.md",
       "ok": true,
-      "why": "After choosing \"Check for updates...\" in the tray menu, the desktop reports \"Opened by the app: https://github.com/ffMathy/valafind/releases\", which is the project's releases page on GitHub. Across the 4 watched screens and now, only the launcher and the panel are on the desktop; no settings window opened. This copy is one that cannot update itself, as the releases-page fallback shows.",
+      "why": "After choosing \"Check for updates…\" in the tray menu, the desktop reports \"Opened by the app: https://github.com/ffMathy/valafind/releases\", which is the project's releases page on GitHub. The only windows are the Valafind launcher and the xfce4 panel, so no settings window opened. This copy, started from a build folder, cannot update itself.",
       "steps": [
         {
           "action": "click “Right-click the next click”",
@@ -159,7 +139,7 @@
           "watched": true
         },
         {
-          "action": "2 s after click “Check for updates...”",
+          "action": "2.1 s after click “Check for updates...”",
           "file": "05-check-for-updates-opens-the-releases-pag/step-05.png",
           "watched": true
         },

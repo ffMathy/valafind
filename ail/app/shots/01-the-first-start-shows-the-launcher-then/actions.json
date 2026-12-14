@@ -1,0 +1,41 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Restart Valafind (also without the model, or as on its first start with an empty data folder)"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "How it starts: as normal, without the model, with the Windows (or Mac, or Linux) design, with the system language Arabic (or a code such as de-AT), and/or as on its first start",
+  "value": "as on its first start"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+alt+space"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap",
+  "watch": 2000,
+  "every": 500
+ }
+]

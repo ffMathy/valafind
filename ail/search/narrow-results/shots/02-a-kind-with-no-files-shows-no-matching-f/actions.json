@@ -1,0 +1,24 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "List the home folder"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "budget figures"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Spreadsheets"
+ }
+]

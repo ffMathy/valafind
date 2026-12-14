@@ -1,0 +1,33 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save many text files"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Folder in the home folder, such as Notes",
+  "value": "Notes"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "How many, such as 200",
+  "value": "5"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 6000,
+  "every": 1000
+ },
+ {
+  "do": "wait",
+  "ms": 1000,
+  "watch": 90000,
+  "every": 5000
+ }
+]

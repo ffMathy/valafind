@@ -1,0 +1,19 @@
+[
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Index status and preferences"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Page down"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Check for updates",
+  "watch": 4000,
+  "every": 1000
+ }
+]

@@ -1,6 +1,6 @@
 # NarrowResults · the time menu keeps only recent files
 
-✅ **Holds.** After picking "Past week" the button read "Past week" and only new-notes.txt was listed (old-notes.txt was not). After picking "Any time" the list shows 2 results again: new-notes.txt and old-notes.txt, which is dated "~/Documents · 3 Mar 2020".
+✅ **Holds.** After 'Past week' was picked, the time button read "Past week" and only new-notes.txt was listed (the screen before step 13). After picking "Any time" the list shows 2 results: old-notes.txt is listed again, dated "~/Documents · 3 Mar 2020", alongside new-notes.txt (Today 12:08).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,18 +18,16 @@ Then "old-notes.txt" is listed again, dated "3 Mar 2020"
 **Test data**
 
 - typed “Documents/old-notes.txt” into “Path in the home folder, such as Docume…”
-- typed “Notes on the plum trees in the orchard:…” into “Contents”
+- typed “Notes about plums: the plum tree in the…” into “Contents”
+- typed “Documents/new-notes.txt” into “Path in the home folder, such as Docume…”
 - chose “Change a file's date” in “Tool to run”
 - typed “Documents/old-notes.txt” into “Path in the home folder”
 - typed “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”
-- chose “Save a text file” in “Tool to run”
-- typed “Documents/new-notes.txt” into “Path in the home folder, such as Docume…”
-- typed “More notes on the plum trees: the plums…” into “Contents”
 - typed “plums” into “Search files by meaning”
-- ~/Documents/old-notes.txt, a note about plums, with its date set to 3 March 2020 10:00
-- ~/Documents/new-notes.txt, a note about plums, saved today
+- ~/Documents/old-notes.txt about plums, its date changed to 2020-03-03 10:00
+- ~/Documents/new-notes.txt about plums, saved today
 
-**Steps** (16)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,47 +37,41 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “Documents/old-notes.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “Documents/old-notes.txt” into “Path in the home folder, such as Docume…”">
 
-3. after: type “Notes on the plum trees in the orchard:…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Notes on the plum trees in the orchard:…” into “Contents”">
+3. after: type “Notes about plums: the plum tree in the…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Notes about plums: the plum tree in the…” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: choose “Change a file's date” in “Tool to run”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: choose “Change a file's date” in “Tool to run”">
+5. after: type “Documents/new-notes.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/new-notes.txt” into “Path in the home folder, such as Docume…”">
 
-6. after: type “Documents/old-notes.txt” into “Path in the home folder”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “Documents/old-notes.txt” into “Path in the home folder”">
+6. after: click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. after: type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”">
+7. after: choose “Change a file's date” in “Tool to run”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: choose “Change a file's date” in “Tool to run”">
 
-8. after: click “Run tool”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
+8. after: type “Documents/old-notes.txt” into “Path in the home folder”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “Documents/old-notes.txt” into “Path in the home folder”">
 
-9. after: choose “Save a text file” in “Tool to run”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: choose “Save a text file” in “Tool to run”">
+9. after: type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”">
 
-10. after: type “Documents/new-notes.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “Documents/new-notes.txt” into “Path in the home folder, such as Docume…”">
+10. after: click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
 
-11. after: type “More notes on the plum trees: the plums…” into “Contents”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: type “More notes on the plum trees: the plums…” into “Contents”">
+11. after: type “plums” into “Search files by meaning”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “plums” into “Search files by meaning”">
 
-12. after: click “Run tool”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click “Run tool”">
+12. after: click “Any time”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Any time”">
 
-13. after: type “plums” into “Search files by meaning”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: type “plums” into “Search files by meaning”">
+13. after: click “Past week”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Past week”">
 
-14. after: click “Any time”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click “Any time”">
-
-15. after: click “Past week”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: click “Past week”">
-
-16. after: click “Past week”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click “Past week”">
+14. after: click “Past week”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Past week”">
 
 **The screen it ended on**, after: click “Any time”
 

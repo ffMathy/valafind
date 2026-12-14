@@ -7,14 +7,14 @@
       "file": "01-an-archive-is-found-by-its-name-not-by-w/final.png",
       "doc": "01-an-archive-is-found-by-its-name-not-by-w/README.md",
       "ok": true,
-      "why": "Searching \"holiday photos from Crete\" lists holiday-photos-from-crete-k7q2.zip as the one result (0.82). Its row and preview show only the name, ~/Documents, \"ZIP · 157 B · Modified Today 09:32\" and the match score. There is no excerpt, and the inner code \"zx91w\" is shown nowhere.",
+      "why": "Searching \"holiday photos from Crete\" lists \"holiday-photos-from-crete-7Q4K.zip\" (~/Documents, 0.82) with an archive icon. Neither the result row nor the preview shows an excerpt or the other code \"93XB-ZEBRA\". It appears only in the desktop tools field outside the app. The preview shows only \"ZIP · 162 B · Modified Today 12:38\" and the match bar.",
       "data": [
         "chose “Make a document or a zip archive” in “Tool to run”",
         "typed “zip” into “Format: docx, xlsx, pptx, odt, epub, rt…”",
-        "typed “Documents/holiday-photos-from-crete-k7q…” into “Path in the home folder”",
+        "typed “Documents/holiday-photos-from-crete-7Q4…” into “Path in the home folder”",
         "typed “The submarine sonar heard a whale song …” into “Paragraphs, separated by |”",
         "typed “holiday photos from Crete” into “Search files by meaning”",
-        "~/Documents/holiday-photos-from-crete-k7q2.zip, a zip holding a text file that says \"The submarine sonar heard a whale song zx91w.\""
+        "a zip archive ~/Documents/holiday-photos-from-crete-7Q4K.zip holding a text file that says \"The submarine sonar heard a whale song 93XB-ZEBRA.\""
       ],
       "steps": [
         {
@@ -26,7 +26,7 @@
           "file": "01-an-archive-is-found-by-its-name-not-by-w/step-02.png"
         },
         {
-          "action": "type “Documents/holiday-photos-from-crete-k7q…” into “Path in the home folder”",
+          "action": "type “Documents/holiday-photos-from-crete-7Q4…” into “Path in the home folder”",
           "file": "01-an-archive-is-found-by-its-name-not-by-w/step-03.png"
         },
         {
@@ -38,16 +38,12 @@
           "file": "01-an-archive-is-found-by-its-name-not-by-w/step-05.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "type “holiday photos from Crete” into “Search files by meaning”",
           "file": "01-an-archive-is-found-by-its-name-not-by-w/step-06.png"
         },
         {
-          "action": "type “holiday photos from Crete” into “Search files by meaning”",
+          "action": "wait 2 s",
           "file": "01-an-archive-is-found-by-its-name-not-by-w/step-07.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "01-an-archive-is-found-by-its-name-not-by-w/step-08.png"
         }
       ]
     },
@@ -57,12 +53,12 @@
       "file": "02-an-old-word-file-is-found-by-its-name-on/final.png",
       "doc": "02-an-old-word-file-is-found-by-its-name-on/README.md",
       "ok": true,
-      "why": "Searching \"board meeting minutes\" lists \"minutes-of-the-board-meeting-K7Q2.doc\" (1 result, match 0.78, ~/Documents). Neither the result row nor the preview (\"DOC · 51 B · Modified Today 09:33\") shows any excerpt of the content. The other code ZX93R appears nowhere in Valafind's window.",
+      "why": "Searching \"board meeting minutes\" lists one result, \"minutes-of-the-board-meeting-K7Q2X.doc\" (~/Documents, 0.78). Its detail pane shows only the name, folder, \"DOC · 55 B · Modified Today 12:39\" and the match bar, with no excerpt or preview. \"ZEBRA4471\" appears nowhere in Valafind's window; it is only in the desktop tool's Contents box, which is outside the app.",
       "data": [
         "typed “Documents/minutes-of-the-board-meeting-…” into “Path in the home folder, such as Docume…”",
-        "typed “The elephant parade ZX93R passed the ca…” into “Contents”",
+        "typed “The elephant parade ZEBRA4471 passed th…” into “Contents”",
         "typed “board meeting minutes” into “Search files by meaning”",
-        "~/Documents/minutes-of-the-board-meeting-K7Q2.doc, saved as text: \"The elephant parade ZX93R passed the castle gates.\""
+        "~/Documents/minutes-of-the-board-meeting-K7Q2X.doc holding \"The elephant parade ZEBRA4471 passed the castle gates.\""
       ],
       "steps": [
         {
@@ -70,7 +66,7 @@
           "file": "02-an-old-word-file-is-found-by-its-name-on/step-01.png"
         },
         {
-          "action": "type “The elephant parade ZX93R passed the ca…” into “Contents”",
+          "action": "type “The elephant parade ZEBRA4471 passed th…” into “Contents”",
           "file": "02-an-old-word-file-is-found-by-its-name-on/step-02.png"
         },
         {
@@ -82,7 +78,7 @@
           "file": "02-an-old-word-file-is-found-by-its-name-on/step-04.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "wait 3 s",
           "file": "02-an-old-word-file-is-found-by-its-name-on/step-05.png"
         }
       ]
@@ -93,14 +89,14 @@
       "file": "03-a-video-no-decoder-can-read-is-still-fou/final.png",
       "doc": "03-a-video-no-decoder-can-read-is-still-fou/README.md",
       "ok": true,
-      "why": "Searching \"sailing trip to Norway\" lists \"sailing-trip-to-norway-k7q3.mp4\" (~/Documents, video icon, match 0.78) as 1 result, though its content is 4096 random bytes.",
+      "why": "After searching \"sailing trip to Norway\", the results show \"1 result\" under \"Best matches by meaning\". The result is \"sailing-trip-to-norway-k7q2.mp4\" in ~/Documents with match 0.78, shown with the video-camera icon. That is the file of 4096 random bytes saved for the Given, so it is listed.",
       "data": [
         "chose “Save an encoded or binary file” in “Tool to run”",
-        "typed “Documents/sailing-trip-to-norway-k7q3.m…” into “Path in the home folder, such as Logs/r…”",
+        "typed “Documents/sailing-trip-to-norway-k7q2.m…” into “Path in the home folder, such as Logs/r…”",
         "typed “random bytes” into “Encoding: utf-16le, utf-16be, utf-16 wi…”",
         "typed “4096” into “Text (for random bytes: how many, such …”",
         "typed “sailing trip to Norway” into “Search files by meaning”",
-        "~/Documents/sailing-trip-to-norway-k7q3.mp4 holding 4096 random bytes, saved with the desktop tool"
+        "~/Documents/sailing-trip-to-norway-k7q2.mp4, 4096 random bytes"
       ],
       "steps": [
         {
@@ -108,7 +104,7 @@
           "file": "03-a-video-no-decoder-can-read-is-still-fou/step-01.png"
         },
         {
-          "action": "type “Documents/sailing-trip-to-norway-k7q3.m…” into “Path in the home folder, such as Logs/r…”",
+          "action": "type “Documents/sailing-trip-to-norway-k7q2.m…” into “Path in the home folder, such as Logs/r…”",
           "file": "03-a-video-no-decoder-can-read-is-still-fou/step-02.png"
         },
         {
@@ -126,10 +122,6 @@
         {
           "action": "type “sailing trip to Norway” into “Search files by meaning”",
           "file": "03-a-video-no-decoder-can-read-is-still-fou/step-06.png"
-        },
-        {
-          "action": "wait 1.5 s",
-          "file": "03-a-video-no-decoder-can-read-is-still-fou/step-07.png"
         }
       ]
     }

@@ -1,0 +1,20 @@
+[
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Close"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Run Valafind from a terminal"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 3000,
+  "every": 1000
+ }
+]

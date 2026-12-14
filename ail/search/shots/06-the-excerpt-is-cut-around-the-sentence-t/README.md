@@ -1,6 +1,6 @@
 # SearchFiles · the excerpt is cut around the sentence that matches
 
-✅ **Holds.** The farm.txt excerpt (result row and "Why it matched") reads "…Sentence number 8 talks about the weather in the north of the country and nothing else. The pineapple harvest failed in June because of the frost. Line 1 lists tractor parts for the workshop. Line 2 lists tractor parts for the workshop.…". It starts with "…Sentence number 8" and goes on to the pineapple sentence and "Line 2 lists tractor parts".
+✅ **Holds.** farm.txt is the only result ("1 result · 914 ms"). Its excerpt, in the result row and under "Why it matched", starts with "…Sentence number 8 talks about the weather in the north of the country and nothing else." It goes on to "The pineapple harvest failed in June because of the frost." and then "Line 1 lists tractor parts for the workshop. Line 2 lists tractor parts for the workshop.…"
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,7 +22,7 @@ Then its excerpt starts with "…Sentence number 8" and goes on to the pineapple
 - typed “pineapple” into “Search files by meaning”
 - ~/Documents/farm.txt: eight 'Sentence number N talks about the weather…' sentences, the pineapple sentence, then four 'Line N lists tractor parts for the workshop.' sentences, all on one line
 
-**Steps** (7)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -37,15 +37,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
-
-5. after: type “pineapple” into “Search files by meaning”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “pineapple” into “Search files by meaning”">
-
-6. after: wait 5 s<br>
-   <img src="step-06.png" width="512" alt="step 6: after: wait 5 s">
-
-7. after: type “” into “Search files by meaning”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “” into “Search files by meaning”">
 
 **The screen it ended on**, after: type “pineapple” into “Search files by meaning”
 

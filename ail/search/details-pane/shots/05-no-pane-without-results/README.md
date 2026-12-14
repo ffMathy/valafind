@@ -1,6 +1,6 @@
 # DetailsPane · no pane without results
 
-✅ **Holds.** The hint "Search your files by meaning" is shown. There is no details pane: no Match bar, no "Why it matched" or "Preview", and no Open, Show in Files or Copy Path buttons. The list area with the hint card spans the full width of the window, from the left edge to the right edge.
+✅ **Holds.** The launcher shows the hint "Search your files by meaning" in a white card that spans the full width of the window, from the left margin to the right. There is no details pane, and no Match bar, "Open" or "Copy Path" button anywhere on screen.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

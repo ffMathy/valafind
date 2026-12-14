@@ -7,13 +7,13 @@
       "file": "01-the-panel-shows-while-new-files-are-inde/final.png",
       "doc": "01-the-panel-shows-while-new-files-are-inde/README.md",
       "ok": true,
-      "why": "With nothing typed, the launcher shows the \"Index\" panel. It has the tabs \"Phase 1 · Frequently used\" (0 of 0 · done) and \"Phase 2 · Home folder\" with \"83%\", the green-dot state \"Indexing in the background\", and the CPU meter (71%) and Disk meter (0.6 MB/s). I did not check that Valafind was up to date before saving the notes. Phase 2's Documents stage counts \"10 of 12\", which looks low for 300 new notes, but the scenario states no counts.",
+      "why": "With the launcher reopened and the search box empty, the \"Index\" panel shows the tabs \"Phase 1 · Frequently used\" and \"Phase 2 · Home folder\" (marked \"Now\", 81%). The state reads \"Indexing in the background\" next to a green dot, followed by the CPU meter (56%) and the Disk meter (1.2 MB/s).",
       "data": [
         "chose “Save many text files” in “Tool to run”",
         "typed “Notes” into “Folder in the home folder, such as Notes”",
         "typed “300” into “How many, such as 200”",
         "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-        "300 new text notes saved in ~/Notes with the \"Save many text files\" tool"
+        "300 new text notes saved in ~/Notes with the desktop tool \"Save many text files\""
       ],
       "steps": [
         {
@@ -52,7 +52,7 @@
       "file": "02-the-panel-gives-way-to-up-to-date/final.png",
       "doc": "02-the-panel-gives-way-to-up-to-date/README.md",
       "ok": true,
-      "why": "After 5 notes were saved in ~/Notes, the Index panel showed while they were indexed. With the search box kept empty, the panel is now gone: between the results and the filter chips there is only the empty results card and the chips. The footer at the bottom left reads \"Up to date\" with a check mark.",
+      "why": "After saving 5 notes, the Index panel showed while they were indexed (\"1 of 3\", indexing). With the search box left empty, the panel has now gone from under the results, and the footer reads \"Up to date\" with a check mark.",
       "data": [
         "chose “Save many text files” in “Tool to run”",
         "typed “Notes” into “Folder in the home folder, such as Notes”",
@@ -97,26 +97,26 @@
           "watched": true
         },
         {
-          "action": "5.1 s after click “Run tool”",
+          "action": "5 s after click “Run tool”",
           "file": "02-the-panel-gives-way-to-up-to-date/step-09.png",
           "watched": true
         },
         {
-          "action": "6.1 s after click “Run tool”",
+          "action": "6 s after click “Run tool”",
           "file": "02-the-panel-gives-way-to-up-to-date/step-10.png",
           "watched": true
         },
         {
-          "action": "wait 5 s",
+          "action": "wait 1 s",
           "file": "02-the-panel-gives-way-to-up-to-date/step-11.png"
         },
         {
-          "action": "5.1 s after wait 5 s",
+          "action": "5 s after wait 1 s",
           "file": "02-the-panel-gives-way-to-up-to-date/step-12.png",
           "watched": true
         },
         {
-          "action": "10 s after wait 5 s",
+          "action": "10.1 s after wait 1 s",
           "file": "02-the-panel-gives-way-to-up-to-date/step-13.png",
           "watched": true
         }
@@ -128,7 +128,7 @@
       "file": "03-pausing-shows-in-the-panel/final.png",
       "doc": "03-pausing-shows-in-the-panel/README.md",
       "ok": true,
-      "why": "After choosing \"Pause indexing\" in the Main menu, the Index panel's header state reads \"Paused by you\" with an amber dot. Phase 2 · Home folder's caption reads \"0 of 0 · paused\".",
+      "why": "After choosing \"Pause indexing\" in the main menu, the Index panel's state reads \"Paused by you\" (amber dot), and Phase 2's caption reads \"0 of 0 · paused\", ending \"· paused\".",
       "steps": [
         {
           "action": "click “Main menu”",

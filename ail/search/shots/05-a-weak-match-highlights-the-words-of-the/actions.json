@@ -1,0 +1,33 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/farm.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "The weather this spring was cold and wet across the region. Rain fell on most days in April, and the fields stayed muddy well into May. The wind came mostly from the north, bringing low clouds and grey mornings. Farmers watched the sky every evening, hoping for a dry week to plant. The pineapple harvest failed in June because of the frost. By July the temperatures finally rose and the sun dried the soil. Storms returned in August with heavy hail on the eastern slopes. Autumn brought fog in the valleys and mild afternoons. The first snow arrived early in November and covered the hills."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "pineapple"
+ },
+ {
+  "do": "wait",
+  "ms": 1500
+ },
+ {
+  "do": "wait",
+  "ms": 2000
+ }
+]

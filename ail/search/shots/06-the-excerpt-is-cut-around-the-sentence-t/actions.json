@@ -1,0 +1,25 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/farm.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Sentence number 1 talks about the weather in the north of the country and nothing else. Sentence number 2 talks about the weather in the north of the country and nothing else. Sentence number 3 talks about the weather in the north of the country and nothing else. Sentence number 4 talks about the weather in the north of the country and nothing else. Sentence number 5 talks about the weather in the north of the country and nothing else. Sentence number 6 talks about the weather in the north of the country and nothing else. Sentence number 7 talks about the weather in the north of the country and nothing else. Sentence number 8 talks about the weather in the north of the country and nothing else. The pineapple harvest failed in June because of the frost. Line 1 lists tractor parts for the workshop. Line 2 lists tractor parts for the workshop. Line 3 lists tractor parts for the workshop. Line 4 lists tractor parts for the workshop."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "pineapple"
+ }
+]

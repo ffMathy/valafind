@@ -7,16 +7,16 @@
       "file": "01-a-recording-is-found-by-what-is-said-in/final.png",
       "doc": "01-a-recording-is-found-by-what-is-said-in/README.md",
       "ok": true,
-      "why": "After searching \"a weather forecast\" the list shows 2 results. The forecast recording rec_0417.wav (match 0.76) comes first, above the steady-tone recording rec_0932.wav (match 0.58). The footer reads \"Up to date\".",
+      "why": "Searching \"a weather forecast\" lists rec_8341.wav (the spoken forecast) first with match 0.76. rec_2207.wav (the steady tone) is below it with 0.58. The forecast is above the tone.",
       "data": [
         "chose “Make a recording” in “Tool to run”",
-        "typed “Music/rec_0417.wav” into “Path in the home folder, such as Music/…”",
+        "typed “Music/rec_8341.wav” into “Path in the home folder, such as Music/…”",
         "typed “the forecast” into “What it holds: a steady tone, the forec…”",
-        "typed “Music/rec_0932.wav” into “Path in the home folder, such as Music/…”",
+        "typed “Music/rec_2207.wav” into “Path in the home folder, such as Music/…”",
         "typed “a steady tone” into “What it holds: a steady tone, the forec…”",
         "typed “a weather forecast” into “Search files by meaning”",
-        "~/Music/rec_0417.wav: a WAV of the forecast read out",
-        "~/Music/rec_0932.wav: a WAV of 5 seconds of a steady 440 Hz tone"
+        "~/Music/rec_8341.wav: a WAV of a spoken weather forecast",
+        "~/Music/rec_2207.wav: a WAV of 5 seconds of a steady 440 Hz tone"
       ],
       "steps": [
         {
@@ -24,7 +24,7 @@
           "file": "01-a-recording-is-found-by-what-is-said-in/step-01.png"
         },
         {
-          "action": "type “Music/rec_0417.wav” into “Path in the home folder, such as Music/…”",
+          "action": "type “Music/rec_8341.wav” into “Path in the home folder, such as Music/…”",
           "file": "01-a-recording-is-found-by-what-is-said-in/step-02.png"
         },
         {
@@ -36,7 +36,7 @@
           "file": "01-a-recording-is-found-by-what-is-said-in/step-04.png"
         },
         {
-          "action": "type “Music/rec_0932.wav” into “Path in the home folder, such as Music/…”",
+          "action": "type “Music/rec_2207.wav” into “Path in the home folder, such as Music/…”",
           "file": "01-a-recording-is-found-by-what-is-said-in/step-05.png"
         },
         {
@@ -48,7 +48,7 @@
           "file": "01-a-recording-is-found-by-what-is-said-in/step-07.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "wait 3 s",
           "file": "01-a-recording-is-found-by-what-is-said-in/step-08.png"
         },
         {
@@ -63,19 +63,18 @@
       "file": "02-mp3-and-flac-recordings-are-read-too/final.png",
       "doc": "02-mp3-and-flac-recordings-are-read-too/README.md",
       "ok": true,
-      "why": "With the footer at \"Up to date\", searching \"a weather forecast\" lists rec_2093.flac (FLAC forecast, 0.76) and rec_4817.mp3 (MP3 forecast, 0.76) first and second. rec_6650.wav (steady tone, 0.58) is third, below both.",
+      "why": "Searching \"a weather forecast\" lists rec_8812.flac (FLAC forecast, 0.76) first and rec_4471.mp3 (MP3 forecast, 0.76) second, both above rec_2093.wav (steady tone, 0.58). The footer reads \"Up to date\".",
       "data": [
         "chose “Make a recording” in “Tool to run”",
-        "typed “Music/rec_4817.mp3” into “Path in the home folder, such as Music/…”",
+        "typed “Music/rec_4471.mp3” into “Path in the home folder, such as Music/…”",
         "typed “the forecast” into “What it holds: a steady tone, the forec…”",
-        "typed “Music/rec_2093.flac” into “Path in the home folder, such as Music/…”",
-        "typed “Music/rec_6650.wav” into “Path in the home folder, such as Music/…”",
+        "typed “Music/rec_8812.flac” into “Path in the home folder, such as Music/…”",
+        "typed “Music/rec_2093.wav” into “Path in the home folder, such as Music/…”",
         "typed “a steady tone” into “What it holds: a steady tone, the forec…”",
         "typed “a weather forecast” into “Search files by meaning”",
-        "typed “a weather forecast ” into “Search files by meaning”",
-        "~/Music/rec_4817.mp3: the weather forecast read out, saved as MP3",
-        "~/Music/rec_2093.flac: the same forecast saved as FLAC",
-        "~/Music/rec_6650.wav: 5 seconds of a steady 440 Hz tone"
+        "~/Music/rec_4471.mp3: an MP3 of the forecast being read out",
+        "~/Music/rec_8812.flac: a FLAC of the same forecast",
+        "~/Music/rec_2093.wav: a WAV of 5 seconds of a steady 440 Hz tone"
       ],
       "steps": [
         {
@@ -83,7 +82,7 @@
           "file": "02-mp3-and-flac-recordings-are-read-too/step-01.png"
         },
         {
-          "action": "type “Music/rec_4817.mp3” into “Path in the home folder, such as Music/…”",
+          "action": "type “Music/rec_4471.mp3” into “Path in the home folder, such as Music/…”",
           "file": "02-mp3-and-flac-recordings-are-read-too/step-02.png"
         },
         {
@@ -95,7 +94,7 @@
           "file": "02-mp3-and-flac-recordings-are-read-too/step-04.png"
         },
         {
-          "action": "type “Music/rec_2093.flac” into “Path in the home folder, such as Music/…”",
+          "action": "type “Music/rec_8812.flac” into “Path in the home folder, such as Music/…”",
           "file": "02-mp3-and-flac-recordings-are-read-too/step-05.png"
         },
         {
@@ -103,7 +102,7 @@
           "file": "02-mp3-and-flac-recordings-are-read-too/step-06.png"
         },
         {
-          "action": "type “Music/rec_6650.wav” into “Path in the home folder, such as Music/…”",
+          "action": "type “Music/rec_2093.wav” into “Path in the home folder, such as Music/…”",
           "file": "02-mp3-and-flac-recordings-are-read-too/step-07.png"
         },
         {
@@ -115,7 +114,7 @@
           "file": "02-mp3-and-flac-recordings-are-read-too/step-09.png"
         },
         {
-          "action": "type “a weather forecast” into “Search files by meaning”",
+          "action": "wait 3 s",
           "file": "02-mp3-and-flac-recordings-are-read-too/step-10.png"
         },
         {
@@ -123,7 +122,7 @@
           "file": "02-mp3-and-flac-recordings-are-read-too/step-11.png"
         },
         {
-          "action": "type “a weather forecast ” into “Search files by meaning”",
+          "action": "type “a weather forecast” into “Search files by meaning”",
           "file": "02-mp3-and-flac-recordings-are-read-too/step-12.png"
         }
       ]
@@ -134,16 +133,16 @@
       "file": "03-a-long-recording-is-heard-to-its-end/final.png",
       "doc": "03-a-long-recording-is-heard-to-its-end/README.md",
       "ok": true,
-      "why": "After searching \"a weather forecast\", the long recording rec_8841.wav (150 s of silence, then the forecast) is listed first with 0.75, above the steady tone rec_2207.wav with 0.58. The footer read \"Up to date\" before the search was typed.",
+      "why": "After searching \"a weather forecast\", the results list rec_8841.wav (150 seconds of silence, then the forecast) first at 0.75, above rec_3307.wav (the steady tone) at 0.58. The footer reads \"Up to date\".",
       "data": [
         "chose “Make a recording” in “Tool to run”",
         "typed “Music/rec_8841.wav” into “Path in the home folder, such as Music/…”",
         "typed “150 seconds of silence, then the foreca…” into “What it holds: a steady tone, the forec…”",
-        "typed “Music/rec_2207.wav” into “Path in the home folder, such as Music/…”",
+        "typed “Music/rec_3307.wav” into “Path in the home folder, such as Music/…”",
         "typed “a steady tone” into “What it holds: a steady tone, the forec…”",
         "typed “a weather forecast” into “Search files by meaning”",
-        "~/Music/rec_8841.wav: 150 seconds of silence, then the weather forecast read out",
-        "~/Music/rec_2207.wav: 5 seconds of a steady 440 Hz tone"
+        "~/Music/rec_8841.wav: a WAV of 150 seconds of silence followed by a spoken weather forecast",
+        "~/Music/rec_3307.wav: a WAV of 5 seconds of a steady 440 Hz tone"
       ],
       "steps": [
         {
@@ -163,7 +162,7 @@
           "file": "03-a-long-recording-is-heard-to-its-end/step-04.png"
         },
         {
-          "action": "type “Music/rec_2207.wav” into “Path in the home folder, such as Music/…”",
+          "action": "type “Music/rec_3307.wav” into “Path in the home folder, such as Music/…”",
           "file": "03-a-long-recording-is-heard-to-its-end/step-05.png"
         },
         {
@@ -189,10 +188,6 @@
         {
           "action": "type “a weather forecast” into “Search files by meaning”",
           "file": "03-a-long-recording-is-heard-to-its-end/step-11.png"
-        },
-        {
-          "action": "wait 2 s",
-          "file": "03-a-long-recording-is-heard-to-its-end/step-12.png"
         }
       ]
     }

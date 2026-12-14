@@ -1,6 +1,6 @@
 # Languages · a language picked in the settings waits for the next start
 
-✅ **Holds.** I picked "Deutsch" under General &gt; Language and clicked Save. The app stayed in English. The tray menu and the reopened settings window show English texts ("General", "Start Valafind when I log in", "Check for updates", "Save"). The hint under Language reads "Takes effect the next time Valafind starts." The Language box now shows English only because I chose it again without saving.
+✅ **Holds.** After picking "Deutsch" and pressing Save, the windows stayed in English: the tray menu and the reopened settings window ("Embedding model", "General", "Language", "Cancel", "Save"). The Language row shows the hint "Takes effect the next time Valafind starts." The drop-down now shows "English" only because I picked it again to look at the hint; that pick is not saved.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ Then the open windows stay in English, the hint having said "Takes effect the ne
 
 **Test data**
 
-- the Language setting saved as Deutsch (with no restart)
+- nothing typed or made beyond what the steps below show
 
-**Steps** (12)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -50,12 +50,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 10. after: click “Language”<br>
    <img src="step-10.png" width="512" alt="step 10: after: click “Language”">
-
-11. after: click “Deutsch”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: click “Deutsch”">
-
-12. after: click “Language”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click “Language”">
 
 **The screen it ended on**, after: click “English”
 

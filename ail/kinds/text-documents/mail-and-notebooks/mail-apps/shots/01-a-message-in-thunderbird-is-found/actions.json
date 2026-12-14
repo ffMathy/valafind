@@ -1,0 +1,25 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": ".thunderbird/k3x9.default-release/Mail/Local Folders/Inbox"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "From sender@example.com Mon Dec 14 09:00:00 2026\nFrom: Dental Clinic <clinic@example.com>\nTo: me@example.com\nSubject: Dentist appointment\nDate: Mon, 14 Dec 2026 09:00:00 +0000\nContent-Type: text/plain; charset=utf-8\n\nYour teeth cleaning DT-4817 is booked for Tuesday at nine.\n\n"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "when do I see the dentist"
+ }
+]

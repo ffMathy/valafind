@@ -1,6 +1,6 @@
 # OpenLauncher · it appears centred across the screen, near the top
 
-✅ **Holds.** After tapping Ctrl+Alt+Space the Valafind window appears spanning x≈122–902 on the 1024-wide desktop (centred at 512) with its top at y≈116, about a fifth of the ~620-tall desktop (124), nudged slightly higher since the ~503-tall window would otherwise not fit.
+✅ **Holds.** After tapping Ctrl+Alt+Space the Valafind window appeared. It spans x≈122–902 on the 1024-wide screen, so its centre (512) is in the middle from left to right. Its top is at y≈116, about a fifth of the ~620-high desktop (≈124), a little higher so the window fits.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

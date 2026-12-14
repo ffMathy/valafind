@@ -1,6 +1,6 @@
 # ResultRow · a document's row
 
-✅ **Holds.** The scan_0042.txt row shows a file icon with a document glyph, "scan_0042.txt" in bold, "~/Documents/Bolig · Today 20:30" under it, and the excerpt "Scanned lease agreement for the apartment on Bolig street, signed by both tenants, wit…" cut with "…" at the row's end. At the right it shows "0.79" in bold above a blue bar filled about 79 %. The match is the model's and differs slightly from 0.77.
+✅ **Holds.** The result row shows a document icon, "scan_0042.txt" in bold, "~/Documents/Bolig · Today 20:30" under it, and the excerpt "Scanned lease agreement for the apartment in Bolig: the tenant and the landlord negoti…" cut with "…" at the row's end. At the right it shows "0.75" in bold, above a blue bar filled about 75 %, which matches the match.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,9 +22,9 @@ And at the right its match with two decimals in bold, above a bar filled as far 
 - chose “Change a file's date” in “Tool to run”
 - typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder”
 - typed “today 20:30” into “Date and time, such as 2020-03-03 10:00…”
-- typed “lease agreement for the apartment with …” into “Search files by meaning”
-- a text file ~/Documents/Bolig/scan_0042.txt about a lease agreement for an apartment on Bolig street, dated today 20:30
-- a search for "lease agreement for the apartment with the deposit"
+- typed “lease agreement for the apartment” into “Search files by meaning”
+- a text file ~/Documents/Bolig/scan_0042.txt about a lease agreement for an apartment, its date set to today 20:30
+- a search for "lease agreement for the apartment"
 
 **Steps** (9)
 
@@ -54,9 +54,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click “Run tool”<br>
    <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. after: type “lease agreement for the apartment with …” into “Search files by meaning”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “lease agreement for the apartment with …” into “Search files by meaning”">
+9. after: type “lease agreement for the apartment” into “Search files by meaning”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “lease agreement for the apartment” into “Search files by meaning”">
 
-**The screen it ended on**, after: wait 3 s
+**The screen it ended on**, after: wait 2.5 s
 
 <img src="final.png" width="512" alt="a document's row: the final screen">

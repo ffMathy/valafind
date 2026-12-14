@@ -1,0 +1,33 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/zx81q.html"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "<html><head><style>body { color: crimson; }</style><script>var trackingPixel = new Image(); trackingPixel.src = 'x.gif';</script></head><body><!-- comment --><h1>Aquarium visit AQ4729</h1><p>The jellyfish tank glows blue in the dark.</p></body></html>"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "jellyfish at the aquarium"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
+ }
+]

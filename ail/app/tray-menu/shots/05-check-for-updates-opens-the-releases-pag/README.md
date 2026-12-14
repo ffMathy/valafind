@@ -1,6 +1,6 @@
 # TrayMenu · Check for updates… opens the releases page when this copy cannot update itself
 
-✅ **Holds.** After choosing "Check for updates..." in the tray menu, the desktop reports "Opened by the app: https://github.com/ffMathy/valafind/releases", which is the project's releases page on GitHub. Across the 4 watched screens and now, only the launcher and the panel are on the desktop; no settings window opened. This copy is one that cannot update itself, as the releases-page fallback shows.
+✅ **Holds.** After choosing "Check for updates…" in the tray menu, the desktop reports "Opened by the app: https://github.com/ffMathy/valafind/releases", which is the project's releases page on GitHub. The only windows are the Valafind launcher and the xfce4 panel, so no settings window opened. This copy, started from a build folder, cannot update itself.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -34,8 +34,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. 👁 watched, 1 s after click “Check for updates...”<br>
    <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1 s after click “Check for updates...”">
 
-5. 👁 watched, 2 s after click “Check for updates...”<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 2 s after click “Check for updates...”">
+5. 👁 watched, 2.1 s after click “Check for updates...”<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 2.1 s after click “Check for updates...”">
 
 6. 👁 watched, 3 s after click “Check for updates...”<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 3 s after click “Check for updates...”">

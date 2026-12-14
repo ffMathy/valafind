@@ -1,6 +1,6 @@
 # TrayMenu · clicking the tray icon opens the launcher
 
-✅ **Holds.** After I closed the launcher, one click on the tray icon in the xfce4-panel brought the launcher back. It shows the search box "Describe what you are looking for", "Best matches by meaning", the type filters and "Up to date".
+✅ **Holds.** After closing the launcher and clicking the tray icon in the panel, the Valafind launcher window is open again, with the search box "Describe what you are looking for" and the "Search your files by meaning" welcome.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

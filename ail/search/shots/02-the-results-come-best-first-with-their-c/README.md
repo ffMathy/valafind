@@ -1,6 +1,6 @@
 # SearchFiles · the results come best first, with their count and the time the search took
 
-✅ **Holds.** The heading row shows "Best matches by meaning" on the left and "2 results · 1346 ms" on the right. Each result shows its match score: lease.txt 0.79 first, then notes.txt 0.54, so the scores go down the list.
+✅ **Holds.** The heading row reads "Best matches by meaning" on the left and "2 results · 411 ms" on the right. Each result shows its match score, and the scores go down the list: lease.txt 0.79, then sort.py 0.52.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,11 +18,12 @@ And each result shows its match score, and the scores go down the list
 
 - typed “Documents/lease.txt” into “Path in the home folder, such as Docume…”
 - typed “The tenant pays a deposit equal to thre…” into “Contents”
-- typed “Documents/notes.txt” into “Path in the home folder, such as Docume…”
-- typed “Plant the tomatoes in May, water them e…” into “Contents”
+- typed “Documents/sort.py” into “Path in the home folder, such as Docume…”
+- typed “def bubble_sort(items):
+    for i in ra…” into “Contents”
 - typed “how much was the deposit for the apartm…” into “Search files by meaning”
-- ~/Documents/lease.txt with a sentence about a three-month deposit
-- ~/Documents/notes.txt with a sentence about planting tomatoes
+- ~/Documents/lease.txt about a deposit of three months' rent
+- ~/Documents/sort.py with a bubble sort
 
 **Steps** (8)
 
@@ -40,11 +41,13 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: type “Documents/notes.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/notes.txt” into “Path in the home folder, such as Docume…”">
+5. after: type “Documents/sort.py” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/sort.py” into “Path in the home folder, such as Docume…”">
 
-6. after: type “Plant the tomatoes in May, water them e…” into “Contents”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “Plant the tomatoes in May, water them e…” into “Contents”">
+6. after: type “def bubble_sort(items):
+    for i in ra…” into “Contents”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “def bubble_sort(items):
+    for i in ra…” into “Contents”">
 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
@@ -52,6 +55,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: type “how much was the deposit for the apartm…” into “Search files by meaning”<br>
    <img src="step-08.png" width="512" alt="step 8: after: type “how much was the deposit for the apartm…” into “Search files by meaning”">
 
-**The screen it ended on**, after: wait 3 s
+**The screen it ended on**, after: wait 2 s
 
 <img src="final.png" width="512" alt="the results come best first, with their count and the time the search took: the final screen">

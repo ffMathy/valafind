@@ -1,0 +1,29 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/scan_0042.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Lejer betaler et depositum svarende til tre måneders husleje, i alt 36.000 kr."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "how much was the deposit for the apartment"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
+ }
+]

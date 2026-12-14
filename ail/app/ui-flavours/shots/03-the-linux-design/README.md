@@ -1,6 +1,6 @@
 # UiFlavours · the Linux design
 
-✅ **Holds.** On this Linux machine the launcher first opened as a GNOME-style window covering most of the desktop. Its grey header bar has a settings button ("Index status and preferences") on the left. The search entry sits in the middle with the "Ctrl+Alt+Space" badge, followed by a menu button ("Main menu") and a round close button. "Best matches by meaning" heads the white results card. The filter pills (All … Images) and "Any time" are at the bottom. The foot shows "Up to date" and, in lower case, "↑↓ navigate", "↵ open", "Ctrl+↵ show in Files" and "Tab preview".
+✅ **Holds.** The launcher fills most of the screen in GNOME style. Its grey header bar has a settings button on the left (sliders icon, "Index status and preferences"), the search entry in the middle with a "Ctrl+Alt+Space" badge, a menu button and a round close button. "Best matches by meaning" heads the white results card. The filter pills (All, Documents, PDFs…) and "Any time" sit at the bottom. The foot shows "Up to date" and "↑↓ navigate", "↵ open", "Ctrl+↵ show in Files" and "Tab preview" in lower case.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

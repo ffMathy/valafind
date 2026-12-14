@@ -1,0 +1,19 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Run Valafind from a terminal"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Display: leave empty for this desktop, or \"none\" for a terminal with no graphical session (no copy of Valafind running there)",
+  "value": "none"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ }
+]

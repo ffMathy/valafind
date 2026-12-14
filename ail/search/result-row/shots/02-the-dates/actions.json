@@ -1,0 +1,120 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/datetest/morning_bakery.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "The morning bakery opens at six and sells sourdough loaves and cinnamon buns."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/datetest/garden_shed.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "The garden shed holds the lawn mower, two rakes and a box of seed packets."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/datetest/old_tractor.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "The old tractor in the barn needs a new clutch and fresh oil before spring ploughing."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Change a file's date"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder",
+  "value": "Documents/datetest/morning_bakery.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Date and time, such as 2020-03-03 10:00 or yesterday 14:00",
+  "value": "today 09:12"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder",
+  "value": "Documents/datetest/garden_shed.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Date and time, such as 2020-03-03 10:00 or yesterday 14:00",
+  "value": "yesterday 14:00"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder",
+  "value": "Documents/datetest/old_tractor.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Date and time, such as 2020-03-03 10:00 or yesterday 14:00",
+  "value": "2020-03-03 10:00"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "bakery garden shed old tractor"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
+ }
+]

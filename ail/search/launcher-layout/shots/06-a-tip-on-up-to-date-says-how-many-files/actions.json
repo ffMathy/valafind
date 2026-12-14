@@ -1,0 +1,35 @@
+[
+ {
+  "do": "hover",
+  "text": "Up to date"
+ },
+ {
+  "do": "hover",
+  "text": "Up to date",
+  "watch": 3000,
+  "every": 500
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/garden-plan.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Garden plan: tomatoes along the south fence, beans by the shed, herbs near the kitchen door."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Code/hello.py"
+ }
+]

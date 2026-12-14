@@ -1,0 +1,46 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": ".local/share/evolution/mail/local/cur/1765700000.M1P1.host:2,S"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "From: Joe Plumber <joe@plumbing.example>\nTo: me@home.example\nSubject: Sink repair visit\nDate: Mon, 14 Dec 2026 09:00:00 +0000\nMessage-ID: <qx7342@plumbing.example>\nContent-Type: text/plain; charset=utf-8\n\nThe plumber QX7342 comes on Friday to fix the sink.\n"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": ".local/share/evolution/mail/local/settings.ini"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "[Settings]\nKitchen sink repair schedule ZB5918\n"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "who repairs the kitchen sink"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
+ }
+]

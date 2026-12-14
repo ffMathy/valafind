@@ -1,0 +1,8 @@
+[
+ {
+  "do": "press",
+  "key": "Escape",
+  "role": "textbox",
+  "name": "Search files by meaning"
+ }
+]

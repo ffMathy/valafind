@@ -1,6 +1,6 @@
 # UiFlavours · the Windows design
 
-✅ **Holds.** After restarting with VALAFIND_UI=windows, opening the launcher shows a wide bar in the upper part of the screen. It has a blue tile with the magnifier, the placeholder "Search files by meaning" and a gear button ("Valafind settings"). The chips All, Documents, PDFs, Spreadsheets, Slides, Mail, Code and Images, with "Any time", sit under the underlined search line. The foot shows keycaps (↑ ↓, ↵, Ctrl ↵, Tab) for "Navigate", "Open", "Show in folder" and "Preview", and "Up to date".
+✅ **Holds.** After restarting with the Windows design and tapping Ctrl+Alt+Space, the launcher is a wide bar in the upper part of the screen. It shows a blue tile with the magnifier, the placeholder "Search files by meaning" and a gear ("Valafind settings"). Under the search line are the chips All, Documents, PDFs, Spreadsheets, Slides, Mail, Code and Images, with "Any time" on the right. The foot shows keycaps ↑ ↓ "Navigate", ↵ "Open", Ctrl ↵ "Show in folder" and Tab "Preview", and "Up to date".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,9 +20,9 @@ And the foot shows keycaps for "Navigate", "Open", "Show in folder" and "Preview
 - chose “Run Valafind from a terminal” in “Tool to run”
 - chose “Restart Valafind (also without the mode…” in “Tool to run”
 - typed “with the Windows design” into “How it starts: as normal, without the m…”
-- Valafind restarted with VALAFIND_UI=windows (the Windows design)
+- typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
 
-**Steps** (5)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -41,6 +41,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-**The screen it ended on**, after: click “Tray icon”
+6. after: wait 3 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 3 s">
+
+7. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+
+**The screen it ended on**, after: click “Tap”
 
 <img src="final.png" width="512" alt="the Windows design: the final screen">
