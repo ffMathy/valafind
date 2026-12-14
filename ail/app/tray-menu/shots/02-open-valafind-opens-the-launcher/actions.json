@@ -1,0 +1,24 @@
+[
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Close"
+ },
+ {
+  "do": "click",
+  "role": "checkbox",
+  "name": "Right-click the next click"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
+ },
+ {
+  "do": "click",
+  "role": "menuitem",
+  "name": "Open Valafind",
+  "watch": 2000,
+  "every": 500
+ }
+]

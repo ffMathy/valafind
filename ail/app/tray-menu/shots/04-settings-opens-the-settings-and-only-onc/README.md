@@ -1,6 +1,6 @@
 # TrayMenu · Settings… opens the settings, and only once
 
-✅ **Holds.** After the first "Settings…" the "Valafind Settings" window opened. After choosing "Settings…" again from the tray menu, the desktop still has exactly one "Window: Valafind Settings" region, shown in front with its shortcut, folders and limits. No second settings window opened.
+✅ **Holds.** The first "Settings…" from the tray menu opened the "Valafind Settings" window. The second "Settings…" left that window in front, and the desktop shows only one region "Window: Valafind Settings", so no second window opened.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ Then the same window comes forward and no second one opens
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (7)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -40,9 +40,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click “Tray icon”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Tray icon”">
 
-7. after: click “Settings...”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Settings...”">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: click “Settings...”
 
 <img src="final.png" width="512" alt="Settings… opens the settings, and only once: the final screen">

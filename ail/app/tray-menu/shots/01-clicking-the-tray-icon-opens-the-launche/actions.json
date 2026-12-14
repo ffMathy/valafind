@@ -1,0 +1,12 @@
+[
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Close"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
+ }
+]

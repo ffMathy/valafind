@@ -1,0 +1,19 @@
+[
+ {
+  "do": "click",
+  "role": "checkbox",
+  "name": "Right-click the next click"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
+ },
+ {
+  "do": "click",
+  "role": "menuitem",
+  "name": "Check for updates...",
+  "watch": 4000,
+  "every": 1000
+ }
+]
