@@ -18,11 +18,13 @@
  },
  {
   "do": "wait",
-  "ms": 3000
+  "ms": 5000
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Tray icon"
+  "name": "Tray icon",
+  "watch": 3000,
+  "every": 1000
  }
 ]
