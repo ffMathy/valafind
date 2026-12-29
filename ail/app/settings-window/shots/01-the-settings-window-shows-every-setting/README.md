@@ -1,6 +1,6 @@
 # SettingsWindow · the settings window shows every setting with its current value
 
-✅ **Holds.** The settings window shows every value the scenario states. Shortcut "Ctrl+Alt+Space" with "Default: Ctrl+Alt+Space" under it; "Your home folder (/home/user/valafind/.ail/desktop/0/state/home)" with "Remove"; Maximum CPU 30%, Maximum disk busy 25%, Maximum GPU 30%; pause on battery on. Scrolled to the end: Dimensions 768, "Detected: /home/user/valafind/.ail/desktop/0/state/data/models/embeddinggemma-2", Language "System default", start at login off, automatic updates on, then Version 1.0.0 and "Logs: /home/user/valafind/.ail/desktop/0/state/data/logs" with "Open log folder".
+✅ **Holds.** The settings window shows every value the scenario states. Seen before scrolling: the shortcut "Ctrl+Alt+Space" with "Default: Ctrl+Alt+Space" under it, "Your home folder (/home/user/valafind/.ail/desktop/3/state/home)" with "Remove", Maximum CPU 30%, Maximum disk busy 25%, Maximum GPU 30%, and pause on battery on. On the screen now: Dimensions 768, "Detected: /home/user/valafind/.ail/desktop/3/state/data/models/embeddinggemma-2", Language "System default", "Start Valafind when I log in" off, "Install new versions automatically" on, and at the end Version 1.0.0 and "Logs: /home/user/valafind/.ail/desktop/3/state/data/logs" with "Open log folder".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,15 +22,18 @@ And the version and the log folder are shown at the end
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (2)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click “Index status and preferences”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click “Index status and preferences”">
+2. after: click “Main menu”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: click “Main menu”">
+
+3. after: click “Preferences”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Preferences”">
 
 **The screen it ended on**, after: click “Page down”
 

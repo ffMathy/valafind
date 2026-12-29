@@ -11,6 +11,10 @@
   "name": "Global shortcut"
  },
  {
+  "do": "wait",
+  "ms": 2000
+ },
+ {
   "do": "press",
   "key": "Control+Alt+Space"
  },
@@ -25,18 +29,36 @@
   "name": "Global shortcut"
  },
  {
-  "do": "press",
-  "key": "Control+Escape",
+  "do": "fill",
   "role": "textbox",
-  "name": "Global shortcut"
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+Escape"
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Save"
+  "name": "Tap",
+  "watch": 2000,
+  "every": 500
  },
  {
-  "do": "press",
-  "key": "Control+Alt+Space"
+  "do": "click",
+  "role": "button",
+  "name": "Save",
+  "watch": 2000,
+  "every": 500
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+alt+space"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap",
+  "watch": 3000,
+  "every": 750
  }
 ]

@@ -1,6 +1,6 @@
 # WhatGetsIndexed · build output next to a project file is skipped, a folder of the same name elsewhere is not
 
-✅ **Holds.** Searching for "blueberry pancakes recipe" shows "2 results": "notes-k7q2.txt" under ~/Notes-k7q2/dist and "package.json" under ~/Web-k7q2. "built-k7q2.txt" is not listed, though it was saved before the notes file with the same recipe text, and the footer reads "Up to date".
+✅ **Holds.** Searching "blueberry pancakes recipe" lists "notes-k7q2.txt" under ~/Notes-k7q2/dist, and the only other of the 2 results is "package.json" under ~/Web-k7q2. "built-k7q2.txt", saved earlier with the same recipe text in ~/Web-k7q2/dist, is not listed, and the footer reads "Up to date".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,7 +22,7 @@ Then "built-<id>.txt" is not listed
 - typed “a recipe for blueberry pancakes” into “Contents”
 - typed “Notes-k7q2/dist/notes-k7q2.txt” into “Path in the home folder, such as Docume…”
 - typed “blueberry pancakes recipe” into “Search files by meaning”
-- ~/Web-k7q2/package.json, a project file containing {"name": "web-k7q2", "version": "1.0.0"}
+- ~/Web-k7q2/package.json, a project file: {"name": "web-k7q2", "version": "1.0.0"}
 - ~/Web-k7q2/dist/built-k7q2.txt saying "a recipe for blueberry pancakes"
 - ~/Notes-k7q2/dist/notes-k7q2.txt saying "a recipe for blueberry pancakes", in a folder without a project file
 

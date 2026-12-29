@@ -6,12 +6,8 @@
  },
  {
   "do": "click",
-  "text": "Preferences"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Index status and preferences"
+  "role": "menuitem",
+  "name": "Preferences"
  },
  {
   "do": "click",

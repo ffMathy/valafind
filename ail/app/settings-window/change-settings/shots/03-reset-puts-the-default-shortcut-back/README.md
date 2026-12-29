@@ -1,6 +1,6 @@
 # ChangeSettings · Reset puts the default shortcut back
 
-✅ **Holds.** After Ctrl+Alt+K was pressed in the shortcut box (it read "Ctrl+Alt+K"), one click on "Reset" made the "Global shortcut" box read "Ctrl+Alt+Space" again, matching the "Default: Ctrl+Alt+Space" line under it.
+✅ **Holds.** After pressing Ctrl+Alt+K in the shortcut box (it read "Ctrl+Alt+K") and clicking "Reset" once, the Global shortcut box reads "Ctrl+Alt+Space" again.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,9 @@ Then the box reads "Ctrl+Alt+Space" again
 
 **Test data**
 
-- typed “ctrl+alt+k” into “Keys to hold, such as ctrl+v”
-- an unsaved shortcut, Ctrl+Alt+K, pressed in the Global shortcut box of the settings window
+- an unsaved shortcut change to Ctrl+Alt+K in the settings window's shortcut box
 
-**Steps** (6)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -34,11 +33,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click “Global shortcut”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Global shortcut”">
 
-5. after: type “ctrl+alt+k” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “ctrl+alt+k” into “Keys to hold, such as ctrl+v”">
-
-6. after: click “Tap”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click “Tap”">
+5. after: press Control+Alt+k on “Global shortcut”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: press Control+Alt+k on “Global shortcut”">
 
 **The screen it ended on**, after: click “Reset”
 

@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "../Shelf-k7m2/shelf-k7m2.txt"
+  "value": "../Shelf-k7q2/shelf-k7q2.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The old lighthouse on the rocky coast guides ships safely home through the fog. Its keeper climbs the spiral stairs every evening to light the great lamp."
+  "value": "The old lighthouse keeper lit the lamp every evening to guide the ships safely past the rocky coast."
  },
  {
   "do": "click",
@@ -50,13 +50,11 @@
   "do": "fill",
   "role": "textbox",
   "name": "Text field of dotnet",
-  "value": "~/../Shelf-k7m2/"
+  "value": "~/../Shelf-k7q2/"
  },
  {
   "do": "press",
-  "key": "Enter",
-  "role": "textbox",
-  "name": "Text field of dotnet"
+  "key": "Enter"
  },
  {
   "do": "click",
@@ -64,14 +62,20 @@
   "name": "Save"
  },
  {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+alt+space"
+ },
+ {
   "do": "click",
   "role": "button",
-  "name": "Tray icon"
+  "name": "Tap"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "lighthouse keeper on the rocky coast"
+  "value": "lighthouse keeper lamp"
  }
 ]

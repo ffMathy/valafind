@@ -2,7 +2,12 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Index status and preferences"
+  "name": "Main menu"
+ },
+ {
+  "do": "click",
+  "role": "menuitem",
+  "name": "Preferences"
  },
  {
   "do": "click",
@@ -11,7 +16,7 @@
  },
  {
   "do": "press",
-  "key": "Control+Alt+k",
+  "key": "Control+Alt+K",
   "role": "textbox",
   "name": "Global shortcut"
  },
@@ -29,9 +34,7 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Tap",
-  "watch": 2000,
-  "every": 500
+  "name": "Tap"
  },
  {
   "do": "click",
@@ -48,7 +51,7 @@
   "do": "click",
   "role": "button",
   "name": "Tap",
-  "watch": 4000,
+  "watch": 3000,
   "every": 1000
  }
 ]

@@ -29,16 +29,14 @@
  },
  {
   "do": "wait",
-  "ms": 3000
+  "ms": 5000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "breakfast with syrup"
- },
- {
-  "do": "wait",
-  "ms": 3000
+  "value": "breakfast with syrup",
+  "watch": 3000,
+  "every": 1000
  }
 ]

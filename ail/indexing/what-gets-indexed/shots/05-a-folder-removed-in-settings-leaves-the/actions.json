@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The old lighthouse on the rocky coast guides ships safely home through the storm with its bright lamp."
+  "value": "The old lighthouse keeper climbed the spiral stairs every night to light the lamp that guided ships past the rocky coast."
  },
  {
   "do": "click",
@@ -35,11 +35,7 @@
  },
  {
   "do": "wait",
-  "ms": 5000
- },
- {
-  "do": "press",
-  "key": "Control+Alt+Space"
+  "ms": 8000
  },
  {
   "do": "click",
@@ -50,7 +46,9 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "old lighthouse on the rocky coast"
+  "value": "old lighthouse keeper",
+  "watch": 4000,
+  "every": 1000
  },
  {
   "do": "click",
@@ -81,6 +79,8 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Tray icon"
+  "name": "Tray icon",
+  "watch": 3000,
+  "every": 1000
  }
 ]
