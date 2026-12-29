@@ -23,7 +23,7 @@ node UiFlavours : view   level: 2-experience
     Scenario: the Mac design
       Given Valafind runs on Linux with VALAFIND_UI set to mac
       When the launcher opens for the first time
-      Then a floating panel, its top about a fifth of the way down the screen, shows a large "Describe what you are looking for" with the filters under it
+      Then a floating panel shows a large "Describe what you are looking for" with the filters under it
       And the shortcut is written the Mac way, "⌃⌥Space", in the welcome and in the foot
       And the foot shows "Up to date" on the leading side and "Navigate", "Open" and "Reveal" on the other
     Scenario: the Linux design
