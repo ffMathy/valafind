@@ -1,6 +1,6 @@
 # ModelSetup · without the model the launcher shows the command that installs it
 
-✅ **Holds.** After a first start without the model and with an empty data folder, the launcher shows "EmbeddingGemma 2 model not installed", the exact body text, a command starting with "bash" that names fetch-model.sh with a copy button, "It installs into:" with /home/user/valafind/.ail/desktop/1/state/data/models/embeddinggemma-2 and a copy button, a "Check again" button, and "Model unavailable" in the index panel.
+✅ **Holds.** After a restart without the model, as on the first start with an empty data folder, the launcher opened with "EmbeddingGemma 2 model not installed" and the exact body text "This build of Valafind comes without the model and does not download it by itself. Install it once by running this command in a terminal:". It shows the command "bash '…/tools/fetch-model.sh' '…/state/data/models/embeddinggemma-2'" with a copy button, "It installs into:" with the folder /home/user/valafind/.ail/desktop/1/state/data/models/embeddinggemma-2 and a copy button, a "Check again" button, and the index panel says "Model unavailable".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -23,7 +23,7 @@ And the index panel says "Model unavailable"
 - typed “without the model, as on its first start” into “How it starts: as normal, without the m…”
 - Valafind restarted without the model, as on its first start with an empty data folder
 
-**Steps** (4)
+**Steps** (11)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -36,9 +36,30 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: type “without the model, as on its first start” into “How it starts: as normal, without the m…”<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “without the model, as on its first start” into “How it starts: as normal, without the m…”">
 
-4. after: click “Run tool”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
+4. 👁 watched, 1 s after click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1 s after click “Run tool”">
 
-**The screen it ended on**, after: wait 5 s
+5. 👁 watched, 2 s after click “Run tool”<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 2 s after click “Run tool”">
+
+6. 👁 watched, 3 s after click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 3 s after click “Run tool”">
+
+7. 👁 watched, 4.1 s after click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 4.1 s after click “Run tool”">
+
+8. 👁 watched, 5 s after click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 5 s after click “Run tool”">
+
+9. 👁 watched, 6 s after click “Run tool”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 6 s after click “Run tool”">
+
+10. 👁 watched, 7 s after click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 7 s after click “Run tool”">
+
+11. 👁 watched, 8.1 s after click “Run tool”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 8.1 s after click “Run tool”">
+
+**The screen it ended on**, after: click “Run tool”
 
 <img src="final.png" width="512" alt="without the model the launcher shows the command that installs it: the final screen">

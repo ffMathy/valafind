@@ -7,7 +7,7 @@
       "file": "01-without-the-model-the-launcher-shows-the/final.png",
       "doc": "01-without-the-model-the-launcher-shows-the/README.md",
       "ok": true,
-      "why": "After a first start without the model and with an empty data folder, the launcher shows \"EmbeddingGemma 2 model not installed\", the exact body text, a command starting with \"bash\" that names fetch-model.sh with a copy button, \"It installs into:\" with /home/user/valafind/.ail/desktop/1/state/data/models/embeddinggemma-2 and a copy button, a \"Check again\" button, and \"Model unavailable\" in the index panel.",
+      "why": "After a restart without the model, as on the first start with an empty data folder, the launcher opened with \"EmbeddingGemma 2 model not installed\" and the exact body text \"This build of Valafind comes without the model and does not download it by itself. Install it once by running this command in a terminal:\". It shows the command \"bash '…/tools/fetch-model.sh' '…/state/data/models/embeddinggemma-2'\" with a copy button, \"It installs into:\" with the folder /home/user/valafind/.ail/desktop/1/state/data/models/embeddinggemma-2 and a copy button, a \"Check again\" button, and the index panel says \"Model unavailable\".",
       "data": [
         "chose “Restart Valafind (also without the mode…” in “Tool to run”",
         "typed “without the model, as on its first start” into “How it starts: as normal, without the m…”",
@@ -27,8 +27,44 @@
           "file": "01-without-the-model-the-launcher-shows-the/step-03.png"
         },
         {
-          "action": "wait 5 s",
-          "file": "01-without-the-model-the-launcher-shows-the/step-04.png"
+          "action": "1 s after click “Run tool”",
+          "file": "01-without-the-model-the-launcher-shows-the/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Run tool”",
+          "file": "01-without-the-model-the-launcher-shows-the/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Run tool”",
+          "file": "01-without-the-model-the-launcher-shows-the/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after click “Run tool”",
+          "file": "01-without-the-model-the-launcher-shows-the/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "5 s after click “Run tool”",
+          "file": "01-without-the-model-the-launcher-shows-the/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "6 s after click “Run tool”",
+          "file": "01-without-the-model-the-launcher-shows-the/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "7 s after click “Run tool”",
+          "file": "01-without-the-model-the-launcher-shows-the/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "8.1 s after click “Run tool”",
+          "file": "01-without-the-model-the-launcher-shows-the/step-11.png",
+          "watched": true
         }
       ]
     },
@@ -38,13 +74,13 @@
       "file": "02-the-model-is-noticed-without-a-restart/final.png",
       "doc": "02-the-model-is-noticed-without-a-restart/README.md",
       "ok": true,
-      "why": "The launcher showed \"EmbeddingGemma 2 model not installed\"; about 5 s after the model was put into the folder it names, it showed \"Search your files by meaning\" instead, and still does. The tool's status says Valafind was not restarted.",
+      "why": "The launcher showed \"EmbeddingGemma 2 model not installed\" naming the folder models/embeddinggemma-2. After the model was put there, it showed \"Loading EmbeddingGemma 2…\" at about 3 s and \"Search your files by meaning\" at about 5 s, within the ten seconds. The tool's status confirms Valafind was not restarted, and the new text is still on screen.",
       "data": [
         "chose “Restart Valafind (also without the mode…” in “Tool to run”",
         "typed “without the model, as on its first start” into “How it starts: as normal, without the m…”",
         "chose “Install the model while Valafind runs” in “Tool to run”",
-        "Valafind restarted without the model, as on its first start",
-        "the model installed in data/models/embeddinggemma-2 of Valafind's data folder while Valafind ran"
+        "Valafind restarted without the model, as on its first start with an empty data folder",
+        "the model installed into data/models/embeddinggemma-2 of Valafind's data folder while Valafind was running"
       ],
       "steps": [
         {
@@ -97,7 +133,7 @@
           "watched": true
         },
         {
-          "action": "6 s after click “Run tool”",
+          "action": "6.1 s after click “Run tool”",
           "file": "02-the-model-is-noticed-without-a-restart/step-12.png",
           "watched": true
         },
@@ -112,7 +148,7 @@
           "watched": true
         },
         {
-          "action": "9 s after click “Run tool”",
+          "action": "9.1 s after click “Run tool”",
           "file": "02-the-model-is-noticed-without-a-restart/step-15.png",
           "watched": true
         },

@@ -353,8 +353,8 @@
       "intent": "c6c7338ad82c2d50a30739f3dd4997dda7131ebc383800ac8e139a5241deba9c"
     },
     "ModelSetup": {
-      "hash": "ffa6bc4d8253b09caf2525d91b42535d635a2bbd9927999271d1976db487f628",
-      "spec": "e3a96529e93624d0f34c426550238730e197fc820d729ef98bce2ca4984ef730",
+      "hash": "d44ff3b134fa895dc13d996e43a86c56993d0fc0d54cb73d5fa36fc911cfdbe7",
+      "spec": "a0e625a4a06a99dea44e716f6302699546fe0f0158fca87afbf2a1c550bcab2b",
       "files": {},
       "by": "adopted",
       "adopted": true,
@@ -533,8 +533,8 @@
       "intent": "d6d4f911a191c0964afa1be24aab21e2c6128aa607857f72d91236d03640ff6e"
     },
     "SettingsWindow": {
-      "hash": "ce3be004ff1fae1b945788df987f5e18ecb810e47667e6c867ad6f718b148dc2",
-      "spec": "b7d6fb1eb4e573f2c68090723ce5841f3c49e933a8474e3e700a6f9ab38ec75a",
+      "hash": "2e4b28ca91c6d9a774e9b2848ad926c23f2aca789c77ec0b26e02977b50c2354",
+      "spec": "015b9d7882201d70e2f025959aaed1bc2ac1f6e057b2ead423dae931d6a62109",
       "files": {},
       "by": "adopted",
       "adopted": true,
@@ -659,8 +659,8 @@
       "intent": "1c40a38d45031dbe3a8d3cf9fd344b649fa70ae599eaf93ac78312454971a188"
     },
     "UiFlavours": {
-      "hash": "e0495f7afac897a1100947737f2d039cc1475f50bab4a13ae5207f6f0abe1ed6",
-      "spec": "eb15dd0a6c12a391851eb7e4f1da2ef34abab33c5478118cbaf204769dd47989",
+      "hash": "4cc8f7abb4e9150b5102c3e2e53fb72020d82a56b4f0d0f2147266a64e0c2f54",
+      "spec": "cd24c7639dd186e3a58e07040803ae943cf1fb63137c6188a5d1c1f6be2996bc",
       "files": {},
       "by": "adopted",
       "adopted": true,
