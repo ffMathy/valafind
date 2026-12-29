@@ -1,6 +1,6 @@
 # WhatGetsIndexed · a folder removed in Settings leaves the results
 
-✅ **Holds.** After removing both folders in Settings and pressing Save, the same search "old lighthouse on the cliff guiding ships", which listed "shelf-k7q2.txt" before, now shows "0 results" and "No matching files" with the footer reading "Up to date": "shelf-k7q2.txt" is no longer listed.
+✅ **Holds.** After both folders were removed in Settings and Save was pressed, the same search "lighthouse keeper guiding ships" shows "0 results" and "No matching files" with the footer at "Up to date"; shelf-k7m2.txt, which this search listed before, is no longer listed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,14 +17,14 @@ Then "shelf-<id>.txt" is no longer listed
 
 **Test data**
 
-- typed “../Shelf-k7q2/shelf-k7q2.txt” into “Path in the home folder, such as Docume…”
-- typed “The old lighthouse on the cliff guided …” into “Contents”
+- typed “../Shelf-k7m2/shelf-k7m2.txt” into “Path in the home folder, such as Docume…”
+- typed “The old lighthouse keeper climbed the s…” into “Contents”
 - chose “List folders in Valafind's settings” in “Tool to run”
 - typed “.
-../Shelf-k7q2” into “Folders, one per line: paths in the hom…”
-- typed “old lighthouse on the cliff guiding shi…” into “Search files by meaning”
-- a file ../Shelf-k7q2/shelf-k7q2.txt next to the home folder, about an old lighthouse on the cliff that guided ships
-- Valafind's settings listing the home folder and ../Shelf-k7q2, set by the desktop tool "List folders in Valafind's settings"
+../Shelf-k7m2” into “Folders, one per line: paths in the hom…”
+- typed “lighthouse keeper guiding ships” into “Search files by meaning”
+- a file ~/../Shelf-k7m2/shelf-k7m2.txt next to the home folder, with a text about an old lighthouse keeper
+- Valafind's settings listing the home folder and ~/../Shelf-k7m2, set by the desktop tool "List folders in Valafind's settings"
 
 **Steps** (16)
 
@@ -33,11 +33,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “../Shelf-k7q2/shelf-k7q2.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “../Shelf-k7q2/shelf-k7q2.txt” into “Path in the home folder, such as Docume…”">
+2. after: type “../Shelf-k7m2/shelf-k7m2.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “../Shelf-k7m2/shelf-k7m2.txt” into “Path in the home folder, such as Docume…”">
 
-3. after: type “The old lighthouse on the cliff guided …” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “The old lighthouse on the cliff guided …” into “Contents”">
+3. after: type “The old lighthouse keeper climbed the s…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “The old lighthouse keeper climbed the s…” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
@@ -46,27 +46,27 @@ _Each screen is the app after what happened before it: the agent's action, or a 
    <img src="step-05.png" width="512" alt="step 5: after: choose “List folders in Valafind's settings” in “Tool to run”">
 
 6. after: type “.
-../Shelf-k7q2” into “Folders, one per line: paths in the hom…”<br>
+../Shelf-k7m2” into “Folders, one per line: paths in the hom…”<br>
    <img src="step-06.png" width="512" alt="step 6: after: type “.
-../Shelf-k7q2” into “Folders, one per line: paths in the hom…”">
+../Shelf-k7m2” into “Folders, one per line: paths in the hom…”">
 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: click “Tray icon”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: click “Tray icon”">
+8. after: wait 5 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 5 s">
 
-9. 👁 watched, 1.1 s after type “old lighthouse on the cliff guiding shi…” into “Search files by meaning”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after type “old lighthouse on the cliff guiding shi…” into “Search files by meaning”">
+9. after: click “Tray icon”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Tray icon”">
 
-10. 👁 watched, 2 s after type “old lighthouse on the cliff guiding shi…” into “Search files by meaning”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2 s after type “old lighthouse on the cliff guiding shi…” into “Search files by meaning”">
+10. after: wait 3 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 3 s">
 
-11. 👁 watched, click “Main menu”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, click “Main menu”">
+11. after: type “lighthouse keeper guiding ships” into “Search files by meaning”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “lighthouse keeper guiding ships” into “Search files by meaning”">
 
-12. after: type “old lighthouse on the cliff guiding shi…” into “Search files by meaning”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “old lighthouse on the cliff guiding shi…” into “Search files by meaning”">
+12. after: click “Main menu”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Main menu”">
 
 13. after: click “Preferences”<br>
    <img src="step-13.png" width="512" alt="step 13: after: click “Preferences”">

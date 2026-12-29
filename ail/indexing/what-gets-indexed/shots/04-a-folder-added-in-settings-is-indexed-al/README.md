@@ -1,6 +1,6 @@
 # WhatGetsIndexed · a folder added in Settings is indexed along with the home folder
 
-✅ **Holds.** After adding Shelf-k7q2 with "Add folder…" (the home folder and Shelf-k7q2 were both listed) and pressing Save, the footer reads "Up to date" and searching for "lighthouse on the rocky coast" lists "shelf-k7q2.txt" under …/state/Shelf-k7q2 (1 result).
+✅ **Holds.** After adding Shelf-k7q2 through "Add folder…" so that it was listed with the home folder, and pressing Save, the footer reads "Up to date" and searching "lighthouse guiding ships through the storm" lists "shelf-k7q2.txt" under .../Shelf-k7q2 (1 result, match 0.80).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,11 +20,11 @@ Then once the footer reads "Up to date", searching for the lighthouse lists "she
 - typed “The old lighthouse on the rocky coast g…” into “Contents”
 - typed “ctrl+l” into “Keys to hold, such as ctrl+v”
 - typed “~/../Shelf-k7q2/” into “Text field of dotnet”
-- typed “lighthouse on the rocky coast” into “Search files by meaning”
-- a file ../Shelf-k7q2/shelf-k7q2.txt next to the home folder, saying "The old lighthouse on the rocky coast guided ships safely home through the storm with its bright lamp."
+- typed “lighthouse guiding ships through the st…” into “Search files by meaning”
+- a text file ../Shelf-k7q2/shelf-k7q2.txt next to the home folder, saying "The old lighthouse on the rocky coast guided ships safely home through the storm with its bright lamp."
 - the folder Shelf-k7q2 added in Settings alongside the home folder
 
-**Steps** (14)
+**Steps** (17)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -70,6 +70,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 14. after: click “Tray icon”<br>
    <img src="step-14.png" width="512" alt="step 14: after: click “Tray icon”">
 
-**The screen it ended on**, after: type “lighthouse on the rocky coast” into “Search files by meaning”
+15. 👁 watched, 1.1 s after type “lighthouse guiding ships through the st…” into “Search files by meaning”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.1 s after type “lighthouse guiding ships through the st…” into “Search files by meaning”">
+
+16. 👁 watched, 2 s after type “lighthouse guiding ships through the st…” into “Search files by meaning”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 2 s after type “lighthouse guiding ships through the st…” into “Search files by meaning”">
+
+17. 👁 watched, 3 s after type “lighthouse guiding ships through the st…” into “Search files by meaning”<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 3 s after type “lighthouse guiding ships through the st…” into “Search files by meaning”">
+
+**The screen it ended on**, after: type “lighthouse guiding ships through the st…” into “Search files by meaning”
 
 <img src="final.png" width="512" alt="a folder added in Settings is indexed along with the home folder: the final screen">

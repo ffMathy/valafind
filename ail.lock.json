@@ -262,7 +262,8 @@
       "spec": "eb717cff14547e98d07d611de65dd039d7f21c8f0be164a606edba1e4a64440a",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "53d11cb28ee8041dbbbe72649cc9ea2f9a685149b76590be199e651b221e66a5"
     },
     "LauncherMessages": {
       "hash": "5d605e1486a4e6f155a58898c30938526994bd7cc5b93c07b755bff33c6c17fa",
@@ -296,8 +297,8 @@
       "intent": "e1b8f0544aceab201f404b0a6ce881ae4edd1ee6ca1ff9bd5d29795294d2d396"
     },
     "MailApps": {
-      "hash": "0c2e50ef140b0149cd54bdb40c7e2fab8e420a431736ace6692c04fb8d52347b",
-      "spec": "040ff4fad80376ab6744d42e2905f48ec3c750a08cb2c41645e8f5da69e9ceb8",
+      "hash": "48bf8fcb6434f809fef3ca61221d52f5665cc6db850c0a84d6fcb50f45248ccf",
+      "spec": "0f6fca562c802c0c13a3f4bd215a4a3de584ea058dabecba55f618abb7d9bffe",
       "files": {},
       "by": "adopted",
       "adopted": true,
@@ -662,7 +663,8 @@
       "spec": "eb15dd0a6c12a391851eb7e4f1da2ef34abab33c5478118cbaf204769dd47989",
       "files": {},
       "by": "adopted",
-      "adopted": true
+      "adopted": true,
+      "intent": "e7f0f05403c53c236d6324584d333a7ce94cad87aa9fc9c8730a91e506b65854"
     },
     "Valafind": {
       "hash": "5f8dfb7bddd079283b2fc67967b981a1704d889e69879423297d0b6217d78268",
@@ -713,8 +715,8 @@
       "intent": "de2bd6d457cba9f6292a5786f6fd6ef85ef7d80ee442e90e0f2a4f9e77be4f12"
     },
     "WhatGetsIndexed": {
-      "hash": "939074ebfec72338313d4c93154c6632e5b1f9b29d5077d7b77f1317b9690aef",
-      "spec": "e9fd6c67a495d164eafe8c47328d373316748ce025e1eda3afcb2c5717e3a7ea",
+      "hash": "4f513adad4a412c76ed757920fb271b721241b280e0a68e7444a9221268317b3",
+      "spec": "31d11dd0667a25263caa333d227accf7d7b1fdafe3fbaef7520da5822fb61b50",
       "files": {},
       "by": "adopted",
       "adopted": true,

@@ -70,6 +70,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "lighthouse on the rocky coast"
+  "value": "lighthouse guiding ships through the storm",
+  "watch": 3000,
+  "every": 1000
  }
 ]

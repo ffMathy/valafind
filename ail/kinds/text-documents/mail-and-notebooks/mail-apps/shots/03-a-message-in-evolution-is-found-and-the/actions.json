@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": ".local/share/evolution/mail/local/cur/1765700000.M1P1.host:2,S"
+  "value": ".local/share/evolution/mail/local/settings.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "From: Joe Plumber <joe@plumbing.example>\nTo: me@home.example\nSubject: Sink repair visit\nDate: Mon, 14 Dec 2026 09:00:00 +0000\nMessage-ID: <qx7342@plumbing.example>\nContent-Type: text/plain; charset=utf-8\n\nThe plumber QX7342 comes on Friday to fix the sink.\n"
+  "value": "Kitchen sink repair schedule QX58213"
  },
  {
   "do": "click",
@@ -17,16 +17,45 @@
   "name": "Run tool"
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": ".local/share/evolution/mail/local/settings.ini"
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save an encoded or binary file"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Contents",
-  "value": "[Settings]\nKitchen sink repair schedule ZB5918\n"
+  "name": "Text (for random bytes: how many, such as 4096)",
+  "value": "Subject: Friday visit\nFrom: Sam Reed <sam@example.com>\nTo: Ada Holm <ada@example.com>\nDate: Mon, 14 Dec 2026 09:00:00 +0000\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\n\nThe plumber PLB74926 comes on Friday to fix the sink.\n"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Logs/run.log",
+  "value": ".local/share/evolution/mail/local/cur/1700000000.1234_1.host:2,S"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Encoding: utf-16le, utf-16be, utf-16 with BOM, latin-1, utf-8 with BOM, or random bytes",
+  "value": "latin-1"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Show a file of the home folder"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as .config/autostart (a folder lists what it holds)",
+  "value": ".local/share/evolution/mail/local/cur/1700000000.1234_1.host:2,S"
  },
  {
   "do": "click",
@@ -37,10 +66,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "who repairs the kitchen sink"
- },
- {
-  "do": "wait",
-  "ms": 3000
+  "value": "who repairs the kitchen sink",
+  "watch": 4000,
+  "every": 1000
  }
 ]
