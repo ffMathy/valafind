@@ -87,6 +87,9 @@ public sealed class WindowsSearchScopeTests
         TestContext.Current.TestOutputHelper?.WriteLine(found is null
             ? "no answer from Windows Search"
             : $"folders: {string.Join(", ", found.Folders)}; excludes: {string.Join(", ", found.Excludes)}");
+        // CI turns Windows Search on for this test; elsewhere it may be off.
+        if (Environment.GetEnvironmentVariable("VALAFIND_TEST_WINDOWS_SEARCH") == "1")
+            Assert.NotNull(found);
         if (found is not null)
         {
             Assert.NotEmpty(found.Folders);
