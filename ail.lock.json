@@ -959,7 +959,7 @@
       "key": "5d207a5efd0989c82e3b2a264f3a939a564bfafc2e29d943c11a45638cf143f0"
     },
     "ModelSetup": {
-      "key": "fd3117664c1ee0780fc6920425f6407a8f6da57172371a9849a0872ba7cc7d61",
+      "key": "083eeb2b036bddb295a6750f884e3753bbd968426c7055a01b188c0cd2ed1027",
       "tests": [
         "without the model the launcher shows the command that installs it",
         "the model is noticed without a restart"
@@ -986,7 +986,7 @@
       ]
     },
     "OfficeDocuments": {
-      "key": "cf299fbc38908cb009f80f9f6696e0cdb2cf54d17cd662cbe02c4590f8f122ff",
+      "key": "737ccb0c1694d91acc5d0c7fafcbf87d0e6836141a5563fa309fd4dcce297d92",
       "tests": [
         "a Word document is found by its text",
         "an Excel workbook is found by its sheet names and cells",
@@ -1090,7 +1090,7 @@
       "key": "47b733a6e04150f50da77d9dc972bb670e74f242c677c47f984b542ef63e957a"
     },
     "SettingsWindow": {
-      "key": "9c4fe143684bb4ce5a6f946cf0685aaa0e9b5e6a038bf4a0caa7aeeb9b73e3fe",
+      "key": "61acb0d584ad222a3b81bca5d510fb9f6c963b5c66c590ecec3a472fa4b4403f",
       "tests": [
         "the settings window shows every setting with its current value"
       ]
@@ -1162,7 +1162,7 @@
       ]
     },
     "UiFlavours": {
-      "key": "e8a28de76a2f9ccb7ec33872899ba02607860645e2c41a3293ad27aa683c0ae8",
+      "key": "c3c9761b7b81db58640dbc8936e0aa59baf403f10e561b5c322986288abdb315",
       "tests": [
         "the Windows design",
         "the Mac design",

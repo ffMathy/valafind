@@ -1,6 +1,6 @@
 # OfficeDocuments · a PowerPoint presentation is found by its slides and speaker notes
 
-✅ **Holds.** Searching for "volcano field trip" lists review.pptx (1 result, 0.60). "Why it matched" reads "Quarterly review Agenda Remind everyone &lt;code&gt; to bring ash masks for the volcano field trip": the slides' text first, ending in the speaker notes. The file holds a ppt/notesSlides/notesSlide1.xml part, so the notes are real speaker notes.
+✅ **Holds.** Searching for "volcano field trip" lists review.pptx (1 result, 0.60). Its passage under "Why it matched" reads "Quarterly review Agenda Remind everyone &lt;code&gt; to bring ash masks for the volcano field trip": the slide text first, ending in the notes, &lt;code&gt; included. The file holds a ppt/notesSlides/notesSlide1.xml part, so it has real speaker notes. The tool's output is cut off before the slide parts, so I did not see how the two titles are split across slides.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -23,7 +23,7 @@ Then the presentation is listed with a passage that ends in its notes
 - typed “volcano field trip” into “Search files by meaning”
 - chose “Show a file of the home folder” in “Tool to run”
 - typed “Documents/review.pptx” into “Path in the home folder, such as .confi…”
-- ~/Documents/review.pptx: a presentation with the slides "Quarterly review" and "Agenda" and the speaker notes "Remind everyone &lt;code&gt; to bring ash masks for the volcano field trip"
+- ~/Documents/review.pptx: a presentation made with the paragraphs "Quarterly review", "Agenda" and "Remind everyone &lt;code&gt; to bring ash masks for the volcano field trip", with a speaker notes part in the file
 
 **Steps** (9)
 

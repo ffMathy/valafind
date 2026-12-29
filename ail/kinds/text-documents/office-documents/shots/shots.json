@@ -7,7 +7,7 @@
       "file": "01-a-word-document-is-found-by-its-text/final.png",
       "doc": "01-a-word-document-is-found-by-its-text/README.md",
       "ok": true,
-      "why": "Searching for \"collecting honey from bees\" lists beekeeping.docx (1 result, 0.73) with the passage \"Beekeeping log <code> The beekeeper harvested honey from twelve hives this autumn.\" in both the row and \"Why it matched\", so the literal \"<code>\" is included.",
+      "why": "Searching for \"collecting honey from bees\" lists beekeeping.docx (1 result, 0.73) with the passage \"Beekeeping log <code> The beekeeper harvested honey from twelve hives this autumn.\" The \"<code>\" is shown literally, both in the list and under \"Why it matched\".",
       "data": [
         "chose “Make a document or a zip archive” in “Tool to run”",
         "typed “docx” into “Format: docx, xlsx, pptx, odt, epub, rt…”",
@@ -49,16 +49,14 @@
       "file": "02-an-excel-workbook-is-found-by-its-sheet/final.png",
       "doc": "02-an-excel-workbook-is-found-by-its-sheet/README.md",
       "ok": true,
-      "why": "Searching for \"what the telescope repairs cost\" lists costs.xlsx (1 result, 0.83) with the passage \"Telescope budget Mirror grinding <code> Observatory telescope repairs cost 900 kroner\": the sheet name first, then both cells, with <code> shown literally and the repairs sentence highlighted. \"Why it matched\" shows the same passage. The sheet name was not readable directly in the compressed file, but the sizes of its parts fit a sheet named \"Telescope budget\" with exactly the two cells.",
+      "why": "Searching for \"what the telescope repairs cost\" lists costs.xlsx (XLSX, ~/Documents) as the 1 result, match 0.83, with the passage \"Telescope budget Mirror grinding <code> Observatory telescope repairs cost 900 kroner\". The repairs cell is highlighted, and the same passage is under \"Why it matched\". The preview starts with \"Telescope budget\", then the two cells, and shows no other sheet name. That it is the sheet's name is inferred from this order, as the file's inner structure was not opened.",
       "data": [
         "chose “Make a document or a zip archive” in “Tool to run”",
         "typed “xlsx” into “Format: docx, xlsx, pptx, odt, epub, rt…”",
         "typed “Documents/costs.xlsx” into “Path in the home folder”",
         "typed “Telescope budget|Mirror grinding <code>…” into “Paragraphs, separated by |”",
         "typed “what the telescope repairs cost” into “Search files by meaning”",
-        "chose “Show a file of the home folder” in “Tool to run”",
-        "typed “Documents/costs.xlsx” into “Path in the home folder, such as .confi…”",
-        "a workbook ~/Documents/costs.xlsx with a sheet \"Telescope budget\" and the cells \"Mirror grinding <code>\" and \"Observatory telescope repairs cost 900 kroner\""
+        "a workbook ~/Documents/costs.xlsx made with the desktop tool from \"Telescope budget\" (first entry, taken as the sheet name), \"Mirror grinding <code>\" and \"Observatory telescope repairs cost 900 kroner\""
       ],
       "steps": [
         {
@@ -84,18 +82,6 @@
         {
           "action": "type “what the telescope repairs cost” into “Search files by meaning”",
           "file": "02-an-excel-workbook-is-found-by-its-sheet/step-06.png"
-        },
-        {
-          "action": "choose “Show a file of the home folder” in “Tool to run”",
-          "file": "02-an-excel-workbook-is-found-by-its-sheet/step-07.png"
-        },
-        {
-          "action": "type “Documents/costs.xlsx” into “Path in the home folder, such as .confi…”",
-          "file": "02-an-excel-workbook-is-found-by-its-sheet/step-08.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "02-an-excel-workbook-is-found-by-its-sheet/step-09.png"
         }
       ]
     },
@@ -105,7 +91,7 @@
       "file": "03-a-powerpoint-presentation-is-found-by-it/final.png",
       "doc": "03-a-powerpoint-presentation-is-found-by-it/README.md",
       "ok": true,
-      "why": "Searching for \"volcano field trip\" lists review.pptx (1 result, 0.60). \"Why it matched\" reads \"Quarterly review Agenda Remind everyone <code> to bring ash masks for the volcano field trip\": the slides' text first, ending in the speaker notes. The file holds a ppt/notesSlides/notesSlide1.xml part, so the notes are real speaker notes.",
+      "why": "Searching for \"volcano field trip\" lists review.pptx (1 result, 0.60). Its passage under \"Why it matched\" reads \"Quarterly review Agenda Remind everyone <code> to bring ash masks for the volcano field trip\": the slide text first, ending in the notes, <code> included. The file holds a ppt/notesSlides/notesSlide1.xml part, so it has real speaker notes. The tool's output is cut off before the slide parts, so I did not see how the two titles are split across slides.",
       "data": [
         "chose “Make a document or a zip archive” in “Tool to run”",
         "typed “pptx” into “Format: docx, xlsx, pptx, odt, epub, rt…”",
@@ -114,7 +100,7 @@
         "typed “volcano field trip” into “Search files by meaning”",
         "chose “Show a file of the home folder” in “Tool to run”",
         "typed “Documents/review.pptx” into “Path in the home folder, such as .confi…”",
-        "~/Documents/review.pptx: a presentation with the slides \"Quarterly review\" and \"Agenda\" and the speaker notes \"Remind everyone <code> to bring ash masks for the volcano field trip\""
+        "~/Documents/review.pptx: a presentation made with the paragraphs \"Quarterly review\", \"Agenda\" and \"Remind everyone <code> to bring ash masks for the volcano field trip\", with a speaker notes part in the file"
       ],
       "steps": [
         {
@@ -161,7 +147,7 @@
       "file": "04-an-opendocument-text-is-found-by-its-tex/final.png",
       "doc": "04-an-opendocument-text-is-found-by-its-tex/README.md",
       "ok": true,
-      "why": "After searching for \"baking bread\", the launcher lists recipe.odt (~/Documents, match 0.70, 1 result) with its passage \"Recipe <code> Sourdough bread with a long cold fermentation.\", and \"Why it matched\" shows the same passage with the sourdough sentence highlighted.",
+      "why": "Searching \"baking bread\" lists recipe.odt (1 result, match 0.70) with its passage \"Recipe <code> Sourdough bread with a long cold fermentation.\", and \"Why it matched\" shows the same passage with the sourdough sentence highlighted.",
       "data": [
         "chose “Make a document or a zip archive” in “Tool to run”",
         "typed “odt” into “Format: docx, xlsx, pptx, odt, epub, rt…”",
@@ -194,10 +180,6 @@
         {
           "action": "type “baking bread” into “Search files by meaning”",
           "file": "04-an-opendocument-text-is-found-by-its-tex/step-06.png"
-        },
-        {
-          "action": "wait 2 s",
-          "file": "04-an-opendocument-text-is-found-by-its-tex/step-07.png"
         }
       ]
     },
@@ -207,14 +189,14 @@
       "file": "05-an-epub-book-is-found-by-its-chapters/final.png",
       "doc": "05-an-epub-book-is-found-by-its-chapters/README.md",
       "ok": true,
-      "why": "Searching for \"pirates looking for treasure\" lists book.epub (1 result, match 0.70) with its passage; \"Why it matched\" reads \"Chapter one: the pirate ship sailed into the harbour at dawn. Chapter two <code>: the treasure map.\", with <code> shown literally.",
+      "why": "After searching for \"pirates looking for treasure\", the list shows \"book.epub\" (~/Documents, 0.70, \"1 result\") with the passage \"Chapter one: the pirate ship sailed into the harbour at dawn. Chapter two <code>: the tr…\". \"Why it matched\" shows it in full: \"Chapter one: the pirate ship sailed into the harbour at dawn. Chapter two <code>: the treasure map.\"",
       "data": [
         "chose “Make a document or a zip archive” in “Tool to run”",
         "typed “epub” into “Format: docx, xlsx, pptx, odt, epub, rt…”",
         "typed “Documents/book.epub” into “Path in the home folder”",
         "typed “Chapter one: the pirate ship sailed int…” into “Paragraphs, separated by |”",
         "typed “pirates looking for treasure” into “Search files by meaning”",
-        "an EPUB book ~/Documents/book.epub with two chapters: \"Chapter one: the pirate ship sailed into the harbour at dawn.\" and \"Chapter two <code>: the treasure map.\""
+        "an EPUB book at ~/Documents/book.epub with the chapters \"Chapter one: the pirate ship sailed into the harbour at dawn.\" and \"Chapter two <code>: the treasure map.\""
       ],
       "steps": [
         {
@@ -240,21 +222,6 @@
         {
           "action": "type “pirates looking for treasure” into “Search files by meaning”",
           "file": "05-an-epub-book-is-found-by-its-chapters/step-06.png"
-        },
-        {
-          "action": "1 s after type “pirates looking for treasure” into “Search files by meaning”",
-          "file": "05-an-epub-book-is-found-by-its-chapters/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after type “pirates looking for treasure” into “Search files by meaning”",
-          "file": "05-an-epub-book-is-found-by-its-chapters/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after type “pirates looking for treasure” into “Search files by meaning”",
-          "file": "05-an-epub-book-is-found-by-its-chapters/step-09.png",
-          "watched": true
         }
       ]
     },
@@ -264,7 +231,7 @@
       "file": "06-an-rtf-document-is-found-by-its-text/final.png",
       "doc": "06-an-rtf-document-is-found-by-its-text/README.md",
       "ok": true,
-      "why": "After searching for \"knitting a scarf\", the launcher lists pattern.rtf (~/Documents, 0.74, 1 result) with its passage \"Pattern <code> How to knit a wool scarf for the winter.\", the sentence highlighted; \"Why it matched\" shows the same passage.",
+      "why": "Searching \"knitting a scarf\" lists pattern.rtf (1 result, 0.74) with the passage \"Pattern <code> How to knit a wool scarf for the winter.\", both in the list and under \"Why it matched\".",
       "data": [
         "chose “Make a document or a zip archive” in “Tool to run”",
         "typed “rtf” into “Format: docx, xlsx, pptx, odt, epub, rt…”",
@@ -297,10 +264,6 @@
         {
           "action": "type “knitting a scarf” into “Search files by meaning”",
           "file": "06-an-rtf-document-is-found-by-its-text/step-06.png"
-        },
-        {
-          "action": "wait 2 s",
-          "file": "06-an-rtf-document-is-found-by-its-text/step-07.png"
         }
       ]
     },
@@ -310,14 +273,14 @@
       "file": "07-a-pdf-is-found-by-its-text/final.png",
       "doc": "07-a-pdf-is-found-by-its-text/README.md",
       "ok": true,
-      "why": "After searching for \"fixing a punctured bike wheel\", the list shows \"1 result\": \"Workshop <code>.pdf\" in ~/Documents with its passage \"How to change a flat bicycle tyre.\", and \"Why it matched\" shows the same passage.",
+      "why": "After searching for \"fixing a punctured bike wheel\", the launcher lists \"Workshop QZ7413.pdf\" (~/Documents, match 0.74) with its passage \"Workshop QZ7413 How to change a flat bicycle tyre.\", the sentence highlighted in the row and under \"Why it matched\".",
       "data": [
         "chose “Make a document or a zip archive” in “Tool to run”",
         "typed “pdf” into “Format: docx, xlsx, pptx, odt, epub, rt…”",
-        "typed “Documents/Workshop <code>.pdf” into “Path in the home folder”",
-        "typed “How to change a flat bicycle tyre.” into “Paragraphs, separated by |”",
+        "typed “Documents/Workshop QZ7413.pdf” into “Path in the home folder”",
+        "typed “Workshop QZ7413|How to change a flat bi…” into “Paragraphs, separated by |”",
         "typed “fixing a punctured bike wheel” into “Search files by meaning”",
-        "a PDF ~/Documents/Workshop <code>.pdf that says \"How to change a flat bicycle tyre.\""
+        "a PDF ~/Documents/Workshop QZ7413.pdf with the paragraphs \"Workshop QZ7413\" and \"How to change a flat bicycle tyre.\" (QZ7413 is the scenario's <code>)"
       ],
       "steps": [
         {
@@ -329,11 +292,11 @@
           "file": "07-a-pdf-is-found-by-its-text/step-02.png"
         },
         {
-          "action": "type “Documents/Workshop <code>.pdf” into “Path in the home folder”",
+          "action": "type “Documents/Workshop QZ7413.pdf” into “Path in the home folder”",
           "file": "07-a-pdf-is-found-by-its-text/step-03.png"
         },
         {
-          "action": "type “How to change a flat bicycle tyre.” into “Paragraphs, separated by |”",
+          "action": "type “Workshop QZ7413|How to change a flat bi…” into “Paragraphs, separated by |”",
           "file": "07-a-pdf-is-found-by-its-text/step-04.png"
         },
         {
@@ -343,21 +306,6 @@
         {
           "action": "type “fixing a punctured bike wheel” into “Search files by meaning”",
           "file": "07-a-pdf-is-found-by-its-text/step-06.png"
-        },
-        {
-          "action": "1.1 s after type “fixing a punctured bike wheel” into “Search files by meaning”",
-          "file": "07-a-pdf-is-found-by-its-text/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after type “fixing a punctured bike wheel” into “Search files by meaning”",
-          "file": "07-a-pdf-is-found-by-its-text/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after type “fixing a punctured bike wheel” into “Search files by meaning”",
-          "file": "07-a-pdf-is-found-by-its-text/step-09.png",
-          "watched": true
         }
       ]
     }

@@ -7,19 +7,15 @@
       "file": "01-the-settings-window-shows-every-setting/final.png",
       "doc": "01-the-settings-window-shows-every-setting/README.md",
       "ok": true,
-      "why": "At the top of the window the shortcut read \"Ctrl+Alt+Space\" with \"Default: Ctrl+Alt+Space\" under it, the folders card listed \"Your home folder\" with its path and \"Remove\", Maximum CPU read 30%, Maximum disk busy 25% and Maximum GPU 30%, and pause on battery was on. Scrolled to the end, Dimensions reads 768, the model row says \"Detected: /home/user/valafind/.ail/desktop/0/state/data/models/embeddinggemma-2\", Language reads \"System default\", \"Start Valafind when I log in\" is off, \"Install new versions automatically\" is on, and the last rows show Version 1.0.0 and \"Logs: /home/user/valafind/.ail/desktop/0/state/data/logs\".",
+      "why": "Before scrolling, the window showed the shortcut \"Ctrl+Alt+Space\" with \"Default: Ctrl+Alt+Space\" under it, the \"Your home folder\" row with its path and \"Remove\", Maximum CPU 30%, Maximum disk busy 25%, Maximum GPU 30%, and pause on battery on. Now it shows Dimensions 768, \"Detected: /home/user/valafind/.ail/desktop/0/state/data/models/embeddinggemma-2\", Language \"System default\", \"Start Valafind when I log in\" off, \"Install new versions automatically\" on, and at the end Version 1.0.0 and \"Logs: /home/user/valafind/.ail/desktop/0/state/data/logs\".",
       "steps": [
         {
-          "action": "click “Main menu”",
+          "action": "click “Index status and preferences”",
           "file": "01-the-settings-window-shows-every-setting/step-01.png"
         },
         {
-          "action": "click “Preferences”",
-          "file": "01-the-settings-window-shows-every-setting/step-02.png"
-        },
-        {
           "action": "click “Page down”",
-          "file": "01-the-settings-window-shows-every-setting/step-03.png"
+          "file": "01-the-settings-window-shows-every-setting/step-02.png"
         }
       ]
     }

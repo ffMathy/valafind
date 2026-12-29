@@ -33,9 +33,5 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "baking bread"
- },
- {
-  "do": "wait",
-  "ms": 2000
  }
 ]

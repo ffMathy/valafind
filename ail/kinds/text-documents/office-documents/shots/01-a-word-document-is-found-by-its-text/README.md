@@ -1,6 +1,6 @@
 # OfficeDocuments · a Word document is found by its text
 
-✅ **Holds.** Searching for "collecting honey from bees" lists beekeeping.docx (1 result, 0.73) with the passage "Beekeeping log &lt;code&gt; The beekeeper harvested honey from twelve hives this autumn." in both the row and "Why it matched", so the literal "&lt;code&gt;" is included.
+✅ **Holds.** Searching for "collecting honey from bees" lists beekeeping.docx (1 result, 0.73) with the passage "Beekeeping log &lt;code&gt; The beekeeper harvested honey from twelve hives this autumn." The "&lt;code&gt;" is shown literally, both in the list and under "Why it matched".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

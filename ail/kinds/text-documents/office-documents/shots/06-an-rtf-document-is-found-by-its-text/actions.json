@@ -33,9 +33,5 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "knitting a scarf"
- },
- {
-  "do": "wait",
-  "ms": 2000
  }
 ]

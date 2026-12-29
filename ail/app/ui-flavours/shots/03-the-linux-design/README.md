@@ -1,6 +1,6 @@
 # UiFlavours · the Linux design
 
-✅ **Holds.** On its first opening the launcher is a GNOME-style window filling most of the desktop. Its header bar has a settings button on the left, the search entry in the middle with a "Ctrl+Alt+Space" badge, a menu button and a round close button. "Best matches by meaning" heads the results card, and the filters (All, Documents, PDFs, Spreadsheets, Slides, Mail, Code, Images, and "Any time") sit at the bottom. The foot shows "Up to date" and "navigate", "open", "show in Files" and "preview" in lower case.
+✅ **Holds.** On its first opening the launcher is a GNOME-style window filling most of the screen (about 780 of 1024 px wide and most of the height). Its header bar has a settings button on the left, the search entry "Describe what you are looking for" in the middle with a "Ctrl+Alt+Space" badge, a menu button and a round close button. "Best matches by meaning" heads the results card, and the filters (All, Documents, PDFs, Spreadsheets, Slides, Mail, Code, Images) and "Any time" sit at the bottom. The foot shows "Up to date" and, in lower case, "navigate", "open", "show in Files" and "preview".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

@@ -1,6 +1,6 @@
 # OfficeDocuments · an RTF document is found by its text
 
-✅ **Holds.** After searching for "knitting a scarf", the launcher lists pattern.rtf (~/Documents, 0.74, 1 result) with its passage "Pattern &lt;code&gt; How to knit a wool scarf for the winter.", the sentence highlighted; "Why it matched" shows the same passage.
+✅ **Holds.** Searching "knitting a scarf" lists pattern.rtf (1 result, 0.74) with the passage "Pattern &lt;code&gt; How to knit a wool scarf for the winter.", both in the list and under "Why it matched".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,7 +22,7 @@ Then the document is listed with its passage
 - typed “knitting a scarf” into “Search files by meaning”
 - an RTF document ~/Documents/pattern.rtf with the paragraphs "Pattern &lt;code&gt;" and "How to knit a wool scarf for the winter."
 
-**Steps** (7)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -44,9 +44,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click “Run tool”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. after: type “knitting a scarf” into “Search files by meaning”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “knitting a scarf” into “Search files by meaning”">
-
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**, after: type “knitting a scarf” into “Search files by meaning”
 
 <img src="final.png" width="512" alt="an RTF document is found by its text: the final screen">

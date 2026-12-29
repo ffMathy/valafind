@@ -1,6 +1,6 @@
 # OfficeDocuments · an OpenDocument text is found by its text
 
-✅ **Holds.** After searching for "baking bread", the launcher lists recipe.odt (~/Documents, match 0.70, 1 result) with its passage "Recipe &lt;code&gt; Sourdough bread with a long cold fermentation.", and "Why it matched" shows the same passage with the sourdough sentence highlighted.
+✅ **Holds.** Searching "baking bread" lists recipe.odt (1 result, match 0.70) with its passage "Recipe &lt;code&gt; Sourdough bread with a long cold fermentation.", and "Why it matched" shows the same passage with the sourdough sentence highlighted.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,7 +22,7 @@ Then the document is listed with its passage
 - typed “baking bread” into “Search files by meaning”
 - an OpenDocument text ~/Documents/recipe.odt with the paragraphs "Recipe &lt;code&gt;" and "Sourdough bread with a long cold fermentation."
 
-**Steps** (7)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -44,9 +44,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click “Run tool”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. after: type “baking bread” into “Search files by meaning”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “baking bread” into “Search files by meaning”">
-
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**, after: type “baking bread” into “Search files by meaning”
 
 <img src="final.png" width="512" alt="an OpenDocument text is found by its text: the final screen">
