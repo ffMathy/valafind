@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "../Shelf-k7m2/shelf-k7m2.txt"
+  "value": "../Shelf-k7r42/shelf-k7r42.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The old lighthouse on the rocky coast guides ships safely home through the fog at night. The lighthouse keeper lights the lamp every evening."
+  "value": "The old lighthouse on the cliff guides ships safely past the rocks at night with its bright rotating lamp."
  },
  {
   "do": "click",
@@ -47,20 +47,16 @@
   "name": "Tap"
  },
  {
-  "do": "wait",
-  "ms": 1000
- },
- {
   "do": "fill",
   "role": "textbox",
   "name": "Text field of dotnet",
-  "value": "~/../Shelf-k7m2/"
+  "value": "~/../Shelf-k7r42/"
  },
  {
   "do": "press",
   "key": "Enter",
   "role": "textbox",
-  "nth": 0
+  "name": "Text field of dotnet"
  },
  {
   "do": "click",
@@ -68,24 +64,22 @@
   "name": "Save"
  },
  {
-  "do": "click",
-  "role": "button",
-  "name": "Tray icon"
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+alt+space"
  },
  {
-  "do": "wait",
-  "ms": 2000
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "lighthouse keeper on the rocky coast",
+  "value": "lighthouse guiding ships at night",
   "watch": 3000,
   "every": 1000
- },
- {
-  "do": "wait",
-  "ms": 3000
  }
 ]

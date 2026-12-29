@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Web-q7k2/package.json"
+  "value": "Web-k7q2/package.json"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "{\"name\": \"web-q7k2\", \"version\": \"1.0.0\"}"
+  "value": "{\"name\": \"web-k7q2\", \"version\": \"1.0.0\"}"
  },
  {
   "do": "click",
@@ -20,7 +20,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Web-q7k2/dist/built-q7k2.txt"
+  "value": "Web-k7q2/dist/built-k7q2.txt"
  },
  {
   "do": "fill",
@@ -37,7 +37,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Notes-q7k2/dist/notes-q7k2.txt"
+  "value": "Notes-k7q2/dist/notes-k7q2.txt"
  },
  {
   "do": "click",
@@ -45,13 +45,11 @@
   "name": "Run tool"
  },
  {
-  "do": "wait",
-  "ms": 1500
- },
- {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "blueberry pancakes recipe"
+  "value": "blueberry pancakes recipe",
+  "watch": 5000,
+  "every": 1000
  }
 ]

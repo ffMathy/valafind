@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "../Shelf-4821/shelf-4821.txt"
+  "value": "../Shelf-k7q2/shelf-k7q2.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The old lighthouse on the rocky coast guided ships safely home through the storm. The lighthouse keeper lit the lamp every night."
+  "value": "The old lighthouse on the cliff guides ships safely past the rocks at night with its bright rotating lamp. The lighthouse keeper climbs the stairs every evening."
  },
  {
   "do": "click",
@@ -26,7 +26,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Folders, one per line: paths in the home folder, such as \".\" for the home folder itself or \"../Shelf\" for a folder next to it; empty for none",
-  "value": ".\n../Shelf-4821"
+  "value": ".\n../Shelf-k7q2"
  },
  {
   "do": "click",
@@ -43,23 +43,20 @@
   "name": "Tray icon"
  },
  {
-  "do": "wait",
-  "ms": 2000
- },
- {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "old lighthouse on the rocky coast"
- },
- {
-  "do": "wait",
-  "ms": 3000
+  "value": "lighthouse on the cliff guides ships"
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Index status and preferences"
+  "name": "Main menu"
+ },
+ {
+  "do": "click",
+  "role": "menuitem",
+  "name": "Preferences"
  },
  {
   "do": "click",
