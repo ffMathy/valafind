@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/minutes-of-the-board-meeting-K7Q2.doc"
+  "value": "Documents/minutes-of-the-board-meeting-QX7431.doc"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The elephant parade ZX94W passed the castle gates."
+  "value": "The elephant parade ZK9052 passed the castle gates."
  },
  {
   "do": "click",
@@ -17,17 +17,11 @@
   "name": "Run tool"
  },
  {
-  "do": "wait",
-  "ms": 4000
- },
- {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "board meeting minutes"
- },
- {
-  "do": "wait",
-  "ms": 3000
+  "value": "board meeting minutes",
+  "watch": 3000,
+  "every": 1000
  }
 ]

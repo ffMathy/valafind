@@ -1,6 +1,6 @@
 # OpenLauncher · Esc closes it
 
-✅ **Holds.** The launcher was open; after one press of Esc its window is gone: the desktop is empty and the tree lists only the xfce4-panel with the tray icon, no "Window: Valafind".
+✅ **Holds.** The launcher window was open, and after pressing Esc once it is gone: the desktop is empty and the tree lists no Valafind window, only the xfce4-panel with the tray icon still there.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,16 +17,13 @@ Then the launcher closes
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (2)
+**Steps** (1)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: press Escape on “Search files by meaning”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: press Escape on “Search files by meaning”">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: press Escape on “Search files by meaning”
 
 <img src="final.png" width="512" alt="Esc closes it: the final screen">

@@ -1,32 +1,15 @@
 [
  {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
-  "value": "List the home folder"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
- },
- {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
-  "value": "Save a text file"
- },
- {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/garden-1.txt"
+  "value": "Documents/lease-deposit.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Growing tomatoes in the garden: water the tomato plants every morning and feed them weekly."
+  "value": "The lease deposit was negotiated down to one month of rent."
  },
  {
   "do": "click",
@@ -37,49 +20,57 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/garden-2.txt"
+  "value": "Documents/deposit-refund.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Tomato seedlings grow best in a sunny garden bed with rich compost and sturdy stakes."
+  "value": "The landlord refunded the deposit in full after the final inspection of the flat."
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 1500
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/garden-3.txt"
+  "value": "Documents/rent-deposit-letter.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Harvest ripe tomatoes from the garden in late summer and prune the growing vines every week."
+  "value": "Dear landlord, I am writing to ask when the rent deposit for my apartment will be returned to me."
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Run tool"
+  "name": "Run tool",
+  "watch": 2000,
+  "every": 1000
+ },
+ {
+  "do": "wait",
+  "ms": 4000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "growing tomatoes"
- },
- {
-  "do": "wait",
-  "ms": 3000
+  "value": "deposit",
+  "watch": 3000,
+  "every": 1000
  },
  {
   "do": "click",
-  "text": "garden-3.txt"
+  "text": "rent-deposit-letter.txt"
  },
  {
   "do": "click",
@@ -88,7 +79,7 @@
  },
  {
   "do": "click",
-  "text": "garden-3.txt",
+  "text": "rent-deposit-letter.txt",
   "nth": 0,
   "watch": 5000,
   "every": 500

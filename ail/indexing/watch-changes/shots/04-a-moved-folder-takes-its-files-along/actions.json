@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The desert caravan crossed the dunes for twelve days, its camels carrying salt and dates from one oasis to the next under the burning sun."
+  "value": "A desert caravan of camels crosses the sand dunes, carrying salt and spices from one oasis to the next."
  },
  {
   "do": "click",
@@ -20,9 +20,11 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "desert caravan",
-  "watch": 10000,
-  "every": 2000
+  "value": "desert caravan"
+ },
+ {
+  "do": "wait",
+  "ms": 5000
  },
  {
   "do": "fill",
@@ -31,12 +33,25 @@
   "value": ""
  },
  {
-  "do": "fill",
+  "do": "wait",
+  "ms": 1500
+ },
+ {
+  "do": "click",
   "role": "textbox",
-  "name": "Search files by meaning",
-  "value": "desert caravan",
-  "watch": 6000,
-  "every": 1500
+  "name": "Search files by meaning"
+ },
+ {
+  "do": "press",
+  "key": "Control+a",
+  "role": "textbox",
+  "name": "Search files by meaning"
+ },
+ {
+  "do": "press",
+  "key": "Backspace",
+  "role": "textbox",
+  "name": "Search files by meaning"
  },
  {
   "do": "select",
@@ -62,28 +77,6 @@
   "name": "Run tool"
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Search files by meaning",
-  "value": "",
-  "watch": 3000,
-  "every": 1000
- },
- {
-  "do": "press",
-  "key": "Control+a",
-  "role": "textbox",
-  "name": "Search files by meaning"
- },
- {
-  "do": "press",
-  "key": "Backspace",
-  "role": "textbox",
-  "name": "Search files by meaning",
-  "watch": 3000,
-  "every": 1000
- },
- {
   "do": "wait",
   "ms": 15000
  },
@@ -103,8 +96,6 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "desert caravan",
-  "watch": 5000,
-  "every": 1000
+  "value": "desert caravan"
  }
 ]

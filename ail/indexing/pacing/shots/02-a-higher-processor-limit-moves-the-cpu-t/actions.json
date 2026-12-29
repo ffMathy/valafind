@@ -6,8 +6,13 @@
  },
  {
   "do": "click",
-  "role": "menuitem",
-  "name": "Preferences"
+  "text": "Preferences"
+ },
+ {
+  "do": "press",
+  "key": "Control+,",
+  "role": "textbox",
+  "name": "Search files by meaning"
  },
  {
   "do": "press",
@@ -26,26 +31,96 @@
   "ms": 1500
  },
  {
+  "do": "click",
+  "role": "button",
+  "name": "Cancel"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
+ },
+ {
+  "do": "press",
+  "key": "Control+,",
+  "role": "textbox",
+  "name": "Search files by meaning"
+ },
+ {
   "do": "press",
   "key": "ArrowRight",
   "role": "slider",
   "name": "Maximum CPU percent"
  },
  {
-  "do": "wait",
-  "ms": 1500
- },
- {
   "do": "press",
-  "key": "ArrowLeft",
+  "key": "ArrowRight",
   "role": "slider",
   "name": "Maximum CPU percent"
  },
  {
   "do": "press",
-  "key": "ArrowLeft",
+  "key": "ArrowRight",
   "role": "slider",
   "name": "Maximum CPU percent"
+ },
+ {
+  "do": "press",
+  "key": "ArrowRight",
+  "role": "slider",
+  "name": "Maximum CPU percent"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Cancel"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
+ },
+ {
+  "do": "press",
+  "key": "Control+,",
+  "role": "textbox",
+  "name": "Search files by meaning"
+ },
+ {
+  "do": "press",
+  "key": "Shift",
+  "role": "slider",
+  "name": "Maximum CPU percent"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "Right"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
  },
  {
   "do": "click",
@@ -62,7 +137,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Folder in the home folder, such as Notes",
-  "value": "PacingNotes"
+  "value": "Documents/PacingNotes"
  },
  {
   "do": "fill",
@@ -73,16 +148,12 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Run tool",
-  "watch": 3000,
-  "every": 1000
+  "name": "Run tool"
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Tray icon",
-  "watch": 2000,
-  "every": 500
+  "name": "Tray icon"
  },
  {
   "do": "hover",

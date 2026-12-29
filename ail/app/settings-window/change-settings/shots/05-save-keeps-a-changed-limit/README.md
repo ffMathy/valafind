@@ -1,6 +1,6 @@
 # ChangeSettings · Save keeps a changed limit
 
-✅ **Holds.** After moving Maximum disk busy two steps up to 35% and clicking "Save", the settings window closed; opened again, it shows Maximum disk busy at "35%" with the slider at 35.
+✅ **Holds.** After moving Maximum disk busy two steps up (25% to 35%) and clicking "Save", the window closed; in the reopened settings window Maximum disk busy reads "35%" and its slider is at 35.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,7 +14,7 @@ Then when the settings open again, Maximum disk busy reads 35%
 
 **Test data**
 
-- Maximum disk busy limit changed from 25% to 35% and saved in Valafind's settings
+- Maximum disk busy limit saved as 35% (was 25%)
 
 **Steps** (6)
 

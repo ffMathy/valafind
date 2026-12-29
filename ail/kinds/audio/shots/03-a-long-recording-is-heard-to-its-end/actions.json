@@ -23,10 +23,14 @@
   "name": "Run tool"
  },
  {
+  "do": "wait",
+  "ms": 3000
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Music/a.wav (.wav, .mp3, .flac or .ogg)",
-  "value": "Music/rec-0522.wav"
+  "value": "Music/rec-0932.wav"
  },
  {
   "do": "fill",

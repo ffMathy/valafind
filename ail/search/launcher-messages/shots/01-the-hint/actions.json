@@ -3,9 +3,9 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "lease deposit",
+  "value": "tractor parts",
   "watch": 3000,
-  "every": 1000
+  "every": 500
  },
  {
   "do": "fill",
@@ -13,7 +13,7 @@
   "name": "Search files by meaning",
   "value": "",
   "watch": 3000,
-  "every": 1000
+  "every": 500
  },
  {
   "do": "press",

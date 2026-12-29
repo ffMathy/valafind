@@ -1,6 +1,6 @@
 # CommandLine · --toggle opens the launcher and closes it again
 
-✅ **Holds.** With Valafind running in the tray and its launcher closed, the first "valafind --toggle" opened the launcher and the command ended at once with "exit code 0" (Run 1). The second "valafind --toggle" (Run 2, exit code 0) closed it: the launcher window is gone from the desktop and only the panel with the tray icon remains.
+✅ **Holds.** With Valafind running in the tray and its launcher closed, the first run of valafind --toggle opened the launcher (search field and "Search your files by meaning" shown) and the command ended at once with exit code 0 (Run 1). The second run of valafind --toggle closed it: the launcher window is gone from the desktop and the accessibility tree, only the tray icon remains, and the status says "Run 2, Run Valafind from a terminal: done (valafind --toggle: exit code 0)".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,10 +19,8 @@ Then the launcher closes
 
 - chose “Run Valafind from a terminal” in “Tool to run”
 - typed “--toggle” into “Options, such as --toggle”
-- Valafind running in the tray with its launcher closed by its Close button
-- two terminal runs of valafind --toggle
 
-**Steps** (21)
+**Steps** (20)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -41,8 +39,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. 👁 watched, 0.5 s after click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.5 s after click “Run tool”">
 
-6. 👁 watched, 1.1 s after click “Run tool”<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after click “Run tool”">
+6. 👁 watched, 1 s after click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1 s after click “Run tool”">
 
 7. 👁 watched, 1.5 s after click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.5 s after click “Run tool”">
@@ -50,8 +48,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. 👁 watched, 2 s after click “Run tool”<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Run tool”">
 
-9. 👁 watched, 2.6 s after click “Run tool”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.6 s after click “Run tool”">
+9. 👁 watched, 2.5 s after click “Run tool”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.5 s after click “Run tool”">
 
 10. 👁 watched, 3 s after click “Run tool”<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3 s after click “Run tool”">
@@ -59,35 +57,32 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. 👁 watched, 3.5 s after click “Run tool”<br>
    <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3.5 s after click “Run tool”">
 
-12. 👁 watched, 4 s after click “Run tool”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 4 s after click “Run tool”">
+12. 👁 watched, click “Run tool”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, click “Run tool”">
 
-13. after: click “Run tool”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: click “Run tool”">
+13. 👁 watched, 0.5 s after click “Run tool”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 0.5 s after click “Run tool”">
 
-14. 👁 watched, 0.5 s after click “Run tool”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 0.5 s after click “Run tool”">
+14. 👁 watched, 1 s after click “Run tool”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1 s after click “Run tool”">
 
-15. 👁 watched, 1 s after click “Run tool”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1 s after click “Run tool”">
+15. 👁 watched, 1.5 s after click “Run tool”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 1.5 s after click “Run tool”">
 
-16. 👁 watched, 1.5 s after click “Run tool”<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1.5 s after click “Run tool”">
+16. 👁 watched, 2.1 s after click “Run tool”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 2.1 s after click “Run tool”">
 
-17. 👁 watched, 2 s after click “Run tool”<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 2 s after click “Run tool”">
+17. 👁 watched, 2.5 s after click “Run tool”<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 2.5 s after click “Run tool”">
 
-18. 👁 watched, 2.6 s after click “Run tool”<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 2.6 s after click “Run tool”">
+18. 👁 watched, 3 s after click “Run tool”<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 3 s after click “Run tool”">
 
-19. 👁 watched, 3 s after click “Run tool”<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 3 s after click “Run tool”">
+19. 👁 watched, 3.5 s after click “Run tool”<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 3.5 s after click “Run tool”">
 
-20. 👁 watched, 3.5 s after click “Run tool”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 3.5 s after click “Run tool”">
-
-21. 👁 watched, 4 s after click “Run tool”<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 4 s after click “Run tool”">
+20. 👁 watched, 4.1 s after click “Run tool”<br>
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 4.1 s after click “Run tool”">
 
 **The screen it ended on**, after: click “Run tool”
 

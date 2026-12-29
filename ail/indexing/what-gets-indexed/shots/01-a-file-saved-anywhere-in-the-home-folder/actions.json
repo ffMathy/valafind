@@ -3,7 +3,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Recipes/k7m2/pancakes-k7m2.txt"
+  "value": "Recipes/k7m2q/pancakes-k7m2q.txt"
  },
  {
   "do": "fill",
@@ -20,10 +20,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "blueberry pancakes recipe"
- },
- {
-  "do": "wait",
-  "ms": 3000
+  "value": "blueberry pancakes recipe",
+  "watch": 5000,
+  "every": 1000
  }
 ]

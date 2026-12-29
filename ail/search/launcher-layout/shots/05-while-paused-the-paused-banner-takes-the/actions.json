@@ -21,8 +21,8 @@
   "do": "click",
   "role": "button",
   "name": "Run tool",
-  "watch": 3000,
-  "every": 500
+  "watch": 5000,
+  "every": 1000
  },
  {
   "do": "click",
@@ -38,8 +38,10 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "notes about the garden",
-  "watch": 3000,
-  "every": 1000
+  "value": "tractor"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  }
 ]

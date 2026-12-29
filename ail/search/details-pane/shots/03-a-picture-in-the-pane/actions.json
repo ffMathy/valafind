@@ -23,10 +23,8 @@
   "name": "Run tool"
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Search files by meaning",
-  "value": "a red circle"
+  "do": "wait",
+  "ms": 3000
  },
  {
   "do": "wait",
@@ -36,13 +34,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": ""
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Search files by meaning",
-  "value": "red circle"
+  "value": "a red circle"
  },
  {
   "do": "select",
@@ -84,45 +76,39 @@
   "ms": 15000
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Search files by meaning",
-  "value": "picture",
-  "watch": 6000,
-  "every": 1500
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Search files by meaning",
-  "value": "a picture",
-  "watch": 4000,
-  "every": 1000
- },
- {
-  "do": "click",
-  "text": "rotated.jpg",
-  "watch": 2000,
-  "every": 1000
- },
- {
   "do": "click",
   "role": "button",
-  "name": "Page down",
-  "watch": 2000,
-  "every": 1000
+  "name": "Page down"
+ },
+ {
+  "do": "wait",
+  "ms": 15000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "rotated.jpg"
  },
  {
   "do": "select",
   "role": "combobox",
   "name": "Tool to run",
-  "value": "Save a picture"
+  "value": "Show a file of the home folder"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as .config/autostart (a folder lists what it holds)",
+  "value": "Pictures/rotated.jpg"
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Page up",
-  "watch": 1000,
-  "every": 500
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  }
 ]

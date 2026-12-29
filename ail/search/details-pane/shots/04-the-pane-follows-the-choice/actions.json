@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/long.txt",
-  "value": "Documents/tractor_manual.txt"
+  "value": "Documents/tractor_repair.txt"
  },
  {
   "do": "fill",
@@ -21,7 +21,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "The ending, a sentence",
-  "value": "This manual explains how to repair the tractor engine and change its oil."
+  "value": "The tractor repair took two days because the gearbox had to be replaced."
  },
  {
   "do": "click",
@@ -32,13 +32,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/long.txt",
-  "value": "Documents/tractor_parts.txt"
+  "value": "Documents/tractor_engine.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "The ending, a sentence",
-  "value": "This catalogue lists spare parts for the tractor engine and their prices."
+  "value": "The tractor repair was finished after the engine got a new fuel pump."
  },
  {
   "do": "click",
@@ -47,13 +47,21 @@
  },
  {
   "do": "wait",
-  "ms": 8000
+  "ms": 3000
+ },
+ {
+  "do": "wait",
+  "ms": 5000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "tractor engine"
+  "value": "tractor repair"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  },
  {
   "do": "click",
@@ -62,6 +70,8 @@
  },
  {
   "do": "click",
-  "text": "tractor_manual.txt"
+  "text": "tractor_engine.txt",
+  "watch": 2000,
+  "every": 500
  }
 ]

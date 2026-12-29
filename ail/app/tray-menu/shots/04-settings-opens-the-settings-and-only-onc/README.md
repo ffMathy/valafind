@@ -1,6 +1,6 @@
 # TrayMenu · Settings… opens the settings, and only once
 
-✅ **Holds.** The first "Settings…" in the tray menu opened the "Valafind Settings" window. After choosing "Settings…" again, the desktop still has exactly one "Valafind Settings" window, in front and fully visible, and no second one opened. No other window was covering it before the second choice.
+✅ **Holds.** Choosing "Settings…" in the tray menu opened the "Valafind Settings" window. After choosing "Settings…" again, the desktop still shows exactly one "Valafind Settings" window, in front and uncovered, and no second one opened during the 3 seconds watched.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ Then the same window comes forward and no second one opens
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (6)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,6 +39,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 6. after: click “Tray icon”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Tray icon”">
+
+7. 👁 watched, 1 s after click “Settings...”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1 s after click “Settings...”">
+
+8. 👁 watched, 2 s after click “Settings...”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Settings...”">
+
+9. 👁 watched, 3 s after click “Settings...”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 3 s after click “Settings...”">
 
 **The screen it ended on**, after: click “Settings...”
 

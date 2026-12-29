@@ -1,5 +1,22 @@
 [
  {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "List the home folder"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
@@ -9,7 +26,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "def bubble_sort(numbers):\n    \"\"\"Sort a list of numbers in ascending order.\"\"\"\n    for i in range(len(numbers)):\n        for j in range(len(numbers) - 1 - i):\n            if numbers[j] > numbers[j + 1]:\n                numbers[j], numbers[j + 1] = numbers[j + 1], numbers[j]\n    return numbers\n\nprint(bubble_sort([5, 2, 9, 1]))\n"
+  "value": "def bubble_sort(numbers):\n    \"\"\"Sort a list of numbers in ascending order.\"\"\"\n    for i in range(len(numbers)):\n        for j in range(len(numbers) - i - 1):\n            if numbers[j] > numbers[j + 1]:\n                numbers[j], numbers[j + 1] = numbers[j + 1], numbers[j]\n    return numbers\n"
  },
  {
   "do": "click",

@@ -1,15 +1,21 @@
 [
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/item-one.txt"
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Make a recording"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Contents",
-  "value": "Remember to water the tomato plants every morning before work."
+  "name": "Path in the home folder, such as Music/a.wav (.wav, .mp3, .flac or .ogg)",
+  "value": "Documents/item-a.wav"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "What it holds: a steady tone, the forecast, or 150 seconds of silence, then the forecast",
+  "value": "the forecast"
  },
  {
   "do": "click",
@@ -26,7 +32,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/item-two.png"
+  "value": "Documents/item-b.png"
  },
  {
   "do": "fill",
@@ -40,26 +46,22 @@
   "name": "Run tool"
  },
  {
-  "do": "wait",
-  "ms": 2000
- },
- {
   "do": "select",
   "role": "combobox",
   "name": "Tool to run",
-  "value": "Make a recording"
+  "value": "Save a text file"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Path in the home folder, such as Music/a.wav (.wav, .mp3, .flac or .ogg)",
-  "value": "Music/item-three.wav"
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/item-c.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "What it holds: a steady tone, the forecast, or 150 seconds of silence, then the forecast",
-  "value": "the forecast"
+  "name": "Contents",
+  "value": "Remember to water the tomato plants every morning before work."
  },
  {
   "do": "click",
@@ -68,7 +70,7 @@
  },
  {
   "do": "wait",
-  "ms": 3000
+  "ms": 5000
  },
  {
   "do": "fill",
@@ -84,12 +86,16 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "a red circle"
+  "value": "a red circle",
+  "watch": 4000,
+  "every": 1000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "a weather forecast"
+  "value": "a weather forecast",
+  "watch": 4000,
+  "every": 1000
  }
 ]

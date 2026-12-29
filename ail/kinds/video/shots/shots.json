@@ -7,16 +7,16 @@
       "file": "01-a-video-is-found-by-what-its-pictures-sh/final.png",
       "doc": "01-a-video-is-found-by-what-its-pictures-sh/README.md",
       "ok": true,
-      "why": "After searching \"a red circle\", the list \"Best matches by meaning\" shows VID_0001.mp4 (the red circle video) first with 0.74, above VID_0002.mp4 (the blue square video) with 0.66.",
+      "why": "After searching \"a red circle\", the list \"Best matches by meaning\" shows VID_20240612.mp4 (the red circle video) first with 0.74, above VID_20240613.mp4 (the blue square video) with 0.66.",
       "data": [
         "chose “Make a video” in “Tool to run”",
-        "typed “Videos/VID_0001.mp4” into “Path in the home folder, such as Videos…”",
+        "typed “Videos/VID_20240612.mp4” into “Path in the home folder, such as Videos…”",
         "typed “a red circle” into “What it holds: a red circle, a blue squ…”",
-        "typed “Videos/VID_0002.mp4” into “Path in the home folder, such as Videos…”",
+        "typed “Videos/VID_20240613.mp4” into “Path in the home folder, such as Videos…”",
         "typed “a blue square” into “What it holds: a red circle, a blue squ…”",
         "typed “a red circle” into “Search files by meaning”",
-        "~/Videos/VID_0001.mp4: a silent video of a red circle",
-        "~/Videos/VID_0002.mp4: a silent video of a blue square"
+        "~/Videos/VID_20240612.mp4: a 3-second silent video of a red circle",
+        "~/Videos/VID_20240613.mp4: a 3-second silent video of a blue square"
       ],
       "steps": [
         {
@@ -24,7 +24,7 @@
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-01.png"
         },
         {
-          "action": "type “Videos/VID_0001.mp4” into “Path in the home folder, such as Videos…”",
+          "action": "type “Videos/VID_20240612.mp4” into “Path in the home folder, such as Videos…”",
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-02.png"
         },
         {
@@ -36,28 +36,32 @@
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-04.png"
         },
         {
-          "action": "type “Videos/VID_0002.mp4” into “Path in the home folder, such as Videos…”",
+          "action": "wait 3 s",
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-05.png"
         },
         {
-          "action": "type “a blue square” into “What it holds: a red circle, a blue squ…”",
+          "action": "type “Videos/VID_20240613.mp4” into “Path in the home folder, such as Videos…”",
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-06.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “a blue square” into “What it holds: a red circle, a blue squ…”",
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-07.png"
         },
         {
-          "action": "wait 10 s",
+          "action": "click “Run tool”",
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-08.png"
         },
         {
-          "action": "wait 10 s",
+          "action": "wait 5 s",
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-09.png"
         },
         {
-          "action": "type “a red circle” into “Search files by meaning”",
+          "action": "wait 10 s",
           "file": "01-a-video-is-found-by-what-its-pictures-sh/step-10.png"
+        },
+        {
+          "action": "type “a red circle” into “Search files by meaning”",
+          "file": "01-a-video-is-found-by-what-its-pictures-sh/step-11.png"
         }
       ]
     },
@@ -67,7 +71,7 @@
       "file": "02-a-video-is-found-by-what-is-said-in-it/final.png",
       "doc": "02-a-video-is-found-by-what-is-said-in-it/README.md",
       "ok": true,
-      "why": "After searching for \"a weather forecast\", the results list VID_0001.mp4 (the black video with the forecast read out) first with a match of 0.77, above VID_0002.mp4 (the black video with a steady tone) at 0.63.",
+      "why": "Searching for \"a weather forecast\" shows \"Best matches by meaning\" with 2 results: VID_0001.mp4 (the black video with the forecast read out) is listed first at 0.77, above VID_0002.mp4 (the black video with a steady tone) at 0.63.",
       "data": [
         "chose “Make a video” in “Tool to run”",
         "typed “Videos/VID_0001.mp4” into “Path in the home folder, such as Videos…”",
@@ -108,7 +112,7 @@
           "file": "02-a-video-is-found-by-what-is-said-in-it/step-07.png"
         },
         {
-          "action": "wait 15 s",
+          "action": "wait 10 s",
           "file": "02-a-video-is-found-by-what-is-said-in-it/step-08.png"
         },
         {

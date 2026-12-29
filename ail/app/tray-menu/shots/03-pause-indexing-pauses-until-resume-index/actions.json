@@ -11,7 +11,8 @@
  },
  {
   "do": "click",
-  "text": "Pause indexing"
+  "role": "menuitem",
+  "name": "Pause indexing"
  },
  {
   "do": "click",

@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The lease for the apartment: we negotiated the deposit down to two months of rent with the landlord."
+  "value": "Lease agreement for the apartment. The tenant and the landlord negotiated the deposit down to two months of rent."
  },
  {
   "do": "click",
@@ -20,13 +20,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/Bolig/rent_notes.txt"
+  "value": "Documents/Bolig/house_rules.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Notes about rent: the monthly rent is paid on the first day of the month, and the deposit is returned when the tenant moves out."
+  "value": "House rules for the apartment building. Tenants must keep the stairwell clear, and quiet hours start at ten in the evening."
  },
  {
   "do": "click",
@@ -34,14 +34,10 @@
   "name": "Run tool"
  },
  {
-  "do": "wait",
-  "ms": 3000
- },
- {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "lease deposit"
+  "value": "the lease where we negotiated the deposit"
  },
  {
   "do": "wait",
@@ -49,6 +45,10 @@
  },
  {
   "do": "click",
-  "text": "rent_notes.txt"
+  "text": "house_rules.txt"
+ },
+ {
+  "do": "wait",
+  "ms": 1000
  }
 ]

@@ -17,6 +17,10 @@
   "name": "Run tool"
  },
  {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
   "do": "click",
   "role": "button",
   "name": "Tray icon"

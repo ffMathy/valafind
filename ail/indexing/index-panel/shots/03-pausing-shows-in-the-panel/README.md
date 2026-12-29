@@ -16,7 +16,7 @@ Then the state reads "Paused by you" and Phase 2's caption ends "· paused"
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (2)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -25,6 +25,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 2. after: click “Main menu”<br>
    <img src="step-02.png" width="512" alt="step 2: after: click “Main menu”">
+
+3. after: press ArrowDown<br>
+   <img src="step-03.png" width="512" alt="step 3: after: press ArrowDown">
 
 **The screen it ended on**, after: click “Pause indexing”
 

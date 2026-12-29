@@ -6,7 +6,8 @@
  },
  {
   "do": "click",
-  "text": "Pause indexing"
+  "role": "menuitem",
+  "name": "Pause indexing"
  },
  {
   "do": "fill",
@@ -18,7 +19,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Notes about our orchard of apple trees: the apple orchard behind the farmhouse has forty old apple trees, which we prune in winter and harvest in September."
+  "value": "Notes about our apple orchard. The orchard has forty old apple trees on the hillside. In spring the apple trees blossom, and in autumn we pick the ripe apples and press them into cider."
  },
  {
   "do": "click",
@@ -55,8 +56,10 @@
   "value": ""
  },
  {
-  "do": "wait",
-  "ms": 2000
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": ""
  },
  {
   "do": "press",
@@ -72,7 +75,7 @@
  },
  {
   "do": "wait",
-  "ms": 2000
+  "ms": 5000
  },
  {
   "do": "fill",

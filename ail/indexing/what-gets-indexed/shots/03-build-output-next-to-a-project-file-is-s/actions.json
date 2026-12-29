@@ -48,10 +48,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "blueberry pancakes recipe"
- },
- {
-  "do": "wait",
-  "ms": 5000
+  "value": "blueberry pancakes recipe",
+  "watch": 5000,
+  "every": 1000
  }
 ]

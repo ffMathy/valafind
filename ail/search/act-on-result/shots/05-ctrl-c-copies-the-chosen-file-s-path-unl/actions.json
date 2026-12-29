@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The lease for the flat. We negotiated the deposit with the landlord: the deposit is two months of rent, returned when the lease ends."
+  "value": "This is the apartment lease. The tenant pays a security deposit of two months rent, and we negotiated the deposit down to one month."
  },
  {
   "do": "click",
@@ -20,15 +20,11 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "deposit",
-  "watch": 3000,
-  "every": 1000
+  "value": "deposit"
  },
  {
   "do": "press",
-  "key": "Control+c",
-  "role": "textbox",
-  "name": "Search files by meaning"
+  "key": "Control+c"
  },
  {
   "do": "select",

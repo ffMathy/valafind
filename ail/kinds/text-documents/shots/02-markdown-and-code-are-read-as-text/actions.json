@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/zq81.md"
+  "value": "Documents/packing-k7q2.md"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "# Packing list K7Q4 - tent - sleeping bag - a torch for the camping trip"
+  "value": "# Packing list KX7Q2M - tent - sleeping bag - a torch for the camping trip"
  },
  {
   "do": "click",
@@ -20,18 +20,22 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/zq82.py"
+  "value": "Documents/convert.py"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "# Convert a temperature from Fahrenheit to Celsius M3X9\ndef f(x):\n    return (x - 32) * 5 / 9\n"
+  "value": "# Convert a temperature from Fahrenheit to Celsius PY4R9T\ndef convert(f):\n    return (f - 32) * 5 / 9\n"
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 4000
  },
  {
   "do": "fill",
@@ -40,13 +44,15 @@
   "value": "what to bring when camping"
  },
  {
+  "do": "wait",
+  "ms": 2000
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "temperature conversion"
- },
- {
-  "do": "wait",
-  "ms": 2000
+  "value": "temperature conversion",
+  "watch": 3000,
+  "every": 1000
  }
 ]

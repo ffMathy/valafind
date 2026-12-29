@@ -1,5 +1,22 @@
 [
  {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "List the home folder"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
@@ -9,7 +26,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The red tractor needs a new gearbox before the harvest."
+  "value": "Tractor repair notes: how to replace the hydraulic pump and change the engine oil on the old tractor."
  },
  {
   "do": "click",
@@ -23,6 +40,12 @@
   "value": "Documents/tractor_yesterday.txt"
  },
  {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Tractor repair notes: how to fix the clutch and replace the brake pads on the old tractor."
+ },
+ {
   "do": "click",
   "role": "button",
   "name": "Run tool"
@@ -31,7 +54,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/tractor_old.txt"
+  "value": "Documents/tractor_2020.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Tractor repair notes: how to change the engine oil and repair the hydraulic pump on the old tractor."
  },
  {
   "do": "click",
@@ -79,14 +108,10 @@
   "name": "Run tool"
  },
  {
-  "do": "wait",
-  "ms": 1500
- },
- {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder",
-  "value": "Documents/tractor_old.txt"
+  "value": "Documents/tractor_2020.txt"
  },
  {
   "do": "fill",
@@ -100,13 +125,13 @@
   "name": "Run tool"
  },
  {
+  "do": "wait",
+  "ms": 2000
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "tractor gearbox"
- },
- {
-  "do": "wait",
-  "ms": 3000
+  "value": "tractor repair"
  }
 ]

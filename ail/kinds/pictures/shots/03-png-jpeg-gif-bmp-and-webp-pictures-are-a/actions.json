@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/qz-4101.png"
+  "value": "Pictures/qx7101.png"
  },
  {
   "do": "fill",
@@ -26,18 +26,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/qz-4102.jpg"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/qz-4103.gif"
+  "value": "Pictures/qx7102.jpg"
  },
  {
   "do": "click",
@@ -52,7 +41,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/qz-4104.bmp"
+  "value": "Pictures/qx7103.gif"
  },
  {
   "do": "click",
@@ -63,7 +52,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/qz-4105.webp"
+  "value": "Pictures/qx7104.bmp"
  },
  {
   "do": "click",
@@ -74,7 +63,18 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/qz-4106.png"
+  "value": "Pictures/qx7105.webp"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Pictures/beach.jpg",
+  "value": "Pictures/qx7106.png"
  },
  {
   "do": "fill",
@@ -101,20 +101,20 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": ""
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Search files by meaning",
   "value": "a blue square"
  },
  {
+  "do": "wait",
+  "ms": 3000
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "a red circle",
-  "watch": 3000,
-  "every": 1000
+  "value": "a red circle"
+ },
+ {
+  "do": "wait",
+  "ms": 1500
  }
 ]

@@ -5,10 +5,6 @@
   "name": "Index status and preferences"
  },
  {
-  "do": "wait",
-  "ms": 1500
- },
- {
   "do": "press",
   "key": "ArrowRight",
   "role": "slider",
@@ -27,15 +23,9 @@
   "name": "Maximum CPU percent"
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Keys to hold, such as ctrl+v",
-  "value": "ctrl+alt+space"
- },
- {
   "do": "click",
   "role": "button",
-  "name": "Tap"
+  "name": "Tray icon"
  },
  {
   "do": "click",

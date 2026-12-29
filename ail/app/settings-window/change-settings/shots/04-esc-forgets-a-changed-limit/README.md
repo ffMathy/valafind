@@ -1,6 +1,6 @@
 # ChangeSettings · Esc forgets a changed limit
 
-✅ **Holds.** Maximum CPU was moved two steps up from 30% to 40% and Esc was pressed: the settings window closed. After reopening the settings from the launcher, Maximum CPU reads "30%", so the change was forgotten.
+✅ **Holds.** Maximum CPU was moved two steps up from 30% to 40% and Esc was pressed: the settings window closed. After reopening the settings, Maximum CPU reads "30%" and its slider is at 30, so the change was forgotten.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,10 +15,9 @@ And when the settings open again, Maximum CPU reads 30%
 
 **Test data**
 
-- typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
-- Maximum CPU moved from 30% to 40% with two ArrowRight presses, not saved
+- Maximum CPU moved from 30% to 40% in the settings window, never saved
 
-**Steps** (7)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -37,11 +36,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: press Escape on “Maximum CPU percent”<br>
    <img src="step-05.png" width="512" alt="step 5: after: press Escape on “Maximum CPU percent”">
 
-6. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
-
-7. after: click “Tap”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Tap”">
+6. after: click “Tray icon”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Tray icon”">
 
 **The screen it ended on**, after: click “Index status and preferences”
 

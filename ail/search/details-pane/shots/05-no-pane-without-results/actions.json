@@ -3,6 +3,10 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "zebra migration"
+  "value": "tractor parts for the workshop"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  }
 ]

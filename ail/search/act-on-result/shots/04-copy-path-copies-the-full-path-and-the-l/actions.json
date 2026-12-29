@@ -1,32 +1,15 @@
 [
  {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
-  "value": "List the home folder"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
- },
- {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
-  "value": "Save a text file"
- },
- {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/lease-deposit.txt"
+  "value": "Documents/lease.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "This is the lease where we negotiated the deposit with the landlord. The deposit is two months of rent."
+  "value": "The lease for the flat. We negotiated the deposit down to two months of rent."
  },
  {
   "do": "click",
@@ -40,13 +23,8 @@
   "value": "deposit"
  },
  {
-  "do": "wait",
-  "ms": 3000
- },
- {
   "do": "click",
-  "role": "button",
-  "name": "Copy Path"
+  "text": "Copy Path"
  },
  {
   "do": "select",

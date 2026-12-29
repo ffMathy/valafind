@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/K7QX-CHANGELOG"
+  "value": "Documents/K7Q4-CHANGELOG"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Release M4TZ: fixed the crash when the printer ran out of paper during a long print job."
+  "value": "Release M9X2: fixed the crash when the printer ran out of paper during a long print job."
  },
  {
   "do": "click",
@@ -17,15 +17,13 @@
   "name": "Run tool"
  },
  {
-  "do": "wait",
-  "ms": 3000
- },
- {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "the printer ran out of paper",
-  "watch": 4000,
-  "every": 1000
+  "value": "the printer ran out of paper"
+ },
+ {
+  "do": "wait",
+  "ms": 4000
  }
 ]

@@ -1,6 +1,6 @@
 # OpenLauncher · opened with the shortcut, it closes when the user clicks another window
 
-✅ **Holds.** With the launcher opened by Ctrl+Alt+Space and the "Shopping list" window on screen, one click on the "Shopping list" window closed the launcher: it is gone from the screen, and only the "Shopping list" window remains, now active.
+✅ **Holds.** The launcher was opened by tapping Ctrl+Alt+Space with the "Shopping list" window of another app on screen. After one click on that window, the launcher disappeared: the screen now shows only the "Shopping list" window, with its title bar active, and the accessibility tree lists no Valafind window.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ Then the launcher closes
 - chose “Open another app's window” in “Tool to run”
 - typed “Shopping list” into “What it says, such as Shopping list”
 - typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
-- another app's window saying "Shopping list: a window of another app", opened with the desktop tools
+- another app's window saying "Shopping list", opened with the desktop tools
 
 **Steps** (16)
 
@@ -36,8 +36,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: press Escape on “Search files by meaning”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: press Escape on “Search files by meaning”">
+5. after: wait 1 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 1 s">
 
 6. after: click “Close”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Close”">
@@ -48,8 +48,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. 👁 watched, 0.5 s after click “Tap”<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 0.5 s after click “Tap”">
 
-9. 👁 watched, 1 s after click “Tap”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1 s after click “Tap”">
+9. 👁 watched, 1.1 s after click “Tap”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after click “Tap”">
 
 10. 👁 watched, 1.5 s after click “Tap”<br>
    <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1.5 s after click “Tap”">

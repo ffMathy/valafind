@@ -1,6 +1,6 @@
 # CommandLine · --show opens the launcher
 
-✅ **Holds.** With Valafind running in the tray and its launcher closed (empty desktop, tray icon present), running "valafind --show" once opened the launcher: the window "Valafind" appeared about 1 s later with the search field "Describe what you are looking for" and "Search your files by meaning", and it is still open now. The tool's status says "valafind --show: exit code 0".
+✅ **Holds.** With Valafind running in the tray and its launcher closed (empty desktop, only the tray icon), running Valafind once with --show opened the launcher: the "Valafind" window with the search field "Describe what you are looking for" appeared about 1.5 s later and is still open. The tool reports "valafind --show: exit code 0".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -43,8 +43,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. 👁 watched, 1.5 s after click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.5 s after click “Run tool”">
 
-8. 👁 watched, 2 s after click “Run tool”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Run tool”">
+8. 👁 watched, 2.1 s after click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2.1 s after click “Run tool”">
 
 9. 👁 watched, 2.5 s after click “Run tool”<br>
    <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.5 s after click “Run tool”">

@@ -10,6 +10,11 @@
   "name": "Preferences"
  },
  {
+  "do": "scroll",
+  "role": "button",
+  "name": "Pause indexing on battery power"
+ },
+ {
   "do": "click",
   "role": "button",
   "name": "Page down"
@@ -68,7 +73,7 @@
   "do": "click",
   "role": "button",
   "name": "Run tool",
-  "watch": 2000,
+  "watch": 3000,
   "every": 1000
  },
  {
@@ -111,7 +116,7 @@
   "do": "click",
   "role": "button",
   "name": "Run tool",
-  "watch": 2000,
+  "watch": 3000,
   "every": 1000
  }
 ]

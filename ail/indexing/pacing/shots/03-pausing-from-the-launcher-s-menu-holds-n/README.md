@@ -1,6 +1,6 @@
 # Pacing · pausing from the launcher's menu holds new files back until the user resumes
 
-✅ **Holds.** After choosing "Pause indexing", the banner read "Indexing paused — 0% of your files are searchable" with a "Resume" button, and the index panel's state read "Paused by you". With held-k7m2.txt saved while paused, searching "apple orchard" still gave 0 results ("No matching files") after about 45 s. After pressing Resume, clearing the search box and seeing the footer read "Up to date", searching "apple orchard" lists "held-k7m2.txt" (1 result, match 0.80).
+✅ **Holds.** After choosing "Pause indexing", the banner read "Indexing paused — 0% of your files are searchable" with a "Resume" button, and the index panel's state read "Paused by you". With the new file saved, searching "apple orchard" gave 0 results even after 45 s. After pressing Resume, clearing the search box and waiting until the footer read "Up to date", searching "apple orchard" lists "held-k7m2.txt" (1 result, match 0.80).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,11 +21,11 @@ Then searching for "apple orchard" lists "held-<id>.txt"
 **Test data**
 
 - typed “Paused/k7m2/held-k7m2.txt” into “Path in the home folder, such as Docume…”
-- typed “Notes about our orchard of apple trees:…” into “Contents”
+- typed “Notes about our apple orchard. The orch…” into “Contents”
 - typed “apple orchard” into “Search files by meaning”
 - a text file ~/Paused/k7m2/held-k7m2.txt about an orchard of apple trees, saved while indexing was paused
 
-**Steps** (16)
+**Steps** (15)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -41,8 +41,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: type “Paused/k7m2/held-k7m2.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “Paused/k7m2/held-k7m2.txt” into “Path in the home folder, such as Docume…”">
 
-5. after: type “Notes about our orchard of apple trees:…” into “Contents”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Notes about our orchard of apple trees:…” into “Contents”">
+5. after: type “Notes about our apple orchard. The orch…” into “Contents”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Notes about our apple orchard. The orch…” into “Contents”">
 
 6. after: click “Run tool”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
@@ -65,17 +65,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 12. after: type “” into “Search files by meaning”<br>
    <img src="step-12.png" width="512" alt="step 12: after: type “” into “Search files by meaning”">
 
-13. after: wait 2 s<br>
-   <img src="step-13.png" width="512" alt="step 13: after: wait 2 s">
+13. after: type “” into “Search files by meaning”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “” into “Search files by meaning”">
 
 14. after: press Control+a on “Search files by meaning”<br>
    <img src="step-14.png" width="512" alt="step 14: after: press Control+a on “Search files by meaning”">
 
 15. after: press Delete on “Search files by meaning”<br>
    <img src="step-15.png" width="512" alt="step 15: after: press Delete on “Search files by meaning”">
-
-16. after: wait 2 s<br>
-   <img src="step-16.png" width="512" alt="step 16: after: wait 2 s">
 
 **The screen it ended on**, after: type “apple orchard” into “Search files by meaning”
 

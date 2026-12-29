@@ -21,6 +21,6 @@
   "role": "button",
   "name": "Run tool",
   "watch": 6000,
-  "every": 500
+  "every": 1000
  }
 ]

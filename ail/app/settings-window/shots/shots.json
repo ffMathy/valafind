@@ -7,19 +7,15 @@
       "file": "01-the-settings-window-shows-every-setting/final.png",
       "doc": "01-the-settings-window-shows-every-setting/README.md",
       "ok": true,
-      "why": "The settings window shows the shortcut \"Ctrl+Alt+Space\" with \"Default: Ctrl+Alt+Space\" under it. The folders card lists \"Your home folder (/home/user/valafind/.ail/desktop/3/state/home)\" with \"Remove\". Maximum CPU reads 30%, Maximum disk busy 25% and Maximum GPU 30%, and \"Pause indexing on battery power\" is on. Dimensions reads 768, and the model row says \"Detected: /home/user/valafind/.ail/desktop/3/state/data/models/embeddinggemma-2\". Language reads \"System default\", \"Start Valafind when I log in\" is off and \"Install new versions automatically\" is on. At the end are Version 1.0.0 and \"Logs: /home/user/valafind/.ail/desktop/3/state/data/logs\" with \"Open log folder\".",
+      "why": "Before scrolling, the window showed the shortcut \"Ctrl+Alt+Space\" with \"Default: Ctrl+Alt+Space\" under it, the \"Your home folder\" row with its path and \"Remove\", Maximum CPU 30%, Maximum disk busy 25%, Maximum GPU 30%, and pause on battery on. The screen now shows Dimensions 768, \"Detected: /home/user/valafind/.ail/desktop/3/state/data/models/embeddinggemma-2\", Language \"System default\", \"Start Valafind when I log in\" off, \"Install new versions automatically\" on, and at the end Version 1.0.0 and \"Logs: /home/user/valafind/.ail/desktop/3/state/data/logs\".",
       "steps": [
         {
-          "action": "click “Main menu”",
+          "action": "click “Index status and preferences”",
           "file": "01-the-settings-window-shows-every-setting/step-01.png"
         },
         {
-          "action": "click “Preferences”",
-          "file": "01-the-settings-window-shows-every-setting/step-02.png"
-        },
-        {
           "action": "click “Page down”",
-          "file": "01-the-settings-window-shows-every-setting/step-03.png"
+          "file": "01-the-settings-window-shows-every-setting/step-02.png"
         }
       ]
     }

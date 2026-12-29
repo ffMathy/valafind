@@ -28,41 +28,12 @@
   "do": "click",
   "role": "button",
   "name": "Save",
-  "watch": 3000,
+  "watch": 2000,
   "every": 500
  },
  {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
-  "value": "Run Valafind from a terminal"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Options, such as --toggle",
-  "value": "--toggle"
- },
- {
   "do": "click",
   "role": "button",
-  "name": "Run tool",
-  "watch": 3000,
-  "every": 1000
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Main menu"
- },
- {
-  "do": "click",
-  "role": "menuitem",
-  "name": "Preferences"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Page down"
+  "name": "Tray icon"
  }
 ]

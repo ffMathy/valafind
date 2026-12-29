@@ -16,15 +16,14 @@ Then searching for "volcano eruption" lists "after-<id>.txt" and no longer "befo
 **Test data**
 
 - typed “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder, such as Docume…”
-- typed “The volcano eruption sent ash and lava …” into “Contents”
+- typed “The volcano eruption sent lava and ash …” into “Contents”
 - typed “volcano eruption” into “Search files by meaning”
 - chose “Rename a file” in “Tool to run”
 - typed “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder”
 - typed “Inbox/r7k2/after-r7k2.txt” into “New path in the home folder”
-- Inbox/r7k2/before-r7k2.txt, a text file about a volcano eruption ("The volcano eruption sent ash and lava high above the island, and the villagers fled as the volcano erupted through the night.")
-- the same file renamed to Inbox/r7k2/after-r7k2.txt with the Rename a file tool
+- a text file Inbox/r7k2/before-r7k2.txt in the home folder about a volcano eruption, renamed to Inbox/r7k2/after-r7k2.txt
 
-**Steps** (17)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -34,8 +33,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder, such as Docume…”">
 
-3. after: type “The volcano eruption sent ash and lava …” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “The volcano eruption sent ash and lava …” into “Contents”">
+3. after: type “The volcano eruption sent lava and ash …” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “The volcano eruption sent lava and ash …” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
@@ -43,32 +42,32 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: type “volcano eruption” into “Search files by meaning”<br>
    <img src="step-05.png" width="512" alt="step 5: after: type “volcano eruption” into “Search files by meaning”">
 
-6. after: choose “Rename a file” in “Tool to run”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: choose “Rename a file” in “Tool to run”">
+6. after: wait 5 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 5 s">
 
-7. after: type “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder”">
+7. after: choose “Rename a file” in “Tool to run”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: choose “Rename a file” in “Tool to run”">
 
-8. after: type “Inbox/r7k2/after-r7k2.txt” into “New path in the home folder”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “Inbox/r7k2/after-r7k2.txt” into “New path in the home folder”">
+8. after: type “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “Inbox/r7k2/before-r7k2.txt” into “Path in the home folder”">
 
-9. after: click “Run tool”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
+9. after: type “Inbox/r7k2/after-r7k2.txt” into “New path in the home folder”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “Inbox/r7k2/after-r7k2.txt” into “New path in the home folder”">
 
-10. after: type “” into “Search files by meaning”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “” into “Search files by meaning”">
+10. after: click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
 
 11. after: type “” into “Search files by meaning”<br>
    <img src="step-11.png" width="512" alt="step 11: after: type “” into “Search files by meaning”">
 
-12. after: click “Search files by meaning”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: click “Search files by meaning”">
+12. after: press Control+a on “Search files by meaning”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: press Control+a on “Search files by meaning”">
 
-13. after: press Control+a on “Search files by meaning”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: press Control+a on “Search files by meaning”">
+13. after: press Delete on “Search files by meaning”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: press Delete on “Search files by meaning”">
 
-14. after: press Backspace on “Search files by meaning”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: press Backspace on “Search files by meaning”">
+14. after: wait 15 s<br>
+   <img src="step-14.png" width="512" alt="step 14: after: wait 15 s">
 
 15. after: wait 15 s<br>
    <img src="step-15.png" width="512" alt="step 15: after: wait 15 s">
@@ -76,9 +75,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 16. after: wait 15 s<br>
    <img src="step-16.png" width="512" alt="step 16: after: wait 15 s">
 
-17. after: type “volcano eruption” into “Search files by meaning”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: type “volcano eruption” into “Search files by meaning”">
-
-**The screen it ended on**, after: wait 3 s
+**The screen it ended on**, after: type “volcano eruption” into “Search files by meaning”
 
 <img src="final.png" width="512" alt="a renamed file is found under its new name only: the final screen">

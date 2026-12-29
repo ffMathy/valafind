@@ -1,6 +1,6 @@
 # ChangeSettings · Open log folder opens the folder of the logs
 
-✅ **Holds.** After one click on "Open log folder", the desktop reports "Opened by the app: /home/user/valafind/.ail/desktop/1/state/data/logs". That is the "logs" folder in Valafind's data folder, the same path Settings shows after "Logs:". This desktop shows no file manager window; it reports the folder the app handed to the system to open.
+✅ **Holds.** After one click on "Open log folder", the desktop reports "Opened by the app: /home/user/valafind/.ail/desktop/1/state/data/logs". This is the "logs" folder in Valafind's data folder, and it matches the "Logs:" path shown in Settings. No file manager window was drawn on this test desktop; the proof is the desktop's record of the folder the app handed to the system to open.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

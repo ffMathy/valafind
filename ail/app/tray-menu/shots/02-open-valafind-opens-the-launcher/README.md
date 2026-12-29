@@ -1,6 +1,6 @@
 # TrayMenu · Open Valafind opens the launcher
 
-✅ **Holds.** With the launcher closed, choosing "Open Valafind" in the tray menu opened the launcher: the Valafind window is shown with its focused search field "Describe what you are looking for", the "Best matches by meaning" area, the filters and the "Up to date" status.
+✅ **Holds.** With the launcher closed, choosing "Open Valafind" in the tray menu opened the launcher: the "Window: Valafind" window is now on the desktop with its search field "Describe what you are looking for", the "Search your files by meaning" text, the filter chips and "Up to date" in the footer.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

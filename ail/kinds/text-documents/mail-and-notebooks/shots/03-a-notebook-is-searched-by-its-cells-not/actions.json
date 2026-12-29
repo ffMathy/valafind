@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "{\"cells\": [{\"cell_type\": \"markdown\", \"metadata\": {}, \"source\": [\"# Training KITE4827: a neural network that recognises cats\"]}, {\"cell_type\": \"code\", \"execution_count\": 1, \"metadata\": {}, \"source\": [\"model.fit(images, labels)\"], \"outputs\": [{\"output_type\": \"stream\", \"name\": \"stdout\", \"text\": [\"accuracy report ZORB9153\"]}]}], \"metadata\": {\"language_info\": {\"name\": \"python\"}}, \"nbformat\": 4, \"nbformat_minor\": 5}"
+  "value": "{\"cells\": [{\"cell_type\": \"markdown\", \"metadata\": {}, \"source\": [\"# Training KX7Q42: a neural network that recognises cats\"]}, {\"cell_type\": \"code\", \"execution_count\": 1, \"metadata\": {}, \"outputs\": [{\"name\": \"stdout\", \"output_type\": \"stream\", \"text\": [\"accuracy report ZP9W31\\n\"]}], \"source\": [\"model.fit(images, labels)\"]}], \"metadata\": {\"language_info\": {\"name\": \"python\"}}, \"nbformat\": 4, \"nbformat_minor\": 5}"
  },
  {
   "do": "click",
@@ -20,10 +20,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "teaching a computer to recognise cats"
- },
- {
-  "do": "wait",
-  "ms": 3000
+  "value": "teaching a computer to recognise cats",
+  "watch": 3000,
+  "every": 1000
  }
 ]

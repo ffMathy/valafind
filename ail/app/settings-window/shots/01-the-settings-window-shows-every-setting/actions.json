@@ -2,12 +2,12 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Main menu"
+  "name": "Index status and preferences"
  },
  {
-  "do": "click",
-  "role": "menuitem",
-  "name": "Preferences"
+  "do": "scroll",
+  "role": "button",
+  "name": "Pause indexing on battery power"
  },
  {
   "do": "click",

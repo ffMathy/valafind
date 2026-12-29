@@ -1,6 +1,6 @@
 # ActOnResult · Copy Path copies the full path and the launcher stays open
 
-✅ **Holds.** With lease-deposit.txt chosen, one click on "Copy Path" left the clipboard holding "/home/user/valafind/.ail/desktop/0/state/home/Documents/lease-deposit.txt", the file's full path, and the Valafind launcher is still open showing the search "deposit" and the chosen result.
+✅ **Holds.** After clicking "Copy Path" with lease.txt chosen, reading the clipboard gives "/home/user/valafind/.ail/desktop/3/state/home/Documents/lease.txt", the file's full path (~/Documents/lease.txt in the app's home folder), and the launcher window is still open showing the search "deposit", the result and its details pane.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,51 +15,37 @@ Then the clipboard holds the file's full path, and the launcher stays open
 
 **Test data**
 
-- chose “List the home folder” in “Tool to run”
-- chose “Save a text file” in “Tool to run”
-- typed “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”
-- typed “This is the lease where we negotiated t…” into “Contents”
+- typed “Documents/lease.txt” into “Path in the home folder, such as Docume…”
+- typed “The lease for the flat. We negotiated t…” into “Contents”
 - typed “deposit” into “Search files by meaning”
 - chose “Read the clipboard” in “Tool to run”
-- a text file Documents/lease-deposit.txt reading "This is the lease where we negotiated the deposit with the landlord. The deposit is two months of rent."
-- a search for "deposit" with lease-deposit.txt as the only, chosen result
+- a text file Documents/lease.txt in the home folder: "The lease for the flat. We negotiated the deposit down to two months of rent."
+- a search for "deposit" with lease.txt as the one, chosen result
 
-**Steps** (11)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: choose “List the home folder” in “Tool to run”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: choose “List the home folder” in “Tool to run”">
+2. after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”">
 
-3. after: click “Run tool”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click “Run tool”">
+3. after: type “The lease for the flat. We negotiated t…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “The lease for the flat. We negotiated t…” into “Contents”">
 
-4. after: choose “Save a text file” in “Tool to run”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: choose “Save a text file” in “Tool to run”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/lease-deposit.txt” into “Path in the home folder, such as Docume…”">
+5. after: type “deposit” into “Search files by meaning”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “deposit” into “Search files by meaning”">
 
-6. after: type “This is the lease where we negotiated t…” into “Contents”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “This is the lease where we negotiated t…” into “Contents”">
+6. after: click “Copy Path”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Copy Path”">
 
-7. after: click “Run tool”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
-
-8. after: type “deposit” into “Search files by meaning”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “deposit” into “Search files by meaning”">
-
-9. after: wait 3 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 3 s">
-
-10. after: click “Copy Path”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Copy Path”">
-
-11. after: choose “Read the clipboard” in “Tool to run”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: choose “Read the clipboard” in “Tool to run”">
+7. after: choose “Read the clipboard” in “Tool to run”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: choose “Read the clipboard” in “Tool to run”">
 
 **The screen it ended on**, after: click “Run tool”
 

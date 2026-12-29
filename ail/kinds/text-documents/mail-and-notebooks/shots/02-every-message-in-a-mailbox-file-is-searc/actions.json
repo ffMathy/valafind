@@ -12,28 +12,16 @@
   "value": "Save a text file"
  },
  {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
-  "value": "Make a document or a zip archive"
- },
- {
   "do": "fill",
   "role": "textbox",
-  "name": "Format: docx, xlsx, pptx, odt, epub, rtf, pdf, eml, mbox, ipynb or zip",
-  "value": "mbox"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder",
+  "name": "Path in the home folder, such as Documents/notes.txt",
   "value": "Documents/club-mail.mbox"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Paragraphs, separated by |",
-  "value": "We should paint the fence green this weekend.|The chess tournament QX7314 starts at noon."
+  "name": "Contents",
+  "value": "From ann@example.com Mon Mar 02 09:00:00 2026\nFrom: Ann Miller <ann@example.com>\nTo: Club <club@example.com>\nSubject: Weekend work\nDate: Mon, 02 Mar 2026 09:00:00 +0000\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\n\nWe should paint the fence green this weekend.\n\nFrom bob@example.com Tue Mar 03 10:00:00 2026\nFrom: Bob Stone <bob@example.com>\nTo: Club <club@example.com>\nSubject: Saturday plans\nDate: Tue, 03 Mar 2026 10:00:00 +0000\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\n\nThe chess tournament QX7431 starts at noon.\n"
  },
  {
   "do": "click",
@@ -61,10 +49,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "chess competition"
- },
- {
-  "do": "wait",
-  "ms": 3000
+  "value": "chess competition",
+  "watch": 4000,
+  "every": 1000
  }
 ]

@@ -31,23 +31,25 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Run tool",
-  "watch": 3000,
-  "every": 500
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 500,
+  "watch": 12000,
+  "every": 1000
  },
  {
   "do": "select",
   "role": "combobox",
   "name": "Tool to run",
-  "value": "List the home folder",
-  "watch": 2000,
-  "every": 500
+  "value": "List the home folder"
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool",
-  "watch": 3000,
+  "watch": 2000,
   "every": 500
  },
  {

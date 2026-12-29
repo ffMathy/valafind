@@ -15,28 +15,28 @@
   "do": "fill",
   "role": "textbox",
   "name": "How many, such as 200",
-  "value": "2000"
+  "value": "600"
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool",
   "watch": 3000,
-  "every": 1000
+  "every": 500
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "notes about the workshop",
+  "value": "notes",
   "watch": 3000,
-  "every": 1000
+  "every": 500
  },
  {
   "do": "click",
   "role": "button",
   "name": "Slides",
   "watch": 3000,
-  "every": 1000
+  "every": 500
  }
 ]

@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "How it starts: as normal, without the model, with the Windows (or Mac, or Linux) design, with the system language Arabic (or a code such as de-AT), and/or as on its first start",
-  "value": "without the model"
+  "value": "without the model, as on its first start"
  },
  {
   "do": "click",
@@ -21,11 +21,6 @@
   "ms": 5000
  },
  {
-  "do": "click",
-  "role": "button",
-  "name": "Tray icon"
- },
- {
   "do": "select",
   "role": "combobox",
   "name": "Tool to run",
@@ -35,7 +30,7 @@
   "do": "click",
   "role": "button",
   "name": "Run tool",
-  "watch": 14000,
+  "watch": 12000,
   "every": 1000
  }
 ]

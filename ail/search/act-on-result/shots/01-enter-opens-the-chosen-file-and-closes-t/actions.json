@@ -26,7 +26,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The lease was signed after we negotiated the deposit down to one month of rent."
+  "value": "This is the lease for the apartment on Mill Street. We negotiated the deposit down to two months of rent, to be paid before moving in."
  },
  {
   "do": "click",
@@ -37,30 +37,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/apartment-rent.txt"
+  "value": "Documents/rental-notes.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The apartment rent is due on the first of each month, and the landlord keeps the deposit until the lease ends."
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/landlord-letter.txt"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Contents",
-  "value": "Dear landlord, please return our security deposit now that the lease has ended and the keys are handed back."
+  "value": "Notes about renting a flat: the landlord wants a deposit and the rent is due on the first day of each month."
  },
  {
   "do": "click",
@@ -71,11 +54,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "lease deposit"
- },
- {
-  "do": "wait",
-  "ms": 4000
+  "value": "the lease where we negotiated the deposit"
  },
  {
   "do": "press",

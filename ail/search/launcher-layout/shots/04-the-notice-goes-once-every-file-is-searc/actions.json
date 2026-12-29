@@ -26,8 +26,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "tractor parts for the workshop",
-  "watch": 4000,
+  "value": "notes",
+  "watch": 3000,
   "every": 500
  },
  {
@@ -35,8 +35,8 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "",
-  "watch": 8000,
-  "every": 1000
+  "watch": 10000,
+  "every": 2000
  },
  {
   "do": "press",
@@ -49,15 +49,19 @@
   "key": "Backspace",
   "role": "textbox",
   "name": "Search files by meaning",
-  "watch": 8000,
-  "every": 1000
+  "watch": 10000,
+  "every": 2000
+ },
+ {
+  "do": "wait",
+  "ms": 6000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "tractor parts for the workshop",
-  "watch": 4000,
-  "every": 1000
+  "value": "notes",
+  "watch": 3000,
+  "every": 500
  }
 ]

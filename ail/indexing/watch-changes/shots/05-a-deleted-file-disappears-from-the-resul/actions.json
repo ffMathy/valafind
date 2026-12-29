@@ -3,22 +3,18 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Inbox/pb71/deleted-pb71.txt"
+  "value": "Inbox/k7p2/deleted-k7p2.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "A polar bear walks across the ice in the Arctic. The white polar bear hunts seals on the frozen sea ice and rests on a drifting ice floe."
+  "value": "A polar bear on the ice. The white polar bear walks slowly across the frozen Arctic sea ice, hunting for seals near a crack in the ice."
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool"
- },
- {
-  "do": "wait",
-  "ms": 10000
  },
  {
   "do": "fill",
@@ -27,21 +23,8 @@
   "value": "polar bear ice"
  },
  {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
-  "value": "Delete a file"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder",
-  "value": "Inbox/pb71/deleted-pb71.txt"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
+  "do": "wait",
+  "ms": 5000
  },
  {
   "do": "fill",
@@ -62,6 +45,23 @@
   "name": "Search files by meaning"
  },
  {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Delete a file"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder",
+  "value": "Inbox/k7p2/deleted-k7p2.txt"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
   "do": "wait",
   "ms": 15000
  },
@@ -81,8 +81,6 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "polar bear ice",
-  "watch": 4000,
-  "every": 1000
+  "value": "polar bear ice"
  }
 ]

@@ -14,7 +14,7 @@
   "do": "click",
   "role": "button",
   "name": "Run tool",
-  "watch": 4000,
+  "watch": 3000,
   "every": 500
  }
 ]

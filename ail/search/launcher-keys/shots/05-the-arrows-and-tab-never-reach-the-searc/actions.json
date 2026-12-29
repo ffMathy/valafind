@@ -2,8 +2,46 @@
  {
   "do": "fill",
   "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/travel-budget.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Travel budget for the summer trip: flights 400, hotels 600, food 300."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/travel-costs.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Travel costs so far: train tickets 120, hostel 240, and what is left of the travel budget is 700."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
   "name": "Search files by meaning",
   "value": "travel budget"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  },
  {
   "do": "press",
@@ -22,5 +60,22 @@
   "key": "Tab",
   "role": "textbox",
   "name": "Search files by meaning"
+ },
+ {
+  "do": "wait",
+  "ms": 1500
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "Tab"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap",
+  "watch": 2000,
+  "every": 500
  }
 ]

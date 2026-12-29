@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "This is the lease for the flat on Mill Street. The landlord and the tenant negotiated the deposit down to one month of rent."
+  "value": "Lease agreement for the apartment. The landlord and the tenant negotiated the deposit down to two months of rent."
  },
  {
   "do": "click",
@@ -26,8 +26,8 @@
   "do": "click",
   "role": "button",
   "name": "Open",
-  "watch": 4000,
-  "every": 500
+  "watch": 5000,
+  "every": 1000
  },
  {
   "do": "fill",
@@ -38,21 +38,19 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Tap",
-  "watch": 2000,
-  "every": 500
+  "name": "Tap"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "rent deposit"
+  "value": "deposit"
  },
  {
   "do": "click",
   "role": "button",
   "name": "Show in Files",
-  "watch": 8000,
+  "watch": 7000,
   "every": 1000
  }
 ]

@@ -1,6 +1,6 @@
 # ActOnResult · Ctrl+Enter shows the file in the file manager
 
-✅ **Holds.** With lease.txt chosen, one Ctrl+Enter closed the launcher (only the panel's tray icon is left on the desktop), and the desktop reports "Opened by the app: /home/user/valafind/.ail/desktop/1/state/home/Documents", which is the folder of the chosen file; no file manager window answered, so the file's folder was opened, as the scenario says.
+✅ **Holds.** With lease.txt (in ~/Documents) chosen, Ctrl+Enter closed the launcher: its window is gone from the screen and the tree. No file manager answered on this desktop, and the file's folder was opened: the page reads "Opened by the app: /home/user/valafind/.ail/desktop/2/state/home/Documents", the folder and not the file.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,11 +21,10 @@ And the launcher closes
 - typed “Documents/lease.txt” into “Path in the home folder, such as Docume…”
 - typed “This is the lease where we negotiated t…” into “Contents”
 - typed “deposit” into “Search files by meaning”
-- typed “ctrl+Return” into “Keys to hold, such as ctrl+v”
-- Documents/lease.txt in the home folder: "This is the lease where we negotiated the deposit with the landlord. The deposit is two months of rent."
-- a search for "deposit" with lease.txt as the chosen result
+- a text file ~/Documents/lease.txt: "This is the lease where we negotiated the deposit with the landlord. The deposit is two months of rent."
+- a search for "deposit" with lease.txt as the one, chosen result
 
-**Steps** (19)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -53,39 +52,30 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: type “deposit” into “Search files by meaning”<br>
    <img src="step-08.png" width="512" alt="step 8: after: type “deposit” into “Search files by meaning”">
 
-9. after: wait 3 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 3 s">
+9. 👁 watched, 1 s after press Control+Enter on “Search files by meaning”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1 s after press Control+Enter on “Search files by meaning”">
 
-10. after: type “ctrl+Return” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “ctrl+Return” into “Keys to hold, such as ctrl+v”">
+10. 👁 watched, 2 s after press Control+Enter on “Search files by meaning”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2 s after press Control+Enter on “Search files by meaning”">
 
-11. 👁 watched, 1 s after click “Tap”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1 s after click “Tap”">
+11. 👁 watched, 3.1 s after press Control+Enter on “Search files by meaning”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3.1 s after press Control+Enter on “Search files by meaning”">
 
-12. 👁 watched, 2 s after click “Tap”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2 s after click “Tap”">
+12. 👁 watched, 4 s after press Control+Enter on “Search files by meaning”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 4 s after press Control+Enter on “Search files by meaning”">
 
-13. 👁 watched, 3 s after click “Tap”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 3 s after click “Tap”">
+13. 👁 watched, 5.1 s after press Control+Enter on “Search files by meaning”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 5.1 s after press Control+Enter on “Search files by meaning”">
 
-14. 👁 watched, 4 s after click “Tap”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 4 s after click “Tap”">
+14. 👁 watched, 6 s after press Control+Enter on “Search files by meaning”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 6 s after press Control+Enter on “Search files by meaning”">
 
-15. 👁 watched, 5 s after click “Tap”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 5 s after click “Tap”">
+15. 👁 watched, 7 s after press Control+Enter on “Search files by meaning”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 7 s after press Control+Enter on “Search files by meaning”">
 
-16. 👁 watched, 6 s after click “Tap”<br>
-   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 6 s after click “Tap”">
+16. 👁 watched, 8 s after press Control+Enter on “Search files by meaning”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 8 s after press Control+Enter on “Search files by meaning”">
 
-17. 👁 watched, 7 s after click “Tap”<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 7 s after click “Tap”">
-
-18. 👁 watched, 8 s after click “Tap”<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 8 s after click “Tap”">
-
-19. 👁 watched, 9 s after click “Tap”<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 9 s after click “Tap”">
-
-**The screen it ended on**, after: click “Tap”
+**The screen it ended on**, after: press Control+Enter on “Search files by meaning”
 
 <img src="final.png" width="512" alt="Ctrl+Enter shows the file in the file manager: the final screen">

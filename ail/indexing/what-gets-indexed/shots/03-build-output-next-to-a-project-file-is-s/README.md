@@ -1,6 +1,6 @@
 # WhatGetsIndexed · build output next to a project file is skipped, a folder of the same name elsewhere is not
 
-✅ **Holds.** Searching for "blueberry pancakes recipe" lists "notes-k7q2.txt" under "~/Notes-k7q2/dist" and, of the Web-k7q2 folder, only "package.json"; the launcher says "2 results" and the footer "Up to date", and "built-k7q2.txt" is not listed although it was saved earlier with the same recipe.
+✅ **Holds.** Searching for "blueberry pancakes recipe" shows "2 results": "notes-k7q2.txt" under "~/Notes-k7q2/dist" and "package.json" under "~/Web-k7q2". "built-k7q2.txt", saved earlier with the same recipe in "Web-k7q2/dist", is not listed, and the footer reads "Up to date".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,11 +22,11 @@ Then "built-<id>.txt" is not listed
 - typed “a recipe for blueberry pancakes” into “Contents”
 - typed “Notes-k7q2/dist/notes-k7q2.txt” into “Path in the home folder, such as Docume…”
 - typed “blueberry pancakes recipe” into “Search files by meaning”
-- ~/Web-k7q2/package.json, a project file with name and version
+- ~/Web-k7q2/package.json, a project file with a name and version
 - ~/Web-k7q2/dist/built-k7q2.txt saying "a recipe for blueberry pancakes"
 - ~/Notes-k7q2/dist/notes-k7q2.txt saying "a recipe for blueberry pancakes", in a folder without a project file
 
-**Steps** (10)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -57,9 +57,21 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: click “Run tool”<br>
    <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
 
-10. after: type “blueberry pancakes recipe” into “Search files by meaning”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “blueberry pancakes recipe” into “Search files by meaning”">
+10. 👁 watched, 1 s after type “blueberry pancakes recipe” into “Search files by meaning”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1 s after type “blueberry pancakes recipe” into “Search files by meaning”">
 
-**The screen it ended on**, after: wait 5 s
+11. 👁 watched, 2 s after type “blueberry pancakes recipe” into “Search files by meaning”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 2 s after type “blueberry pancakes recipe” into “Search files by meaning”">
+
+12. 👁 watched, 3 s after type “blueberry pancakes recipe” into “Search files by meaning”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 3 s after type “blueberry pancakes recipe” into “Search files by meaning”">
+
+13. 👁 watched, 4 s after type “blueberry pancakes recipe” into “Search files by meaning”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 4 s after type “blueberry pancakes recipe” into “Search files by meaning”">
+
+14. 👁 watched, 5.1 s after type “blueberry pancakes recipe” into “Search files by meaning”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 5.1 s after type “blueberry pancakes recipe” into “Search files by meaning”">
+
+**The screen it ended on**, after: type “blueberry pancakes recipe” into “Search files by meaning”
 
 <img src="final.png" width="512" alt="build output next to a project file is skipped, a folder of the same name elsewhere is not: the final screen">

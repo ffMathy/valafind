@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The volcano eruption sent ash and lava high above the island, and the villagers fled as the volcano erupted through the night."
+  "value": "The volcano eruption sent lava and ash high above the island, and the villagers fled from the erupting volcano."
  },
  {
   "do": "click",
@@ -21,6 +21,10 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "volcano eruption"
+ },
+ {
+  "do": "wait",
+  "ms": 5000
  },
  {
   "do": "select",
@@ -52,17 +56,6 @@
   "value": ""
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Search files by meaning",
-  "value": ""
- },
- {
-  "do": "click",
-  "role": "textbox",
-  "name": "Search files by meaning"
- },
- {
   "do": "press",
   "key": "Control+a",
   "role": "textbox",
@@ -70,7 +63,7 @@
  },
  {
   "do": "press",
-  "key": "Backspace",
+  "key": "Delete",
   "role": "textbox",
   "name": "Search files by meaning"
  },
@@ -95,9 +88,5 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "volcano eruption"
- },
- {
-  "do": "wait",
-  "ms": 3000
  }
 ]

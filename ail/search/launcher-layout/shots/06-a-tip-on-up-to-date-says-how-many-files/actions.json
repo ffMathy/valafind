@@ -15,7 +15,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Meeting notes about the garden party and the guest list."
+  "value": "Meeting notes about the garden project and the spring planting plan."
  },
  {
   "do": "click",
@@ -32,7 +32,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Lease agreement for the apartment, with the deposit we negotiated and the monthly rent."
+  "value": "The lease agreement for the flat, where we negotiated the deposit with the landlord."
  },
  {
   "do": "click",
@@ -49,7 +49,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "def greet(name): print('Hello, ' + name)"
+  "value": "def hello(name): print('Hello, ' + name)"
  },
  {
   "do": "click",
@@ -57,7 +57,15 @@
   "name": "Run tool"
  },
  {
-  "do": "wait",
-  "ms": 5000
+  "do": "hover",
+  "text": "Best matches by meaning",
+  "watch": 5000,
+  "every": 1000
+ },
+ {
+  "do": "hover",
+  "text": "Up to date",
+  "watch": 3000,
+  "every": 500
  }
 ]

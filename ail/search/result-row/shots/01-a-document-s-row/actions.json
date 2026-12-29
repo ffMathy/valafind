@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The lease for the apartment was signed after we negotiated the deposit down from three months of rent to two months, and the landlord agreed to return the deposit within fourteen days after the tenant moves out, provided that the apartment is left clean and in the same condition as when the tenant moved in."
+  "value": "Lease agreement for the apartment on Elm Street. The landlord and the tenant negotiated the deposit and agreed that it is three months of rent, paid before the tenant moves in. The deposit is returned within one month after the tenant moves out, less the cost of any repairs. The rent is due on the first day of every month and includes water and heating."
  },
  {
   "do": "click",
@@ -47,6 +47,6 @@
  },
  {
   "do": "wait",
-  "ms": 4000
+  "ms": 3000
  }
 ]

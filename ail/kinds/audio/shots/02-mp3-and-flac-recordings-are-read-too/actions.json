@@ -26,7 +26,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Music/a.wav (.wav, .mp3, .flac or .ogg)",
-  "value": "Music/rec-0528.flac"
+  "value": "Music/rec-0522.flac"
  },
  {
   "do": "click",
@@ -37,7 +37,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Music/a.wav (.wav, .mp3, .flac or .ogg)",
-  "value": "Music/rec-0639.wav"
+  "value": "Music/rec-0388.wav"
  },
  {
   "do": "fill",
@@ -51,27 +51,34 @@
   "name": "Run tool"
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Search files by meaning",
-  "value": "a weather forecast"
- },
- {
   "do": "wait",
   "ms": 10000
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Search files by meaning",
-  "value": "a steady tone"
+  "do": "click",
+  "role": "button",
+  "name": "Index status and preferences"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Cancel"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
+ },
+ {
+  "do": "wait",
+  "ms": 1500
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "a weather forecast",
-  "watch": 3000,
+  "watch": 4000,
   "every": 1000
  }
 ]

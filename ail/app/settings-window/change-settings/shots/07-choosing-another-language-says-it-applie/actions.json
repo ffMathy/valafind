@@ -2,21 +2,7 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Main menu"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Index status and preferences",
-  "watch": 2000,
-  "every": 500
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Index status and preferences",
-  "watch": 3000,
-  "every": 1000
+  "name": "Index status and preferences"
  },
  {
   "do": "click",
@@ -26,15 +12,11 @@
  {
   "do": "click",
   "role": "combobox",
-  "name": "Language",
-  "watch": 1500,
-  "every": 500
+  "name": "Language"
  },
  {
   "do": "click",
   "role": "listitem",
-  "name": "Deutsch",
-  "watch": 1500,
-  "every": 500
+  "name": "Deutsch"
  }
 ]

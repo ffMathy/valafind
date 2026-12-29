@@ -1,6 +1,6 @@
 # ChangeSettings · the Check for updates button opens the releases page when this copy cannot update itself
 
-✅ **Holds.** This copy cannot update itself: the settings say "Updates are turned off (VALAFIND_NO_UPDATE)". After one click on "Check for updates", the desktop reports "Opened by the app: https://github.com/ffMathy/valafind/releases", the project's releases page on GitHub.
+✅ **Holds.** This copy cannot update itself (Settings says "Updates are turned off (VALAFIND_NO_UPDATE)"). After one click on "Check for updates", the desktop shows "Opened by the app: https://github.com/ffMathy/valafind/releases", the project's releases page on GitHub.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

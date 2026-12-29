@@ -13,21 +13,10 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Tap",
-  "watch": 2000,
-  "every": 500
+  "name": "Tap"
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Keys to hold, such as ctrl+v",
-  "value": "h"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tap",
-  "watch": 1500,
-  "every": 500
+  "do": "press",
+  "key": "h"
  }
 ]

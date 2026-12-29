@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/IMG_4821.png"
+  "value": "Pictures/img-4071.png"
  },
  {
   "do": "fill",
@@ -26,7 +26,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/IMG_7359.png"
+  "value": "Pictures/img-4072.png"
  },
  {
   "do": "fill",
@@ -52,7 +52,7 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "a sign that says banana",
-  "watch": 4000,
+  "watch": 3000,
   "every": 1000
  }
 ]

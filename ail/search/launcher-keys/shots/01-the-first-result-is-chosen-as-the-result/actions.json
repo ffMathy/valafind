@@ -1,5 +1,22 @@
 [
  {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "List the home folder"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
@@ -9,7 +26,24 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Travel budget for the summer trip: flights 420 euros, hotel 610 euros, food and train tickets 300 euros."
+  "value": "Travel budget for the summer trip: flights 400 euros, hotel 600 euros, food 250 euros and trains 120 euros."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/hotel-booking.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Hotel booking confirmation: two nights in a double room in Lisbon, breakfast included, check-in after 3 pm."
  },
  {
   "do": "click",
@@ -21,7 +55,7 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "travel budget",
-  "watch": 4000,
-  "every": 1000
+  "watch": 3000,
+  "every": 500
  }
 ]
