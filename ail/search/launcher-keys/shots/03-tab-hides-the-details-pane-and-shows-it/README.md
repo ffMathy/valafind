@@ -1,6 +1,6 @@
 # LauncherKeys · Tab hides the details pane and shows it again
 
-✅ **Holds.** After the first Tab the details pane was gone, the rows filled the width and their excerpts showed in full (the screen saved before the second Tab). After the second Tab the details pane is back, showing "meeting-notes.txt", the chosen and highlighted first row, and the row excerpts are cut short again with "the r…".
+✅ **Holds.** With results and the details pane shown, the first Tab removed the pane: the rows filled the width (right edge from about x=602 to x=890) and their excerpts grew longer (tractor-manual.txt from "explains h…" to about "worn fan belt", tractor-notes.txt from "engine oil chang…" to about "ploughing seas"). The second Tab brought the pane back, showing the chosen result, tractor-manual.txt (~/Documents, Match 0.78), which is still highlighted in the list.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,85 +17,63 @@ Then the pane is back, showing the chosen result
 
 **Test data**
 
-- typed “notes” into “Search files by meaning”
-- typed “Documents/meeting-notes.txt” into “Path in the home folder, such as Docume…”
-- typed “Meeting notes from the Monday planning …” into “Contents”
-- typed “Documents/lecture-notes.txt” into “Path in the home folder, such as Docume…”
-- typed “meeting notes” into “Search files by meaning”
-- chose “Install the model while Valafind runs” in “Tool to run”
-- chose “Restart Valafind (also without the mode…” in “Tool to run”
-- ~/Documents/meeting-notes.txt and ~/Documents/lecture-notes.txt, each containing "Meeting notes from the Monday planning session: we agreed on the travel budget, the release dates and who takes the notes next week."
-- the model installed and Valafind restarted so the files were indexed
+- chose “List the home folder” in “Tool to run”
+- chose “Save a long text file” in “Tool to run”
+- typed “Documents/tractor-notes.txt” into “Path in the home folder, such as Docume…”
+- typed “1500” into “Characters of filler before the ending,…”
+- typed “The tractor needs its engine oil change…” into “The ending, a sentence”
+- typed “Documents/tractor-manual.txt” into “Path in the home folder, such as Docume…”
+- typed “The tractor manual explains how to chan…” into “The ending, a sentence”
+- typed “tractor engine oil” into “Search files by meaning”
+- ~/Documents/tractor-notes.txt: 1500 characters of filler, then a sentence about the tractor's engine oil change and hydraulic hoses
+- ~/Documents/tractor-manual.txt: 1500 characters of filler, then a sentence about how to change the tractor's engine oil
+- the search "tractor engine oil", which gave 2 results with tractor-manual.txt chosen
 
-**Steps** (22)
+**Steps** (14)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Documents/meeting-notes.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/meeting-notes.txt” into “Path in the home folder, such as Docume…”">
+2. after: choose “List the home folder” in “Tool to run”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: choose “List the home folder” in “Tool to run”">
 
-3. after: type “Meeting notes from the Monday planning …” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Meeting notes from the Monday planning …” into “Contents”">
+3. after: click “Run tool”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: click “Run tool”">
 
-4. after: click “Run tool”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
+4. after: choose “Save a long text file” in “Tool to run”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: choose “Save a long text file” in “Tool to run”">
 
-5. after: type “Documents/lecture-notes.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/lecture-notes.txt” into “Path in the home folder, such as Docume…”">
+5. after: type “Documents/tractor-notes.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/tractor-notes.txt” into “Path in the home folder, such as Docume…”">
 
-6. after: click “Run tool”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
+6. after: type “1500” into “Characters of filler before the ending,…”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “1500” into “Characters of filler before the ending,…”">
 
-7. after: wait 5 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 5 s">
+7. after: type “The tractor needs its engine oil change…” into “The ending, a sentence”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “The tractor needs its engine oil change…” into “The ending, a sentence”">
 
-8. after: wait 10 s<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 10 s">
+8. after: click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. after: wait 15 s<br>
-   <img src="step-09.png" width="512" alt="step 9: after: wait 15 s">
+9. after: type “Documents/tractor-manual.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “Documents/tractor-manual.txt” into “Path in the home folder, such as Docume…”">
 
-10. after: type “meeting notes” into “Search files by meaning”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “meeting notes” into “Search files by meaning”">
+10. after: type “The tractor manual explains how to chan…” into “The ending, a sentence”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “The tractor manual explains how to chan…” into “The ending, a sentence”">
 
-11. after: wait 15 s, not the 30 s asked for: a wait is at most 15 s, so a longer one takes several<br>
-   <img src="step-11.png" width="512" alt="step 11: after: wait 15 s, not the 30 s asked for: a wait is at most 15 s, so a longer one takes several">
+11. after: click “Run tool”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
 
-12. after: wait 15 s<br>
-   <img src="step-12.png" width="512" alt="step 12: after: wait 15 s">
+12. after: type “tractor engine oil” into “Search files by meaning”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: type “tractor engine oil” into “Search files by meaning”">
 
-13. after: choose “Install the model while Valafind runs” in “Tool to run”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: choose “Install the model while Valafind runs” in “Tool to run”">
+13. after: wait 5 s<br>
+   <img src="step-13.png" width="512" alt="step 13: after: wait 5 s">
 
-14. after: click “Run tool”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click “Run tool”">
-
-15. after: wait 15 s<br>
-   <img src="step-15.png" width="512" alt="step 15: after: wait 15 s">
-
-16. after: choose “Restart Valafind (also without the mode…” in “Tool to run”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: choose “Restart Valafind (also without the mode…” in “Tool to run”">
-
-17. after: click “Run tool”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click “Run tool”">
-
-18. after: wait 8 s<br>
-   <img src="step-18.png" width="512" alt="step 18: after: wait 8 s">
-
-19. after: click “Tray icon”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click “Tray icon”">
-
-20. after: type “meeting notes” into “Search files by meaning”<br>
-   <img src="step-20.png" width="512" alt="step 20: after: type “meeting notes” into “Search files by meaning”">
-
-21. after: wait 5 s<br>
-   <img src="step-21.png" width="512" alt="step 21: after: wait 5 s">
-
-22. after: press Tab on “Search files by meaning”<br>
-   <img src="step-22.png" width="512" alt="step 22: after: press Tab on “Search files by meaning”">
+14. after: press Tab on “Search files by meaning”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: press Tab on “Search files by meaning”">
 
 **The screen it ended on**, after: press Tab on “Search files by meaning”
 

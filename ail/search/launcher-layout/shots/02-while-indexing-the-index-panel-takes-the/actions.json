@@ -15,13 +15,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "How many, such as 200",
-  "value": "300"
+  "value": "200"
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool",
-  "watch": 6000,
+  "watch": 10000,
   "every": 1000
  }
 ]

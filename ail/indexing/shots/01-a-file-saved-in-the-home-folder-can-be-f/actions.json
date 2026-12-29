@@ -1,0 +1,40 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Recipes/pancakes.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Pancakes: mix flour, eggs and milk, then fry them in butter and serve with maple syrup."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "code/app/node_modules/pancakes.txt"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 12000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "breakfast with syrup"
+ }
+]

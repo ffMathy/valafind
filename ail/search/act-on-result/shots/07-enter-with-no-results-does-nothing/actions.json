@@ -3,14 +3,18 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "zqxjvw kplmrt"
+  "value": "zebra quantum lighthouse"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  },
  {
   "do": "press",
   "key": "Enter",
   "role": "textbox",
   "name": "Search files by meaning",
-  "watch": 3000,
+  "watch": 4000,
   "every": 1000
  }
 ]

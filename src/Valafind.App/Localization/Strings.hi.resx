@@ -519,6 +519,9 @@
   <data name="SettingsRootsHint" xml:space="preserve">
     <value>केवल यहाँ सूचीबद्ध फ़ोल्डर अनुक्रमित होते हैं — डिफ़ॉल्ट रूप से आपका होम फ़ोल्डर। अन्य ड्राइव, बाहरी डिस्क या नेटवर्क फ़ोल्डर “फ़ोल्डर जोड़ें…” से जोड़ें।</value>
   </data>
+  <data name="SettingsRootsHintWindows" xml:space="preserve">
+    <value>केवल यहाँ सूचीबद्ध फ़ोल्डर अनुक्रमित होते हैं — डिफ़ॉल्ट रूप से वे स्थान जिन्हें Windows अनुक्रमित करता है। अन्य ड्राइव, बाहरी डिस्क या नेटवर्क फ़ोल्डर “फ़ोल्डर जोड़ें…” से जोड़ें।</value>
+  </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>लॉग इन करने पर Valafind शुरू करें</value>
   </data>

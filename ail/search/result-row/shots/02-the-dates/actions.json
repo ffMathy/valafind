@@ -1,15 +1,32 @@
 [
  {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "List the home folder"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/datetest/morning_bakery.txt"
+  "value": "Documents/tractor_today.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The morning bakery opens at six and sells sourdough loaves and cinnamon buns."
+  "value": "Tractor repair notes: how to replace the hydraulic pump and change the engine oil on the old tractor."
  },
  {
   "do": "click",
@@ -20,13 +37,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/datetest/garden_shed.txt"
+  "value": "Documents/tractor_yesterday.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The garden shed holds the lawn mower, two rakes and a box of seed packets."
+  "value": "Tractor repair notes: how to fix the clutch and replace the brake pads on the old tractor."
  },
  {
   "do": "click",
@@ -37,13 +54,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/datetest/old_tractor.txt"
+  "value": "Documents/tractor_2020.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The old tractor in the barn needs a new clutch and fresh oil before spring ploughing."
+  "value": "Tractor repair notes: how to change the engine oil and repair the hydraulic pump on the old tractor."
  },
  {
   "do": "click",
@@ -60,7 +77,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder",
-  "value": "Documents/datetest/morning_bakery.txt"
+  "value": "Documents/tractor_today.txt"
  },
  {
   "do": "fill",
@@ -77,7 +94,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder",
-  "value": "Documents/datetest/garden_shed.txt"
+  "value": "Documents/tractor_yesterday.txt"
  },
  {
   "do": "fill",
@@ -94,7 +111,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder",
-  "value": "Documents/datetest/old_tractor.txt"
+  "value": "Documents/tractor_2020.txt"
  },
  {
   "do": "fill",
@@ -108,13 +125,13 @@
   "name": "Run tool"
  },
  {
+  "do": "wait",
+  "ms": 2000
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "bakery garden shed old tractor"
- },
- {
-  "do": "wait",
-  "ms": 2000
+  "value": "tractor repair"
  }
 ]

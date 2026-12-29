@@ -1,6 +1,6 @@
 # ResultRow · a document's row
 
-✅ **Holds.** The result row shows a document icon, "scan_0042.txt" in bold, "~/Documents/Bolig · Today 20:30" under it, and the excerpt "Scanned lease agreement for the apartment in Bolig: the tenant and the landlord negoti…" cut with "…" at the row's end. At the right it shows "0.75" in bold, above a blue bar filled about 75 %, which matches the match.
+✅ **Holds.** The row shows a document icon, "scan_0042.txt" in bold, "~/Documents/Bolig · Today 20:30" under it, and under that the start of the excerpt on one line, "Lease agreement for the apartment on Elm Street. The landlord and the tenant negotiate…", cut with "…" at the end of the text column. At the right, "0.82" is in bold above a bar filled to about 82 %. The scenario allows the match to differ from 0.77.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,13 +18,13 @@ And at the right its match with two decimals in bold, above a bar filled as far 
 **Test data**
 
 - typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”
-- typed “Scanned lease agreement for the apartme…” into “Contents”
+- typed “Lease agreement for the apartment on El…” into “Contents”
 - chose “Change a file's date” in “Tool to run”
 - typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder”
 - typed “today 20:30” into “Date and time, such as 2020-03-03 10:00…”
-- typed “lease agreement for the apartment” into “Search files by meaning”
-- a text file ~/Documents/Bolig/scan_0042.txt about a lease agreement for an apartment, its date set to today 20:30
-- a search for "lease agreement for the apartment"
+- typed “the lease where we negotiated the depos…” into “Search files by meaning”
+- a text file ~/Documents/Bolig/scan_0042.txt with a lease agreement for an apartment on Elm Street, its changed date set to today 20:30
+- a search for "the lease where we negotiated the deposit", which gave scan_0042.txt as its one result, with a match of 0.82
 
 **Steps** (9)
 
@@ -36,8 +36,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”">
 
-3. after: type “Scanned lease agreement for the apartme…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Scanned lease agreement for the apartme…” into “Contents”">
+3. after: type “Lease agreement for the apartment on El…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Lease agreement for the apartment on El…” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
@@ -54,9 +54,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click “Run tool”<br>
    <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. after: type “lease agreement for the apartment” into “Search files by meaning”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “lease agreement for the apartment” into “Search files by meaning”">
+9. after: type “the lease where we negotiated the depos…” into “Search files by meaning”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “the lease where we negotiated the depos…” into “Search files by meaning”">
 
-**The screen it ended on**, after: wait 2.5 s
+**The screen it ended on**, after: wait 3 s
 
 <img src="final.png" width="512" alt="a document's row: the final screen">

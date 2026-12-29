@@ -61,6 +61,20 @@ jobs:
             --filter-class "Valafind.Core.Tests.Indexing.CloudFileIndexingTests" | tee cloud-files.log
           grep -Eq "skipped: 0" cloud-files.log
 
+      # Windows Server ships with Windows Search off, so the test that reads its locations accepts no answer there. Turn
+      # the service on and read them for real.
+      - name: Windows' own indexing locations (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        env:
+          VALAFIND_TEST_WINDOWS_SEARCH: "1"
+        run: |
+          if (-not (Get-Service WSearch -ErrorAction SilentlyContinue)) { Install-WindowsFeature Search-Service }
+          Set-Service WSearch -StartupType Manual
+          Start-Service WSearch
+          dotnet test --project tests/Valafind.Core.Tests --configuration Release --no-build -- `
+            --filter-class "Valafind.Core.Tests.Platform.WindowsSearchScopeTests" --output Detailed --show-live-output on
+
   model-parity:
     # Downloads EmbeddingGemma 2 once and checks tokenizer + text/picture/audio/video embedding parity against the
     # committed reference, plus end-to-end search.

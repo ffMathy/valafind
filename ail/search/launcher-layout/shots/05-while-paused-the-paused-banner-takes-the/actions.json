@@ -9,18 +9,20 @@
   "do": "fill",
   "role": "textbox",
   "name": "Folder in the home folder, such as Notes",
-  "value": "Bulk"
+  "value": "Notes"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "How many, such as 200",
-  "value": "300"
+  "value": "2000"
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Run tool"
+  "name": "Run tool",
+  "watch": 5000,
+  "every": 1000
  },
  {
   "do": "click",
@@ -36,6 +38,10 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "notes about tractor parts"
+  "value": "tractor"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  }
 ]

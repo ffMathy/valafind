@@ -1,5 +1,28 @@
 [
  {
+  "do": "click",
+  "role": "button",
+  "name": "Main menu"
+ },
+ {
+  "do": "click",
+  "text": "Preferences"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Index status and preferences"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Cancel"
+ },
+ {
   "do": "select",
   "role": "combobox",
   "name": "Tool to run",
@@ -9,7 +32,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Folder in the home folder, such as Notes",
-  "value": "PaceNotes"
+  "value": "PacingNotes"
  },
  {
   "do": "fill",
@@ -25,32 +48,20 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Index status and preferences"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Cancel"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Keys to hold, such as ctrl+v",
-  "value": "ctrl+alt+space"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tap"
+  "name": "Tray icon"
  },
  {
   "do": "hover",
   "role": "progressbar",
-  "name": "CPU"
+  "name": "CPU",
+  "watch": 2000,
+  "every": 500
  },
  {
   "do": "hover",
   "role": "progressbar",
-  "name": "Disk"
+  "name": "Disk",
+  "watch": 3000,
+  "every": 500
  }
 ]

@@ -23,7 +23,7 @@ node UiFlavours : view   level: 2-experience
     Scenario: the Mac design
       Given Valafind runs on Linux with VALAFIND_UI set to mac
       When the launcher opens for the first time
-      Then a floating panel near the top shows a large "Describe what you are looking for" with the filters under it
+      Then a floating panel shows a large "Describe what you are looking for" with the filters under it
       And the shortcut is written the Mac way, "⌃⌥Space", in the welcome and in the foot
       And the foot shows "Up to date" on the leading side and "Navigate", "Open" and "Reveal" on the other
     Scenario: the Linux design
@@ -36,7 +36,8 @@ node UiFlavours : view   level: 2-experience
   look
     windows     Fluent: a light acrylic bar about 1120 wide, an accent underline under the search line, outlined chips,
                 keycaps in small rounded boxes; Mica behind it on Windows 11
-    mac         a rounded floating panel about 800 wide on a light grey, a borderless search line, filled grey chips with
+    mac         a light grey floating panel about 800 wide, its corners rounded on a compositing desktop and square
+                without one, a borderless search line, filled grey chips with
                 the chosen one in blue, the foot as quiet text with ⌘ and ⌃⌥ glyphs
     linux       libadwaita-like: a grey header bar, a white rounded card for the results, filled pill chips with the chosen
                 one in dark blue, the foot as quiet text

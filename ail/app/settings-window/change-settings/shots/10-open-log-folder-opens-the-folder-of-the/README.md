@@ -1,6 +1,6 @@
 # ChangeSettings · Open log folder opens the folder of the logs
 
-✅ **Holds.** After clicking "Open log folder", the desktop's status line reads "Opened by the app: /home/user/valafind/.ail/desktop/1/state/data/logs". So the app asked the system to open the "logs" folder in Valafind's data folder, the same path the settings show after "Logs:". No file manager window appears on this test desktop; the status line records what the app handed over to be opened.
+✅ **Holds.** After one click on "Open log folder", the desktop reports "Opened by the app: /home/user/valafind/.ail/desktop/1/state/data/logs". This is the "logs" folder in Valafind's data folder, and it matches the "Logs:" path shown in Settings. No file manager window was drawn on this test desktop; the proof is the desktop's record of the folder the app handed to the system to open.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then the file manager opens the "logs" folder in Valafind's data folder
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (7)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -38,8 +38,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. 👁 watched, 3 s after click “Open log folder”<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 3 s after click “Open log folder”">
 
-7. 👁 watched, 4.1 s after click “Open log folder”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 4.1 s after click “Open log folder”">
+7. 👁 watched, 4 s after click “Open log folder”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 4 s after click “Open log folder”">
+
+8. 👁 watched, 5 s after click “Open log folder”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 5 s after click “Open log folder”">
 
 **The screen it ended on**, after: click “Open log folder”
 

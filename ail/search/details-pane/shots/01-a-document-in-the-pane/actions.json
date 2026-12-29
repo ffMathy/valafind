@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Lease agreement for the flat on Nørrebrogade. The landlord and tenant negotiated the deposit down to three months of rent. Heating and water are paid monthly in advance. Notice period is three months. Signed copy scanned for the housing records."
+  "value": "Lease agreement for the apartment on Elm Street. The tenant and the landlord negotiated the deposit down to two months of rent. The deposit is returned within 30 days after the tenant moves out. Rent is due on the first day of each month. Pets are allowed by agreement."
  },
  {
   "do": "click",
@@ -40,10 +40,14 @@
   "name": "Run tool"
  },
  {
+  "do": "wait",
+  "ms": 3000
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "the lease where we negotiated the deposit"
+  "value": "lease where we negotiated the deposit"
  },
  {
   "do": "wait",

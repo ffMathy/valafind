@@ -3,12 +3,6 @@
   "do": "select",
   "role": "combobox",
   "name": "Tool to run",
-  "value": "Run Valafind from a terminal"
- },
- {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
   "value": "Restart Valafind (also without the model, or as on its first start with an empty data folder)"
  },
  {
@@ -21,6 +15,10 @@
   "do": "click",
   "role": "button",
   "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 5000
  },
  {
   "do": "click",

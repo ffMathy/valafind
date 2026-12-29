@@ -519,6 +519,9 @@
   <data name="SettingsRootsHint" xml:space="preserve">
     <value>صرف یہاں درج فولڈرز انڈیکس ہوتے ہیں — بطور ڈیفالٹ آپ کا ہوم فولڈر۔ دیگر ڈرائیوز، بیرونی ڈسکیں یا نیٹ ورک فولڈرز ”فولڈر شامل کریں…“ کے ذریعے شامل کریں۔</value>
   </data>
+  <data name="SettingsRootsHintWindows" xml:space="preserve">
+    <value>صرف یہاں درج فولڈرز انڈیکس ہوتے ہیں — بطور ڈیفالٹ وہ مقامات جنہیں Windows انڈیکس کرتا ہے۔ دیگر ڈرائیوز، بیرونی ڈسکیں یا نیٹ ورک فولڈرز ”فولڈر شامل کریں…“ کے ذریعے شامل کریں۔</value>
+  </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>لاگ ان پر Valafind شروع کریں</value>
   </data>

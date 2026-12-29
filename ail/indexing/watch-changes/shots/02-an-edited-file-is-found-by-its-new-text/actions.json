@@ -3,7 +3,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Inbox/k7q2/edited-k7q2.txt"
+  "value": "Inbox/k7m2/edited-k7m2.txt"
  },
  {
   "do": "fill",
@@ -21,6 +21,10 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "chess tournament"
+ },
+ {
+  "do": "wait",
+  "ms": 5000
  },
  {
   "do": "fill",
@@ -41,6 +45,12 @@
  },
  {
   "do": "press",
+  "key": "Backspace",
+  "role": "textbox",
+  "name": "Search files by meaning"
+ },
+ {
+  "do": "press",
   "key": "Control+a",
   "role": "textbox",
   "name": "Search files by meaning"
@@ -53,7 +63,7 @@
  },
  {
   "do": "wait",
-  "ms": 60000
+  "ms": 15000
  },
  {
   "do": "wait",
@@ -72,5 +82,9 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "mushroom risotto"
+ },
+ {
+  "do": "wait",
+  "ms": 4000
  }
 ]

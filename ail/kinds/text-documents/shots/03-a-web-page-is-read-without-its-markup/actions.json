@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/zx81q.html"
+  "value": "Documents/pg-4817.html"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "<html><head><style>body { color: crimson; }</style><script>var trackingPixel = new Image(); trackingPixel.src = 'x.gif';</script></head><body><!-- comment --><h1>Aquarium visit AQ4729</h1><p>The jellyfish tank glows blue in the dark.</p></body></html>"
+  "value": "<!DOCTYPE html><html><head><style>h1 { color: crimson; }</style><script>var trackingPixel = 1;</script></head><body><h1>Aquarium visit QX7342</h1><p>The jellyfish tank glows blue in the dark.</p></body></html>"
  },
  {
   "do": "click",
@@ -18,7 +18,7 @@
  },
  {
   "do": "wait",
-  "ms": 5000
+  "ms": 8000
  },
  {
   "do": "fill",

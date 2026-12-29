@@ -1,15 +1,27 @@
 [
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": ".thunderbird/k3x9.default-release/Mail/Local Folders/Inbox"
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save an encoded or binary file"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "From sender@example.com Mon Dec 14 09:00:00 2026\nFrom: Dental Clinic <clinic@example.com>\nTo: me@example.com\nSubject: Dentist appointment\nDate: Mon, 14 Dec 2026 09:00:00 +0000\nContent-Type: text/plain; charset=utf-8\n\nYour teeth cleaning DT-4817 is booked for Tuesday at nine.\n\n"
+  "value": "From - Mon Dec 28 09:00:00 2026\nX-Mozilla-Status: 0001\nX-Mozilla-Status2: 00000000\nSubject: Dentist appointment\nFrom: Smile Clinic <clinic@example.com>\nTo: Ada <ada@example.com>\nDate: Mon, 28 Dec 2026 09:00:00 +0000\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\n\nYour teeth cleaning QX7431 is booked for Tuesday at nine.\n\n"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": ".thunderbird/abcd1234.default-release/Mail/Local Folders/Inbox"
  },
  {
   "do": "click",

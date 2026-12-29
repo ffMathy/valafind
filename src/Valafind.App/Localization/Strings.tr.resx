@@ -519,6 +519,9 @@
   <data name="SettingsRootsHint" xml:space="preserve">
     <value>Yalnızca burada listelenen klasörler dizinlenir — varsayılan olarak ev klasörünüz. Diğer sürücüleri, harici diskleri veya ağ klasörlerini “Klasör Ekle…” ile ekleyin.</value>
   </data>
+  <data name="SettingsRootsHintWindows" xml:space="preserve">
+    <value>Yalnızca burada listelenen klasörler dizinlenir — varsayılan olarak Windows’un dizinlediği konumlar. Diğer sürücüleri, harici diskleri veya ağ klasörlerini “Klasör Ekle…” ile ekleyin.</value>
+  </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>Oturum açtığımda Valafind'ı başlat</value>
   </data>

@@ -14,26 +14,6 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Tap"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tap"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tap"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tap"
- },
- {
-  "do": "click",
-  "role": "button",
   "name": "Tap",
   "watch": 2000,
   "every": 500
@@ -43,41 +23,6 @@
   "role": "button",
   "name": "Tap",
   "watch": 2000,
-  "every": 500
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tap",
-  "watch": 3000,
-  "every": 500
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tap",
-  "watch": 3000,
-  "every": 500
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Hold down",
-  "watch": 2000,
-  "every": 500
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Let go",
-  "watch": 1500,
-  "every": 500
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tap",
-  "watch": 3000,
   "every": 500
  }
 ]

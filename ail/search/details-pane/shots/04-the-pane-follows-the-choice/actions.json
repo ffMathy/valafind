@@ -1,15 +1,27 @@
 [
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/garden_plan.txt"
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a long text file"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Contents",
-  "value": "Garden plan for spring: tomatoes along the south fence, beans by the shed, and herbs near the kitchen door.\nLine 2 of the garden plan.\nLine 3 of the garden plan."
+  "name": "Path in the home folder, such as Documents/long.txt",
+  "value": "Documents/tractor_repair.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Characters of filler before the ending, such as 40000",
+  "value": "3000"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "The ending, a sentence",
+  "value": "The tractor repair took two days because the gearbox had to be replaced."
  },
  {
   "do": "click",
@@ -19,28 +31,47 @@
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/boat_repair.txt"
+  "name": "Path in the home folder, such as Documents/long.txt",
+  "value": "Documents/tractor_engine.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Contents",
-  "value": "Boat repair notes: sand the hull, patch the leak near the bow, and repaint the deck before summer. Line 2 of the boat repair. Line 3 of the boat repair."
+  "name": "The ending, a sentence",
+  "value": "The tractor repair was finished after the engine got a new fuel pump."
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
+ },
+ {
+  "do": "wait",
+  "ms": 5000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "plans for the garden and boat"
+  "value": "tractor repair"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  },
  {
   "do": "click",
-  "text": "boat_repair.txt"
+  "role": "button",
+  "name": "Page down"
+ },
+ {
+  "do": "click",
+  "text": "tractor_engine.txt",
+  "watch": 2000,
+  "every": 500
  }
 ]

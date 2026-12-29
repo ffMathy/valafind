@@ -1,6 +1,6 @@
 # CommandLine · without a display Valafind says so and ends
 
-✅ **Holds.** With display "none" (no graphical session, and no copy running there), the tool shows "exit code 1". The output first has the logged error with its stack trace: "crit: Valafind.App.Program[16] Valafind could not start its user interface System.Exception: XOpenDisplay failed at Avalonia.X11...". Then it says "Valafind could not start its user interface (no graphical session?): XOpenDisplay failed", and then "Details are in the log folder: /tmp/tmp.YbIlmzkar1/logs".
+✅ **Holds.** Run with display "none" (no graphical session, no copy running there), the command ended with exit code 1. It first printed the logged error "crit: Valafind.App.Program[16] Valafind could not start its user interface System.Exception: XOpenDisplay failed" with its stack trace, then "Valafind could not start its user interface (no graphical session?): XOpenDisplay failed", then "Details are in the log folder: /tmp/tmp.1sMstBiWKT/logs".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,8 +19,9 @@ And before those lines the same error is logged, with its technical details, as 
 
 - chose “Run Valafind from a terminal” in “Tool to run”
 - typed “none” into “Display: leave empty for this desktop, …”
+- a terminal run of Valafind with no options and the display set to "none" (no graphical session, no copy running there)
 
-**Steps** (3)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -32,6 +33,21 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 3. after: type “none” into “Display: leave empty for this desktop, …”<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “none” into “Display: leave empty for this desktop, …”">
+
+4. 👁 watched, 1 s after click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1 s after click “Run tool”">
+
+5. 👁 watched, 2.1 s after click “Run tool”<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 2.1 s after click “Run tool”">
+
+6. 👁 watched, 3.1 s after click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 3.1 s after click “Run tool”">
+
+7. 👁 watched, 4.1 s after click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 4.1 s after click “Run tool”">
+
+8. 👁 watched, 5 s after click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 5 s after click “Run tool”">
 
 **The screen it ended on**, after: click “Run tool”
 

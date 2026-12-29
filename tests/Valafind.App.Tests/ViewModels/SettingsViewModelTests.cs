@@ -177,19 +177,40 @@ public sealed class SettingsViewModelTests : IDisposable
     }
 
     [Fact]
-    public void AFreshInstallListsTheHomeFolder()
+    public void AFreshInstallListsTheDefaultFolders()
     {
         var fresh = new ValafindSettings();
-        Assert.True(Valafind.App.Services.AppHost.ListHomeFolder(fresh, foldersNeedGrant: false, "/home/u"));
+        Assert.True(Valafind.App.Services.AppHost.ListDefaultFolders(fresh, foldersNeedGrant: false, "/home/u", _ => null));
         Assert.Equal(["/home/u"], fresh.Roots);
 
+        // Windows: the locations of its own indexer, with what it leaves out of them.
+        var windows = new ValafindSettings { Excludes = ["tmp"] };
+        Assert.True(Valafind.App.Services.AppHost.ListDefaultFolders(windows, foldersNeedGrant: false, @"C:\Users\u",
+            _ => new([@"C:\Users", @"D:\Photos"], [@"C:\Users\u\Private"])));
+        Assert.Equal([@"C:\Users", @"D:\Photos"], windows.Roots);
+        Assert.Equal(["tmp", @"C:\Users\u\Private"], windows.Excludes);
+
         var chosen = new ValafindSettings { Roots = ["/data"] };
-        Assert.False(Valafind.App.Services.AppHost.ListHomeFolder(chosen, foldersNeedGrant: false, "/home/u"));
+        Assert.False(Valafind.App.Services.AppHost.ListDefaultFolders(chosen, foldersNeedGrant: false, "/home/u", _ => new(["/x"], [])));
         Assert.Equal(["/data"], chosen.Roots);
 
         var sandboxed = new ValafindSettings();
-        Assert.False(Valafind.App.Services.AppHost.ListHomeFolder(sandboxed, foldersNeedGrant: true, "/Users/u"));
+        Assert.False(Valafind.App.Services.AppHost.ListDefaultFolders(sandboxed, foldersNeedGrant: true, "/Users/u", _ => null));
         Assert.Empty(sandboxed.Roots);
+    }
+
+    [Fact]
+    public void ListingAnExcludedFolderEndsItsExclude()
+    {
+        static string P(string path) => OperatingSystem.IsWindows() ? "C:" + path.Replace('/', '\\') : path;
+        List<string> excludes = ["tmp", P("/users/u/private"), P("/programs")];
+        List<string> Left(params string[] roots) => SettingsViewModel.ExcludesBeside(excludes, [.. roots.Select(P)]);
+
+        Assert.Equal(excludes, Left("/users"));
+        Assert.Equal(["tmp", P("/programs")], Left("/users", "/users/u/private"));
+        Assert.Equal(["tmp", P("/users/u/private")], Left("/users", "/programs/mine"));
+        // The whole disk is listed too: its other programs stay out.
+        Assert.Equal(excludes, Left("/", "/programs/mine"));
     }
 
     [Fact]

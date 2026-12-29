@@ -1,0 +1,37 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Make a document or a zip archive"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Format: docx, xlsx, pptx, odt, epub, rtf, pdf, eml, mbox, ipynb or zip",
+  "value": "docx"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder",
+  "value": "Documents/beekeeping.docx"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Paragraphs, separated by |",
+  "value": "Beekeeping log <code>|The beekeeper harvested honey from twelve hives this autumn."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "collecting honey from bees"
+ }
+]

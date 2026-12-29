@@ -83,6 +83,19 @@ function sh(cmd: string, env: Record<string, string>, timeout = 30000): { ok: bo
   return { ok: r.status === 0, out: `${r.stdout ?? ""}${r.stderr ?? ""}`.trim() };
 }
 
+/** As sh, without holding up the other desktops and the pages being served meanwhile: for what takes seconds. */
+function shLater(cmd: string, env: Record<string, string>, timeout: number): Promise<string> {
+  return new Promise((done) => {
+    const child = spawn("sh", ["-c", cmd], { cwd: root, env: { ...process.env, ...env }, timeout, stdio: ["ignore", "pipe", "pipe"] });
+    let out = "";
+    child.stdout.on("data", (d: Buffer) => { out += d.toString(); });
+    child.stderr.on("data", (d: Buffer) => { out += d.toString(); });
+    child.on("error", (e) => done(`${out}${e.message}`));
+    // "exit", not "close": the bus and the panel it leaves running may hold the pipes open.
+    child.on("exit", () => setTimeout(() => done(out.trim()), 50));
+  });
+}
+
 function bg(cmd: string, args: string[], env: Record<string, string>, logFile?: string): ChildProcess {
   const out = logFile ? Bun.file(logFile) : null;
   const child = spawn(cmd, args, { cwd: root, env: { ...process.env, ...env }, detached: true, stdio: ["ignore", "pipe", "pipe"] });
@@ -109,13 +122,13 @@ async function startDesktop(slot: Slot) {
 }
 
 /** A session bus with a tray (scripts/ail/tray-host.sh), then accessibility switched on, as a screen reader does. */
-function startTray(slot: Slot) {
+async function startTray(slot: Slot) {
   const dir = join(slot.dir, "tray");
   sh(`kill $(cat ${JSON.stringify(join(dir, "panel.pid"))} ${JSON.stringify(join(dir, "dbus.pid"))} 2>/dev/null) 2>/dev/null; true`, {});
   rmSync(dir, { recursive: true, force: true });
-  const tray = sh(`scripts/ail/tray-host.sh ${JSON.stringify(dir)}`, { DISPLAY: slot.display }, 60000);
-  const address = /DBUS_SESSION_BUS_ADDRESS='([^']+)'/.exec(tray.out)?.[1];
-  if (!address) throw new Error(`no tray on ${slot.display}: ${tray.out}`);
+  const tray = await shLater(`scripts/ail/tray-host.sh ${JSON.stringify(dir)}`, { DISPLAY: slot.display }, 60000);
+  const address = /DBUS_SESSION_BUS_ADDRESS='([^']+)'/.exec(tray)?.[1];
+  if (!address) throw new Error(`no tray on ${slot.display}: ${tray}`);
   slot.env = { DISPLAY: slot.display, DBUS_SESSION_BUS_ADDRESS: address, NO_AT_BRIDGE: "0", GTK_A11Y: "atspi" };
   sh("gdbus call --session -d org.a11y.Bus -o /org/a11y/bus -m org.freedesktop.DBus.Properties.Set org.a11y.Status IsEnabled '<true>'", slot.env);
   startAtspi(slot);
@@ -235,7 +248,7 @@ async function resetApp(slot: Slot, keep = false) {
   slot.app = null;
   await sleep(300);
   // Everything else the last session may have left on the desktop (an open menu of the panel, a tooltip) goes too.
-  startTray(slot);
+  await startTray(slot);
   const state = join(slot.dir, "state");
   if (!keep) rmSync(state, { recursive: true, force: true });
   mkdirSync(state, { recursive: true });

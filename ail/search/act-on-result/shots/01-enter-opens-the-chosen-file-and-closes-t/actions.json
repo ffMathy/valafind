@@ -1,5 +1,22 @@
 [
  {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "List the home folder"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
@@ -9,7 +26,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The lease agreement for the flat. We negotiated the deposit down to one month's rent with the landlord."
+  "value": "This is the lease for the apartment on Mill Street. We negotiated the deposit down to two months of rent, to be paid before moving in."
  },
  {
   "do": "click",
@@ -20,13 +37,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/deposit-notes.txt"
+  "value": "Documents/rental-notes.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Notes on the deposit: we paid the security deposit by bank transfer and will get it back when we move out."
+  "value": "Notes about renting a flat: the landlord wants a deposit and the rent is due on the first day of each month."
  },
  {
   "do": "click",
@@ -34,14 +51,10 @@
   "name": "Run tool"
  },
  {
-  "do": "wait",
-  "ms": 1500
- },
- {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "deposit"
+  "value": "the lease where we negotiated the deposit"
  },
  {
   "do": "press",
@@ -54,7 +67,7 @@
   "key": "Enter",
   "role": "textbox",
   "name": "Search files by meaning",
-  "watch": 3000,
-  "every": 1000
+  "watch": 5000,
+  "every": 500
  }
 ]

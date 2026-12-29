@@ -7,12 +7,15 @@
       "file": "01-an-english-question-finds-a-danish-docum/final.png",
       "doc": "01-an-english-question-finds-a-danish-docum/README.md",
       "ok": true,
-      "why": "After searching \"how much was the deposit for the apartment\", the launcher shows the heading \"Best matches by meaning\". scan_0042.txt (~/Documents, the Danish deposit text) is the first and only result, with a score of 0.75.",
+      "why": "After searching for \"how much was the deposit for the apartment\", the list under \"Best matches by meaning\" shows \"scan_0042.txt\" first with score 0.75 and the Danish sentence as its excerpt, above \"sort.py\" with 0.52.",
       "data": [
         "typed “Documents/scan_0042.txt” into “Path in the home folder, such as Docume…”",
         "typed “Lejer betaler et depositum svarende til…” into “Contents”",
+        "typed “Documents/sort.py” into “Path in the home folder, such as Docume…”",
+        "typed “def bubble_sort(items):\n    n = len(ite…” into “Contents”",
         "typed “how much was the deposit for the apartm…” into “Search files by meaning”",
-        "a text file ~/Documents/scan_0042.txt holding the Danish sentence \"Lejer betaler et depositum svarende til tre måneders husleje, i alt 36.000 kr.\""
+        "a file ~/Documents/scan_0042.txt with \"Lejer betaler et depositum svarende til tre måneders husleje, i alt 36.000 kr.\"",
+        "a second file ~/Documents/sort.py with a bubble sort, so that being first means something"
       ],
       "steps": [
         {
@@ -28,12 +31,39 @@
           "file": "01-an-english-question-finds-a-danish-docum/step-03.png"
         },
         {
-          "action": "type “how much was the deposit for the apartm…” into “Search files by meaning”",
+          "action": "type “Documents/sort.py” into “Path in the home folder, such as Docume…”",
           "file": "01-an-english-question-finds-a-danish-docum/step-04.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "type “def bubble_sort(items):\n    n = len(ite…” into “Contents”",
           "file": "01-an-english-question-finds-a-danish-docum/step-05.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-an-english-question-finds-a-danish-docum/step-06.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "01-an-english-question-finds-a-danish-docum/step-07.png"
+        },
+        {
+          "action": "type “how much was the deposit for the apartm…” into “Search files by meaning”",
+          "file": "01-an-english-question-finds-a-danish-docum/step-08.png"
+        },
+        {
+          "action": "1 s after type “how much was the deposit for the apartm…” into “Search files by meaning”",
+          "file": "01-an-english-question-finds-a-danish-docum/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after type “how much was the deposit for the apartm…” into “Search files by meaning”",
+          "file": "01-an-english-question-finds-a-danish-docum/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after type “how much was the deposit for the apartm…” into “Search files by meaning”",
+          "file": "01-an-english-question-finds-a-danish-docum/step-11.png",
+          "watched": true
         }
       ]
     },
@@ -43,15 +73,18 @@
       "file": "02-the-results-come-best-first-with-their-c/final.png",
       "doc": "02-the-results-come-best-first-with-their-c/README.md",
       "ok": true,
-      "why": "The heading row reads \"Best matches by meaning\" on the left and \"2 results · 411 ms\" on the right. Each result shows its match score, and the scores go down the list: lease.txt 0.79, then sort.py 0.52.",
+      "why": "After searching, the heading row reads \"Best matches by meaning\" on the left and \"3 results · 259 ms\" on the right. The three results each show a match score, going down the list: lease.txt 0.75, budget.md 0.59, sort.py 0.52.",
       "data": [
         "typed “Documents/lease.txt” into “Path in the home folder, such as Docume…”",
-        "typed “The tenant pays a deposit equal to thre…” into “Contents”",
+        "typed “Lease agreement for the apartment. The …” into “Contents”",
+        "typed “Documents/budget.md” into “Path in the home folder, such as Docume…”",
+        "typed “Quarterly budget meeting. We agreed to …” into “Contents”",
         "typed “Documents/sort.py” into “Path in the home folder, such as Docume…”",
         "typed “def bubble_sort(items):\n    for i in ra…” into “Contents”",
         "typed “how much was the deposit for the apartm…” into “Search files by meaning”",
-        "~/Documents/lease.txt about a deposit of three months' rent",
-        "~/Documents/sort.py with a bubble sort"
+        "Documents/lease.txt: a lease agreement stating a deposit of three months' rent, 36,000 kr",
+        "Documents/budget.md: notes from a quarterly budget meeting about cutting the travel budget",
+        "Documents/sort.py: a bubble sort function in Python"
       ],
       "steps": [
         {
@@ -59,7 +92,7 @@
           "file": "02-the-results-come-best-first-with-their-c/step-01.png"
         },
         {
-          "action": "type “The tenant pays a deposit equal to thre…” into “Contents”",
+          "action": "type “Lease agreement for the apartment. The …” into “Contents”",
           "file": "02-the-results-come-best-first-with-their-c/step-02.png"
         },
         {
@@ -67,11 +100,11 @@
           "file": "02-the-results-come-best-first-with-their-c/step-03.png"
         },
         {
-          "action": "type “Documents/sort.py” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/budget.md” into “Path in the home folder, such as Docume…”",
           "file": "02-the-results-come-best-first-with-their-c/step-04.png"
         },
         {
-          "action": "type “def bubble_sort(items):\n    for i in ra…” into “Contents”",
+          "action": "type “Quarterly budget meeting. We agreed to …” into “Contents”",
           "file": "02-the-results-come-best-first-with-their-c/step-05.png"
         },
         {
@@ -79,12 +112,35 @@
           "file": "02-the-results-come-best-first-with-their-c/step-06.png"
         },
         {
-          "action": "type “how much was the deposit for the apartm…” into “Search files by meaning”",
+          "action": "type “Documents/sort.py” into “Path in the home folder, such as Docume…”",
           "file": "02-the-results-come-best-first-with-their-c/step-07.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "type “def bubble_sort(items):\n    for i in ra…” into “Contents”",
           "file": "02-the-results-come-best-first-with-their-c/step-08.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-the-results-come-best-first-with-their-c/step-09.png"
+        },
+        {
+          "action": "type “how much was the deposit for the apartm…” into “Search files by meaning”",
+          "file": "02-the-results-come-best-first-with-their-c/step-10.png"
+        },
+        {
+          "action": "1 s after type “how much was the deposit for the apartm…” into “Search files by meaning”",
+          "file": "02-the-results-come-best-first-with-their-c/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after type “how much was the deposit for the apartm…” into “Search files by meaning”",
+          "file": "02-the-results-come-best-first-with-their-c/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after type “how much was the deposit for the apartm…” into “Search files by meaning”",
+          "file": "02-the-results-come-best-first-with-their-c/step-13.png",
+          "watched": true
         }
       ]
     },
@@ -94,15 +150,15 @@
       "file": "03-every-indexed-file-is-listed-however-wea/final.png",
       "doc": "03-every-indexed-file-is-listed-however-wea/README.md",
       "ok": true,
-      "why": "Under \"Best matches by meaning\" (2 results · 585 ms), lease.txt is listed first with score 0.75 and sort.py is listed below it with the lower score 0.52.",
+      "why": "After searching for \"how much was the deposit for the apartment\", the list shows \"2 results\": lease.txt first with 0.77, and sort.py listed below it with the lower score 0.52.",
       "data": [
         "typed “Documents/sort.py” into “Path in the home folder, such as Docume…”",
         "typed “def bubble_sort(items):\n    n = len(ite…” into “Contents”",
         "typed “Documents/lease.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Apartment lease agreement. The tenant p…” into “Contents”",
+        "typed “Lease agreement for the apartment at 12…” into “Contents”",
         "typed “how much was the deposit for the apartm…” into “Search files by meaning”",
-        "~/Documents/sort.py containing a bubble_sort function",
-        "~/Documents/lease.txt: an apartment lease where the tenant pays a deposit of three months' rent, 36,000 kr"
+        "~/Documents/sort.py: a Python bubble sort function",
+        "~/Documents/lease.txt: a lease agreement for an apartment, with a deposit of three months' rent, 36,000 kr"
       ],
       "steps": [
         {
@@ -122,7 +178,7 @@
           "file": "03-every-indexed-file-is-listed-however-wea/step-04.png"
         },
         {
-          "action": "type “Apartment lease agreement. The tenant p…” into “Contents”",
+          "action": "type “Lease agreement for the apartment at 12…” into “Contents”",
           "file": "03-every-indexed-file-is-listed-however-wea/step-05.png"
         },
         {
@@ -132,10 +188,6 @@
         {
           "action": "type “how much was the deposit for the apartm…” into “Search files by meaning”",
           "file": "03-every-indexed-file-is-listed-however-wea/step-07.png"
-        },
-        {
-          "action": "wait 3 s",
-          "file": "03-every-indexed-file-is-listed-however-wea/step-08.png"
         }
       ]
     },
@@ -145,12 +197,12 @@
       "file": "04-the-sentence-closest-in-meaning-is-highl/final.png",
       "doc": "04-the-sentence-closest-in-meaning-is-highl/README.md",
       "ok": true,
-      "why": "Under \"Why it matched\" the whole sentence \"We agreed to cut the travel budget by twenty percent next quarter.\" is highlighted in light blue, from \"We\" through \"quarter.\". \"# Quarterly budget meeting\" and \"Marketing keeps its spend, but the conference booth is cancelled.\" are not highlighted.",
+      "why": "After searching \"the travel budget was cut\", budget.md is the selected result (0.83). Under \"Why it matched\" the whole sentence \"We agreed to cut the travel budget by twenty percent next quarter.\" is highlighted (semibold on light blue), while \"# Quarterly budget meeting\" and \"Marketing keeps its spend, but the conference booth is cancelled.\" are plain, not highlighted.",
       "data": [
         "typed “Documents/budget.md” into “Path in the home folder, such as Docume…”",
         "typed “# Quarterly budget meeting\n\nWe agreed t…” into “Contents”",
         "typed “the travel budget was cut” into “Search files by meaning”",
-        "~/Documents/budget.md with the lines \"# Quarterly budget meeting\", \"We agreed to cut the travel budget by twenty percent next quarter.\" and \"Marketing keeps its spend, but the conference booth is cancelled.\""
+        "a file ~/Documents/budget.md with the heading \"# Quarterly budget meeting\", the sentence \"We agreed to cut the travel budget by twenty percent next quarter.\" and the sentence \"Marketing keeps its spend, but the conference booth is cancelled.\", each its own paragraph"
       ],
       "steps": [
         {
@@ -166,31 +218,36 @@
           "file": "04-the-sentence-closest-in-meaning-is-highl/step-03.png"
         },
         {
-          "action": "type “the travel budget was cut” into “Search files by meaning”",
+          "action": "wait 8 s",
           "file": "04-the-sentence-closest-in-meaning-is-highl/step-04.png"
         },
         {
-          "action": "wait 1 s",
+          "action": "type “the travel budget was cut” into “Search files by meaning”",
           "file": "04-the-sentence-closest-in-meaning-is-highl/step-05.png"
         },
         {
-          "action": "1.1 s after wait 1 s",
+          "action": "1 s after type “the travel budget was cut” into “Search files by meaning”",
           "file": "04-the-sentence-closest-in-meaning-is-highl/step-06.png",
           "watched": true
         },
         {
-          "action": "2 s after wait 1 s",
+          "action": "2 s after type “the travel budget was cut” into “Search files by meaning”",
           "file": "04-the-sentence-closest-in-meaning-is-highl/step-07.png",
           "watched": true
         },
         {
-          "action": "3.1 s after wait 1 s",
+          "action": "3 s after type “the travel budget was cut” into “Search files by meaning”",
           "file": "04-the-sentence-closest-in-meaning-is-highl/step-08.png",
           "watched": true
         },
         {
-          "action": "4.1 s after wait 1 s",
+          "action": "4 s after type “the travel budget was cut” into “Search files by meaning”",
           "file": "04-the-sentence-closest-in-meaning-is-highl/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "5 s after type “the travel budget was cut” into “Search files by meaning”",
+          "file": "04-the-sentence-closest-in-meaning-is-highl/step-10.png",
           "watched": true
         }
       ]
@@ -201,12 +258,12 @@
       "file": "05-a-weak-match-highlights-the-words-of-the/final.png",
       "doc": "05-a-weak-match-highlights-the-words-of-the/README.md",
       "ok": true,
-      "why": "Under \"Why it matched\" for farm.txt, only the word \"pineapple\" has the light-blue highlight. \"The\" and \"harvest failed in June because of the frost.\" around it, and the rest of the excerpt, are not highlighted.",
+      "why": "After searching for \"pineapple\", farm.txt is listed (score 0.68) and under \"Why it matched\" only the word \"pineapple\" is highlighted (light blue behind semibold text); the words around it, \"The\" and \"harvest failed in June because of the frost.\", are plain. It stayed so on every screen from 2 s after typing until now.",
       "data": [
         "typed “Documents/farm.txt” into “Path in the home folder, such as Docume…”",
-        "typed “The weather this spring was cold and we…” into “Contents”",
+        "typed “Sentence number 1 talks about the weath…” into “Contents”",
         "typed “pineapple” into “Search files by meaning”",
-        "~/Documents/farm.txt: a 592-byte text about the weather through the year, with the sentence \"The pineapple harvest failed in June because of the frost.\""
+        "~/Documents/farm.txt: eight sentences about the weather, then \"The pineapple harvest failed in June because of the frost.\", then four lines about tractor parts, all on one line (943 B)"
       ],
       "steps": [
         {
@@ -214,7 +271,7 @@
           "file": "05-a-weak-match-highlights-the-words-of-the/step-01.png"
         },
         {
-          "action": "type “The weather this spring was cold and we…” into “Contents”",
+          "action": "type “Sentence number 1 talks about the weath…” into “Contents”",
           "file": "05-a-weak-match-highlights-the-words-of-the/step-02.png"
         },
         {
@@ -222,16 +279,32 @@
           "file": "05-a-weak-match-highlights-the-words-of-the/step-03.png"
         },
         {
-          "action": "type “pineapple” into “Search files by meaning”",
+          "action": "wait 5 s",
           "file": "05-a-weak-match-highlights-the-words-of-the/step-04.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "type “pineapple” into “Search files by meaning”",
           "file": "05-a-weak-match-highlights-the-words-of-the/step-05.png"
         },
         {
-          "action": "wait 2 s",
-          "file": "05-a-weak-match-highlights-the-words-of-the/step-06.png"
+          "action": "1 s after type “pineapple” into “Search files by meaning”",
+          "file": "05-a-weak-match-highlights-the-words-of-the/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after type “pineapple” into “Search files by meaning”",
+          "file": "05-a-weak-match-highlights-the-words-of-the/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after type “pineapple” into “Search files by meaning”",
+          "file": "05-a-weak-match-highlights-the-words-of-the/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "4.1 s after type “pineapple” into “Search files by meaning”",
+          "file": "05-a-weak-match-highlights-the-words-of-the/step-09.png",
+          "watched": true
         }
       ]
     },
@@ -241,12 +314,12 @@
       "file": "06-the-excerpt-is-cut-around-the-sentence-t/final.png",
       "doc": "06-the-excerpt-is-cut-around-the-sentence-t/README.md",
       "ok": true,
-      "why": "farm.txt is the only result (\"1 result · 914 ms\"). Its excerpt, in the result row and under \"Why it matched\", starts with \"…Sentence number 8 talks about the weather in the north of the country and nothing else.\" It goes on to \"The pineapple harvest failed in June because of the frost.\" and then \"Line 1 lists tractor parts for the workshop. Line 2 lists tractor parts for the workshop.…\"",
+      "why": "After searching for \"pineapple\", farm.txt's excerpt under \"Why it matched\" reads \"…Sentence number 8 talks about the weather in the north of the country and nothing else. The pineapple harvest failed in June because of the frost. Line 1 lists tractor parts for the workshop. Line 2 lists tractor parts for the workshop.…\": it starts with \"…Sentence number 8\" and goes on to the pineapple sentence and \"Line 2 lists tractor parts\".",
       "data": [
         "typed “Documents/farm.txt” into “Path in the home folder, such as Docume…”",
         "typed “Sentence number 1 talks about the weath…” into “Contents”",
         "typed “pineapple” into “Search files by meaning”",
-        "~/Documents/farm.txt: eight 'Sentence number N talks about the weather…' sentences, the pineapple sentence, then four 'Line N lists tractor parts for the workshop.' sentences, all on one line"
+        "~/Documents/farm.txt, one line: eight weather sentences (N from 1 to 8), the pineapple sentence, then four tractor parts sentences (N from 1 to 4), separated by single spaces"
       ],
       "steps": [
         {
@@ -262,8 +335,32 @@
           "file": "06-the-excerpt-is-cut-around-the-sentence-t/step-03.png"
         },
         {
-          "action": "type “pineapple” into “Search files by meaning”",
+          "action": "wait 5 s",
           "file": "06-the-excerpt-is-cut-around-the-sentence-t/step-04.png"
+        },
+        {
+          "action": "type “pineapple” into “Search files by meaning”",
+          "file": "06-the-excerpt-is-cut-around-the-sentence-t/step-05.png"
+        },
+        {
+          "action": "1.1 s after type “pineapple” into “Search files by meaning”",
+          "file": "06-the-excerpt-is-cut-around-the-sentence-t/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after type “pineapple” into “Search files by meaning”",
+          "file": "06-the-excerpt-is-cut-around-the-sentence-t/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after type “pineapple” into “Search files by meaning”",
+          "file": "06-the-excerpt-is-cut-around-the-sentence-t/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after type “pineapple” into “Search files by meaning”",
+          "file": "06-the-excerpt-is-cut-around-the-sentence-t/step-09.png",
+          "watched": true
         }
       ]
     },
@@ -273,18 +370,18 @@
       "file": "07-a-one-letter-question-still-searches/final.png",
       "doc": "07-a-one-letter-question-still-searches/README.md",
       "ok": true,
-      "why": "After typing \"a\", the list shows \"Best matches by meaning\" and \"3 results · 362 ms\". travel.txt (0.68), garden.txt (0.68) and recipe.txt (0.67) are each listed with their score. After waiting for the second pass, no word in the excerpts, \"Why it matched\" or the preview has a light-blue highlight behind semibold text; all of it is plain text. The footer reads \"Up to date\".",
+      "why": "With \"a\" typed, the launcher lists 3 results with their scores (garden.txt 0.71, travel.txt 0.68, recipe.txt 0.66) under \"Best matches by meaning\", \"3 results · 367 ms\". No word in the excerpts, \"Why it matched\" or the preview has a light blue background or semibold text; the only light blue is the selected first row.",
       "data": [
         "typed “Documents/garden.txt” into “Path in the home folder, such as Docume…”",
-        "typed “The tomatoes in the garden need waterin…” into “Contents”",
+        "typed “A garden needs water and sun. Plant the…” into “Contents”",
         "typed “Documents/recipe.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Mix flour, sugar and eggs, then bake th…” into “Contents”",
+        "typed “Mix flour, eggs and milk into a batter.…” into “Contents”",
         "typed “Documents/travel.txt” into “Path in the home folder, such as Docume…”",
-        "typed “We booked a train ticket to Rome and a …” into “Contents”",
+        "typed “The train to the coast leaves at nine. …” into “Contents”",
         "typed “a” into “Search files by meaning”",
-        "~/Documents/garden.txt: \"The tomatoes in the garden need watering every morning during a hot summer.\"",
-        "~/Documents/recipe.txt: \"Mix flour, sugar and eggs, then bake the cake for forty minutes at 180 degrees.\"",
-        "~/Documents/travel.txt: \"We booked a train ticket to Rome and a hotel near the station for the spring holiday.\""
+        "~/Documents/garden.txt: \"A garden needs water and sun. Plant the tomatoes in May and pick them in August.\"",
+        "~/Documents/recipe.txt: \"Mix flour, eggs and milk into a batter. Fry a thin pancake on each side until golden.\"",
+        "~/Documents/travel.txt: \"The train to the coast leaves at nine. Pack a raincoat and a map for the walk along the cliffs.\""
       ],
       "steps": [
         {
@@ -292,7 +389,7 @@
           "file": "07-a-one-letter-question-still-searches/step-01.png"
         },
         {
-          "action": "type “The tomatoes in the garden need waterin…” into “Contents”",
+          "action": "type “A garden needs water and sun. Plant the…” into “Contents”",
           "file": "07-a-one-letter-question-still-searches/step-02.png"
         },
         {
@@ -304,7 +401,7 @@
           "file": "07-a-one-letter-question-still-searches/step-04.png"
         },
         {
-          "action": "type “Mix flour, sugar and eggs, then bake th…” into “Contents”",
+          "action": "type “Mix flour, eggs and milk into a batter.…” into “Contents”",
           "file": "07-a-one-letter-question-still-searches/step-05.png"
         },
         {
@@ -316,7 +413,7 @@
           "file": "07-a-one-letter-question-still-searches/step-07.png"
         },
         {
-          "action": "type “We booked a train ticket to Rome and a …” into “Contents”",
+          "action": "type “The train to the coast leaves at nine. …” into “Contents”",
           "file": "07-a-one-letter-question-still-searches/step-08.png"
         },
         {
@@ -324,27 +421,12 @@
           "file": "07-a-one-letter-question-still-searches/step-09.png"
         },
         {
-          "action": "type “a” into “Search files by meaning”",
+          "action": "wait 3 s",
           "file": "07-a-one-letter-question-still-searches/step-10.png"
         },
         {
-          "action": "1.1 s after type “a” into “Search files by meaning”",
-          "file": "07-a-one-letter-question-still-searches/step-11.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after type “a” into “Search files by meaning”",
-          "file": "07-a-one-letter-question-still-searches/step-12.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after type “a” into “Search files by meaning”",
-          "file": "07-a-one-letter-question-still-searches/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "wait 2 s",
-          "file": "07-a-one-letter-question-still-searches/step-14.png"
+          "action": "type “a” into “Search files by meaning”",
+          "file": "07-a-one-letter-question-still-searches/step-11.png"
         }
       ]
     },
@@ -354,178 +436,133 @@
       "file": "08-a-blank-question-shows-the-hint-again/final.png",
       "doc": "08-a-blank-question-shows-the-hint-again/README.md",
       "ok": true,
-      "why": "Before the delete, the launcher listed meeting.txt with match 0.87 under \"Best matches by meaning\" and \"1 result · 1 ms\". After Ctrl+A and Backspace emptied the question, the result row, its details and the count went away. The launcher now shows \"Search your files by meaning\" with its description, and the empty box shows the placeholder \"Describe what you are looking for\".",
+      "why": "With results shown for \"deposit\", deleting the question emptied the field, the results went and \"Search your files by meaning\" was shown. After searching \"deposit\" again, replacing it with three spaces did the same: no results are listed and the hint \"Search your files by meaning\" is shown.",
       "data": [
-        "typed “notes about a meeting” into “Search files by meaning”",
-        "typed “Documents/meeting.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Notes about the team meeting: we discus…” into “Contents”",
-        "typed “notes about the team meeting” into “Search files by meaning”",
-        "chose “Restart Valafind (also without the mode…” in “Tool to run”",
-        "a text file ~/Documents/meeting.txt: \"Notes about the team meeting: we discussed the project schedule and agreed on next steps.\""
+        "typed “Documents/lease.txt” into “Path in the home folder, such as Docume…”",
+        "typed “The tenant pays a deposit of three mont…” into “Contents”",
+        "typed “deposit” into “Search files by meaning”",
+        "typed “BackSpace” into “Keys to hold, such as ctrl+v”",
+        "typed “   ” into “Search files by meaning”",
+        "a text file Documents/lease.txt: \"The tenant pays a deposit of three months rent for the apartment, 36,000 kr in total.\"",
+        "a search for \"deposit\", made twice, so that results were shown before each blank question"
       ],
       "steps": [
         {
-          "action": "type “notes about a meeting” into “Search files by meaning”",
+          "action": "type “Documents/lease.txt” into “Path in the home folder, such as Docume…”",
           "file": "08-a-blank-question-shows-the-hint-again/step-01.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "type “The tenant pays a deposit of three mont…” into “Contents”",
           "file": "08-a-blank-question-shows-the-hint-again/step-02.png"
         },
         {
-          "action": "type “Documents/meeting.txt” into “Path in the home folder, such as Docume…”",
+          "action": "click “Run tool”",
           "file": "08-a-blank-question-shows-the-hint-again/step-03.png"
         },
         {
-          "action": "type “Notes about the team meeting: we discus…” into “Contents”",
+          "action": "wait 5 s",
           "file": "08-a-blank-question-shows-the-hint-again/step-04.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “deposit” into “Search files by meaning”",
           "file": "08-a-blank-question-shows-the-hint-again/step-05.png"
         },
         {
-          "action": "type “notes about the team meeting” into “Search files by meaning”",
+          "action": "type “” into “Search files by meaning”",
           "file": "08-a-blank-question-shows-the-hint-again/step-06.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "press Backspace on “Search files by meaning”",
           "file": "08-a-blank-question-shows-the-hint-again/step-07.png"
         },
         {
-          "action": "wait 8 s",
+          "action": "press Backspace",
           "file": "08-a-blank-question-shows-the-hint-again/step-08.png"
         },
         {
-          "action": "wait 10 s",
-          "file": "08-a-blank-question-shows-the-hint-again/step-09.png"
+          "action": "0.5 s after press Backspace",
+          "file": "08-a-blank-question-shows-the-hint-again/step-09.png",
+          "watched": true
         },
         {
-          "action": "wait 15 s",
-          "file": "08-a-blank-question-shows-the-hint-again/step-10.png"
+          "action": "1 s after press Backspace",
+          "file": "08-a-blank-question-shows-the-hint-again/step-10.png",
+          "watched": true
         },
         {
-          "action": "wait 15 s, not the 20 s asked for: a wait is at most 15 s, so a longer one takes several",
-          "file": "08-a-blank-question-shows-the-hint-again/step-11.png"
+          "action": "1.5 s after press Backspace",
+          "file": "08-a-blank-question-shows-the-hint-again/step-11.png",
+          "watched": true
         },
         {
-          "action": "choose “Restart Valafind (also without the mode…” in “Tool to run”",
-          "file": "08-a-blank-question-shows-the-hint-again/step-12.png"
+          "action": "2 s after press Backspace",
+          "file": "08-a-blank-question-shows-the-hint-again/step-12.png",
+          "watched": true
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “BackSpace” into “Keys to hold, such as ctrl+v”",
           "file": "08-a-blank-question-shows-the-hint-again/step-13.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "press Control+a on “Search files by meaning”",
           "file": "08-a-blank-question-shows-the-hint-again/step-14.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "press Backspace",
           "file": "08-a-blank-question-shows-the-hint-again/step-15.png"
         },
         {
-          "action": "type “notes about the team meeting” into “Search files by meaning”",
-          "file": "08-a-blank-question-shows-the-hint-again/step-16.png"
+          "action": "0.8 s after press Backspace",
+          "file": "08-a-blank-question-shows-the-hint-again/step-16.png",
+          "watched": true
         },
         {
-          "action": "wait 3 s",
-          "file": "08-a-blank-question-shows-the-hint-again/step-17.png"
+          "action": "1.5 s after press Backspace",
+          "file": "08-a-blank-question-shows-the-hint-again/step-17.png",
+          "watched": true
         },
         {
-          "action": "type “” into “Search files by meaning”",
-          "file": "08-a-blank-question-shows-the-hint-again/step-18.png"
+          "action": "2.3 s after press Backspace",
+          "file": "08-a-blank-question-shows-the-hint-again/step-18.png",
+          "watched": true
         },
         {
-          "action": "0.6 s after type “” into “Search files by meaning”",
+          "action": "3.1 s after press Backspace",
           "file": "08-a-blank-question-shows-the-hint-again/step-19.png",
           "watched": true
         },
         {
-          "action": "1.1 s after type “” into “Search files by meaning”",
-          "file": "08-a-blank-question-shows-the-hint-again/step-20.png",
-          "watched": true
+          "action": "type “deposit” into “Search files by meaning”",
+          "file": "08-a-blank-question-shows-the-hint-again/step-20.png"
         },
         {
-          "action": "1.5 s after type “” into “Search files by meaning”",
+          "action": "1 s after type “deposit” into “Search files by meaning”",
           "file": "08-a-blank-question-shows-the-hint-again/step-21.png",
           "watched": true
         },
         {
-          "action": "press Control+a on “Search files by meaning”",
+          "action": "2 s after type “deposit” into “Search files by meaning”",
           "file": "08-a-blank-question-shows-the-hint-again/step-22.png",
           "watched": true
         },
         {
-          "action": "press Backspace on “Search files by meaning”",
-          "file": "08-a-blank-question-shows-the-hint-again/step-23.png"
+          "action": "type “   ” into “Search files by meaning”",
+          "file": "08-a-blank-question-shows-the-hint-again/step-23.png",
+          "watched": true
         },
         {
-          "action": "0.8 s after press Backspace on “Search files by meaning”",
+          "action": "1 s after type “   ” into “Search files by meaning”",
           "file": "08-a-blank-question-shows-the-hint-again/step-24.png",
           "watched": true
         },
         {
-          "action": "1.6 s after press Backspace on “Search files by meaning”",
+          "action": "2 s after type “   ” into “Search files by meaning”",
           "file": "08-a-blank-question-shows-the-hint-again/step-25.png",
           "watched": true
         },
         {
-          "action": "2.3 s after press Backspace on “Search files by meaning”",
+          "action": "3 s after type “   ” into “Search files by meaning”",
           "file": "08-a-blank-question-shows-the-hint-again/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "type “notes about the team meeting” into “Search files by meaning”",
-          "file": "08-a-blank-question-shows-the-hint-again/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after type “notes about the team meeting” into “Search files by meaning”",
-          "file": "08-a-blank-question-shows-the-hint-again/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after type “notes about the team meeting” into “Search files by meaning”",
-          "file": "08-a-blank-question-shows-the-hint-again/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after type “notes about the team meeting” into “Search files by meaning”",
-          "file": "08-a-blank-question-shows-the-hint-again/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after type “notes about the team meeting” into “Search files by meaning”",
-          "file": "08-a-blank-question-shows-the-hint-again/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "press Control+a on “Search files by meaning”",
-          "file": "08-a-blank-question-shows-the-hint-again/step-32.png"
-        },
-        {
-          "action": "press Backspace on “Search files by meaning”",
-          "file": "08-a-blank-question-shows-the-hint-again/step-33.png"
-        },
-        {
-          "action": "0.5 s after press Backspace on “Search files by meaning”",
-          "file": "08-a-blank-question-shows-the-hint-again/step-34.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after press Backspace on “Search files by meaning”",
-          "file": "08-a-blank-question-shows-the-hint-again/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after press Backspace on “Search files by meaning”",
-          "file": "08-a-blank-question-shows-the-hint-again/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after press Backspace on “Search files by meaning”",
-          "file": "08-a-blank-question-shows-the-hint-again/step-37.png",
           "watched": true
         }
       ]

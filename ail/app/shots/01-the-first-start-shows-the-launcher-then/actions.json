@@ -18,7 +18,7 @@
  },
  {
   "do": "wait",
-  "ms": 3000
+  "ms": 5000
  },
  {
   "do": "fill",
@@ -29,7 +29,9 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Tap"
+  "name": "Tap",
+  "watch": 2000,
+  "every": 500
  },
  {
   "do": "click",

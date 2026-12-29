@@ -7,14 +7,14 @@
       "file": "01-no-cloud-folder-no-cloud-strip/final.png",
       "doc": "01-no-cloud-folder-no-cloud-strip/README.md",
       "ok": true,
-      "why": "With the launcher open and nothing typed, the index panel shows Phase 2 · Home folder as \"29 of 30 · indexing\". Its stages read only Documents \"Indexing now\", Pictures \"Up next\", and Audio and Video \"Queued\". The panel has no \"cloud files indexed\" line or cloud strip, and no stage says \"from the cloud\". This held on every watched screen.",
+      "why": "The launcher was opened with Ctrl+Alt+Space and nothing typed while the notes were being indexed (\"Phase 2 · Home folder, 31 of 33 · indexing\", Documents \"Indexing now\"). The panel shows no line about cloud files under the stages, and none of the four stages (Documents, Pictures, Audio, Video) says \"from the cloud\". The home folder listing showed only ~/Notes files, though it was cut short at 40 entries; no cloud folder was made or seen.",
       "data": [
         "chose “List the home folder” in “Tool to run”",
         "chose “Save many text files” in “Tool to run”",
         "typed “Notes” into “Folder in the home folder, such as Notes”",
         "typed “300” into “How many, such as 200”",
         "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-        "300 text notes saved in ~/Notes; the home folder holds no cloud folder"
+        "300 new text notes saved in ~/Notes, a plain folder that is not a cloud folder"
       ],
       "steps": [
         {
@@ -42,43 +42,137 @@
           "file": "01-no-cloud-folder-no-cloud-strip/step-06.png"
         },
         {
-          "action": "click “Index status and preferences”",
+          "action": "wait 0.5 s",
           "file": "01-no-cloud-folder-no-cloud-strip/step-07.png"
         },
         {
-          "action": "click “Cancel”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-08.png"
+          "action": "1 s after wait 0.5 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-08.png",
+          "watched": true
         },
         {
-          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-09.png"
+          "action": "2 s after wait 0.5 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-09.png",
+          "watched": true
         },
         {
-          "action": "click “Tap”",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-10.png"
+          "action": "3 s after wait 0.5 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-10.png",
+          "watched": true
         },
         {
-          "action": "wait 4 s",
-          "file": "01-no-cloud-folder-no-cloud-strip/step-11.png"
+          "action": "4.1 s after wait 0.5 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-11.png",
+          "watched": true
         },
         {
-          "action": "1 s after wait 4 s",
+          "action": "5 s after wait 0.5 s",
           "file": "01-no-cloud-folder-no-cloud-strip/step-12.png",
           "watched": true
         },
         {
-          "action": "2.1 s after wait 4 s",
+          "action": "6 s after wait 0.5 s",
           "file": "01-no-cloud-folder-no-cloud-strip/step-13.png",
           "watched": true
         },
         {
-          "action": "3 s after wait 4 s",
+          "action": "7.1 s after wait 0.5 s",
           "file": "01-no-cloud-folder-no-cloud-strip/step-14.png",
           "watched": true
         },
         {
-          "action": "4 s after wait 4 s",
+          "action": "8 s after wait 0.5 s",
           "file": "01-no-cloud-folder-no-cloud-strip/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "9 s after wait 0.5 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "10 s after wait 0.5 s",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "choose “List the home folder” in “Tool to run”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-18.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-19.png"
+        },
+        {
+          "action": "0.6 s after click “Run tool”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Run tool”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1.6 s after click “Run tool”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Run tool”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "click “Close”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-24.png"
+        },
+        {
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-25.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-26.png"
+        },
+        {
+          "action": "0.5 s after click “Tap”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Tap”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Tap”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Tap”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Tap”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-32.png",
+          "watched": true
+        },
+        {
+          "action": "3.6 s after click “Tap”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-33.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after click “Tap”",
+          "file": "01-no-cloud-folder-no-cloud-strip/step-34.png",
           "watched": true
         }
       ]

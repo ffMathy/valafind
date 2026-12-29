@@ -23,26 +23,9 @@
   "name": "Run tool"
  },
  {
-  "do": "click",
-  "role": "button",
-  "name": "Index status and preferences",
-  "watch": 3000,
-  "every": 500
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Cancel"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tray icon"
- },
- {
   "do": "wait",
-  "ms": 1000,
-  "watch": 6000,
+  "ms": 500,
+  "watch": 15000,
   "every": 1000
  }
 ]

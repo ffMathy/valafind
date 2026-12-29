@@ -3,7 +3,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Kitchen/r7q2/kept-r7q2.txt"
+  "value": ".hidden-q7k3/hidden-q7k3.txt"
  },
  {
   "do": "fill",
@@ -20,7 +20,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": ".hidden-r7q2/hidden-r7q2.txt"
+  "value": "node_modules/q7k3/package-q7k3.txt"
  },
  {
   "do": "click",
@@ -31,7 +31,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "node_modules/r7q2/package-r7q2.txt"
+  "value": ".git/q7k3/git-q7k3.txt"
  },
  {
   "do": "click",
@@ -42,7 +42,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": ".git/r7q2/git-r7q2.txt"
+  "value": "Kitchen/q7k3/kept-q7k3.txt"
  },
  {
   "do": "click",
@@ -57,6 +57,6 @@
  },
  {
   "do": "wait",
-  "ms": 2000
+  "ms": 5000
  }
 ]

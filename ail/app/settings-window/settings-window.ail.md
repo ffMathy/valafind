@@ -41,6 +41,8 @@ node SettingsWindow : view   level: 2-experience
                 selectable; the log folder cut in the middle, with "Open log folder"
     footer      its own pale surface under a hairline: an error in red on the leading side, Cancel and the accent Save
                 (both at least 96 wide) on the trailing side
+    accent      the system's own accent colour in every design (a deep blue where the desktop sets none), never the
+                launcher's
     direction   right to left in Arabic and Urdu
     each look   the same window in every design (UiFlavours); on Windows it lets Mica show through the cards
   copy
@@ -48,6 +50,7 @@ node SettingsWindow : view   level: 2-experience
     shortcut     "Global shortcut"              with "Default: {chord}", "Reset", and the box's placeholder "Press a key combination"
     folders      "Indexed folders"              rows "Your home folder ({path})", "Remove", "Add folder…"; the picker is titled "Choose a folder to index"
     foldersHint  "Only the folders listed here are indexed — by default your home folder. Add other drives, external disks or network folders with “Add folder…”."
+    foldersHintWindows "Only the folders listed here are indexed — by default the locations Windows indexes. Add other drives, external disks or network folders with “Add folder…”."
     limits       "Indexing only while the computer is idle"   rows "Maximum CPU", "Maximum disk busy", "Maximum GPU" with "Applies while the model runs on the GPU", "Pause indexing on battery power"
     model        "Embedding model"              "Dimensions" with "Smaller vectors use less memory and search faster; 768 is most accurate."
     reindex      "Changing the dimensions re-indexes all files."
@@ -59,8 +62,8 @@ node SettingsWindow : view   level: 2-experience
     errors       "Could not save settings: {reason}", "Settings saved, but start at login could not be changed: {reason}", "Could not open the releases page: {reason}"
   how
     decide the home folder's row reads "Your home folder ({path})" whether it is listed or the default
-      because a fresh install lists the home folder (SettingsFile), and it should read the same as the default it
-        replaces (owner, 2026-12-08)
+      because a fresh install lists the home folder (SettingsFile; on Windows, the locations Windows indexes), and it
+        should read the same as the default it replaces (owner, 2026-12-08)
     decide a Save button, not changes that apply at once
       because changing folders or the embedding size restarts indexing, so changes are gathered and applied once,
         after the shortcut is checked (SettingsViewModel.Save (ApplyAsync with before/after snapshot); AppShell

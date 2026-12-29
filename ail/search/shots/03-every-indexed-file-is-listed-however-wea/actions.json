@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "def bubble_sort(items):\n    n = len(items)\n    for i in range(n):\n        for j in range(n - i - 1):\n            if items[j] > items[j + 1]:\n                items[j], items[j + 1] = items[j + 1], items[j]\n    return items\n"
+  "value": "def bubble_sort(items):\n    n = len(items)\n    for i in range(n):\n        for j in range(0, n - i - 1):\n            if items[j] > items[j + 1]:\n                items[j], items[j + 1] = items[j + 1], items[j]\n    return items\n"
  },
  {
   "do": "click",
@@ -26,7 +26,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Apartment lease agreement. The tenant pays a deposit equal to three months' rent, 36,000 kr in total, before moving into the apartment."
+  "value": "Lease agreement for the apartment at 12 Harbour Street. The tenant pays a deposit equal to three months' rent, 36,000 kr in total, before moving in. The deposit is returned when the apartment is handed back in good condition."
  },
  {
   "do": "click",
@@ -38,9 +38,5 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "how much was the deposit for the apartment"
- },
- {
-  "do": "wait",
-  "ms": 3000
  }
 ]

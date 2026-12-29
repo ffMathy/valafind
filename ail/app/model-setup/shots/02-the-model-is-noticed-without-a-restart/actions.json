@@ -18,7 +18,7 @@
  },
  {
   "do": "wait",
-  "ms": 3000
+  "ms": 5000
  },
  {
   "do": "select",
@@ -30,7 +30,7 @@
   "do": "click",
   "role": "button",
   "name": "Run tool",
-  "watch": 14000,
-  "every": 2000
+  "watch": 12000,
+  "every": 1000
  }
 ]

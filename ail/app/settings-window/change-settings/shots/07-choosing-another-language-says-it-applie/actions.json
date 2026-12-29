@@ -5,10 +5,6 @@
   "name": "Index status and preferences"
  },
  {
-  "do": "wait",
-  "ms": 1500
- },
- {
   "do": "click",
   "role": "button",
   "name": "Page down"

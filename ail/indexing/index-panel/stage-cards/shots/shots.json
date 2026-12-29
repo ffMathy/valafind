@@ -7,12 +7,12 @@
       "file": "01-the-stages-count-the-files-of-the-phase/final.png",
       "doc": "01-the-stages-count-the-files-of-the-phase/README.md",
       "ok": true,
-      "why": "Phase 2 · Home folder is the open tab, marked \"Now\". Under it are four stage cards in order: \"Stage 1 of 4\" Documents (Indexing now), \"Stage 2 of 4\" Pictures (Up next), \"Stage 3 of 4\" Audio (Queued) and \"Stage 4 of 4\" Video (Queued). Each shows done of total. Across the watched screens the Documents count grew from \"17 of 19\" to \"18 of 20\", \"19 of 21\", \"20 of 21\" and \"22 of 24\" as the saved notes were indexed.",
+      "why": "Under the open tab \"Phase 2 · Home folder\" (Now, indexing) are the stages Documents, Pictures, Audio and Video, labelled \"Stage 1 of 4\" to \"Stage 4 of 4\", each with a done count. Documents (\"Indexing now\") grew from \"2 of 4\" through \"3 of 5\", \"4 of 6\" and \"5 of 7\" to \"7 of 9\" as files were indexed; the other three show \"0 of 0\", as only notes were saved.",
       "data": [
         "chose “Save many text files” in “Tool to run”",
         "typed “Notes” into “Folder in the home folder, such as Notes”",
         "typed “300” into “How many, such as 200”",
-        "300 new text notes saved in ~/Notes with the desktop tool \"Save many text files\""
+        "300 new text notes saved in ~/Notes in the home folder with the desktop tool \"Save many text files\""
       ],
       "steps": [
         {
@@ -32,75 +32,57 @@
           "file": "01-the-stages-count-the-files-of-the-phase/step-04.png"
         },
         {
-          "action": "click “Index status and preferences”",
+          "action": "wait 0.5 s",
           "file": "01-the-stages-count-the-files-of-the-phase/step-05.png"
         },
         {
-          "action": "0.5 s after click “Index status and preferences”",
+          "action": "1.1 s after wait 0.5 s",
           "file": "01-the-stages-count-the-files-of-the-phase/step-06.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Index status and preferences”",
+          "action": "2 s after wait 0.5 s",
           "file": "01-the-stages-count-the-files-of-the-phase/step-07.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Index status and preferences”",
+          "action": "3.1 s after wait 0.5 s",
           "file": "01-the-stages-count-the-files-of-the-phase/step-08.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Index status and preferences”",
+          "action": "4.1 s after wait 0.5 s",
           "file": "01-the-stages-count-the-files-of-the-phase/step-09.png",
           "watched": true
         },
         {
-          "action": "2.6 s after click “Index status and preferences”",
+          "action": "5.1 s after wait 0.5 s",
           "file": "01-the-stages-count-the-files-of-the-phase/step-10.png",
           "watched": true
         },
         {
-          "action": "click “Cancel”",
+          "action": "6.1 s after wait 0.5 s",
           "file": "01-the-stages-count-the-files-of-the-phase/step-11.png",
           "watched": true
         },
         {
-          "action": "click “Tray icon”",
-          "file": "01-the-stages-count-the-files-of-the-phase/step-12.png"
+          "action": "7.1 s after wait 0.5 s",
+          "file": "01-the-stages-count-the-files-of-the-phase/step-12.png",
+          "watched": true
         },
         {
-          "action": "wait 1 s",
-          "file": "01-the-stages-count-the-files-of-the-phase/step-13.png"
+          "action": "8 s after wait 0.5 s",
+          "file": "01-the-stages-count-the-files-of-the-phase/step-13.png",
+          "watched": true
         },
         {
-          "action": "1.1 s after wait 1 s",
+          "action": "9 s after wait 0.5 s",
           "file": "01-the-stages-count-the-files-of-the-phase/step-14.png",
           "watched": true
         },
         {
-          "action": "2.1 s after wait 1 s",
+          "action": "10 s after wait 0.5 s",
           "file": "01-the-stages-count-the-files-of-the-phase/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after wait 1 s",
-          "file": "01-the-stages-count-the-files-of-the-phase/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "4.1 s after wait 1 s",
-          "file": "01-the-stages-count-the-files-of-the-phase/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "5.1 s after wait 1 s",
-          "file": "01-the-stages-count-the-files-of-the-phase/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "6.1 s after wait 1 s",
-          "file": "01-the-stages-count-the-files-of-the-phase/step-19.png",
           "watched": true
         }
       ]

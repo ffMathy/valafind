@@ -1,10 +1,6 @@
 [
  {
   "do": "hover",
-  "text": "Up to date"
- },
- {
-  "do": "hover",
   "text": "Up to date",
   "watch": 3000,
   "every": 500
@@ -13,13 +9,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/garden-plan.txt"
+  "value": "Documents/notes.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Garden plan: tomatoes along the south fence, beans by the shed, herbs near the kitchen door."
+  "value": "Meeting notes about the garden project and the spring planting plan."
  },
  {
   "do": "click",
@@ -30,6 +26,46 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Code/hello.py"
+  "value": "Documents/lease.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "The lease agreement for the flat, where we negotiated the deposit with the landlord."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/hello.py"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "def hello(name): print('Hello, ' + name)"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "hover",
+  "text": "Best matches by meaning",
+  "watch": 5000,
+  "every": 1000
+ },
+ {
+  "do": "hover",
+  "text": "Up to date",
+  "watch": 3000,
+  "every": 500
  }
 ]

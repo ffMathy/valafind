@@ -7,14 +7,13 @@
       "file": "01-ctrl-alt-space-opens-the-launcher-ready/final.png",
       "doc": "01-ctrl-alt-space-opens-the-launcher-ready/README.md",
       "ok": true,
-      "why": "With the launcher closed by Esc, tapping Ctrl+Alt+Space brought up the window region \"Window: Valafind\". The next key tapped, \"l\", now shows in its \"Search files by meaning\" box. The launcher has also searched for it: \"0 results · 755 ms\" and \"No matching files\".",
+      "why": "With the launcher closed, one tap of Ctrl+Alt+Space made a window titled \"Valafind\" appear (the tree shows \"Window: Valafind\"). The \"h\" typed next, without clicking into the search box, went into it: the box \"Search files by meaning\" shows \"h\" and is focused.",
       "data": [
-        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-        "typed “l” into “Keys to hold, such as ctrl+v”"
+        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”"
       ],
       "steps": [
         {
-          "action": "press Escape on “Search files by meaning”",
+          "action": "click “Close”",
           "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-01.png"
         },
         {
@@ -26,27 +25,8 @@
           "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-03.png"
         },
         {
-          "action": "0.6 s after click “Tap”",
-          "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-04.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Tap”",
-          "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-05.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Tap”",
-          "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "type “l” into “Keys to hold, such as ctrl+v”",
-          "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-07.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-08.png"
+          "action": "press h",
+          "file": "01-ctrl-alt-space-opens-the-launcher-ready/step-04.png"
         }
       ]
     },
@@ -56,7 +36,7 @@
       "file": "02-ctrl-alt-space-closes-it-again/final.png",
       "doc": "02-ctrl-alt-space-closes-it-again/README.md",
       "ok": true,
-      "why": "Ctrl+Alt+Space (held down, then let go) opened the launcher; the screen before the last action showed the Valafind window. Tapping Ctrl+Alt+Space once more closed it: all six watched screens and the screen now show only the empty desktop and panel, with no Valafind window. The tools say \"Tapped ctrl+alt+space\" and \"No keys held\". Earlier taps had not opened it reliably.",
+      "why": "After the launcher was opened with a first tap of Ctrl+Alt+Space, the second tap closed it: the desktop is empty from 0.5 s after the tap until now, and the tree lists only the xfce4-panel window, with no window titled \"Valafind\". The status says \"Tapped ctrl+alt+space\".",
       "data": [
         "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”"
       ],
@@ -74,200 +54,47 @@
           "file": "02-ctrl-alt-space-closes-it-again/step-03.png"
         },
         {
-          "action": "click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-04.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-05.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-06.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-07.png"
-        },
-        {
-          "action": "0.6 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-08.png",
+          "action": "0.5 s after click “Tap”",
+          "file": "02-ctrl-alt-space-closes-it-again/step-04.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Tap”",
+          "action": "1 s after click “Tap”",
+          "file": "02-ctrl-alt-space-closes-it-again/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "02-ctrl-alt-space-closes-it-again/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Tap”",
+          "file": "02-ctrl-alt-space-closes-it-again/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "click “Tap”",
+          "file": "02-ctrl-alt-space-closes-it-again/step-08.png"
+        },
+        {
+          "action": "0.5 s after click “Tap”",
           "file": "02-ctrl-alt-space-closes-it-again/step-09.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Tap”",
+          "action": "1 s after click “Tap”",
           "file": "02-ctrl-alt-space-closes-it-again/step-10.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Tap”",
+          "action": "1.5 s after click “Tap”",
           "file": "02-ctrl-alt-space-closes-it-again/step-11.png",
           "watched": true
         },
         {
-          "action": "click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-12.png"
-        },
-        {
-          "action": "0.6 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-13.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-14.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-15.png",
-          "watched": true
-        },
-        {
-          "action": "click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "0.5 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-17.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-18.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-19.png",
-          "watched": true
-        },
-        {
           "action": "2.1 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-20.png",
-          "watched": true
-        },
-        {
-          "action": "2.6 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-21.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-22.png",
-          "watched": true
-        },
-        {
-          "action": "click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-23.png"
-        },
-        {
-          "action": "0.5 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-24.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-25.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-26.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-27.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-28.png",
-          "watched": true
-        },
-        {
-          "action": "click “Hold down”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-29.png",
-          "watched": true
-        },
-        {
-          "action": "0.6 s after click “Hold down”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-30.png",
-          "watched": true
-        },
-        {
-          "action": "1.1 s after click “Hold down”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-31.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Hold down”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-32.png",
-          "watched": true
-        },
-        {
-          "action": "2.1 s after click “Hold down”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-33.png",
-          "watched": true
-        },
-        {
-          "action": "click “Let go”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-34.png"
-        },
-        {
-          "action": "0.5 s after click “Let go”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-35.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Let go”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-36.png",
-          "watched": true
-        },
-        {
-          "action": "1.6 s after click “Let go”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-37.png",
-          "watched": true
-        },
-        {
-          "action": "click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-38.png"
-        },
-        {
-          "action": "0.6 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-39.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-40.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-41.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-42.png",
-          "watched": true
-        },
-        {
-          "action": "2.5 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-43.png",
-          "watched": true
-        },
-        {
-          "action": "3.1 s after click “Tap”",
-          "file": "02-ctrl-alt-space-closes-it-again/step-44.png",
+          "file": "02-ctrl-alt-space-closes-it-again/step-12.png",
           "watched": true
         }
       ]
@@ -278,7 +105,7 @@
       "file": "03-esc-closes-it/final.png",
       "doc": "03-esc-closes-it/README.md",
       "ok": true,
-      "why": "Before the action the launcher was open: its search box \"Search files by meaning\" had focus and took the Esc press. After the one Esc press the screen shows only the empty desktop and the xfce4-panel, and the accessibility tree has no Valafind window, so the launcher closed.",
+      "why": "The launcher window was open, and after pressing Esc once it is gone: the desktop is empty and the tree lists no Valafind window, only the xfce4-panel with the tray icon still there.",
       "steps": [
         {
           "action": "press Escape on “Search files by meaning”",
@@ -292,39 +119,43 @@
       "file": "04-the-question-and-its-results-are-kept-fo/final.png",
       "doc": "04-the-question-and-its-results-are-kept-fo/README.md",
       "ok": true,
-      "why": "Before Esc the question was \"tractor parts for the workshop\" and the second result, workshop-tractor-parts.txt, was chosen. After Esc and Ctrl+Alt+Space the launcher came back with the same question highlighted (selected), the same 2 results, and workshop-tractor-parts.txt still chosen in the list and preview. Pressing p then left the search box reading just \"p\", so typing replaced the question.",
+      "why": "After Esc and Ctrl+Alt+Space the launcher showed the question \"note\" highlighted as selected, with the same 5 results in the same order (note-4, note-5, note-2, note-3, note-1) and note-5.txt still chosen. Typing \"g\" without clicking the box replaced the question: the search box now reads \"g\", not \"noteg\".",
       "data": [
-        "typed “tractor parts for the workshop” into “Search files by meaning”",
-        "typed “Documents/workshop-tractor-parts.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Line 1 lists tractor parts for the work…” into “Contents”",
-        "typed “Documents/barn-tractor-spares.txt” into “Path in the home folder, such as Docume…”",
+        "chose “List the home folder” in “Tool to run”",
+        "typed “garden” into “Search files by meaning”",
+        "chose “Save many text files” in “Tool to run”",
+        "typed “Notes” into “Folder in the home folder, such as Notes”",
+        "typed “5” into “How many, such as 200”",
         "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-        "~/Documents/workshop-tractor-parts.txt, a text file about workshop tractor parts (hydraulic pump, clutch plate, PTO shaft, fuel filter)",
-        "~/Documents/barn-tractor-spares.txt, a text file about barn tractor spares (spare tyres, drive belt, oil filter, seat cushion)"
+        "typed “note” into “Search files by meaning”",
+        "typed “g” into “Keys to hold, such as ctrl+v”",
+        "5 text files, note-1.txt to note-5.txt, saved in ~/Notes",
+        "Maximum CPU and Maximum disk busy raised to 100% in the settings so that indexing would finish",
+        "a search for \"note\" with the second result, note-5.txt, chosen before closing with Esc"
       ],
       "steps": [
         {
-          "action": "wait 2 s",
+          "action": "choose “List the home folder” in “Tool to run”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-01.png"
         },
         {
-          "action": "type “Documents/workshop-tractor-parts.txt” into “Path in the home folder, such as Docume…”",
+          "action": "click “Run tool”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-02.png"
         },
         {
-          "action": "type “Line 1 lists tractor parts for the work…” into “Contents”",
+          "action": "type “garden” into “Search files by meaning”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-03.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "choose “Save many text files” in “Tool to run”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-04.png"
         },
         {
-          "action": "type “Documents/barn-tractor-spares.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Notes” into “Folder in the home folder, such as Notes”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-05.png"
         },
         {
-          "action": "type “Line 1 lists tractor parts for the work…” into “Contents”",
+          "action": "type “5” into “How many, such as 200”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-06.png"
         },
         {
@@ -332,83 +163,100 @@
           "file": "04-the-question-and-its-results-are-kept-fo/step-07.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "wait 8 s",
           "file": "04-the-question-and-its-results-are-kept-fo/step-08.png"
         },
         {
-          "action": "wait 8 s",
+          "action": "wait 15 s",
           "file": "04-the-question-and-its-results-are-kept-fo/step-09.png"
         },
         {
-          "action": "wait 10 s",
+          "action": "wait 15 s",
           "file": "04-the-question-and-its-results-are-kept-fo/step-10.png"
         },
         {
-          "action": "wait 15 s",
+          "action": "click “Index status and preferences”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-11.png"
         },
         {
-          "action": "type “tractor parts for the workshop” into “Search files by meaning”",
+          "action": "press End on “Maximum CPU percent”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-12.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "press End on “Maximum disk busy percent”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-13.png"
         },
         {
-          "action": "press ArrowDown on “Search files by meaning”",
+          "action": "click “Save”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-14.png"
         },
         {
-          "action": "press Escape on “Search files by meaning”",
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-15.png"
         },
         {
-          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "action": "click “Tap”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-16.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “note” into “Search files by meaning”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-17.png"
         },
         {
-          "action": "press p on “Search files by meaning”",
+          "action": "press ArrowDown on “Search files by meaning”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-18.png"
         },
         {
-          "action": "type “tractor parts for the workshop” into “Search files by meaning”",
+          "action": "press Escape on “Search files by meaning”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-19.png"
         },
         {
-          "action": "press ArrowDown on “Search files by meaning”",
+          "action": "click “Tap”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-20.png"
         },
         {
-          "action": "press Escape on “Search files by meaning”",
-          "file": "04-the-question-and-its-results-are-kept-fo/step-21.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "04-the-question-and-its-results-are-kept-fo/step-22.png"
-        },
-        {
           "action": "0.5 s after click “Tap”",
+          "file": "04-the-question-and-its-results-are-kept-fo/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Tap”",
+          "file": "04-the-question-and-its-results-are-kept-fo/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-23.png",
           "watched": true
         },
         {
-          "action": "1.1 s after click “Tap”",
+          "action": "type “g” into “Keys to hold, such as ctrl+v”",
           "file": "04-the-question-and-its-results-are-kept-fo/step-24.png",
           "watched": true
         },
         {
-          "action": "press p on “Search files by meaning”",
-          "file": "04-the-question-and-its-results-are-kept-fo/step-25.png",
+          "action": "click “Tap”",
+          "file": "04-the-question-and-its-results-are-kept-fo/step-25.png"
+        },
+        {
+          "action": "0.6 s after click “Tap”",
+          "file": "04-the-question-and-its-results-are-kept-fo/step-26.png",
           "watched": true
         },
         {
-          "action": "wait 1.5 s",
-          "file": "04-the-question-and-its-results-are-kept-fo/step-26.png"
+          "action": "1 s after click “Tap”",
+          "file": "04-the-question-and-its-results-are-kept-fo/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "04-the-question-and-its-results-are-kept-fo/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Tap”",
+          "file": "04-the-question-and-its-results-are-kept-fo/step-29.png",
+          "watched": true
         }
       ]
     },
@@ -418,10 +266,12 @@
       "file": "05-opened-with-the-shortcut-it-closes-when/final.png",
       "doc": "05-opened-with-the-shortcut-it-closes-when/README.md",
       "ok": true,
-      "why": "The launcher was opened with Ctrl+Alt+Space after the other app's window was put on screen. I then clicked that window's text \"Another app: a window of another app\". The Valafind window is gone from the screen now; only the other app's window and the panel remain. It was still showing 0.5, 1 and 1.5 s after the click and gone on the next look.",
+      "why": "The launcher was opened by tapping Ctrl+Alt+Space with the \"Shopping list\" window of another app on screen. After one click on that window, the launcher disappeared: the screen now shows only the \"Shopping list\" window, with its title bar active, and the accessibility tree lists no Valafind window.",
       "data": [
         "chose “Open another app's window” in “Tool to run”",
-        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”"
+        "typed “Shopping list” into “What it says, such as Shopping list”",
+        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+        "another app's window saying \"Shopping list\", opened with the desktop tools"
       ],
       "steps": [
         {
@@ -429,42 +279,71 @@
           "file": "05-opened-with-the-shortcut-it-closes-when/step-01.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Shopping list” into “What it says, such as Shopping list”",
           "file": "05-opened-with-the-shortcut-it-closes-when/step-02.png"
         },
         {
-          "action": "press Escape on “Search files by meaning”",
+          "action": "click “Run tool”",
           "file": "05-opened-with-the-shortcut-it-closes-when/step-03.png"
         },
         {
-          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "action": "wait 1 s",
           "file": "05-opened-with-the-shortcut-it-closes-when/step-04.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "click “Close”",
           "file": "05-opened-with-the-shortcut-it-closes-when/step-05.png"
         },
         {
-          "action": "click “Tap”",
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
           "file": "05-opened-with-the-shortcut-it-closes-when/step-06.png"
         },
         {
-          "action": "click “Another app: a window of another app”",
+          "action": "click “Tap”",
           "file": "05-opened-with-the-shortcut-it-closes-when/step-07.png"
         },
         {
-          "action": "0.5 s after click “Another app: a window of another app”",
+          "action": "0.5 s after click “Tap”",
           "file": "05-opened-with-the-shortcut-it-closes-when/step-08.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Another app: a window of another app”",
+          "action": "1.1 s after click “Tap”",
           "file": "05-opened-with-the-shortcut-it-closes-when/step-09.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Another app: a window of another app”",
+          "action": "1.5 s after click “Tap”",
           "file": "05-opened-with-the-shortcut-it-closes-when/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Tap”",
+          "file": "05-opened-with-the-shortcut-it-closes-when/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "click “Shopping list: a window of another app”",
+          "file": "05-opened-with-the-shortcut-it-closes-when/step-12.png"
+        },
+        {
+          "action": "0.5 s after click “Shopping list: a window of another app”",
+          "file": "05-opened-with-the-shortcut-it-closes-when/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Shopping list: a window of another app”",
+          "file": "05-opened-with-the-shortcut-it-closes-when/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Shopping list: a window of another app”",
+          "file": "05-opened-with-the-shortcut-it-closes-when/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Shopping list: a window of another app”",
+          "file": "05-opened-with-the-shortcut-it-closes-when/step-16.png",
           "watched": true
         }
       ]
@@ -475,22 +354,15 @@
       "file": "06-it-appears-centred-across-the-screen-nea/final.png",
       "doc": "06-it-appears-centred-across-the-screen-nea/README.md",
       "ok": true,
-      "why": "After tapping Ctrl+Alt+Space the Valafind window appeared. It spans x≈122–902 on the 1024-wide screen, so its centre (512) is in the middle from left to right. Its top is at y≈116, about a fifth of the ~620-high desktop (≈124), a little higher so the window fits.",
-      "data": [
-        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”"
-      ],
+      "why": "After Ctrl+Alt+Space the launcher appears from about x=122 to x=902 on the 1024-wide screen, with equal margins of about 122 px, so it is centred from left to right. Its top is at about y=116 on a desktop about 640 high, where a fifth is about 128. It is slightly higher because its bottom, at about y=619, rests exactly on the top of the panel, and it would not fit above the panel at 128.",
       "steps": [
         {
-          "action": "click “Close”",
+          "action": "press Escape on “Search files by meaning”",
           "file": "06-it-appears-centred-across-the-screen-nea/step-01.png"
         },
         {
-          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "action": "press Control+Alt+Space",
           "file": "06-it-appears-centred-across-the-screen-nea/step-02.png"
-        },
-        {
-          "action": "click “Tap”",
-          "file": "06-it-appears-centred-across-the-screen-nea/step-03.png"
         }
       ]
     }

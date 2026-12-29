@@ -92,7 +92,7 @@ node Valafind : system   level: 1-product
     4. The keyboard does everything, and chips and a time menu narrow the results.   refined-by: LauncherKeys, ActOnResult, NarrowResults
     5. Documents are found by their text, pictures by what they show, recordings by what is said or heard, videos by their frames and sound.   refined-by: TextDocuments, Pictures, Audio, Video
     6. A file Valafind cannot read is still found by its name and folder.   refined-by: NameOnly, TextSniffing
-    7. Valafind reads the home folder, or the folders chosen in Settings, and skips hidden, app-data, build and cache folders.   refined-by: WhatGetsIndexed
+    7. Valafind reads the home folder (on Windows, the folders Windows itself indexes), or the folders chosen in Settings, and skips hidden, app-data, build and cache folders.   refined-by: WhatGetsIndexed
     8. Everyday files and documents are read first, then pictures, audio and video.   refined-by: IndexOrder
     9. The index keeps up by itself: a file added, changed, moved or deleted is updated within seconds.   refined-by: WatchChanges
     10. Indexing uses only spare processor and disk capacity, up to limits the user sets, and shows its progress while it runs.   refined-by: Pacing, IndexPanel

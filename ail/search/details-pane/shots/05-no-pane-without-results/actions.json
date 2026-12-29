@@ -1,0 +1,12 @@
+[
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "tractor parts for the workshop"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
+ }
+]

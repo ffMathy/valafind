@@ -22,5 +22,11 @@ else:
     else:
         data = (b"\xef\xbb\xbf" if bom else b"") + body.encode("utf-8")
         what = f"UTF-8{' with a byte order mark' if bom else ''}"
+# As "Save a text file" does: Valafind reads a Thunderbird mail folder only next to the summary Thunderbird keeps for it.
+folders = path.split("/")[:-1]
+if "thunderbird" in path.lower() and ("Mail" in folders or "ImapMail" in folders) and "." not in os.path.basename(path):
+    if not os.path.exists(out + ".msf"):
+        open(out + ".msf", "w").write('// <!-- <mdb:mork:z v="1.4"/> -->\n')
+    what += ", with the .msf summary Thunderbird keeps next to a mail folder"
 open(out, "wb").write(data)
 print(f"saved ~/{path} ({what}, {len(data)} bytes)")

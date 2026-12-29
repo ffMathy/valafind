@@ -160,7 +160,8 @@ public sealed partial class SettingsViewModel : ObservableObject
     }
 
     /// <summary>Explains what is (not) covered and how to add more.</summary>
-    public string RootsHint => _foldersNeedGrant ? Strings.SettingsRootsHintSandbox : Strings.SettingsRootsHint;
+    public string RootsHint => _foldersNeedGrant ? Strings.SettingsRootsHintSandbox
+        : OperatingSystem.IsWindows() ? Strings.SettingsRootsHintWindows : Strings.SettingsRootsHint;
 
     /// <summary>True when Windows switches start at login (Microsoft Store copies), so the switch is replaced by
     /// <see cref="StartAtLoginManagedText"/>.</summary>
@@ -384,6 +385,7 @@ public sealed partial class SettingsViewModel : ObservableObject
             ? null
             : Hotkey.Trim();
         _settings.Roots = [.. Roots];
+        _settings.Excludes = ExcludesBeside(_settings.Excludes, _settings.Roots);
         _settings.RootBookmarks = Roots.Where(_bookmarks.ContainsKey).ToDictionary(root => root, root => _bookmarks[root], StringComparer.Ordinal);
         _settings.MaxCpuPercent = Math.Clamp(MaxCpuPercent, 5, 100);
         _settings.MaxDiskBusyPercent = Math.Clamp(MaxDiskBusyPercent, 5, 100);
@@ -425,6 +427,19 @@ public sealed partial class SettingsViewModel : ObservableObject
             CloseRequested?.Invoke(this, EventArgs.Empty);
     }
 
+    /// <summary><paramref name="excludes"/> without the folders the user listed since: the excludes taken over from
+    /// Windows' indexer are not shown, so listing such a folder (or one inside it, unless another listed folder needs
+    /// the exclude) must win over them.</summary>
+    internal static List<string> ExcludesBeside(IReadOnlyList<string> excludes, IReadOnlyList<string> roots) =>
+        [.. excludes.Where(exclude => !Path.IsPathFullyQualified(exclude)
+            || !(roots.Any(root => IsSameFolder(root, exclude))
+                || (roots.Any(root => IsInside(root, exclude)) && !roots.Any(root => IsInside(exclude, root)))))];
+
+    private static bool IsInside(string path, string folder) =>
+        !string.IsNullOrWhiteSpace(folder)
+        && path.Trim().StartsWith(Path.TrimEndingDirectorySeparator(folder.Trim()).TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar,
+            OperatingSystem.IsLinux() ? StringComparison.Ordinal : StringComparison.OrdinalIgnoreCase);
+
     private bool SafeIsAutostart()
     {
         try
@@ -437,12 +452,12 @@ public sealed partial class SettingsViewModel : ObservableObject
         }
     }
 
-    private static (string?, List<string>, Dictionary<string, string>, double, double, double, bool, int, bool, string?) Capture(ValafindSettings s) =>
-        (s.Hotkey, [.. s.Roots], new(s.RootBookmarks, StringComparer.Ordinal), s.MaxCpuPercent, s.MaxDiskBusyPercent, s.MaxGpuPercent, s.PauseOnBattery,
+    private static (string?, List<string>, List<string>, Dictionary<string, string>, double, double, double, bool, int, bool, string?) Capture(ValafindSettings s) =>
+        (s.Hotkey, [.. s.Roots], [.. s.Excludes], new(s.RootBookmarks, StringComparer.Ordinal), s.MaxCpuPercent, s.MaxDiskBusyPercent, s.MaxGpuPercent, s.PauseOnBattery,
             s.EmbeddingDimensions, s.AutomaticUpdates, s.Language);
 
-    private static void Restore(ValafindSettings s, (string?, List<string>, Dictionary<string, string>, double, double, double, bool, int, bool, string?) v) =>
-        (s.Hotkey, s.Roots, s.RootBookmarks, s.MaxCpuPercent, s.MaxDiskBusyPercent, s.MaxGpuPercent, s.PauseOnBattery, s.EmbeddingDimensions,
+    private static void Restore(ValafindSettings s, (string?, List<string>, List<string>, Dictionary<string, string>, double, double, double, bool, int, bool, string?) v) =>
+        (s.Hotkey, s.Roots, s.Excludes, s.RootBookmarks, s.MaxCpuPercent, s.MaxDiskBusyPercent, s.MaxGpuPercent, s.PauseOnBattery, s.EmbeddingDimensions,
             s.AutomaticUpdates, s.Language) = v;
 
     /// <summary>Inert host for design-time data.</summary>

@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Videos/clip.mp4",
-  "value": "Videos/clip_7q3k.mp4"
+  "value": "Videos/VID_20240612.mp4"
  },
  {
   "do": "fill",
@@ -23,10 +23,14 @@
   "name": "Run tool"
  },
  {
+  "do": "wait",
+  "ms": 3000
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Videos/clip.mp4",
-  "value": "Videos/clip_m2x9.mp4"
+  "value": "Videos/VID_20240613.mp4"
  },
  {
   "do": "fill",
@@ -45,11 +49,7 @@
  },
  {
   "do": "wait",
-  "ms": 5000
- },
- {
-  "do": "wait",
-  "ms": 8000
+  "ms": 10000
  },
  {
   "do": "fill",

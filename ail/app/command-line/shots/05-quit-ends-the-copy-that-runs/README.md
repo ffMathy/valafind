@@ -1,6 +1,6 @@
 # CommandLine · --quit ends the copy that runs
 
-✅ **Holds.** After running `valafind --quit` with Valafind running in the background, the status reads "Run 1, Run Valafind from a terminal: done (valafind --quit: exit code 0)", so the command ended with exit code 0. Over the 4 seconds watched, no Valafind window or launcher was present; the desktop's tree holds only the xfce4-panel. That is the only sign the running copy ended within a few seconds: no tray icon is visible to confirm it directly.
+✅ **Holds.** With Valafind running in the background (launcher closed, tray icon in the panel), running it with --quit ended with "done (valafind --quit: exit code 0)". The tray icon was gone from the panel within 1 s and stayed gone for the 6 s watched, with no Valafind window left, so the running copy ended.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,8 +17,9 @@ Then that copy ends within a few seconds, and the command ends with exit code 0
 
 - chose “Run Valafind from a terminal” in “Tool to run”
 - typed “--quit” into “Options, such as --toggle”
+- Valafind running in the background: its launcher closed, only its tray icon in the panel
 
-**Steps** (8)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -45,6 +46,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 8. 👁 watched, 4 s after click “Run tool”<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 4 s after click “Run tool”">
+
+9. 👁 watched, 5.1 s after click “Run tool”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 5.1 s after click “Run tool”">
+
+10. 👁 watched, 6 s after click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 6 s after click “Run tool”">
 
 **The screen it ended on**, after: click “Run tool”
 

@@ -1,6 +1,6 @@
 # ModelSetup · without the model the launcher shows the command that installs it
 
-✅ **Holds.** After restarting Valafind without the model and with an empty data folder, the launcher shows the card "EmbeddingGemma 2 model not installed". Under it is the exact body text "This build of Valafind comes without the model and does not download it by itself. Install it once by running this command in a terminal:". The command reads "bash '/home/user/valafind/src/Valafind.App/bin/Release/net10.0/tools/fetch-model.sh' ..." with a copy button at its end. "It installs into:" shows /home/user/valafind/.ail/desktop/0/state/data/models/embeddinggemma-2, in the data folder, with a copy button. A "Check again" button is there. The index panel says "Model unavailable".
+✅ **Holds.** After a restart without the model and as on its first start, the launcher opened by itself with "EmbeddingGemma 2 model not installed" and the exact body text. It shows the command "bash '/home/user/valafind/src/Valafind.App/bin/Release/net10.0/tools/fetch-model.sh' ..." with a copy button, and under "It installs into:" the folder /home/user/valafind/.ail/desktop/0/state/data/models/embeddinggemma-2 with a copy button. There is a "Check again" button, and the index panel says "Model unavailable".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -21,6 +21,7 @@ And the index panel says "Model unavailable"
 
 - chose “Restart Valafind (also without the mode…” in “Tool to run”
 - typed “without the model, as on its first start” into “How it starts: as normal, without the m…”
+- Valafind restarted without the model, as on its first start with an empty data folder
 
 **Steps** (4)
 
@@ -38,6 +39,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-**The screen it ended on**, after: wait 3 s
+**The screen it ended on**, after: wait 5 s
 
 <img src="final.png" width="512" alt="without the model the launcher shows the command that installs it: the final screen">

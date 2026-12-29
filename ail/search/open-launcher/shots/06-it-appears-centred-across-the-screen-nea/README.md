@@ -1,6 +1,6 @@
 # OpenLauncher · it appears centred across the screen, near the top
 
-✅ **Holds.** After tapping Ctrl+Alt+Space the Valafind window appeared. It spans x≈122–902 on the 1024-wide screen, so its centre (512) is in the middle from left to right. Its top is at y≈116, about a fifth of the ~620-high desktop (≈124), a little higher so the window fits.
+✅ **Holds.** After Ctrl+Alt+Space the launcher appears from about x=122 to x=902 on the 1024-wide screen, with equal margins of about 122 px, so it is centred from left to right. Its top is at about y=116 on a desktop about 640 high, where a fifth is about 128. It is slightly higher because its bottom, at about y=619, rests exactly on the top of the panel, and it would not fit above the panel at 128.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,21 +15,18 @@ And its top is at about a fifth of the screen's height, or higher when it would 
 
 **Test data**
 
-- typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
+- nothing typed or made beyond what the steps below show
 
-**Steps** (3)
+**Steps** (2)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: click “Close”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: click “Close”">
+2. after: press Escape on “Search files by meaning”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: press Escape on “Search files by meaning”">
 
-3. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
-
-**The screen it ended on**, after: click “Tap”
+**The screen it ended on**, after: press Control+Alt+Space
 
 <img src="final.png" width="512" alt="it appears centred across the screen, near the top: the final screen">

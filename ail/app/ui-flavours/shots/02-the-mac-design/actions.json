@@ -18,11 +18,19 @@
  },
  {
   "do": "wait",
-  "ms": 3000
+  "ms": 5000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "How it starts: as normal, without the model, with the Windows (or Mac, or Linux) design, with the system language Arabic (or a code such as de-AT), and/or as on its first start",
+  "value": "with the Mac design, as on its first start"
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Tray icon"
+  "name": "Run tool",
+  "watch": 8000,
+  "every": 1000
  }
 ]

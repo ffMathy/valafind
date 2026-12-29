@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/lease-notes.txt"
+  "value": "Documents/lease.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Lease notes: we negotiated the deposit down to one month's rent with the landlord."
+  "value": "The lease for the flat. We negotiated the deposit down to two months of rent."
  },
  {
   "do": "click",
@@ -24,8 +24,7 @@
  },
  {
   "do": "click",
-  "role": "button",
-  "name": "Copy Path"
+  "text": "Copy Path"
  },
  {
   "do": "select",

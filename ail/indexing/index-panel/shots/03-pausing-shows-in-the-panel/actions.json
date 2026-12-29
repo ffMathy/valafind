@@ -5,6 +5,10 @@
   "name": "Main menu"
  },
  {
+  "do": "press",
+  "key": "ArrowDown"
+ },
+ {
   "do": "click",
   "role": "menuitem",
   "name": "Pause indexing"

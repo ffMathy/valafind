@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Inbox/w4m9/Old/moved-w4m9.txt"
+  "value": "Inbox/k7q2/Old/moved-k7q2.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "A desert caravan of camels crossed the dunes of the Sahara at dawn, carrying salt and spices between oasis towns."
+  "value": "A desert caravan of camels crosses the sand dunes, carrying salt and spices from one oasis to the next."
  },
  {
   "do": "click",
@@ -23,10 +23,23 @@
   "value": "desert caravan"
  },
  {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
   "value": ""
+ },
+ {
+  "do": "wait",
+  "ms": 1500
+ },
+ {
+  "do": "click",
+  "role": "textbox",
+  "name": "Search files by meaning"
  },
  {
   "do": "press",
@@ -50,13 +63,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder",
-  "value": "Inbox/w4m9/Old"
+  "value": "Inbox/k7q2/Old"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "New path in the home folder",
-  "value": "Inbox/w4m9/New"
+  "value": "Inbox/k7q2/New"
  },
  {
   "do": "click",
@@ -65,7 +78,7 @@
  },
  {
   "do": "wait",
-  "ms": 60000
+  "ms": 15000
  },
  {
   "do": "wait",

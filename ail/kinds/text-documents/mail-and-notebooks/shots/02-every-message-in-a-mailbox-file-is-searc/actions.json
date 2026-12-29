@@ -1,15 +1,44 @@
 [
  {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save an encoded or binary file"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/club.mbox"
+  "value": "Documents/club-mail.mbox"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "From alice@example.com Sat Mar 01 10:00:00 2025\nFrom: Alice <alice@example.com>\nTo: Club <club@example.com>\nSubject: Weekend chores\nDate: Sat, 01 Mar 2025 10:00:00 +0000\n\nWe should paint the fence green this weekend.\n\nFrom bob@example.com Sun Mar 02 11:00:00 2025\nFrom: Bob <bob@example.com>\nTo: Club <club@example.com>\nSubject: Club news\nDate: Sun, 02 Mar 2025 11:00:00 +0000\n\nThe chess tournament ZX47Q starts at noon.\n"
+  "value": "From ann@example.com Mon Mar 02 09:00:00 2026\nFrom: Ann Miller <ann@example.com>\nTo: Club <club@example.com>\nSubject: Weekend work\nDate: Mon, 02 Mar 2026 09:00:00 +0000\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\n\nWe should paint the fence green this weekend.\n\nFrom bob@example.com Tue Mar 03 10:00:00 2026\nFrom: Bob Stone <bob@example.com>\nTo: Club <club@example.com>\nSubject: Saturday plans\nDate: Tue, 03 Mar 2026 10:00:00 +0000\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\n\nThe chess tournament QX7431 starts at noon.\n"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Show a file of the home folder"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as .config/autostart (a folder lists what it holds)",
+  "value": "Documents/club-mail.mbox"
  },
  {
   "do": "click",
@@ -20,10 +49,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "chess competition"
- },
- {
-  "do": "wait",
-  "ms": 4000
+  "value": "chess competition",
+  "watch": 4000,
+  "every": 1000
  }
 ]

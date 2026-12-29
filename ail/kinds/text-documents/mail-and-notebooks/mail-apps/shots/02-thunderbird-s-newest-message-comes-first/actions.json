@@ -1,15 +1,44 @@
 [
  {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save an encoded or binary file"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": ".thunderbird/k3p9x2ab.default-release/Mail/Local Folders/Inbox"
+  "value": ".thunderbird/k7q2.default-release/Mail/Local Folders/Inbox"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "From - Sat Dec 12 09:00:00 2026\nSubject: Weekend plans\nFrom: Anna <anna@example.com>\nTo: me@example.com\nDate: Sat, 12 Dec 2026 09:00:00 +0000\n\nWe should paint the fence green this weekend.\n\nFrom - Mon Dec 14 10:00:00 2026\nSubject: Tournament\nFrom: Club <club@example.com>\nTo: me@example.com\nDate: Mon, 14 Dec 2026 10:00:00 +0000\n\nThe chess tournament CHX-7429 starts at noon.\n"
+  "value": "From - Mon Dec 21 10:00:00 2026\nX-Mozilla-Status: 0001\nX-Mozilla-Status2: 00000000\nFrom: Ada Brown <ada@example.com>\nTo: Sam Green <sam@example.com>\nSubject: Weekend plans\nDate: Mon, 21 Dec 2026 10:00:00 +0000\nMessage-ID: <fence-1@example.com>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\n\nWe should paint the fence green this weekend.\n\nFrom - Mon Dec 28 10:00:00 2026\nX-Mozilla-Status: 0001\nX-Mozilla-Status2: 00000000\nFrom: Carl White <carl@example.com>\nTo: Sam Green <sam@example.com>\nSubject: Saturday\nDate: Mon, 28 Dec 2026 10:00:00 +0000\nMessage-ID: <chess-1@example.com>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\n\nThe chess tournament ZX4817 starts at noon.\n\n"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Show a file of the home folder"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as .config/autostart (a folder lists what it holds)",
+  "value": ".thunderbird/k7q2.default-release/Mail/Local Folders/Inbox"
  },
  {
   "do": "click",

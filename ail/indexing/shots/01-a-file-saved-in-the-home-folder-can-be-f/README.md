@@ -1,6 +1,6 @@
 # Indexing · a file saved in the home folder can be found by meaning, one in a skipped folder cannot
 
-✅ **Holds.** After saving both files and searching "breakfast with syrup", the launcher reads "1 result · 531 ms". The only result is pancakes.txt in ~/Recipes (match 0.72), the footer reads "Up to date", and the copy in code/app/node_modules is not listed.
+✅ **Holds.** With both files saved and the footer reading "Up to date", searching "breakfast with syrup" shows "1 result · 334 ms": a single row, pancakes.txt in ~/Recipes (Today 12:31, match 0.72). The copy in code/app/node_modules is not listed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,9 +22,9 @@ Then there is "1 result", pancakes.txt in ~/Recipes
 - typed “code/app/node_modules/pancakes.txt” into “Path in the home folder, such as Docume…”
 - typed “breakfast with syrup” into “Search files by meaning”
 - ~/Recipes/pancakes.txt reading "Pancakes: mix flour, eggs and milk, then fry them in butter and serve with maple syrup."
-- ~/code/app/node_modules/pancakes.txt with the same text
+- ~/code/app/node_modules/pancakes.txt with the same text, in a skipped folder
 
-**Steps** (8)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -46,12 +46,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click “Run tool”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. after: wait 3 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 3 s">
-
-8. after: type “breakfast with syrup” into “Search files by meaning”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “breakfast with syrup” into “Search files by meaning”">
-
-**The screen it ended on**, after: wait 1.5 s
+**The screen it ended on**, after: type “breakfast with syrup” into “Search files by meaning”
 
 <img src="final.png" width="512" alt="a file saved in the home folder can be found by meaning, one in a skipped folder cannot: the final screen">

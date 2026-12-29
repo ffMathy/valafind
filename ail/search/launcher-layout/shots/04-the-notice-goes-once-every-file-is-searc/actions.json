@@ -26,17 +26,17 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "notes about the workshop"
- },
- {
-  "do": "wait",
-  "ms": 1500
+  "value": "notes",
+  "watch": 3000,
+  "every": 500
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": ""
+  "value": "",
+  "watch": 10000,
+  "every": 2000
  },
  {
   "do": "press",
@@ -48,16 +48,20 @@
   "do": "press",
   "key": "Backspace",
   "role": "textbox",
-  "name": "Search files by meaning"
+  "name": "Search files by meaning",
+  "watch": 10000,
+  "every": 2000
  },
  {
   "do": "wait",
-  "ms": 5000
+  "ms": 6000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "notes about the workshop"
+  "value": "notes",
+  "watch": 3000,
+  "every": 500
  }
 ]

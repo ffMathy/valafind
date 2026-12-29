@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The tomatoes in the garden need watering every morning during a hot summer."
+  "value": "A garden needs water and sun. Plant the tomatoes in May and pick them in August."
  },
  {
   "do": "click",
@@ -26,7 +26,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Mix flour, sugar and eggs, then bake the cake for forty minutes at 180 degrees."
+  "value": "Mix flour, eggs and milk into a batter. Fry a thin pancake on each side until golden."
  },
  {
   "do": "click",
@@ -43,7 +43,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "We booked a train ticket to Rome and a hotel near the station for the spring holiday."
+  "value": "The train to the coast leaves at nine. Pack a raincoat and a map for the walk along the cliffs."
  },
  {
   "do": "click",
@@ -51,15 +51,13 @@
   "name": "Run tool"
  },
  {
+  "do": "wait",
+  "ms": 3000
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "a",
-  "watch": 3000,
-  "every": 1000
- },
- {
-  "do": "wait",
-  "ms": 2000
+  "value": "a"
  }
 ]

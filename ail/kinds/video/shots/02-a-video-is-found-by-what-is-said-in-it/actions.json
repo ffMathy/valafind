@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Videos/clip.mp4",
-  "value": "Videos/VID_20240612_A.mp4"
+  "value": "Videos/VID_0001.mp4"
  },
  {
   "do": "fill",
@@ -26,7 +26,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Videos/clip.mp4",
-  "value": "Videos/VID_20240612_B.mp4"
+  "value": "Videos/VID_0002.mp4"
  },
  {
   "do": "fill",
@@ -41,10 +41,6 @@
  },
  {
   "do": "wait",
-  "ms": 5000
- },
- {
-  "do": "wait",
   "ms": 10000
  },
  {
@@ -53,16 +49,12 @@
  },
  {
   "do": "wait",
-  "ms": 20000
+  "ms": 15000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "a weather forecast"
- },
- {
-  "do": "wait",
-  "ms": 3000
  }
 ]

@@ -1,15 +1,33 @@
 [
  {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save an encoded or binary file"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Logs/run.log",
+  "value": ".local/share/evolution/mail/local/cur/1767000000.4821_1.desktop:2,S"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": ".local/share/evolution/mail/local/cur/1765700000.M1P1.host:2,S"
+  "value": ".local/share/evolution/mail/local/cur/1767000000.4821_1.desktop:2,S"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "From: Joe Plumber <joe@plumbing.example>\nTo: me@home.example\nSubject: Sink repair visit\nDate: Mon, 14 Dec 2026 09:00:00 +0000\nMessage-ID: <qx7342@plumbing.example>\nContent-Type: text/plain; charset=utf-8\n\nThe plumber QX7342 comes on Friday to fix the sink.\n"
+  "value": "From: Sam Porter <sam@example.com>\nTo: Ada Moss <ada@example.com>\nSubject: Friday visit\nDate: Mon, 28 Dec 2026 09:00:00 +0000\nMessage-ID: <plm4821@example.com>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\n\nThe plumber PLM4821 comes on Friday to fix the sink.\n"
  },
  {
   "do": "click",
@@ -20,13 +38,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": ".local/share/evolution/mail/local/settings.ini"
+  "value": ".local/share/evolution/mail/local/folder-settings.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "[Settings]\nKitchen sink repair schedule ZB5918\n"
+  "value": "Kitchen sink repair schedule KSR7390"
  },
  {
   "do": "click",
@@ -37,10 +55,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "who repairs the kitchen sink"
- },
- {
-  "do": "wait",
-  "ms": 3000
+  "value": "who repairs the kitchen sink",
+  "watch": 5000,
+  "every": 1000
  }
 ]

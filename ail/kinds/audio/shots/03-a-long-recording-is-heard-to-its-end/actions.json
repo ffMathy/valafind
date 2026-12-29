@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Music/a.wav (.wav, .mp3, .flac or .ogg)",
-  "value": "Music/rec_8841.wav"
+  "value": "Music/rec-0417.wav"
  },
  {
   "do": "fill",
@@ -23,10 +23,14 @@
   "name": "Run tool"
  },
  {
+  "do": "wait",
+  "ms": 3000
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Music/a.wav (.wav, .mp3, .flac or .ogg)",
-  "value": "Music/rec_3307.wav"
+  "value": "Music/rec-0932.wav"
  },
  {
   "do": "fill",
@@ -41,11 +45,7 @@
  },
  {
   "do": "wait",
-  "ms": 5000
- },
- {
-  "do": "wait",
-  "ms": 10000
+  "ms": 15000
  },
  {
   "do": "wait",

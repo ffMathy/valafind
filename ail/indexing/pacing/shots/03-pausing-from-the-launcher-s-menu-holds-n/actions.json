@@ -6,19 +6,20 @@
  },
  {
   "do": "click",
-  "text": "Pause indexing"
+  "role": "menuitem",
+  "name": "Pause indexing"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Paused/k7q2/held-k7q2.txt"
+  "value": "Paused/k7m2/held-k7m2.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Notes from our visit to the orchard: rows of apple trees heavy with fruit, the old Bramley trees by the gate, and picking apples until dusk."
+  "value": "Notes about our apple orchard. The orchard has forty old apple trees on the hillside. In spring the apple trees blossom, and in autumn we pick the ripe apples and press them into cider."
  },
  {
   "do": "click",
@@ -33,32 +34,26 @@
  },
  {
   "do": "wait",
-  "ms": 1000,
-  "watch": 31000,
-  "every": 10000
+  "ms": 15000
  },
  {
   "do": "wait",
-  "ms": 1000,
-  "watch": 22000,
-  "every": 5500
+  "ms": 15000
  },
  {
   "do": "wait",
-  "ms": 1000,
-  "watch": 25000,
-  "every": 5000
- },
- {
-  "do": "wait",
-  "ms": 1000,
-  "watch": 20000,
-  "every": 10000
+  "ms": 15000
  },
  {
   "do": "click",
   "role": "button",
   "name": "Resume"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": ""
  },
  {
   "do": "fill",
@@ -74,20 +69,18 @@
  },
  {
   "do": "press",
-  "key": "Backspace",
+  "key": "Delete",
   "role": "textbox",
   "name": "Search files by meaning"
+ },
+ {
+  "do": "wait",
+  "ms": 5000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "apple orchard"
- },
- {
-  "do": "wait",
-  "ms": 3000,
-  "watch": 6000,
-  "every": 1500
  }
 ]

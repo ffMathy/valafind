@@ -1,6 +1,6 @@
 # WhatGetsIndexed · hidden folders, installed packages and version control are skipped
 
-✅ **Holds.** Searching "blueberry pancakes recipe" shows "1 result": kept-r7q2.txt under ~/Kitchen/r7q2, with the footer reading "Up to date". hidden-r7q2.txt, package-r7q2.txt and git-r7q2.txt are not listed, though all three hold the same text.
+✅ **Holds.** Searching for "blueberry pancakes recipe" lists only "kept-q7k3.txt" under "~/Kitchen/q7k3". The header says "1 result" and the footer says "Up to date". "hidden-q7k3.txt", "package-q7k3.txt" and "git-q7k3.txt", saved earlier with the same text, are not listed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,13 +16,16 @@ Then none of the other three is listed
 
 **Test data**
 
-- typed “Kitchen/r7q2/kept-r7q2.txt” into “Path in the home folder, such as Docume…”
+- typed “.hidden-q7k3/hidden-q7k3.txt” into “Path in the home folder, such as Docume…”
 - typed “a recipe for blueberry pancakes” into “Contents”
-- typed “.hidden-r7q2/hidden-r7q2.txt” into “Path in the home folder, such as Docume…”
-- typed “node_modules/r7q2/package-r7q2.txt” into “Path in the home folder, such as Docume…”
-- typed “.git/r7q2/git-r7q2.txt” into “Path in the home folder, such as Docume…”
+- typed “node_modules/q7k3/package-q7k3.txt” into “Path in the home folder, such as Docume…”
+- typed “.git/q7k3/git-q7k3.txt” into “Path in the home folder, such as Docume…”
+- typed “Kitchen/q7k3/kept-q7k3.txt” into “Path in the home folder, such as Docume…”
 - typed “blueberry pancakes recipe” into “Search files by meaning”
-- ~/Kitchen/r7q2/kept-r7q2.txt, ~/.hidden-r7q2/hidden-r7q2.txt, ~/node_modules/r7q2/package-r7q2.txt and ~/.git/r7q2/git-r7q2.txt, each saying "a recipe for blueberry pancakes"
+- ~/.hidden-q7k3/hidden-q7k3.txt saying "a recipe for blueberry pancakes"
+- ~/node_modules/q7k3/package-q7k3.txt with the same text
+- ~/.git/q7k3/git-q7k3.txt with the same text
+- ~/Kitchen/q7k3/kept-q7k3.txt with the same text, saved last
 
 **Steps** (11)
 
@@ -31,8 +34,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Kitchen/r7q2/kept-r7q2.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Kitchen/r7q2/kept-r7q2.txt” into “Path in the home folder, such as Docume…”">
+2. after: type “.hidden-q7k3/hidden-q7k3.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “.hidden-q7k3/hidden-q7k3.txt” into “Path in the home folder, such as Docume…”">
 
 3. after: type “a recipe for blueberry pancakes” into “Contents”<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “a recipe for blueberry pancakes” into “Contents”">
@@ -40,20 +43,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: type “.hidden-r7q2/hidden-r7q2.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “.hidden-r7q2/hidden-r7q2.txt” into “Path in the home folder, such as Docume…”">
+5. after: type “node_modules/q7k3/package-q7k3.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “node_modules/q7k3/package-q7k3.txt” into “Path in the home folder, such as Docume…”">
 
 6. after: click “Run tool”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. after: type “node_modules/r7q2/package-r7q2.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “node_modules/r7q2/package-r7q2.txt” into “Path in the home folder, such as Docume…”">
+7. after: type “.git/q7k3/git-q7k3.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “.git/q7k3/git-q7k3.txt” into “Path in the home folder, such as Docume…”">
 
 8. after: click “Run tool”<br>
    <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. after: type “.git/r7q2/git-r7q2.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “.git/r7q2/git-r7q2.txt” into “Path in the home folder, such as Docume…”">
+9. after: type “Kitchen/q7k3/kept-q7k3.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “Kitchen/q7k3/kept-q7k3.txt” into “Path in the home folder, such as Docume…”">
 
 10. after: click “Run tool”<br>
    <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
@@ -61,6 +64,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. after: type “blueberry pancakes recipe” into “Search files by meaning”<br>
    <img src="step-11.png" width="512" alt="step 11: after: type “blueberry pancakes recipe” into “Search files by meaning”">
 
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**, after: wait 5 s
 
 <img src="final.png" width="512" alt="hidden folders, installed packages and version control are skipped: the final screen">

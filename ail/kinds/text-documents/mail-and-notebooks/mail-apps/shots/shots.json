@@ -7,29 +7,39 @@
       "file": "01-a-message-in-thunderbird-is-found/final.png",
       "doc": "01-a-message-in-thunderbird-is-found/README.md",
       "ok": true,
-      "why": "After searching \"when do I see the dentist\", the list shows the result \"Inbox\" (~/.thunderbird/k3x9.default-release/Mail/Local Folders, match 0.74). Its passage reads \"Subject: Dentist appointment From: Dental Clinic … Your teeth cleaning DT-4817 is booked for Tuesday at nine.\", which holds the code DT-4817.",
+      "why": "After searching \"when do I see the dentist\", the list shows \"Inbox\" (~/.thunderbird/abcd1234.default-release/Mail/Local Folders), and its passage reads \"Subject: Dentist appointment … Your teeth cleaning QX7431 is booked for Tuesday at nine.\", which holds the code. The full passage is visible under \"Why it matched\" in the details pane.",
       "data": [
-        "typed “.thunderbird/k3x9.default-release/Mail/…” into “Path in the home folder, such as Docume…”",
-        "typed “From sender@example.com Mon Dec 14 09:0…” into “Contents”",
+        "chose “Save an encoded or binary file” in “Tool to run”",
+        "chose “Save a text file” in “Tool to run”",
+        "typed “From - Mon Dec 28 09:00:00 2026\nX-Mozil…” into “Contents”",
+        "typed “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as Docume…”",
         "typed “when do I see the dentist” into “Search files by meaning”",
-        "a Thunderbird Inbox mail folder at ~/.thunderbird/k3x9.default-release/Mail/Local Folders/Inbox holding one message \"Dentist appointment\" from Dental Clinic, saying \"Your teeth cleaning DT-4817 is booked for Tuesday at nine.\""
+        "a Thunderbird Inbox mail folder at ~/.thunderbird/abcd1234.default-release/Mail/Local Folders/Inbox with one message, \"Dentist appointment\", from Smile Clinic to Ada, saying \"Your teeth cleaning QX7431 is booked for Tuesday at nine.\""
       ],
       "steps": [
         {
-          "action": "type “.thunderbird/k3x9.default-release/Mail/…” into “Path in the home folder, such as Docume…”",
+          "action": "choose “Save an encoded or binary file” in “Tool to run”",
           "file": "01-a-message-in-thunderbird-is-found/step-01.png"
         },
         {
-          "action": "type “From sender@example.com Mon Dec 14 09:0…” into “Contents”",
+          "action": "choose “Save a text file” in “Tool to run”",
           "file": "01-a-message-in-thunderbird-is-found/step-02.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “From - Mon Dec 28 09:00:00 2026\nX-Mozil…” into “Contents”",
           "file": "01-a-message-in-thunderbird-is-found/step-03.png"
         },
         {
-          "action": "type “when do I see the dentist” into “Search files by meaning”",
+          "action": "type “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as Docume…”",
           "file": "01-a-message-in-thunderbird-is-found/step-04.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "01-a-message-in-thunderbird-is-found/step-05.png"
+        },
+        {
+          "action": "type “when do I see the dentist” into “Search files by meaning”",
+          "file": "01-a-message-in-thunderbird-is-found/step-06.png"
         }
       ]
     },
@@ -39,29 +49,55 @@
       "file": "02-thunderbird-s-newest-message-comes-first/final.png",
       "doc": "02-thunderbird-s-newest-message-comes-first/README.md",
       "ok": true,
-      "why": "Searching \"chess competition\" lists the Inbox (~/.thunderbird/.../Mail/Local Folders, match 0.66). Its passage holds the code: \"...the chess tournament CHX-7429 starts at noon.\" The Inbox's text begins \"Subject: Tournament / From: Club ... / Date: 2026-12-14\", so the newer chess message comes before the older \"Weekend plans\" fence message. The 'Why it matched' excerpt is trimmed with a leading \"...\" before \"Tournament\", but the passage it comes from starts \"Subject:\".",
+      "why": "Searching \"chess competition\" lists the Inbox (~/.thunderbird/k7q2.default-release/Mail/Local Folders) with the passage \"…The chess tournament ZX4817 starts at noon.\", which holds the code (visible in full under \"Why it matched\"). The details pane's preview starts \"Subject: Saturday\" and shows the newer chess message before the older \"We should paint the fence green this weekend.\", although the file holds the fence message first.",
       "data": [
-        "typed “.thunderbird/k3p9x2ab.default-release/M…” into “Path in the home folder, such as Docume…”",
-        "typed “From - Sat Dec 12 09:00:00 2026\nSubject…” into “Contents”",
+        "chose “Save an encoded or binary file” in “Tool to run”",
+        "chose “Save a text file” in “Tool to run”",
+        "typed “.thunderbird/k7q2.default-release/Mail/…” into “Path in the home folder, such as Docume…”",
+        "typed “From - Mon Dec 21 10:00:00 2026\nX-Mozil…” into “Contents”",
+        "chose “Show a file of the home folder” in “Tool to run”",
+        "typed “.thunderbird/k7q2.default-release/Mail/…” into “Path in the home folder, such as .confi…”",
         "typed “chess competition” into “Search files by meaning”",
-        "a Thunderbird Inbox mbox at ~/.thunderbird/k3p9x2ab.default-release/Mail/Local Folders/Inbox: an older message 'Weekend plans' (2026-12-12) saying \"We should paint the fence green this weekend.\", then a newer 'Tournament' (2026-12-14) saying \"The chess tournament CHX-7429 starts at noon.\""
+        "a Thunderbird Inbox at ~/.thunderbird/k7q2.default-release/Mail/Local Folders/Inbox",
+        "in it, first, an older message \"Weekend plans\" from Ada Brown, 21 Dec 2026: \"We should paint the fence green this weekend.\"",
+        "after it, a newer message \"Saturday\" from Carl White, 28 Dec 2026: \"The chess tournament ZX4817 starts at noon.\" (code ZX4817)"
       ],
       "steps": [
         {
-          "action": "type “.thunderbird/k3p9x2ab.default-release/M…” into “Path in the home folder, such as Docume…”",
+          "action": "choose “Save an encoded or binary file” in “Tool to run”",
           "file": "02-thunderbird-s-newest-message-comes-first/step-01.png"
         },
         {
-          "action": "type “From - Sat Dec 12 09:00:00 2026\nSubject…” into “Contents”",
+          "action": "choose “Save a text file” in “Tool to run”",
           "file": "02-thunderbird-s-newest-message-comes-first/step-02.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “.thunderbird/k7q2.default-release/Mail/…” into “Path in the home folder, such as Docume…”",
           "file": "02-thunderbird-s-newest-message-comes-first/step-03.png"
         },
         {
-          "action": "type “chess competition” into “Search files by meaning”",
+          "action": "type “From - Mon Dec 21 10:00:00 2026\nX-Mozil…” into “Contents”",
           "file": "02-thunderbird-s-newest-message-comes-first/step-04.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-05.png"
+        },
+        {
+          "action": "choose “Show a file of the home folder” in “Tool to run”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-06.png"
+        },
+        {
+          "action": "type “.thunderbird/k7q2.default-release/Mail/…” into “Path in the home folder, such as .confi…”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-07.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-08.png"
+        },
+        {
+          "action": "type “chess competition” into “Search files by meaning”",
+          "file": "02-thunderbird-s-newest-message-comes-first/step-09.png"
         }
       ]
     },
@@ -71,35 +107,38 @@
       "file": "03-a-message-in-evolution-is-found-and-the/final.png",
       "doc": "03-a-message-in-evolution-is-found-and-the/README.md",
       "ok": true,
-      "why": "Searching \"who repairs the kitchen sink\" lists 1 result: the Evolution message 1765700000.M1P1.host:2,S in ~/.local/share/evolution/mail/local/cur. Its passage reads \"Subject: Sink repair visit … The plumber QX7342 comes on Friday to fix the sink.\", which holds the code. The settings file next to it (settings.ini, \"Kitchen sink repair schedule ZB5918\") is not listed, and ZB5918 appears nowhere in the launcher: not in the list, the passage or the preview.",
+      "why": "Searching for \"who repairs the kitchen sink\" lists exactly one result, the message in ~/.local/share/evolution/mail/local/cur, with the passage \"The plumber PLM4821 comes on Friday to fix the sink.\" The app says \"Up to date\", and the settings file's code KSR7390 is not shown anywhere in Valafind's window (it is only in the desktop tools' own Contents field, outside the app).",
       "data": [
+        "chose “Save an encoded or binary file” in “Tool to run”",
+        "typed “.local/share/evolution/mail/local/cur/1…” into “Path in the home folder, such as Logs/r…”",
+        "chose “Save a text file” in “Tool to run”",
         "typed “.local/share/evolution/mail/local/cur/1…” into “Path in the home folder, such as Docume…”",
-        "typed “From: Joe Plumber <joe@plumbing.example…” into “Contents”",
-        "typed “.local/share/evolution/mail/local/setti…” into “Path in the home folder, such as Docume…”",
-        "typed “[Settings]\nKitchen sink repair schedule…” into “Contents”",
+        "typed “From: Sam Porter <sam@example.com>\nTo: …” into “Contents”",
+        "typed “.local/share/evolution/mail/local/folde…” into “Path in the home folder, such as Docume…”",
+        "typed “Kitchen sink repair schedule KSR7390” into “Contents”",
         "typed “who repairs the kitchen sink” into “Search files by meaning”",
-        "an Evolution message ~/.local/share/evolution/mail/local/cur/1765700000.M1P1.host:2,S, \"Sink repair visit\" from Joe Plumber, saying \"The plumber QX7342 comes on Friday to fix the sink.\"",
-        "a settings file ~/.local/share/evolution/mail/local/settings.ini saying \"Kitchen sink repair schedule ZB5918\""
+        "an Evolution message at ~/.local/share/evolution/mail/local/cur/1767000000.4821_1.desktop:2,S, subject \"Friday visit\", saying \"The plumber PLM4821 comes on Friday to fix the sink.\"",
+        "a settings file next to it at ~/.local/share/evolution/mail/local/folder-settings.txt, saying \"Kitchen sink repair schedule KSR7390\""
       ],
       "steps": [
         {
-          "action": "type “.local/share/evolution/mail/local/cur/1…” into “Path in the home folder, such as Docume…”",
+          "action": "choose “Save an encoded or binary file” in “Tool to run”",
           "file": "03-a-message-in-evolution-is-found-and-the/step-01.png"
         },
         {
-          "action": "type “From: Joe Plumber <joe@plumbing.example…” into “Contents”",
+          "action": "type “.local/share/evolution/mail/local/cur/1…” into “Path in the home folder, such as Logs/r…”",
           "file": "03-a-message-in-evolution-is-found-and-the/step-02.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "choose “Save a text file” in “Tool to run”",
           "file": "03-a-message-in-evolution-is-found-and-the/step-03.png"
         },
         {
-          "action": "type “.local/share/evolution/mail/local/setti…” into “Path in the home folder, such as Docume…”",
+          "action": "type “.local/share/evolution/mail/local/cur/1…” into “Path in the home folder, such as Docume…”",
           "file": "03-a-message-in-evolution-is-found-and-the/step-04.png"
         },
         {
-          "action": "type “[Settings]\nKitchen sink repair schedule…” into “Contents”",
+          "action": "type “From: Sam Porter <sam@example.com>\nTo: …” into “Contents”",
           "file": "03-a-message-in-evolution-is-found-and-the/step-05.png"
         },
         {
@@ -107,12 +146,45 @@
           "file": "03-a-message-in-evolution-is-found-and-the/step-06.png"
         },
         {
-          "action": "type “who repairs the kitchen sink” into “Search files by meaning”",
+          "action": "type “.local/share/evolution/mail/local/folde…” into “Path in the home folder, such as Docume…”",
           "file": "03-a-message-in-evolution-is-found-and-the/step-07.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "type “Kitchen sink repair schedule KSR7390” into “Contents”",
           "file": "03-a-message-in-evolution-is-found-and-the/step-08.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-a-message-in-evolution-is-found-and-the/step-09.png"
+        },
+        {
+          "action": "type “who repairs the kitchen sink” into “Search files by meaning”",
+          "file": "03-a-message-in-evolution-is-found-and-the/step-10.png"
+        },
+        {
+          "action": "1 s after type “who repairs the kitchen sink” into “Search files by meaning”",
+          "file": "03-a-message-in-evolution-is-found-and-the/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after type “who repairs the kitchen sink” into “Search files by meaning”",
+          "file": "03-a-message-in-evolution-is-found-and-the/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after type “who repairs the kitchen sink” into “Search files by meaning”",
+          "file": "03-a-message-in-evolution-is-found-and-the/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after type “who repairs the kitchen sink” into “Search files by meaning”",
+          "file": "03-a-message-in-evolution-is-found-and-the/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "5 s after type “who repairs the kitchen sink” into “Search files by meaning”",
+          "file": "03-a-message-in-evolution-is-found-and-the/step-15.png",
+          "watched": true
         }
       ]
     },
@@ -122,12 +194,12 @@
       "file": "04-a-message-in-an-outlook-data-file-is-a-r/final.png",
       "doc": "04-a-message-in-an-outlook-data-file-is-a-r/README.md",
       "ok": true,
-      "why": "Searching showed the result \"Microsoft Outlook Test Message\" with archive.pst › Inbox as its place. After clicking Open, the launcher hid and the desktop tools report \"Opened by the app: …/opened-mail/Microsoft Outlook Test Message (55a4d72e67d1ba3c).eml\": an e-mail file named after the subject.",
+      "why": "Searching for \"message sent automatically by Outlook while testing\" listed the message by its subject, \"Microsoft Outlook Test Message\", in ~/Documents/Outlook Files/archive.pst/Inbox. After pressing Enter on it, the desktop shows \"Opened by the app: …/opened-mail/Microsoft Outlook Test Message (55a4d72e67d1ba3c).eml\", an e-mail file named after the subject.",
       "data": [
         "chose “Save an Outlook data file” in “Tool to run”",
         "typed “Documents/Outlook Files/archive.pst” into “Path in the home folder, such as Docume…”",
         "typed “message sent automatically by Outlook w…” into “Search files by meaning”",
-        "an Outlook data file ~/Documents/Outlook Files/archive.pst whose Inbox holds the message \"Microsoft Outlook Test Message\""
+        "an Outlook data file at ~/Documents/Outlook Files/archive.pst whose Inbox holds the message \"Microsoft Outlook Test Message\""
       ],
       "steps": [
         {
@@ -147,12 +219,33 @@
           "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-04.png"
         },
         {
-          "action": "wait 4 s",
+          "action": "press Enter on “Search files by meaning”",
           "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-05.png"
         },
         {
-          "action": "click “Open”",
-          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-06.png"
+          "action": "1 s after press Enter on “Search files by meaning”",
+          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after press Enter on “Search files by meaning”",
+          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after press Enter on “Search files by meaning”",
+          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after press Enter on “Search files by meaning”",
+          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "5 s after press Enter on “Search files by meaning”",
+          "file": "04-a-message-in-an-outlook-data-file-is-a-r/step-10.png",
+          "watched": true
         }
       ]
     }

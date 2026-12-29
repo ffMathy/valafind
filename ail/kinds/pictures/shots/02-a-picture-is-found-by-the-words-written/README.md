@@ -1,6 +1,6 @@
 # Pictures · a picture is found by the words written in it
 
-✅ **Holds.** After searching "a sign that says banana", the results list qx7f2.png first (match 0.77), and its preview shows "BANANA" in large black letters. zm4k9.png, the TRACTOR picture, comes second at 0.61. The BANANA picture is listed above the other.
+✅ **Holds.** After searching for "a sign that says banana", the list shows img-4071.png first (0.77), with BANANA in large black letters in its preview, above img-4072.png (0.63), the TRACTOR picture.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,15 +16,15 @@ Then the picture of "BANANA" is listed above the other
 **Test data**
 
 - chose “Save a picture” in “Tool to run”
-- typed “Pictures/qx7f2.png” into “Path in the home folder, such as Pictur…”
+- typed “Pictures/img-4071.png” into “Path in the home folder, such as Pictur…”
 - typed “BANANA” into “What it shows: a red circle, a blue squ…”
-- typed “Pictures/zm4k9.png” into “Path in the home folder, such as Pictur…”
+- typed “Pictures/img-4072.png” into “Path in the home folder, such as Pictur…”
 - typed “TRACTOR” into “What it shows: a red circle, a blue squ…”
 - typed “a sign that says banana” into “Search files by meaning”
-- ~/Pictures/qx7f2.png: a picture of the word "BANANA" in large black letters
-- ~/Pictures/zm4k9.png: a picture of the word "TRACTOR"
+- ~/Pictures/img-4071.png: a picture of the word BANANA in large black letters
+- ~/Pictures/img-4072.png: a picture of the word TRACTOR
 
-**Steps** (10)
+**Steps** (13)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -34,8 +34,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: choose “Save a picture” in “Tool to run”<br>
    <img src="step-02.png" width="512" alt="step 2: after: choose “Save a picture” in “Tool to run”">
 
-3. after: type “Pictures/qx7f2.png” into “Path in the home folder, such as Pictur…”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Pictures/qx7f2.png” into “Path in the home folder, such as Pictur…”">
+3. after: type “Pictures/img-4071.png” into “Path in the home folder, such as Pictur…”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “Pictures/img-4071.png” into “Path in the home folder, such as Pictur…”">
 
 4. after: type “BANANA” into “What it shows: a red circle, a blue squ…”<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “BANANA” into “What it shows: a red circle, a blue squ…”">
@@ -43,8 +43,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: type “Pictures/zm4k9.png” into “Path in the home folder, such as Pictur…”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “Pictures/zm4k9.png” into “Path in the home folder, such as Pictur…”">
+6. after: type “Pictures/img-4072.png” into “Path in the home folder, such as Pictur…”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Pictures/img-4072.png” into “Path in the home folder, such as Pictur…”">
 
 7. after: type “TRACTOR” into “What it shows: a red circle, a blue squ…”<br>
    <img src="step-07.png" width="512" alt="step 7: after: type “TRACTOR” into “What it shows: a red circle, a blue squ…”">
@@ -55,8 +55,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 9. after: wait 4 s<br>
    <img src="step-09.png" width="512" alt="step 9: after: wait 4 s">
 
-10. after: wait 5 s<br>
-   <img src="step-10.png" width="512" alt="step 10: after: wait 5 s">
+10. after: wait 8 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 8 s">
+
+11. 👁 watched, 1 s after type “a sign that says banana” into “Search files by meaning”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1 s after type “a sign that says banana” into “Search files by meaning”">
+
+12. 👁 watched, 2 s after type “a sign that says banana” into “Search files by meaning”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2 s after type “a sign that says banana” into “Search files by meaning”">
+
+13. 👁 watched, 3 s after type “a sign that says banana” into “Search files by meaning”<br>
+   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 3 s after type “a sign that says banana” into “Search files by meaning”">
 
 **The screen it ended on**, after: type “a sign that says banana” into “Search files by meaning”
 

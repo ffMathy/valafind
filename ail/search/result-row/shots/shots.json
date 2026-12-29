@@ -7,16 +7,16 @@
       "file": "01-a-document-s-row/final.png",
       "doc": "01-a-document-s-row/README.md",
       "ok": true,
-      "why": "The result row shows a document icon, \"scan_0042.txt\" in bold, \"~/Documents/Bolig · Today 20:30\" under it, and the excerpt \"Scanned lease agreement for the apartment in Bolig: the tenant and the landlord negoti…\" cut with \"…\" at the row's end. At the right it shows \"0.75\" in bold, above a blue bar filled about 75 %, which matches the match.",
+      "why": "The row shows a document icon, \"scan_0042.txt\" in bold, \"~/Documents/Bolig · Today 20:30\" under it, and under that the start of the excerpt on one line, \"Lease agreement for the apartment on Elm Street. The landlord and the tenant negotiate…\", cut with \"…\" at the end of the text column. At the right, \"0.82\" is in bold above a bar filled to about 82 %. The scenario allows the match to differ from 0.77.",
       "data": [
         "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Scanned lease agreement for the apartme…” into “Contents”",
+        "typed “Lease agreement for the apartment on El…” into “Contents”",
         "chose “Change a file's date” in “Tool to run”",
         "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder”",
         "typed “today 20:30” into “Date and time, such as 2020-03-03 10:00…”",
-        "typed “lease agreement for the apartment” into “Search files by meaning”",
-        "a text file ~/Documents/Bolig/scan_0042.txt about a lease agreement for an apartment, its date set to today 20:30",
-        "a search for \"lease agreement for the apartment\""
+        "typed “the lease where we negotiated the depos…” into “Search files by meaning”",
+        "a text file ~/Documents/Bolig/scan_0042.txt with a lease agreement for an apartment on Elm Street, its changed date set to today 20:30",
+        "a search for \"the lease where we negotiated the deposit\", which gave scan_0042.txt as its one result, with a match of 0.82"
       ],
       "steps": [
         {
@@ -24,7 +24,7 @@
           "file": "01-a-document-s-row/step-01.png"
         },
         {
-          "action": "type “Scanned lease agreement for the apartme…” into “Contents”",
+          "action": "type “Lease agreement for the apartment on El…” into “Contents”",
           "file": "01-a-document-s-row/step-02.png"
         },
         {
@@ -48,11 +48,11 @@
           "file": "01-a-document-s-row/step-07.png"
         },
         {
-          "action": "type “lease agreement for the apartment” into “Search files by meaning”",
+          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
           "file": "01-a-document-s-row/step-08.png"
         },
         {
-          "action": "wait 2.5 s",
+          "action": "wait 3 s",
           "file": "01-a-document-s-row/step-09.png"
         }
       ]
@@ -63,45 +63,47 @@
       "file": "02-the-dates/final.png",
       "doc": "02-the-dates/README.md",
       "ok": true,
-      "why": "The three rows read \"~/Documents/datetest · Today 09:12\" (morning_bakery.txt), \"~/Documents/datetest · Yesterday\" (garden_shed.txt) and \"~/Documents/datetest · 3 Mar 2020\" (old_tractor.txt).",
+      "why": "The results show tractor_today.txt with \"~/Documents · Today 09:12\", tractor_yesterday.txt with \"~/Documents · Yesterday\" and tractor_2020.txt with \"~/Documents · 3 Mar 2020\", as the scenario states.",
       "data": [
-        "typed “Documents/datetest/morning_bakery.txt” into “Path in the home folder, such as Docume…”",
-        "typed “The morning bakery opens at six and sel…” into “Contents”",
-        "typed “Documents/datetest/garden_shed.txt” into “Path in the home folder, such as Docume…”",
-        "typed “The garden shed holds the lawn mower, t…” into “Contents”",
-        "typed “Documents/datetest/old_tractor.txt” into “Path in the home folder, such as Docume…”",
-        "typed “The old tractor in the barn needs a new…” into “Contents”",
+        "chose “List the home folder” in “Tool to run”",
+        "chose “Save a text file” in “Tool to run”",
+        "typed “Documents/tractor_today.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Tractor repair notes: how to replace th…” into “Contents”",
+        "typed “Documents/tractor_yesterday.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Tractor repair notes: how to fix the cl…” into “Contents”",
+        "typed “Documents/tractor_2020.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Tractor repair notes: how to change the…” into “Contents”",
         "chose “Change a file's date” in “Tool to run”",
-        "typed “Documents/datetest/morning_bakery.txt” into “Path in the home folder”",
+        "typed “Documents/tractor_today.txt” into “Path in the home folder”",
         "typed “today 09:12” into “Date and time, such as 2020-03-03 10:00…”",
-        "typed “Documents/datetest/garden_shed.txt” into “Path in the home folder”",
+        "typed “Documents/tractor_yesterday.txt” into “Path in the home folder”",
         "typed “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”",
-        "typed “Documents/datetest/old_tractor.txt” into “Path in the home folder”",
+        "typed “Documents/tractor_2020.txt” into “Path in the home folder”",
         "typed “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
-        "typed “bakery garden shed old tractor” into “Search files by meaning”",
-        "~/Documents/datetest/morning_bakery.txt, changed today at 09:12",
-        "~/Documents/datetest/garden_shed.txt, changed yesterday at 14:00",
-        "~/Documents/datetest/old_tractor.txt, changed 2020-03-03 10:00"
+        "typed “tractor repair” into “Search files by meaning”",
+        "Documents/tractor_today.txt, a text file of tractor repair notes, dated today 09:12",
+        "Documents/tractor_yesterday.txt, a text file of tractor repair notes, dated yesterday 14:00",
+        "Documents/tractor_2020.txt, a text file of tractor repair notes, dated 2020-03-03 10:00"
       ],
       "steps": [
         {
-          "action": "type “Documents/datetest/morning_bakery.txt” into “Path in the home folder, such as Docume…”",
+          "action": "choose “List the home folder” in “Tool to run”",
           "file": "02-the-dates/step-01.png"
         },
         {
-          "action": "type “The morning bakery opens at six and sel…” into “Contents”",
+          "action": "click “Run tool”",
           "file": "02-the-dates/step-02.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "choose “Save a text file” in “Tool to run”",
           "file": "02-the-dates/step-03.png"
         },
         {
-          "action": "type “Documents/datetest/garden_shed.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/tractor_today.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-the-dates/step-04.png"
         },
         {
-          "action": "type “The garden shed holds the lawn mower, t…” into “Contents”",
+          "action": "type “Tractor repair notes: how to replace th…” into “Contents”",
           "file": "02-the-dates/step-05.png"
         },
         {
@@ -109,11 +111,11 @@
           "file": "02-the-dates/step-06.png"
         },
         {
-          "action": "type “Documents/datetest/old_tractor.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/tractor_yesterday.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-the-dates/step-07.png"
         },
         {
-          "action": "type “The old tractor in the barn needs a new…” into “Contents”",
+          "action": "type “Tractor repair notes: how to fix the cl…” into “Contents”",
           "file": "02-the-dates/step-08.png"
         },
         {
@@ -121,27 +123,27 @@
           "file": "02-the-dates/step-09.png"
         },
         {
-          "action": "choose “Change a file's date” in “Tool to run”",
+          "action": "type “Documents/tractor_2020.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-the-dates/step-10.png"
         },
         {
-          "action": "type “Documents/datetest/morning_bakery.txt” into “Path in the home folder”",
+          "action": "type “Tractor repair notes: how to change the…” into “Contents”",
           "file": "02-the-dates/step-11.png"
         },
         {
-          "action": "type “today 09:12” into “Date and time, such as 2020-03-03 10:00…”",
+          "action": "click “Run tool”",
           "file": "02-the-dates/step-12.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "choose “Change a file's date” in “Tool to run”",
           "file": "02-the-dates/step-13.png"
         },
         {
-          "action": "type “Documents/datetest/garden_shed.txt” into “Path in the home folder”",
+          "action": "type “Documents/tractor_today.txt” into “Path in the home folder”",
           "file": "02-the-dates/step-14.png"
         },
         {
-          "action": "type “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”",
+          "action": "type “today 09:12” into “Date and time, such as 2020-03-03 10:00…”",
           "file": "02-the-dates/step-15.png"
         },
         {
@@ -149,11 +151,11 @@
           "file": "02-the-dates/step-16.png"
         },
         {
-          "action": "type “Documents/datetest/old_tractor.txt” into “Path in the home folder”",
+          "action": "type “Documents/tractor_yesterday.txt” into “Path in the home folder”",
           "file": "02-the-dates/step-17.png"
         },
         {
-          "action": "type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
+          "action": "type “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”",
           "file": "02-the-dates/step-18.png"
         },
         {
@@ -161,12 +163,24 @@
           "file": "02-the-dates/step-19.png"
         },
         {
-          "action": "type “bakery garden shed old tractor” into “Search files by meaning”",
+          "action": "type “Documents/tractor_2020.txt” into “Path in the home folder”",
           "file": "02-the-dates/step-20.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”",
           "file": "02-the-dates/step-21.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "02-the-dates/step-22.png"
+        },
+        {
+          "action": "wait 2 s",
+          "file": "02-the-dates/step-23.png"
+        },
+        {
+          "action": "type “tractor repair” into “Search files by meaning”",
+          "file": "02-the-dates/step-24.png"
         }
       ]
     },
@@ -176,20 +190,24 @@
       "file": "03-the-chosen-row/final.png",
       "doc": "03-the-chosen-row/README.md",
       "ok": true,
-      "why": "After clicking the row, the chosen row \"lease_deposit.txt\" (~/Documents/Bolig · Today 12:02, 0.86) has a light blue background. The details pane beside the list shows that file: \"lease_deposit.txt\", \"~/Documents/Bolig\", \"TXT · 107 B · Modified Today 12:02\", Match 0.86, and its preview.",
+      "why": "The chosen row, house_rules.txt, has a light blue background while the scan_0042.txt row stays white, and the details pane beside the list shows house_rules.txt (~/Documents/Bolig, TXT, 124 B, match 0.62, and its text as the preview). Before that, when scan_0042.txt was the chosen row, it was light blue and the pane showed scan_0042.txt.",
       "data": [
-        "typed “Documents/Bolig/lease_deposit.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Lease agreement for the apartment. We n…” into “Contents”",
+        "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Lease agreement for the apartment. The …” into “Contents”",
+        "typed “Documents/Bolig/house_rules.txt” into “Path in the home folder, such as Docume…”",
+        "typed “House rules for the apartment building.…” into “Contents”",
         "typed “the lease where we negotiated the depos…” into “Search files by meaning”",
-        "a text file ~/Documents/Bolig/lease_deposit.txt about negotiating a lease deposit, found by searching \"the lease where we negotiated the deposit\""
+        "a text file Documents/Bolig/scan_0042.txt with a lease agreement whose deposit was negotiated",
+        "a text file Documents/Bolig/house_rules.txt with the house rules of the apartment building",
+        "a search for \"the lease where we negotiated the deposit\", which gives both files, with house_rules.txt then chosen by a click"
       ],
       "steps": [
         {
-          "action": "type “Documents/Bolig/lease_deposit.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”",
           "file": "03-the-chosen-row/step-01.png"
         },
         {
-          "action": "type “Lease agreement for the apartment. We n…” into “Contents”",
+          "action": "type “Lease agreement for the apartment. The …” into “Contents”",
           "file": "03-the-chosen-row/step-02.png"
         },
         {
@@ -197,16 +215,32 @@
           "file": "03-the-chosen-row/step-03.png"
         },
         {
-          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "action": "type “Documents/Bolig/house_rules.txt” into “Path in the home folder, such as Docume…”",
           "file": "03-the-chosen-row/step-04.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "type “House rules for the apartment building.…” into “Contents”",
           "file": "03-the-chosen-row/step-05.png"
         },
         {
-          "action": "click “lease_deposit.txt”",
+          "action": "click “Run tool”",
           "file": "03-the-chosen-row/step-06.png"
+        },
+        {
+          "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
+          "file": "03-the-chosen-row/step-07.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "03-the-chosen-row/step-08.png"
+        },
+        {
+          "action": "click “house_rules.txt”",
+          "file": "03-the-chosen-row/step-09.png"
+        },
+        {
+          "action": "wait 1 s",
+          "file": "03-the-chosen-row/step-10.png"
         }
       ]
     },
@@ -216,14 +250,15 @@
       "file": "04-a-picture-s-row/final.png",
       "doc": "04-a-picture-s-row/README.md",
       "ok": true,
-      "why": "The red_circle.png row shows a small copy of the picture (the red circle on white) in the icon's place instead of a kind glyph. Under \"red_circle.png\" and \"~/Pictures · Today 12:03\" there is no excerpt line, only the empty HighlightedTextBlock element with no visible text.",
+      "why": "The result row for circle.png shows a small copy of the picture (the red circle) in the rounded square where the icon would be, and under the name only \"~/Pictures · Today 12:23\", with no excerpt line.",
       "data": [
         "chose “Save a picture” in “Tool to run”",
-        "typed “Pictures/red_circle.png” into “Path in the home folder, such as Pictur…”",
+        "typed “Pictures/circle.png” into “Path in the home folder, such as Pictur…”",
         "typed “a red circle” into “What it shows: a red circle, a blue squ…”",
-        "typed “red circle” into “Search files by meaning”",
         "typed “a red circle” into “Search files by meaning”",
-        "a picture ~/Pictures/red_circle.png showing a red circle, saved with the desktop tool and found by searching \"a red circle\""
+        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+        "typed “red circle” into “Search files by meaning”",
+        "a picture Pictures/circle.png in the home folder, showing a red circle"
       ],
       "steps": [
         {
@@ -231,7 +266,7 @@
           "file": "04-a-picture-s-row/step-01.png"
         },
         {
-          "action": "type “Pictures/red_circle.png” into “Path in the home folder, such as Pictur…”",
+          "action": "type “Pictures/circle.png” into “Path in the home folder, such as Pictur…”",
           "file": "04-a-picture-s-row/step-02.png"
         },
         {
@@ -243,16 +278,52 @@
           "file": "04-a-picture-s-row/step-04.png"
         },
         {
-          "action": "type “red circle” into “Search files by meaning”",
+          "action": "type “a red circle” into “Search files by meaning”",
           "file": "04-a-picture-s-row/step-05.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "wait 10 s",
           "file": "04-a-picture-s-row/step-06.png"
         },
         {
-          "action": "type “a red circle” into “Search files by meaning”",
+          "action": "click “Index status and preferences”",
           "file": "04-a-picture-s-row/step-07.png"
+        },
+        {
+          "action": "click “Cancel”",
+          "file": "04-a-picture-s-row/step-08.png"
+        },
+        {
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "file": "04-a-picture-s-row/step-09.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "04-a-picture-s-row/step-10.png"
+        },
+        {
+          "action": "type “red circle” into “Search files by meaning”",
+          "file": "04-a-picture-s-row/step-11.png"
+        },
+        {
+          "action": "1 s after type “red circle” into “Search files by meaning”",
+          "file": "04-a-picture-s-row/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after type “red circle” into “Search files by meaning”",
+          "file": "04-a-picture-s-row/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after type “red circle” into “Search files by meaning”",
+          "file": "04-a-picture-s-row/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after type “red circle” into “Search files by meaning”",
+          "file": "04-a-picture-s-row/step-15.png",
+          "watched": true
         }
       ]
     }

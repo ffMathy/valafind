@@ -9,18 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Notes about plums: the plum tree in the garden gave ripe purple plums, and we made plum jam."
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/new-notes.txt"
+  "value": "Notes about plums: how to grow, pick and store ripe plums from the orchard."
  },
  {
   "do": "click",
@@ -51,6 +40,29 @@
   "name": "Run tool"
  },
  {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/new-notes.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Notes about plums: which plums are ripe this week, and a recipe for plum jam."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
@@ -63,7 +75,8 @@
  },
  {
   "do": "click",
-  "text": "Past week"
+  "role": "menuitem",
+  "name": "Past week"
  },
  {
   "do": "click",
@@ -72,6 +85,7 @@
  },
  {
   "do": "click",
-  "text": "Any time"
+  "role": "menuitem",
+  "name": "Any time"
  }
 ]

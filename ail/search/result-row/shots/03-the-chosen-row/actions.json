@@ -3,13 +3,30 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/Bolig/lease_deposit.txt"
+  "value": "Documents/Bolig/scan_0042.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Lease agreement for the apartment. We negotiated the deposit down to two months of rent with the landlord."
+  "value": "Lease agreement for the apartment. The tenant and the landlord negotiated the deposit down to two months of rent."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/Bolig/house_rules.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "House rules for the apartment building. Tenants must keep the stairwell clear, and quiet hours start at ten in the evening."
  },
  {
   "do": "click",
@@ -28,6 +45,10 @@
  },
  {
   "do": "click",
-  "text": "lease_deposit.txt"
+  "text": "house_rules.txt"
+ },
+ {
+  "do": "wait",
+  "ms": 1000
  }
 ]

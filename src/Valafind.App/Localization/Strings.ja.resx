@@ -519,6 +519,9 @@
   <data name="SettingsRootsHint" xml:space="preserve">
     <value>ここに表示されているフォルダのみがインデックス対象です（デフォルトはホームフォルダ）。ほかのドライブ、外部ディスク、ネットワークフォルダは「フォルダを追加…」で追加できます。</value>
   </data>
+  <data name="SettingsRootsHintWindows" xml:space="preserve">
+    <value>ここに表示されているフォルダのみがインデックス対象です（デフォルトは Windows がインデックスを作成する場所）。ほかのドライブ、外部ディスク、ネットワークフォルダは「フォルダを追加…」で追加できます。</value>
+  </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>ログイン時に Valafind を起動</value>
   </data>
