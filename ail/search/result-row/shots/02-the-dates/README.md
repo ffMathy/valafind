@@ -1,6 +1,6 @@
 # ResultRow · the dates
 
-✅ **Holds.** The three rows read "~/Documents/datetest · Today 09:12" (morning_bakery.txt), "~/Documents/datetest · Yesterday" (garden_shed.txt) and "~/Documents/datetest · 3 Mar 2020" (old_tractor.txt).
+✅ **Holds.** The result rows read "~/Documents · Today 09:12" for tractor_today.txt, "~/Documents · Yesterday" for tractor_yesterday.txt and "~/Documents · 3 Mar 2020" for tractor_2020.txt, matching the three dates the scenario states.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,90 +14,85 @@ Then their rows read "Today 09:12", "Yesterday" and "3 Mar 2020"
 
 **Test data**
 
-- typed “Documents/datetest/morning_bakery.txt” into “Path in the home folder, such as Docume…”
-- typed “The morning bakery opens at six and sel…” into “Contents”
-- typed “Documents/datetest/garden_shed.txt” into “Path in the home folder, such as Docume…”
-- typed “The garden shed holds the lawn mower, t…” into “Contents”
-- typed “Documents/datetest/old_tractor.txt” into “Path in the home folder, such as Docume…”
-- typed “The old tractor in the barn needs a new…” into “Contents”
+- typed “Documents/tractor_today.txt” into “Path in the home folder, such as Docume…”
+- typed “The red tractor was repaired in the wor…” into “Contents”
+- typed “Documents/tractor_yesterday.txt” into “Path in the home folder, such as Docume…”
+- typed “Documents/tractor_2020.txt” into “Path in the home folder, such as Docume…”
 - chose “Change a file's date” in “Tool to run”
-- typed “Documents/datetest/morning_bakery.txt” into “Path in the home folder”
+- typed “Documents/tractor_today.txt” into “Path in the home folder”
 - typed “today 09:12” into “Date and time, such as 2020-03-03 10:00…”
-- typed “Documents/datetest/garden_shed.txt” into “Path in the home folder”
+- typed “Documents/tractor_yesterday.txt” into “Path in the home folder”
 - typed “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”
-- typed “Documents/datetest/old_tractor.txt” into “Path in the home folder”
+- typed “Documents/tractor_2020.txt” into “Path in the home folder”
 - typed “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”
-- typed “bakery garden shed old tractor” into “Search files by meaning”
-- ~/Documents/datetest/morning_bakery.txt, changed today at 09:12
-- ~/Documents/datetest/garden_shed.txt, changed yesterday at 14:00
-- ~/Documents/datetest/old_tractor.txt, changed 2020-03-03 10:00
+- typed “tractor repaired in the workshop” into “Search files by meaning”
+- Documents/tractor_today.txt, a text file about a repaired red tractor, changed today at 09:12
+- Documents/tractor_yesterday.txt, the same text, changed yesterday at 14:00
+- Documents/tractor_2020.txt, the same text, changed on 2020-03-03 at 10:00
 
-**Steps** (21)
+**Steps** (20)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Documents/datetest/morning_bakery.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/datetest/morning_bakery.txt” into “Path in the home folder, such as Docume…”">
+2. after: type “Documents/tractor_today.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/tractor_today.txt” into “Path in the home folder, such as Docume…”">
 
-3. after: type “The morning bakery opens at six and sel…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “The morning bakery opens at six and sel…” into “Contents”">
+3. after: type “The red tractor was repaired in the wor…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “The red tractor was repaired in the wor…” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: type “Documents/datetest/garden_shed.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/datetest/garden_shed.txt” into “Path in the home folder, such as Docume…”">
+5. after: type “Documents/tractor_yesterday.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Documents/tractor_yesterday.txt” into “Path in the home folder, such as Docume…”">
 
-6. after: type “The garden shed holds the lawn mower, t…” into “Contents”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “The garden shed holds the lawn mower, t…” into “Contents”">
+6. after: click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. after: click “Run tool”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
+7. after: type “Documents/tractor_2020.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “Documents/tractor_2020.txt” into “Path in the home folder, such as Docume…”">
 
-8. after: type “Documents/datetest/old_tractor.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “Documents/datetest/old_tractor.txt” into “Path in the home folder, such as Docume…”">
+8. after: click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
 
-9. after: type “The old tractor in the barn needs a new…” into “Contents”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “The old tractor in the barn needs a new…” into “Contents”">
+9. after: choose “Change a file's date” in “Tool to run”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: choose “Change a file's date” in “Tool to run”">
 
-10. after: click “Run tool”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
+10. after: type “Documents/tractor_today.txt” into “Path in the home folder”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “Documents/tractor_today.txt” into “Path in the home folder”">
 
-11. after: choose “Change a file's date” in “Tool to run”<br>
-   <img src="step-11.png" width="512" alt="step 11: after: choose “Change a file's date” in “Tool to run”">
+11. after: type “today 09:12” into “Date and time, such as 2020-03-03 10:00…”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “today 09:12” into “Date and time, such as 2020-03-03 10:00…”">
 
-12. after: type “Documents/datetest/morning_bakery.txt” into “Path in the home folder”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “Documents/datetest/morning_bakery.txt” into “Path in the home folder”">
+12. after: click “Run tool”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: click “Run tool”">
 
-13. after: type “today 09:12” into “Date and time, such as 2020-03-03 10:00…”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: type “today 09:12” into “Date and time, such as 2020-03-03 10:00…”">
+13. after: type “Documents/tractor_yesterday.txt” into “Path in the home folder”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “Documents/tractor_yesterday.txt” into “Path in the home folder”">
 
-14. after: click “Run tool”<br>
-   <img src="step-14.png" width="512" alt="step 14: after: click “Run tool”">
+14. after: type “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: type “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”">
 
-15. after: type “Documents/datetest/garden_shed.txt” into “Path in the home folder”<br>
-   <img src="step-15.png" width="512" alt="step 15: after: type “Documents/datetest/garden_shed.txt” into “Path in the home folder”">
+15. after: click “Run tool”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Run tool”">
 
-16. after: type “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: type “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”">
+16. after: wait 1.5 s<br>
+   <img src="step-16.png" width="512" alt="step 16: after: wait 1.5 s">
 
-17. after: click “Run tool”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: click “Run tool”">
+17. after: type “Documents/tractor_2020.txt” into “Path in the home folder”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: type “Documents/tractor_2020.txt” into “Path in the home folder”">
 
-18. after: type “Documents/datetest/old_tractor.txt” into “Path in the home folder”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: type “Documents/datetest/old_tractor.txt” into “Path in the home folder”">
+18. after: type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”">
 
-19. after: type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”">
+19. after: click “Run tool”<br>
+   <img src="step-19.png" width="512" alt="step 19: after: click “Run tool”">
 
-20. after: click “Run tool”<br>
-   <img src="step-20.png" width="512" alt="step 20: after: click “Run tool”">
-
-21. after: type “bakery garden shed old tractor” into “Search files by meaning”<br>
-   <img src="step-21.png" width="512" alt="step 21: after: type “bakery garden shed old tractor” into “Search files by meaning”">
+20. after: type “tractor repaired in the workshop” into “Search files by meaning”<br>
+   <img src="step-20.png" width="512" alt="step 20: after: type “tractor repaired in the workshop” into “Search files by meaning”">
 
 **The screen it ended on**, after: wait 2 s
 

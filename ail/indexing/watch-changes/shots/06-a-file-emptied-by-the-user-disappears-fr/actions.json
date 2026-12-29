@@ -3,18 +3,22 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Inbox/7k3q/emptied-7k3q.txt"
+  "value": "Inbox/k7r2/emptied-k7r2.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Notes on a jazz trumpet solo: the trumpeter played a long improvised solo over a slow blues, bending notes and quoting an old bebop melody while the band held the groove."
+  "value": "A jazz trumpet solo: the trumpeter stepped up to the microphone in the smoky club and improvised a long jazz solo on the trumpet while the band swung behind him."
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 10000
  },
  {
   "do": "fill",
@@ -23,21 +27,28 @@
   "value": "jazz trumpet solo"
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Contents",
-  "value": ""
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
+  "do": "wait",
+  "ms": 3000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
   "value": ""
+ },
+ {
+  "do": "press",
+  "key": "Backspace",
+  "role": "textbox",
+  "name": "Search files by meaning"
+ },
+ {
+  "do": "press",
+  "key": "Backspace",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "watch": 2000,
+  "every": 1000
  },
  {
   "do": "press",
@@ -52,8 +63,19 @@
   "name": "Search files by meaning"
  },
  {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": ""
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
   "do": "wait",
-  "ms": 60000
+  "ms": 15000
  },
  {
   "do": "wait",
@@ -71,6 +93,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "jazz trumpet solo"
+  "value": "jazz trumpet solo",
+  "watch": 4000,
+  "every": 1000
  }
 ]

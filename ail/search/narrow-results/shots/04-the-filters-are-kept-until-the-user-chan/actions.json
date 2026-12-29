@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "A note about pears: ripe pears from the orchard, how to store pears and bake a pear tart."
+  "value": "Pears are sweet fruit. Notes about growing pears in the orchard."
  },
  {
   "do": "click",
@@ -20,13 +20,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Code/pears.py"
+  "value": "Documents/pears.py"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "# pears.py: count ripe pears in the orchard\ndef count_ripe_pears(pears):\n    return sum(1 for pear in pears if pear.ripe)\n"
+  "value": "# Script about pears: counts the pears picked in the orchard\ndef count_pears(baskets):\n    pears = sum(baskets)\n    return pears\n\nprint('pears picked:', count_pears([12, 8, 20]))"
  },
  {
   "do": "click",
@@ -40,9 +40,17 @@
   "value": "pears"
  },
  {
+  "do": "wait",
+  "ms": 4000
+ },
+ {
   "do": "click",
   "role": "button",
   "name": "Code"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
  },
  {
   "do": "click",
@@ -64,6 +72,10 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "pears"
+  "value": "pears orchard"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
  }
 ]

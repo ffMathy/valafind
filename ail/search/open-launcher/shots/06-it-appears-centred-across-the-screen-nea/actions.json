@@ -13,6 +13,8 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Tap"
+  "name": "Tap",
+  "watch": 2000,
+  "every": 500
  }
 ]

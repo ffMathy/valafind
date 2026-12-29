@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "A polar bear walks slowly across the sea ice, hunting for seals near a breathing hole in the frozen Arctic ocean. The white bear rests on the ice floe under the pale sun."
+  "value": "A polar bear walks slowly across the sea ice, hunting for seals near the edge of the frozen Arctic water. The white polar bear rests on the ice with her cubs."
  },
  {
   "do": "click",
@@ -29,24 +29,6 @@
   "value": ""
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Search files by meaning",
-  "value": ""
- },
- {
-  "do": "press",
-  "key": "Control+a",
-  "role": "textbox",
-  "name": "Search files by meaning"
- },
- {
-  "do": "press",
-  "key": "Backspace",
-  "role": "textbox",
-  "name": "Search files by meaning"
- },
- {
   "do": "select",
   "role": "combobox",
   "name": "Tool to run",
@@ -64,8 +46,25 @@
   "name": "Run tool"
  },
  {
+  "do": "click",
+  "role": "textbox",
+  "name": "Search files by meaning"
+ },
+ {
+  "do": "press",
+  "key": "Control+a",
+  "role": "textbox",
+  "name": "Search files by meaning"
+ },
+ {
+  "do": "press",
+  "key": "Backspace",
+  "role": "textbox",
+  "name": "Search files by meaning"
+ },
+ {
   "do": "wait",
-  "ms": 60000
+  "ms": 15000
  },
  {
   "do": "wait",

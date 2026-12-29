@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Music/a.wav (.wav, .mp3, .flac or .ogg)",
-  "value": "Music/clip1.wav"
+  "value": "Music/item-one.wav"
  },
  {
   "do": "fill",
@@ -32,7 +32,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/img1.png"
+  "value": "Pictures/item-two.png"
  },
  {
   "do": "fill",
@@ -55,7 +55,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/note1.txt"
+  "value": "Documents/item-three.txt"
  },
  {
   "do": "fill",
@@ -75,15 +75,23 @@
   "value": "looking after the vegetable garden"
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Search files by meaning",
-  "value": "a red circle"
+  "do": "wait",
+  "ms": 3000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "a weather forecast"
+  "value": "a red circle",
+  "watch": 4000,
+  "every": 1000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "a weather forecast",
+  "watch": 4000,
+  "every": 1000
  }
 ]

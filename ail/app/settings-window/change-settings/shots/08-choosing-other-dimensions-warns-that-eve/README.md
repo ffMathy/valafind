@@ -1,6 +1,6 @@
 # ChangeSettings · choosing other dimensions warns that every file is indexed again
 
-✅ **Holds.** After choosing 256 (it was 768, with no warning shown), the Dimensions box reads "256" and a warning under it says "Changing the dimensions re-indexes all files."
+✅ **Holds.** After choosing 256 in the Dimensions dropdown (it was 768, with no warning shown), the box reads "256" and a yellow notice under it says "Changing the dimensions re-indexes all files."
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

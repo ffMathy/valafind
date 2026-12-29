@@ -9,16 +9,12 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The old lighthouse keeper climbed the spiral stairs every evening to light the lamp and guide ships safely past the rocky coast."
+  "value": "The old lighthouse on the rocky coast guides ships safely home through the fog at night. The lighthouse keeper lights the lamp every evening."
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool"
- },
- {
-  "do": "wait",
-  "ms": 1500
  },
  {
   "do": "click",
@@ -51,6 +47,10 @@
   "name": "Tap"
  },
  {
+  "do": "wait",
+  "ms": 1000
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Text field of dotnet",
@@ -60,7 +60,7 @@
   "do": "press",
   "key": "Enter",
   "role": "textbox",
-  "name": "Text field of dotnet"
+  "nth": 0
  },
  {
   "do": "click",
@@ -73,9 +73,19 @@
   "name": "Tray icon"
  },
  {
+  "do": "wait",
+  "ms": 2000
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "lighthouse keeper guiding ships"
+  "value": "lighthouse keeper on the rocky coast",
+  "watch": 3000,
+  "every": 1000
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  }
 ]

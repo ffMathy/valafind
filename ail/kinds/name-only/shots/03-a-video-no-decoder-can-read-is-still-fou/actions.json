@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Logs/run.log",
-  "value": "Documents/sailing-trip-to-norway-k7q2.mp4"
+  "value": "Documents/sailing-trip-to-norway-QX7319.mp4"
  },
  {
   "do": "fill",
@@ -32,6 +32,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "sailing trip to Norway"
+  "value": "sailing trip to Norway",
+  "watch": 4000,
+  "every": 1000
  }
 ]

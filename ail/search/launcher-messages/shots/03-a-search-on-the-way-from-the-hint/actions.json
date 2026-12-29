@@ -1,44 +1,39 @@
 [
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/lease-notes.txt"
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save many text files"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Contents",
-  "value": "Notes on the flat lease: we negotiated the deposit down to one month's rent and the landlord agreed to repaint."
+  "name": "Folder in the home folder, such as Notes",
+  "value": "Notes"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "How many, such as 200",
+  "value": "5"
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Run tool"
+  "name": "Run tool",
+  "watch": 4000,
+  "every": 1000
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/garden-plan.txt"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Contents",
-  "value": "Garden plan for spring: tomatoes along the south fence, herbs by the kitchen door, and a new compost bin behind the shed."
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
+  "do": "wait",
+  "ms": 8000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "the lease where we negotiated the deposit",
+  "value": "notes about the garden",
   "watch": 3000,
-  "every": 250
+  "every": 100
  }
 ]

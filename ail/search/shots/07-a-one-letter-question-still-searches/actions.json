@@ -9,7 +9,24 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The tomatoes in the garden need watering every morning during a hot summer."
+  "value": "A garden needs water and a sunny spot. Plant the tomatoes in May."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/budget.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "We agreed to cut the travel budget by twenty percent next quarter. Marketing keeps a small reserve."
  },
  {
   "do": "click",
@@ -26,7 +43,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Mix flour, sugar and eggs, then bake the cake for forty minutes at 180 degrees."
+  "value": "Bake a loaf of bread with flour, yeast and a pinch of salt. Let the dough rest for an hour before it goes in the oven."
  },
  {
   "do": "click",
@@ -34,21 +51,8 @@
   "name": "Run tool"
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/travel.txt"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Contents",
-  "value": "We booked a train ticket to Rome and a hotel near the station for the spring holiday."
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
+  "do": "wait",
+  "ms": 3000
  },
  {
   "do": "fill",
@@ -57,9 +61,5 @@
   "value": "a",
   "watch": 3000,
   "every": 1000
- },
- {
-  "do": "wait",
-  "ms": 2000
  }
 ]

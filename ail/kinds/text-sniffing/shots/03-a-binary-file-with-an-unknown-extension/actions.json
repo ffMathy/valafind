@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Logs/run.log",
-  "value": "sailing-logbook-7q4k.bin"
+  "value": "sailing-logbook-K7Q2.bin"
  },
  {
   "do": "fill",
@@ -29,6 +29,10 @@
   "name": "Run tool"
  },
  {
+  "do": "wait",
+  "ms": 1500
+ },
+ {
   "do": "select",
   "role": "combobox",
   "name": "Tool to run",
@@ -38,13 +42,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "sailing-notes-7q4k.txt"
+  "value": "sailing-notes-K7Q2.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Sailing notes 7q4k: entries from the logbook of our summer trip along the coast, wind and tides each day."
+  "value": "Sailing logbook notes K7Q2: we left the harbour at dawn, sailed around the island with a fresh westerly wind, and wrote the day's course and weather in the logbook."
  },
  {
   "do": "click",
@@ -56,9 +60,5 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "sailing logbook"
- },
- {
-  "do": "wait",
-  "ms": 3000
  }
 ]

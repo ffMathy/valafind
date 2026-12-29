@@ -36,16 +36,16 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Index status and preferences"
- },
- {
-  "do": "wait",
-  "ms": 3000
+  "name": "Index status and preferences",
+  "watch": 6000,
+  "every": 1000
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Cancel"
+  "name": "Cancel",
+  "watch": 2000,
+  "every": 1000
  },
  {
   "do": "fill",
@@ -56,12 +56,21 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Tap"
+  "name": "Tap",
+  "watch": 4000,
+  "every": 500
  },
  {
-  "do": "wait",
-  "ms": 4000,
-  "watch": 4000,
-  "every": 1000
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "List the home folder"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 2000,
+  "every": 500
  }
 ]

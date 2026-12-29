@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Notes on pears: the Conference pears in the orchard ripen in late September; pick them firm and let them soften indoors."
+  "value": "Pears are sweet fruit. Ripe pears from the orchard are picked in autumn."
  },
  {
   "do": "click",
@@ -26,7 +26,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "# pears.py: sort the pear harvest by ripeness\npears = ['Conference', 'Williams', 'Comice']\nfor pear in pears:\n    print('Ripe pear:', pear)\n"
+  "value": "# Pears: count the ripe pears picked in the orchard\ndef count_ripe_pears(pears):\n    return len([pear for pear in pears if pear == 'ripe'])\n\nprint('ripe pears:', count_ripe_pears(['ripe', 'green', 'ripe']))\n"
  },
  {
   "do": "click",

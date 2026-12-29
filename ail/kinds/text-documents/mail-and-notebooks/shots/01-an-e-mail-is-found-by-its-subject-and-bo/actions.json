@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/dentist.eml"
+  "value": "Documents/message-0412.eml"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Subject: Dentist appointment\nFrom: Smile Dental <reception@smiledental.example>\nTo: Mathias <me@example.com>\nDate: Mon, 7 Dec 2026 09:00:00 +0100\nContent-Type: text/plain; charset=utf-8\n\nYour teeth cleaning ZK4-7193 is booked for Tuesday at nine.\n"
+  "value": "From: Bright Smile Clinic <reception@brightsmile.example>\nTo: Ada Moss <ada@example.com>\nSubject: Dentist appointment\nDate: Mon, 02 Nov 2026 10:15:00 +0000\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\n\nYour teeth cleaning QX7R42 is booked for Tuesday at nine.\n"
  },
  {
   "do": "click",
@@ -17,13 +17,15 @@
   "name": "Run tool"
  },
  {
+  "do": "wait",
+  "ms": 8000
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "when do I see the dentist"
- },
- {
-  "do": "wait",
-  "ms": 2000
+  "value": "when do I see the dentist",
+  "watch": 4000,
+  "every": 1000
  }
 ]

@@ -1,6 +1,6 @@
 # ChangeSettings · Save keeps a changed limit
 
-✅ **Holds.** Maximum disk busy was moved two steps up from 25% to 35% and saved, which closed the window. When the settings were opened again, Maximum disk busy reads "35%" and its slider is at 35.
+✅ **Holds.** Maximum disk busy read 25%; two ArrowRight steps moved it to 35%, and clicking "Save" closed the window. With the settings opened again, Maximum disk busy reads "35%" and its slider is at 35.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,9 +14,9 @@ Then when the settings open again, Maximum disk busy reads 35%
 
 **Test data**
 
-- nothing typed or made beyond what the steps below show
+- Maximum disk busy changed from 25% to 35% and saved in Valafind's settings
 
-**Steps** (8)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -44,6 +44,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: click “Main menu”<br>
    <img src="step-08.png" width="512" alt="step 8: after: click “Main menu”">
 
-**The screen it ended on**, after: click “Preferences”
+9. after: click “Preferences”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Preferences”">
+
+10. after: wait 1.5 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 1.5 s">
+
+**The screen it ended on**, after: click “Index status and preferences”
 
 <img src="final.png" width="512" alt="Save keeps a changed limit: the final screen">

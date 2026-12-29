@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Music/a.wav (.wav, .mp3, .flac or .ogg)",
-  "value": "Music/rec_4471.mp3"
+  "value": "Music/rec-0417.mp3"
  },
  {
   "do": "fill",
@@ -26,7 +26,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Music/a.wav (.wav, .mp3, .flac or .ogg)",
-  "value": "Music/rec_8812.flac"
+  "value": "Music/rec-0418.flac"
  },
  {
   "do": "click",
@@ -37,7 +37,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Music/a.wav (.wav, .mp3, .flac or .ogg)",
-  "value": "Music/rec_2093.wav"
+  "value": "Music/rec-0419.wav"
  },
  {
   "do": "fill",
@@ -52,16 +52,14 @@
  },
  {
   "do": "wait",
-  "ms": 3000
- },
- {
-  "do": "wait",
-  "ms": 5000
+  "ms": 8000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "a weather forecast"
+  "value": "a weather forecast",
+  "watch": 4000,
+  "every": 1000
  }
 ]

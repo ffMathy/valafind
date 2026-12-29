@@ -1,0 +1,54 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Make a document or a zip archive"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Format: docx, xlsx, pptx, odt, epub, rtf, pdf, eml, mbox, ipynb or zip",
+  "value": "pptx"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder",
+  "value": "Documents/review.pptx"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Paragraphs, separated by |",
+  "value": "Quarterly review|Agenda|Remind everyone <code> to bring ash masks for the volcano field trip"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "volcano field trip"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Show a file of the home folder"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as .config/autostart (a folder lists what it holds)",
+  "value": "Documents/review.pptx"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ }
+]

@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/zq48-CHANGELOG"
+  "value": "Documents/K7Q2-CHANGELOG"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Release 7.3.91: fixed the crash when the printer ran out of paper during a long print job."
+  "value": "Release M4X9: fixed the crash when the printer ran out of paper during a long print job."
  },
  {
   "do": "click",
@@ -21,5 +21,9 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "the printer ran out of paper"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  }
 ]

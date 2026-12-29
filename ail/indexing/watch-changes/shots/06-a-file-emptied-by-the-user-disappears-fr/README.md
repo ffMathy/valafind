@@ -1,6 +1,6 @@
 # WatchChanges · a file emptied by the user disappears from the results
 
-✅ **Holds.** Searching "jazz trumpet solo" now shows "No matching files" and "0 results", so emptied-7k3q.txt is no longer listed. Before, it was listed (0.79). The file was emptied but kept: Run 2 saved ~/Inbox/7k3q/emptied-7k3q.txt with empty contents. The search box was then left empty for 60 s.
+✅ **Holds.** Before the change, searching for "jazz trumpet solo" listed emptied-k7r2.txt. After the file was emptied (saved with no contents, not deleted) and the search box was left empty for a minute, the same search shows "0 results" and "No matching files", so emptied-k7r2.txt is no longer listed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,23 +15,23 @@ Then searching for "jazz trumpet solo" no longer lists "emptied-<id>.txt"
 
 **Test data**
 
-- typed “Inbox/7k3q/emptied-7k3q.txt” into “Path in the home folder, such as Docume…”
-- typed “Notes on a jazz trumpet solo: the trump…” into “Contents”
+- typed “Inbox/k7r2/emptied-k7r2.txt” into “Path in the home folder, such as Docume…”
+- typed “A jazz trumpet solo: the trumpeter step…” into “Contents”
 - typed “jazz trumpet solo” into “Search files by meaning”
-- ~/Inbox/7k3q/emptied-7k3q.txt, saved with a note about a jazz trumpet solo, listed for "jazz trumpet solo", then saved again with empty contents
+- ~/Inbox/k7r2/emptied-k7r2.txt, a text file about a jazz trumpet solo, later saved again with empty contents
 
-**Steps** (12)
+**Steps** (21)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Inbox/7k3q/emptied-7k3q.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Inbox/7k3q/emptied-7k3q.txt” into “Path in the home folder, such as Docume…”">
+2. after: type “Inbox/k7r2/emptied-k7r2.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Inbox/k7r2/emptied-k7r2.txt” into “Path in the home folder, such as Docume…”">
 
-3. after: type “Notes on a jazz trumpet solo: the trump…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “Notes on a jazz trumpet solo: the trump…” into “Contents”">
+3. after: type “A jazz trumpet solo: the trumpeter step…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “A jazz trumpet solo: the trumpeter step…” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
@@ -39,26 +39,53 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: type “jazz trumpet solo” into “Search files by meaning”<br>
    <img src="step-05.png" width="512" alt="step 5: after: type “jazz trumpet solo” into “Search files by meaning”">
 
-6. after: type “” into “Contents”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “” into “Contents”">
+6. after: wait 3 s<br>
+   <img src="step-06.png" width="512" alt="step 6: after: wait 3 s">
 
-7. after: click “Run tool”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
+7. after: type “” into “Search files by meaning”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “” into “Search files by meaning”">
 
-8. after: type “” into “Search files by meaning”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “” into “Search files by meaning”">
+8. after: press Backspace on “Search files by meaning”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: press Backspace on “Search files by meaning”">
 
-9. after: press Control+a on “Search files by meaning”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: press Control+a on “Search files by meaning”">
+9. 👁 watched, 1.1 s after press Backspace on “Search files by meaning”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1.1 s after press Backspace on “Search files by meaning”">
 
-10. after: press Backspace on “Search files by meaning”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: press Backspace on “Search files by meaning”">
+10. 👁 watched, press Control+a on “Search files by meaning”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, press Control+a on “Search files by meaning”">
 
-11. after: wait 15 s, not the 60 s asked for: a wait is at most 15 s, so a longer one takes several<br>
-   <img src="step-11.png" width="512" alt="step 11: after: wait 15 s, not the 60 s asked for: a wait is at most 15 s, so a longer one takes several">
+11. after: press Backspace on “Search files by meaning”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: press Backspace on “Search files by meaning”">
 
-12. after: wait 15 s<br>
-   <img src="step-12.png" width="512" alt="step 12: after: wait 15 s">
+12. after: press Backspace on “Search files by meaning”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: press Backspace on “Search files by meaning”">
+
+13. after: type “” into “Contents”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “” into “Contents”">
+
+14. after: click “Run tool”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Run tool”">
+
+15. after: wait 15 s<br>
+   <img src="step-15.png" width="512" alt="step 15: after: wait 15 s">
+
+16. after: wait 15 s<br>
+   <img src="step-16.png" width="512" alt="step 16: after: wait 15 s">
+
+17. after: wait 15 s<br>
+   <img src="step-17.png" width="512" alt="step 17: after: wait 15 s">
+
+18. 👁 watched, 1 s after type “jazz trumpet solo” into “Search files by meaning”<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 1 s after type “jazz trumpet solo” into “Search files by meaning”">
+
+19. 👁 watched, 2.1 s after type “jazz trumpet solo” into “Search files by meaning”<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 2.1 s after type “jazz trumpet solo” into “Search files by meaning”">
+
+20. 👁 watched, 3 s after type “jazz trumpet solo” into “Search files by meaning”<br>
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 3 s after type “jazz trumpet solo” into “Search files by meaning”">
+
+21. 👁 watched, 4.1 s after type “jazz trumpet solo” into “Search files by meaning”<br>
+   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 4.1 s after type “jazz trumpet solo” into “Search files by meaning”">
 
 **The screen it ended on**, after: type “jazz trumpet solo” into “Search files by meaning”
 

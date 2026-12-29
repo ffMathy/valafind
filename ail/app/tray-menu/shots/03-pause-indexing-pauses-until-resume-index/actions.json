@@ -11,8 +11,7 @@
  },
  {
   "do": "click",
-  "role": "menuitem",
-  "name": "Pause indexing"
+  "text": "Pause indexing"
  },
  {
   "do": "click",
@@ -28,5 +27,9 @@
   "do": "click",
   "role": "menuitem",
   "name": "Resume indexing"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
  }
 ]

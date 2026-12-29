@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/long.txt",
-  "value": "Documents/qzv-notes-7.txt"
+  "value": "Documents/zq-long-7731.txt"
  },
  {
   "do": "fill",
@@ -21,20 +21,18 @@
   "do": "fill",
   "role": "textbox",
   "name": "The ending, a sentence",
-  "value": "The astronaut floated outside the space station to repair a solar panel, mission ASTRO-4417."
+  "value": "The astronaut floated outside the space station to repair a solar panel, mission KX7731QV."
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Run tool"
+  "name": "Run tool",
+  "watch": 10000,
+  "every": 1000
  },
  {
   "do": "wait",
-  "ms": 5000
- },
- {
-  "do": "wait",
-  "ms": 10000
+  "ms": 15000
  },
  {
   "do": "wait",
@@ -44,10 +42,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "an astronaut repairing a solar panel"
- },
- {
-  "do": "wait",
-  "ms": 3000
+  "value": "an astronaut repairing a solar panel",
+  "watch": 4000,
+  "every": 1000
  }
 ]

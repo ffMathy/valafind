@@ -1,6 +1,6 @@
 # WhatGetsIndexed · a folder removed in Settings leaves the results
 
-✅ **Holds.** After both folders were removed in Settings and Save was pressed, the same search "old lighthouse on the rocky coast" that had listed "shelf-k7m2.txt" shows "No matching files" and "0 results", with the footer at "Up to date" and the filters on "All" and "Any time".
+✅ **Holds.** Before the change, searching for "old lighthouse on the rocky coast" listed shelf-4821.txt. After removing both folders in Settings and pressing Save, the same search shows "0 results" and "No matching files" with the footer at "Up to date", so shelf-4821.txt is no longer listed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,24 +17,24 @@ Then "shelf-<id>.txt" is no longer listed
 
 **Test data**
 
-- typed “../Shelf-k7m2/shelf-k7m2.txt” into “Path in the home folder, such as Docume…”
+- typed “../Shelf-4821/shelf-4821.txt” into “Path in the home folder, such as Docume…”
 - typed “The old lighthouse on the rocky coast g…” into “Contents”
 - chose “List folders in Valafind's settings” in “Tool to run”
 - typed “.
-../Shelf-k7m2” into “Folders, one per line: paths in the hom…”
+../Shelf-4821” into “Folders, one per line: paths in the hom…”
 - typed “old lighthouse on the rocky coast” into “Search files by meaning”
-- a file "shelf-k7m2.txt" about an old lighthouse on the rocky coast, in the folder "Shelf-k7m2" next to the home folder
-- Valafind's settings listing the home folder and "~/../Shelf-k7m2", set by the desktop tool "List folders in Valafind's settings"
+- a file ../Shelf-4821/shelf-4821.txt next to the home folder, with a text about an old lighthouse on the rocky coast
+- Valafind's settings listing the home folder and ~/../Shelf-4821, set by the desktop tool "List folders in Valafind's settings"
 
-**Steps** (29)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “../Shelf-k7m2/shelf-k7m2.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “../Shelf-k7m2/shelf-k7m2.txt” into “Path in the home folder, such as Docume…”">
+2. after: type “../Shelf-4821/shelf-4821.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “../Shelf-4821/shelf-4821.txt” into “Path in the home folder, such as Docume…”">
 
 3. after: type “The old lighthouse on the rocky coast g…” into “Contents”<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “The old lighthouse on the rocky coast g…” into “Contents”">
@@ -46,79 +46,40 @@ _Each screen is the app after what happened before it: the agent's action, or a 
    <img src="step-05.png" width="512" alt="step 5: after: choose “List folders in Valafind's settings” in “Tool to run”">
 
 6. after: type “.
-../Shelf-k7m2” into “Folders, one per line: paths in the hom…”<br>
+../Shelf-4821” into “Folders, one per line: paths in the hom…”<br>
    <img src="step-06.png" width="512" alt="step 6: after: type “.
-../Shelf-k7m2” into “Folders, one per line: paths in the hom…”">
+../Shelf-4821” into “Folders, one per line: paths in the hom…”">
 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: wait 5 s<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 5 s">
+8. after: wait 8 s<br>
+   <img src="step-08.png" width="512" alt="step 8: after: wait 8 s">
 
-9. 👁 watched, 1 s after click “Tray icon”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 1 s after click “Tray icon”">
+9. after: click “Tray icon”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: click “Tray icon”">
 
-10. 👁 watched, 2 s after click “Tray icon”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2 s after click “Tray icon”">
+10. after: wait 2 s<br>
+   <img src="step-10.png" width="512" alt="step 10: after: wait 2 s">
 
-11. 👁 watched, type “old lighthouse on the rocky coast” into “Search files by meaning”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, type “old lighthouse on the rocky coast” into “Search files by meaning”">
+11. after: type “old lighthouse on the rocky coast” into “Search files by meaning”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “old lighthouse on the rocky coast” into “Search files by meaning”">
 
-12. 👁 watched, 1 s after type “old lighthouse on the rocky coast” into “Search files by meaning”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1 s after type “old lighthouse on the rocky coast” into “Search files by meaning”">
+12. after: wait 3 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 3 s">
 
-13. 👁 watched, 2.1 s after type “old lighthouse on the rocky coast” into “Search files by meaning”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.1 s after type “old lighthouse on the rocky coast” into “Search files by meaning”">
+13. after: click “Index status and preferences”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Index status and preferences”">
 
-14. 👁 watched, 3 s after type “old lighthouse on the rocky coast” into “Search files by meaning”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3 s after type “old lighthouse on the rocky coast” into “Search files by meaning”">
+14. after: click “Remove”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Remove”">
 
-15. 👁 watched, 4 s after type “old lighthouse on the rocky coast” into “Search files by meaning”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 4 s after type “old lighthouse on the rocky coast” into “Search files by meaning”">
+15. after: click “Remove”<br>
+   <img src="step-15.png" width="512" alt="step 15: after: click “Remove”">
 
-16. after: click “Tray icon”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: click “Tray icon”">
+16. after: click “Save”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: click “Save”">
 
-17. 👁 watched, 0.5 s after click “Main menu”<br>
-   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 0.5 s after click “Main menu”">
-
-18. 👁 watched, 1 s after click “Main menu”<br>
-   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 1 s after click “Main menu”">
-
-19. after: click “Main menu”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click “Main menu”">
-
-20. 👁 watched, 1 s after click “Preferences”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1 s after click “Preferences”">
-
-21. 👁 watched, click “Remove”<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, click “Remove”">
-
-22. after: click “Preferences”<br>
-   <img src="step-22.png" width="512" alt="step 22: after: click “Preferences”">
-
-23. after: click “Remove”<br>
-   <img src="step-23.png" width="512" alt="step 23: after: click “Remove”">
-
-24. 👁 watched, 1 s after click “Save”<br>
-   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 1 s after click “Save”">
-
-25. 👁 watched, 2 s after click “Save”<br>
-   <img src="step-25.png" width="512" alt="step 25: 👁 watched, 2 s after click “Save”">
-
-26. 👁 watched, click “Tray icon”<br>
-   <img src="step-26.png" width="512" alt="step 26: 👁 watched, click “Tray icon”">
-
-27. 👁 watched, 1 s after click “Tray icon”<br>
-   <img src="step-27.png" width="512" alt="step 27: 👁 watched, 1 s after click “Tray icon”">
-
-28. 👁 watched, 2 s after click “Tray icon”<br>
-   <img src="step-28.png" width="512" alt="step 28: 👁 watched, 2 s after click “Tray icon”">
-
-29. 👁 watched, 3 s after click “Tray icon”<br>
-   <img src="step-29.png" width="512" alt="step 29: 👁 watched, 3 s after click “Tray icon”">
-
-**The screen it ended on**, after: click “Save”
+**The screen it ended on**, after: click “Tray icon”
 
 <img src="final.png" width="512" alt="a folder removed in Settings leaves the results: the final screen">

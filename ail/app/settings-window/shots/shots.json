@@ -7,23 +7,19 @@
       "file": "01-the-settings-window-shows-every-setting/final.png",
       "doc": "01-the-settings-window-shows-every-setting/README.md",
       "ok": true,
-      "why": "On opening, the settings window showed the shortcut \"Ctrl+Alt+Space\" with \"Default: Ctrl+Alt+Space\" under it, the \"Your home folder\" row with its path and \"Remove\", Maximum CPU 30%, Maximum disk busy 25%, Maximum GPU 30%, and pause on battery on. Scrolled to the end, it shows Dimensions 768, \"Detected: /home/user/valafind/.ail/desktop/2/state/data/models/embeddinggemma-2\", Language \"System default\", start at login off, automatic updates on, Version 1.0.0 and \"Logs: /home/user/valafind/.ail/desktop/2/state/data/logs\".",
+      "why": "The settings window shows the shortcut \"Ctrl+Alt+Space\" with \"Default: Ctrl+Alt+Space\" under it; the folders card lists \"Your home folder (/home/user/valafind/.ail/desktop/3/state/home)\" with \"Remove\"; Maximum CPU is 30%, Maximum disk busy 25%, Maximum GPU 30%, and pause on battery is on. Scrolled down, Dimensions reads 768, the model row says \"Detected: /home/user/valafind/.ail/desktop/3/state/data/models/embeddinggemma-2\", Language reads \"System default\", start at login is off, automatic updates are on, and the end shows Version 1.0.0 and \"Logs: /home/user/valafind/.ail/desktop/3/state/data/logs\" with \"Open log folder\".",
       "steps": [
         {
           "action": "click “Main menu”",
           "file": "01-the-settings-window-shows-every-setting/step-01.png"
         },
         {
-          "action": "click “Preferences”",
+          "action": "press Enter",
           "file": "01-the-settings-window-shows-every-setting/step-02.png"
         },
         {
-          "action": "click “Index status and preferences”",
-          "file": "01-the-settings-window-shows-every-setting/step-03.png"
-        },
-        {
           "action": "click “Page down”",
-          "file": "01-the-settings-window-shows-every-setting/step-04.png"
+          "file": "01-the-settings-window-shows-every-setting/step-03.png"
         }
       ]
     }

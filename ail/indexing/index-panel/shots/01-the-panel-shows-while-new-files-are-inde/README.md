@@ -1,6 +1,6 @@
 # IndexPanel · the panel shows while new files are indexed
 
-✅ **Holds.** With the launcher reopened and the search box empty, the "Index" panel shows the tabs "Phase 1 · Frequently used" and "Phase 2 · Home folder" (marked "Now", 81%). The state reads "Indexing in the background" next to a green dot, followed by the CPU meter (56%) and the Disk meter (1.2 MB/s).
+✅ **Holds.** With 300 new notes saved and the launcher opened from the tray with nothing typed, the "Index" panel shows the tabs "Phase 1 · Frequently used" (0 of 0 · done) and "Phase 2 · Home folder" (15 of 17 · indexing, Now, 88%), the state "Indexing in the background" with a green dot, and the meters CPU 66% and Disk 0.6 MB/s.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,10 +19,9 @@ the state "Indexing in the background" with the CPU and Disk meters
 - chose “Save many text files” in “Tool to run”
 - typed “Notes” into “Folder in the home folder, such as Notes”
 - typed “300” into “How many, such as 200”
-- typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
-- 300 new text notes saved in ~/Notes with the desktop tool "Save many text files"
+- 300 new text notes saved in ~/Notes with the desktop tool "Save many text files", after Valafind showed "Up to date"
 
-**Steps** (7)
+**Steps** (22)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -38,15 +37,60 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: type “300” into “How many, such as 200”<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “300” into “How many, such as 200”">
 
-5. after: click “Run tool”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
+5. 👁 watched, 1 s after click “Run tool”<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1 s after click “Run tool”">
 
-6. after: click “Close”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click “Close”">
+6. 👁 watched, 2 s after click “Run tool”<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2 s after click “Run tool”">
 
-7. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+7. 👁 watched, 3 s after click “Run tool”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3 s after click “Run tool”">
 
-**The screen it ended on**, after: click “Tap”
+8. 👁 watched, 4.1 s after click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 4.1 s after click “Run tool”">
+
+9. 👁 watched, 5 s after click “Run tool”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 5 s after click “Run tool”">
+
+10. 👁 watched, 6 s after click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 6 s after click “Run tool”">
+
+11. 👁 watched, 7 s after click “Run tool”<br>
+   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 7 s after click “Run tool”">
+
+12. 👁 watched, 8 s after click “Run tool”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 8 s after click “Run tool”">
+
+13. after: click “Run tool”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: click “Run tool”">
+
+14. after: click “Close”<br>
+   <img src="step-14.png" width="512" alt="step 14: after: click “Close”">
+
+15. 👁 watched, 0.5 s after click “Tray icon”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 0.5 s after click “Tray icon”">
+
+16. 👁 watched, 1 s after click “Tray icon”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 1 s after click “Tray icon”">
+
+17. 👁 watched, 1.5 s after click “Tray icon”<br>
+   <img src="step-17.png" width="512" alt="step 17: 👁 watched, 1.5 s after click “Tray icon”">
+
+18. 👁 watched, 2 s after click “Tray icon”<br>
+   <img src="step-18.png" width="512" alt="step 18: 👁 watched, 2 s after click “Tray icon”">
+
+19. 👁 watched, 2.5 s after click “Tray icon”<br>
+   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 2.5 s after click “Tray icon”">
+
+20. 👁 watched, 3.1 s after click “Tray icon”<br>
+   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 3.1 s after click “Tray icon”">
+
+21. 👁 watched, 3.5 s after click “Tray icon”<br>
+   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 3.5 s after click “Tray icon”">
+
+22. 👁 watched, 4 s after click “Tray icon”<br>
+   <img src="step-22.png" width="512" alt="step 22: 👁 watched, 4 s after click “Tray icon”">
+
+**The screen it ended on**, after: click “Tray icon”
 
 <img src="final.png" width="512" alt="the panel shows while new files are indexed: the final screen">

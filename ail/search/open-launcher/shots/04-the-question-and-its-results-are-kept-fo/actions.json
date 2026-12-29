@@ -2,24 +2,14 @@
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Search files by meaning",
-  "value": "tractor parts for the workshop"
- },
- {
-  "do": "wait",
-  "ms": 2000
- },
- {
-  "do": "fill",
-  "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/workshop-tractor-parts.txt"
+  "value": "Documents/lease.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Line 1 lists tractor parts for the workshop: hydraulic pump, clutch plate, PTO shaft, fuel filter."
+  "value": "Apartment lease agreement. The tenant and the landlord negotiated the deposit down to one month of rent."
  },
  {
   "do": "click",
@@ -30,13 +20,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/barn-tractor-spares.txt"
+  "value": "Documents/rental.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Line 1 lists tractor parts for the workshop: spare tyres, drive belt, oil filter, seat cushion for the barn tractor."
+  "value": "Rental contract for a house. The renter pays a security deposit of two months and the rent is due on the first of each month."
  },
  {
   "do": "click",
@@ -45,29 +35,13 @@
  },
  {
   "do": "wait",
-  "ms": 5000
- },
- {
-  "do": "wait",
-  "ms": 8000
- },
- {
-  "do": "wait",
-  "ms": 10000
- },
- {
-  "do": "wait",
-  "ms": 15000
+  "ms": 2000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "tractor parts for the workshop"
- },
- {
-  "do": "wait",
-  "ms": 2000
+  "value": "lease deposit"
  },
  {
   "do": "press",
@@ -90,47 +64,16 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Tap"
- },
- {
-  "do": "press",
-  "key": "p",
-  "role": "textbox",
-  "name": "Search files by meaning"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Search files by meaning",
-  "value": "tractor parts for the workshop"
- },
- {
-  "do": "press",
-  "key": "ArrowDown",
-  "role": "textbox",
-  "name": "Search files by meaning"
- },
- {
-  "do": "press",
-  "key": "Escape",
-  "role": "textbox",
-  "name": "Search files by meaning"
- },
- {
-  "do": "click",
-  "role": "button",
   "name": "Tap",
-  "watch": 1500,
+  "watch": 2000,
   "every": 500
  },
  {
   "do": "press",
-  "key": "p",
+  "key": "r",
   "role": "textbox",
-  "name": "Search files by meaning"
- },
- {
-  "do": "wait",
-  "ms": 1500
+  "name": "Search files by meaning",
+  "watch": 2000,
+  "every": 500
  }
 ]

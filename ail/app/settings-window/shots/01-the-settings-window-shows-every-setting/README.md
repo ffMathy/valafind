@@ -1,6 +1,6 @@
 # SettingsWindow · the settings window shows every setting with its current value
 
-✅ **Holds.** On opening, the settings window showed the shortcut "Ctrl+Alt+Space" with "Default: Ctrl+Alt+Space" under it, the "Your home folder" row with its path and "Remove", Maximum CPU 30%, Maximum disk busy 25%, Maximum GPU 30%, and pause on battery on. Scrolled to the end, it shows Dimensions 768, "Detected: /home/user/valafind/.ail/desktop/2/state/data/models/embeddinggemma-2", Language "System default", start at login off, automatic updates on, Version 1.0.0 and "Logs: /home/user/valafind/.ail/desktop/2/state/data/logs".
+✅ **Holds.** The settings window shows the shortcut "Ctrl+Alt+Space" with "Default: Ctrl+Alt+Space" under it; the folders card lists "Your home folder (/home/user/valafind/.ail/desktop/3/state/home)" with "Remove"; Maximum CPU is 30%, Maximum disk busy 25%, Maximum GPU 30%, and pause on battery is on. Scrolled down, Dimensions reads 768, the model row says "Detected: /home/user/valafind/.ail/desktop/3/state/data/models/embeddinggemma-2", Language reads "System default", start at login is off, automatic updates are on, and the end shows Version 1.0.0 and "Logs: /home/user/valafind/.ail/desktop/3/state/data/logs" with "Open log folder".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,7 +22,7 @@ And the version and the log folder are shown at the end
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (4)
+**Steps** (3)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -32,11 +32,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click “Main menu”<br>
    <img src="step-02.png" width="512" alt="step 2: after: click “Main menu”">
 
-3. after: click “Preferences”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click “Preferences”">
-
-4. after: click “Index status and preferences”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: click “Index status and preferences”">
+3. after: press Enter<br>
+   <img src="step-03.png" width="512" alt="step 3: after: press Enter">
 
 **The screen it ended on**, after: click “Page down”
 

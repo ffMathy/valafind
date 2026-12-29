@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/lease-notes.txt"
+  "value": "Documents/lease.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Lease notes: we negotiated the deposit down to one month's rent with the landlord."
+  "value": "Lease agreement for the flat. We negotiated the deposit down to one month of rent with the landlord."
  },
  {
   "do": "click",
@@ -21,6 +21,10 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "deposit"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  },
  {
   "do": "click",

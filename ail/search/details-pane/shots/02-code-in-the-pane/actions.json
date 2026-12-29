@@ -1,15 +1,44 @@
 [
  {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Copy a sample file"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Code/sort.py"
+  "value": "Documents/sort.py"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "def bubble_sort(items):\n    n = len(items)\n    for i in range(n):\n        for j in range(n - i - 1):\n            if items[j] > items[j + 1]:\n                items[j], items[j + 1] = items[j + 1], items[j]\n    return items\n"
+  "value": "def bubble_sort(numbers):\n    \"\"\"Sort a list of numbers in ascending order.\"\"\"\n    n = len(numbers)\n    for i in range(n):\n        for j in range(0, n - i - 1):\n            if numbers[j] > numbers[j + 1]:\n                numbers[j], numbers[j + 1] = numbers[j + 1], numbers[j]\n    return numbers\n\n\nif __name__ == \"__main__\":\n    print(bubble_sort([5, 3, 8, 1]))\n"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Show a file of the home folder"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as .config/autostart (a folder lists what it holds)",
+  "value": "Documents/sort.py"
  },
  {
   "do": "click",
@@ -20,10 +49,10 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "bubble sort a list of items"
+  "value": "sort a list of numbers in python"
  },
  {
   "do": "wait",
-  "ms": 2000
+  "ms": 3000
  }
 ]

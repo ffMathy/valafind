@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The weather this spring was cold and wet across the region. Rain fell on most days in April, and the fields stayed muddy well into May. The wind came mostly from the north, bringing low clouds and grey mornings. Farmers watched the sky every evening, hoping for a dry week to plant. The pineapple harvest failed in June because of the frost. By July the temperatures finally rose and the sun dried the soil. Storms returned in August with heavy hail on the eastern slopes. Autumn brought fog in the valleys and mild afternoons. The first snow arrived early in November and covered the hills."
+  "value": "Sentence number 1 talks about the weather in the north of the country and nothing else. Sentence number 2 talks about the weather in the north of the country and nothing else. Sentence number 3 talks about the weather in the north of the country and nothing else. Sentence number 4 talks about the weather in the north of the country and nothing else. Sentence number 5 talks about the weather in the north of the country and nothing else. Sentence number 6 talks about the weather in the north of the country and nothing else. Sentence number 7 talks about the weather in the north of the country and nothing else. Sentence number 8 talks about the weather in the north of the country and nothing else. The pineapple harvest failed in June because of the frost. Line 1 lists tractor parts for the workshop. Line 2 lists tractor parts for the workshop. Line 3 lists tractor parts for the workshop. Line 4 lists tractor parts for the workshop."
  },
  {
   "do": "click",
@@ -17,17 +17,19 @@
   "name": "Run tool"
  },
  {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "pineapple"
+  "value": "pineapple",
+  "watch": 3000,
+  "every": 500
  },
  {
   "do": "wait",
-  "ms": 1500
- },
- {
-  "do": "wait",
-  "ms": 2000
+  "ms": 3000
  }
 ]

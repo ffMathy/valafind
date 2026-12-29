@@ -1,0 +1,45 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Make a document or a zip archive"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Format: docx, xlsx, pptx, odt, epub, rtf, pdf, eml, mbox, ipynb or zip",
+  "value": "odt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder",
+  "value": "Documents/Recipe <code>.odt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Paragraphs, separated by |",
+  "value": "Sourdough bread with a long cold fermentation."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "baking bread"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
+ }
+]

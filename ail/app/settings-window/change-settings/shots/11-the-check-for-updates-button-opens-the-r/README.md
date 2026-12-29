@@ -1,6 +1,6 @@
 # ChangeSettings · the Check for updates button opens the releases page when this copy cannot update itself
 
-✅ **Holds.** This copy cannot update itself: the settings say "Updates are turned off (VALAFIND_NO_UPDATE)". After one click on "Check for updates", the desktop shows "Opened by the app: https://github.com/ffMathy/valafind/releases", the project's releases page on GitHub.
+✅ **Holds.** The settings window says "Updates are turned off (VALAFIND_NO_UPDATE)", so this copy cannot update itself. After clicking "Check for updates" once, the desktop reports "Opened by the app: https://github.com/ffMathy/valafind/releases", the project's releases page on GitHub.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,7 +17,7 @@ Then the browser opens the project's releases page on GitHub
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (11)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -47,12 +47,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 9. 👁 watched, 6 s after click “Check for updates”<br>
    <img src="step-09.png" width="512" alt="step 9: 👁 watched, 6 s after click “Check for updates”">
-
-10. 👁 watched, 7 s after click “Check for updates”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 7 s after click “Check for updates”">
-
-11. 👁 watched, 8 s after click “Check for updates”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 8 s after click “Check for updates”">
 
 **The screen it ended on**, after: click “Check for updates”
 

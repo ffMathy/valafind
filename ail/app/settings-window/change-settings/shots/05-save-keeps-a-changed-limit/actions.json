@@ -10,6 +10,10 @@
   "name": "Preferences"
  },
  {
+  "do": "wait",
+  "ms": 1000
+ },
+ {
   "do": "press",
   "key": "ArrowRight",
   "role": "slider",
@@ -27,6 +31,10 @@
   "name": "Save"
  },
  {
+  "do": "wait",
+  "ms": 1500
+ },
+ {
   "do": "click",
   "role": "button",
   "name": "Tray icon"
@@ -38,7 +46,15 @@
  },
  {
   "do": "click",
-  "role": "menuitem",
-  "name": "Preferences"
+  "text": "Preferences"
+ },
+ {
+  "do": "wait",
+  "ms": 1500
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Index status and preferences"
  }
 ]

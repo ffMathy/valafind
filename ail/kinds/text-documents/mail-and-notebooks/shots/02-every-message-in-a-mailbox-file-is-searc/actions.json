@@ -1,15 +1,62 @@
 [
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/club.mbox"
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save an encoded or binary file"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save an encoded or binary file"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Make a document or a zip archive"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Contents",
-  "value": "From alice@example.com Sat Mar 01 10:00:00 2025\nFrom: Alice <alice@example.com>\nTo: Club <club@example.com>\nSubject: Weekend chores\nDate: Sat, 01 Mar 2025 10:00:00 +0000\n\nWe should paint the fence green this weekend.\n\nFrom bob@example.com Sun Mar 02 11:00:00 2025\nFrom: Bob <bob@example.com>\nTo: Club <club@example.com>\nSubject: Club news\nDate: Sun, 02 Mar 2025 11:00:00 +0000\n\nThe chess tournament ZX47Q starts at noon.\n"
+  "name": "Format: docx, xlsx, pptx, odt, epub, rtf, pdf, eml, mbox, ipynb or zip",
+  "value": "mbox"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder",
+  "value": "Documents/club-mail.mbox"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Paragraphs, separated by |",
+  "value": "We should paint the fence green this weekend.|The chess tournament KX7Q42 starts at noon."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Show a file of the home folder"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as .config/autostart (a folder lists what it holds)",
+  "value": "Documents/club-mail.mbox"
  },
  {
   "do": "click",
@@ -24,6 +71,6 @@
  },
  {
   "do": "wait",
-  "ms": 4000
+  "ms": 3000
  }
 ]

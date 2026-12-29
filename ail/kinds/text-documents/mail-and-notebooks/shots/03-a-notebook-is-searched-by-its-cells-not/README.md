@@ -1,6 +1,6 @@
 # MailAndNotebooks · a notebook is searched by its cells, not their output
 
-✅ **Holds.** Searching "teaching a computer to recognise cats" lists cat-training.ipynb (0.81). Its passage reads "# Training QX7731: a neural network that recognises cats model.fit(images, labels)": the Markdown and code cells. The output "accuracy report ZR4402" is not in the list, in "Why it matched" or in the Preview.
+✅ **Holds.** Searching "teaching a computer to recognise cats" lists training.ipynb (0.79) with the passage "# Training KITE4821: a neural network that recognises cats model.fit(images, labels)". The same text shows in "Why it matched" and in the Preview, and neither "accuracy report" nor the output's code PLUM7390 appears anywhere in the Valafind window.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,10 +17,10 @@ And the output's code is not shown anywhere
 
 **Test data**
 
-- typed “Documents/cat-training.ipynb” into “Path in the home folder, such as Docume…”
+- typed “Documents/training.ipynb” into “Path in the home folder, such as Docume…”
 - typed “{"cells":[{"cell_type":"markdown","meta…” into “Contents”
 - typed “teaching a computer to recognise cats” into “Search files by meaning”
-- ~/Documents/cat-training.ipynb: a Markdown cell "# Training QX7731: a neural network that recognises cats" and a code cell "model.fit(images, labels)" whose stdout output is "accuracy report ZR4402"
+- a notebook ~/Documents/training.ipynb with a Markdown cell "# Training KITE4821: a neural network that recognises cats", a code cell "model.fit(images, labels)" and that cell's output "accuracy report PLUM7390"
 
 **Steps** (5)
 
@@ -29,8 +29,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Documents/cat-training.ipynb” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/cat-training.ipynb” into “Path in the home folder, such as Docume…”">
+2. after: type “Documents/training.ipynb” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Documents/training.ipynb” into “Path in the home folder, such as Docume…”">
 
 3. after: type “{"cells":[{"cell_type":"markdown","meta…” into “Contents”<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “{&quot;cells&quot;:[{&quot;cell_type&quot;:&quot;markdown&quot;,&quot;meta…” into “Contents”">

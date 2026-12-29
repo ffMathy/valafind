@@ -1,0 +1,39 @@
+[
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Make a document or a zip archive"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Format: docx, xlsx, pptx, odt, epub, rtf, pdf, eml, mbox, ipynb or zip",
+  "value": "rtf"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder",
+  "value": "Documents/pattern.rtf"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Paragraphs, separated by |",
+  "value": "Pattern QX7431|How to knit a wool scarf for the winter."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "knitting a scarf",
+  "watch": 3000,
+  "every": 1000
+ }
+]

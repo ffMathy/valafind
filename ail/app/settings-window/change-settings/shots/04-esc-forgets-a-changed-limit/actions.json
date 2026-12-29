@@ -5,31 +5,47 @@
   "name": "Index status and preferences"
  },
  {
-  "do": "press",
-  "key": "ArrowRight",
-  "role": "slider",
-  "name": "Maximum CPU percent"
+  "do": "wait",
+  "ms": 1000
  },
  {
   "do": "press",
   "key": "ArrowRight",
   "role": "slider",
   "name": "Maximum CPU percent"
+ },
+ {
+  "do": "wait",
+  "ms": 1000
+ },
+ {
+  "do": "press",
+  "key": "ArrowRight",
+  "role": "slider",
+  "name": "Maximum CPU percent",
+  "watch": 1500,
+  "every": 500
  },
  {
   "do": "press",
   "key": "Escape",
   "role": "slider",
-  "name": "Maximum CPU percent"
+  "name": "Maximum CPU percent",
+  "watch": 1500,
+  "every": 500
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Tray icon"
+  "name": "Tray icon",
+  "watch": 2000,
+  "every": 500
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Index status and preferences"
+  "name": "Index status and preferences",
+  "watch": 3000,
+  "every": 1000
  }
 ]

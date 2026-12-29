@@ -5,15 +5,24 @@
   "name": "Index status and preferences"
  },
  {
+  "do": "wait",
+  "ms": 1000
+ },
+ {
   "do": "click",
   "role": "textbox",
   "name": "Global shortcut"
  },
  {
-  "do": "press",
-  "key": "Control+Escape",
+  "do": "fill",
   "role": "textbox",
-  "name": "Global shortcut"
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+Escape"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap"
  },
  {
   "do": "click",

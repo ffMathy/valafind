@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Scanned lease agreement for the apartment in Bolig: the tenant and the landlord negotiated the deposit down to three months of rent, with the keys handed over on the first of the month and the inspection of the rooms done together before moving in."
+  "value": "The tenant and the landlord negotiated the deposit for the apartment lease and agreed that it would be three months of rent, paid before moving in, and returned within six weeks after the tenant moves out, provided the apartment is left clean, freshly painted and without damage to the floors, the kitchen or the bathroom."
  },
  {
   "do": "click",
@@ -43,10 +43,10 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "lease agreement for the apartment"
+  "value": "the lease where we negotiated the deposit"
  },
  {
   "do": "wait",
-  "ms": 2500
+  "ms": 4000
  }
 ]

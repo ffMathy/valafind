@@ -8,20 +8,26 @@
  {
   "do": "fill",
   "role": "textbox",
-  "name": "How many, such as 200",
-  "value": "300"
+  "name": "Folder in the home folder, such as Notes",
+  "value": "Notes"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Folder in the home folder, such as Notes",
-  "value": "Notes"
+  "name": "How many, such as 200",
+  "value": "300"
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool",
-  "watch": 4000,
+  "watch": 3000,
+  "every": 500
+ },
+ {
+  "do": "wait",
+  "ms": 500,
+  "watch": 3000,
   "every": 500
  }
 ]

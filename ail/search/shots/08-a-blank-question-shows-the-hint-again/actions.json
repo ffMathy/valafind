@@ -2,24 +2,14 @@
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Search files by meaning",
-  "value": "notes about a meeting"
- },
- {
-  "do": "wait",
-  "ms": 1500
- },
- {
-  "do": "fill",
-  "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/meeting.txt"
+  "value": "Documents/lease.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Notes about the team meeting: we discussed the project schedule and agreed on next steps."
+  "value": "The tenant pays a deposit equal to three months of rent, 36,000 kr in total."
  },
  {
   "do": "click",
@@ -30,69 +20,21 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "notes about the team meeting"
+  "value": "deposit"
  },
  {
   "do": "wait",
-  "ms": 5000
- },
- {
-  "do": "wait",
-  "ms": 8000
- },
- {
-  "do": "wait",
-  "ms": 10000
- },
- {
-  "do": "wait",
-  "ms": 15000
- },
- {
-  "do": "wait",
-  "ms": 20000
- },
- {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
-  "value": "Restart Valafind (also without the model, or as on its first start with an empty data folder)"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
- },
- {
-  "do": "wait",
-  "ms": 5000
- },
- {
-  "do": "wait",
-  "ms": 5000
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tray icon"
+  "ms": 2000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "notes about the team meeting"
+  "value": ""
  },
  {
   "do": "wait",
-  "ms": 3000
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Search files by meaning",
-  "value": "",
-  "watch": 2000,
-  "every": 500
+  "ms": 1500
  },
  {
   "do": "press",
@@ -105,15 +47,15 @@
   "key": "Backspace",
   "role": "textbox",
   "name": "Search files by meaning",
-  "watch": 3000,
-  "every": 750
+  "watch": 2000,
+  "every": 500
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "notes about the team meeting",
-  "watch": 4000,
+  "value": "deposit",
+  "watch": 3000,
   "every": 1000
  },
  {
@@ -124,10 +66,10 @@
  },
  {
   "do": "press",
-  "key": "Backspace",
+  "key": "Space",
   "role": "textbox",
   "name": "Search files by meaning",
-  "watch": 2000,
-  "every": 500
+  "watch": 3000,
+  "every": 1000
  }
 ]

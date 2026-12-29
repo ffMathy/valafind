@@ -8,6 +8,23 @@
  {
   "do": "fill",
   "role": "textbox",
+  "name": "Options, such as --toggle",
+  "value": "--quit"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Options, such as --toggle",
+  "value": ""
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
   "name": "Display: leave empty for this desktop, or \"none\" for a terminal with no graphical session (no copy of Valafind running there)",
   "value": "none"
  },

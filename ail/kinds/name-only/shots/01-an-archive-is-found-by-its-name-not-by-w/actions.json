@@ -15,18 +15,22 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder",
-  "value": "Documents/holiday-photos-from-crete-7Q4K.zip"
+  "value": "Documents/holiday-photos-from-crete-k7q4.zip"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Paragraphs, separated by |",
-  "value": "The submarine sonar heard a whale song 93XB-ZEBRA."
+  "value": "The submarine sonar heard a whale song zx93vb."
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  },
  {
   "do": "fill",

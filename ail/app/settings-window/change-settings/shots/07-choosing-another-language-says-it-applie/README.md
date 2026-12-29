@@ -1,6 +1,6 @@
 # ChangeSettings · choosing another language says it applies at the next start
 
-✅ **Holds.** After choosing "Deutsch", the Language box reads "Deutsch" and "Takes effect the next time Valafind starts." appears directly under "Language", in English; the rest of the settings window ("General", "Version", "Cancel", "Save") is still in English too.
+✅ **Holds.** After choosing "Deutsch", the Language list reads "Deutsch" and "Takes effect the next time Valafind starts." appears under "Language", in English, as is the rest of the settings window. The hint was not there before the choice.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

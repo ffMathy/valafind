@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/xq7_b19.txt"
+  "value": "Documents/qx7731.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Logbook Q4R7Z: the lighthouse keeper repaired the foghorn before the winter storm arrived."
+  "value": "Logbook KV4829: the lighthouse keeper repaired the foghorn before the winter storm arrived."
  },
  {
   "do": "click",
@@ -21,9 +21,5 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "who looks after the lighthouse"
- },
- {
-  "do": "wait",
-  "ms": 1500
  }
 ]

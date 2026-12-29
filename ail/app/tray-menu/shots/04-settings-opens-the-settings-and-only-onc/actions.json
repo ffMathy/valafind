@@ -27,8 +27,6 @@
  {
   "do": "click",
   "role": "menuitem",
-  "name": "Settings...",
-  "watch": 3000,
-  "every": 1000
+  "name": "Settings..."
  }
 ]

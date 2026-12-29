@@ -6,6 +6,12 @@
   "value": "Open another app's window"
  },
  {
+  "do": "fill",
+  "role": "textbox",
+  "name": "What it says, such as Shopping list",
+  "value": "Shopping list"
+ },
+ {
   "do": "click",
   "role": "button",
   "name": "Run tool"
@@ -18,7 +24,12 @@
  },
  {
   "do": "wait",
-  "ms": 1000
+  "ms": 1500
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Close"
  },
  {
   "do": "fill",
@@ -33,13 +44,8 @@
  },
  {
   "do": "click",
-  "role": "button",
-  "name": "Tap"
- },
- {
-  "do": "click",
-  "text": "Another app: a window of another app",
-  "watch": 1500,
+  "text": "Shopping list: a window of another app",
+  "watch": 2000,
   "every": 500
  }
 ]

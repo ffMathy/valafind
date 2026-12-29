@@ -1,6 +1,6 @@
 # TrayMenu · clicking the tray icon opens the launcher
 
-✅ **Holds.** With the launcher closed, the desktop showed only the panel with Valafind's magnifier icon in the tray. After one click on the icon, the launcher opened: the "Window: Valafind" region is shown with its focused search field "Describe what you are looking for", the "Best matches by meaning" heading, the filter buttons and "Up to date".
+✅ **Holds.** With the launcher closed and only the tray icon showing, one click on the icon opened the launcher: the "Window: Valafind" window is on screen with its focused search field "Describe what you are looking for", the "Best matches by meaning" list, the filters and "Up to date". It is the launcher, not the settings window.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -39,8 +39,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. 👁 watched, 2 s after click “Tray icon”<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 2 s after click “Tray icon”">
 
-7. 👁 watched, 2.6 s after click “Tray icon”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.6 s after click “Tray icon”">
+7. 👁 watched, 2.5 s after click “Tray icon”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2.5 s after click “Tray icon”">
 
 8. 👁 watched, 3 s after click “Tray icon”<br>
    <img src="step-08.png" width="512" alt="step 8: 👁 watched, 3 s after click “Tray icon”">

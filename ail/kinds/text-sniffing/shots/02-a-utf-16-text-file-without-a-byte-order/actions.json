@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Logs/run.log",
-  "value": "Logs/greenhouse-night-7341"
+  "value": "Logs/greenhouse-k7m2.log"
  },
  {
   "do": "fill",
@@ -21,7 +21,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Text (for random bytes: how many, such as 4096)",
-  "value": "Night 5582: the greenhouse heater switched on because frost was coming."
+  "value": "Night q4x9: the greenhouse heater switched on because frost was coming."
  },
  {
   "do": "click",

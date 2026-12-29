@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/qz7-k4m.png"
+  "value": "Pictures/qx71.png"
  },
  {
   "do": "fill",
@@ -26,7 +26,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/wv2-p9x.png"
+  "value": "Pictures/zk48.png"
  },
  {
   "do": "fill",
@@ -40,14 +40,6 @@
   "name": "Run tool"
  },
  {
-  "do": "wait",
-  "ms": 4000
- },
- {
-  "do": "wait",
-  "ms": 5000
- },
- {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
@@ -55,12 +47,34 @@
  },
  {
   "do": "wait",
-  "ms": 3000
+  "ms": 10000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "a blue square"
+  "value": ""
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "zk48"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "a red circle",
+  "watch": 3000,
+  "every": 1000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "a blue square",
+  "watch": 4000,
+  "every": 1000
  }
 ]
