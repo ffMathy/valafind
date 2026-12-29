@@ -1,6 +1,6 @@
 # LauncherLayout · a tip on "Up to date" says how many files can be found
 
-✅ **Holds.** With the pointer resting on "Up to date", a tip reads "Index up to date · 3 files searchable" and under it "Documents 2 · Code 1", matching the two text files and one Python file saved.
+✅ **Holds.** With the pointer resting on "Up to date" in the footer, a tip reads "Index up to date · 3 files searchable" and, on the line under it, "Documents 2 · Code 1", matching the two text files and one Python file saved.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,17 +14,17 @@ Then a tip reads "Index up to date · … files searchable", and under it the fi
 
 **Test data**
 
+- typed “Documents/notes.txt” into “Path in the home folder, such as Docume…”
+- typed “Meeting notes about the garden party an…” into “Contents”
 - typed “Documents/lease.txt” into “Path in the home folder, such as Docume…”
-- typed “This lease covers the flat on Mill Road…” into “Contents”
-- typed “Documents/garden.txt” into “Path in the home folder, such as Docume…”
-- typed “Plant the tomatoes in May and water the…” into “Contents”
+- typed “Lease agreement for the apartment, with…” into “Contents”
 - typed “Documents/hello.py” into “Path in the home folder, such as Docume…”
-- typed “def greet(name): return 'Hello, ' + name” into “Contents”
-- Documents/lease.txt, a text file about the lease of a flat on Mill Road
-- Documents/garden.txt, a text file about planting tomatoes
-- Documents/hello.py, a one-line Python function
+- typed “def greet(name): print('Hello, ' + name)” into “Contents”
+- Documents/notes.txt: a text file with meeting notes about the garden party
+- Documents/lease.txt: a text file with a lease agreement for the apartment
+- Documents/hello.py: a one-line Python file, def greet(name): print('Hello, ' + name)
 
-**Steps** (28)
+**Steps** (17)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -52,20 +52,20 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 8. after: hover over “Up to date”<br>
    <img src="step-08.png" width="512" alt="step 8: after: hover over “Up to date”">
 
-9. after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”">
+9. after: type “Documents/notes.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-09.png" width="512" alt="step 9: after: type “Documents/notes.txt” into “Path in the home folder, such as Docume…”">
 
-10. after: type “This lease covers the flat on Mill Road…” into “Contents”<br>
-   <img src="step-10.png" width="512" alt="step 10: after: type “This lease covers the flat on Mill Road…” into “Contents”">
+10. after: type “Meeting notes about the garden party an…” into “Contents”<br>
+   <img src="step-10.png" width="512" alt="step 10: after: type “Meeting notes about the garden party an…” into “Contents”">
 
 11. after: click “Run tool”<br>
    <img src="step-11.png" width="512" alt="step 11: after: click “Run tool”">
 
-12. after: type “Documents/garden.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-12.png" width="512" alt="step 12: after: type “Documents/garden.txt” into “Path in the home folder, such as Docume…”">
+12. after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-12.png" width="512" alt="step 12: after: type “Documents/lease.txt” into “Path in the home folder, such as Docume…”">
 
-13. after: type “Plant the tomatoes in May and water the…” into “Contents”<br>
-   <img src="step-13.png" width="512" alt="step 13: after: type “Plant the tomatoes in May and water the…” into “Contents”">
+13. after: type “Lease agreement for the apartment, with…” into “Contents”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “Lease agreement for the apartment, with…” into “Contents”">
 
 14. after: click “Run tool”<br>
    <img src="step-14.png" width="512" alt="step 14: after: click “Run tool”">
@@ -73,45 +73,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 15. after: type “Documents/hello.py” into “Path in the home folder, such as Docume…”<br>
    <img src="step-15.png" width="512" alt="step 15: after: type “Documents/hello.py” into “Path in the home folder, such as Docume…”">
 
-16. after: type “def greet(name): return 'Hello, ' + name” into “Contents”<br>
-   <img src="step-16.png" width="512" alt="step 16: after: type “def greet(name): return 'Hello, ' + name” into “Contents”">
+16. after: type “def greet(name): print('Hello, ' + name)” into “Contents”<br>
+   <img src="step-16.png" width="512" alt="step 16: after: type “def greet(name): print('Hello, ' + name)” into “Contents”">
 
 17. after: click “Run tool”<br>
    <img src="step-17.png" width="512" alt="step 17: after: click “Run tool”">
 
-18. after: wait 5 s<br>
-   <img src="step-18.png" width="512" alt="step 18: after: wait 5 s">
-
-19. 👁 watched, 0.5 s after hover over “Search your files by meaning”<br>
-   <img src="step-19.png" width="512" alt="step 19: 👁 watched, 0.5 s after hover over “Search your files by meaning”">
-
-20. 👁 watched, 1 s after hover over “Search your files by meaning”<br>
-   <img src="step-20.png" width="512" alt="step 20: 👁 watched, 1 s after hover over “Search your files by meaning”">
-
-21. 👁 watched, 1.5 s after hover over “Search your files by meaning”<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 1.5 s after hover over “Search your files by meaning”">
-
-22. after: hover over “Search your files by meaning”<br>
-   <img src="step-22.png" width="512" alt="step 22: after: hover over “Search your files by meaning”">
-
-23. 👁 watched, 0.5 s after hover over “Up to date”<br>
-   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 0.5 s after hover over “Up to date”">
-
-24. 👁 watched, 1 s after hover over “Up to date”<br>
-   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 1 s after hover over “Up to date”">
-
-25. 👁 watched, 1.5 s after hover over “Up to date”<br>
-   <img src="step-25.png" width="512" alt="step 25: 👁 watched, 1.5 s after hover over “Up to date”">
-
-26. 👁 watched, 2 s after hover over “Up to date”<br>
-   <img src="step-26.png" width="512" alt="step 26: 👁 watched, 2 s after hover over “Up to date”">
-
-27. 👁 watched, 2.5 s after hover over “Up to date”<br>
-   <img src="step-27.png" width="512" alt="step 27: 👁 watched, 2.5 s after hover over “Up to date”">
-
-28. 👁 watched, 3 s after hover over “Up to date”<br>
-   <img src="step-28.png" width="512" alt="step 28: 👁 watched, 3 s after hover over “Up to date”">
-
-**The screen it ended on**, after: hover over “Up to date”
+**The screen it ended on**, after: wait 5 s
 
 <img src="final.png" width="512" alt="a tip on &quot;Up to date&quot; says how many files can be found: the final screen">

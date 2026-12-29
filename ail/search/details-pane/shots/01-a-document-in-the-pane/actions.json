@@ -1,17 +1,5 @@
 [
  {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
-  "value": "Change a file's date"
- },
- {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
-  "value": "Save a text file"
- },
- {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
@@ -21,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Lease agreement for the apartment on Elm Street. The tenant and the landlord negotiated the deposit and agreed on two months of rent. The deposit is paid back within thirty days after the tenant moves out. The rent is due on the first day of each month, by bank transfer."
+  "value": "Lease agreement for the apartment at Nørregade 12. The tenant and the landlord negotiated the deposit and agreed to lower it from three months of rent to two months. The deposit is paid back within four weeks after the tenant moves out. The monthly rent is 9,500 kroner."
  },
  {
   "do": "click",
@@ -60,9 +48,5 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "the lease where we negotiated the deposit"
- },
- {
-  "do": "wait",
-  "ms": 4000
  }
 ]

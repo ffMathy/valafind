@@ -1,6 +1,6 @@
 # LauncherLayout · while indexing, the index panel takes the place of "Up to date"
 
-✅ **Holds.** While files are being indexed ("Indexing in the background", "Phase 2 · Home folder, 15 of 16 · indexing"), the Index panel shows between the list card and the kind chips, and the footer holds only the key hints, with no "Up to date"; before indexing began the footer did show "Up to date" and there was no panel.
+✅ **Holds.** While the new notes are being indexed ("Indexing in the background", Phase 2 · Home folder "8 of 10 · indexing"), the Index panel shows between the list card and the kind chips, and the footer shows only the key hints ("↑↓ navigate ↵ open Ctrl+↵ show in Files Tab preview"), with no "Up to date", which it did show before indexing began.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,8 +16,8 @@ Then the index panel shows between the list and the chips, and the footer has no
 
 - chose “Save many text files” in “Tool to run”
 - typed “Notes” into “Folder in the home folder, such as Notes”
-- typed “300” into “How many, such as 200”
-- 300 text notes saved in ~/Notes with the desktop tool "Save many text files", so that Valafind had files to index
+- typed “2000” into “How many, such as 200”
+- 2000 text notes saved in ~/Notes with the desktop tool "Save many text files", so that files are being indexed
 
 **Steps** (14)
 
@@ -32,8 +32,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: type “Notes” into “Folder in the home folder, such as Notes”<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “Notes” into “Folder in the home folder, such as Notes”">
 
-4. after: type “300” into “How many, such as 200”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “300” into “How many, such as 200”">
+4. after: type “2000” into “How many, such as 200”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “2000” into “How many, such as 200”">
 
 5. 👁 watched, 1 s after click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: 👁 watched, 1 s after click “Run tool”">

@@ -9,13 +9,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/lease.txt"
+  "value": "Documents/notes.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "This lease covers the flat on Mill Road. The deposit is 900 euros and the rent is due monthly."
+  "value": "Meeting notes about the garden party and the guest list."
  },
  {
   "do": "click",
@@ -26,13 +26,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/garden.txt"
+  "value": "Documents/lease.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Plant the tomatoes in May and water the garden beds every evening during the summer."
+  "value": "Lease agreement for the apartment, with the deposit we negotiated and the monthly rent."
  },
  {
   "do": "click",
@@ -49,7 +49,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "def greet(name): return 'Hello, ' + name"
+  "value": "def greet(name): print('Hello, ' + name)"
  },
  {
   "do": "click",
@@ -59,17 +59,5 @@
  {
   "do": "wait",
   "ms": 5000
- },
- {
-  "do": "hover",
-  "text": "Search your files by meaning",
-  "watch": 1500,
-  "every": 500
- },
- {
-  "do": "hover",
-  "text": "Up to date",
-  "watch": 3000,
-  "every": 500
  }
 ]

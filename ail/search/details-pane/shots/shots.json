@@ -7,66 +7,54 @@
       "file": "01-a-document-in-the-pane/final.png",
       "doc": "01-a-document-in-the-pane/README.md",
       "ok": true,
-      "why": "With scan_0042.txt the chosen result and the footer reading \"Up to date\", the pane shows the file icon, \"scan_0042.txt\" in bold, \"~/Documents/Bolig\" and \"TXT · 272 B · Modified Today 20:30\". \"Match\" has a bar filled to about 81 % beside \"0.81\". \"Why it matched\" shows four lines of the excerpt with \"The tenant and the landlord negotiated the deposit and agreed on two months of rent.\" highlighted. \"Preview\" shows the file's text on a grey panel that fills the rest of the height. \"Open\", \"Show in Files\" and \"Copy Path\" are at the bottom.",
+      "why": "scan_0042.txt is the chosen result and the footer reads \"Up to date\". The pane shows its file icon, \"scan_0042.txt\" in bold, \"~/Documents/Bolig\" and \"TXT · 272 B · Modified Today 20:30\". \"Match\" has a bar filled to about 81 % beside \"0.81\". \"Why it matched\" is over four lines of the excerpt, with \"Lease\", \"negotiated\" and \"deposit\" highlighted. \"Preview\" is over the file's text as saved, on a grey panel that fills the height down to the buttons \"Open\", \"Show in Files\" and \"Copy Path\" at the bottom.",
       "data": [
-        "chose “Change a file's date” in “Tool to run”",
-        "chose “Save a text file” in “Tool to run”",
         "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Lease agreement for the apartment on El…” into “Contents”",
+        "typed “Lease agreement for the apartment at Nø…” into “Contents”",
+        "chose “Change a file's date” in “Tool to run”",
         "typed “Documents/Bolig/scan_0042.txt” into “Path in the home folder”",
         "typed “today 20:30” into “Date and time, such as 2020-03-03 10:00…”",
         "typed “the lease where we negotiated the depos…” into “Search files by meaning”",
-        "a text file ~/Documents/Bolig/scan_0042.txt (272 B) holding a short lease agreement about a negotiated deposit, saved once and dated today 20:30",
+        "a text file ~/Documents/Bolig/scan_0042.txt, saved once, with a lease agreement for the apartment at Nørregade 12 (272 B)",
+        "the file's changed date set to today 20:30",
         "the search \"the lease where we negotiated the deposit\", made after the footer read \"Up to date\""
       ],
       "steps": [
         {
-          "action": "choose “Change a file's date” in “Tool to run”",
+          "action": "type “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”",
           "file": "01-a-document-in-the-pane/step-01.png"
         },
         {
-          "action": "choose “Save a text file” in “Tool to run”",
+          "action": "type “Lease agreement for the apartment at Nø…” into “Contents”",
           "file": "01-a-document-in-the-pane/step-02.png"
         },
         {
-          "action": "type “Documents/Bolig/scan_0042.txt” into “Path in the home folder, such as Docume…”",
+          "action": "click “Run tool”",
           "file": "01-a-document-in-the-pane/step-03.png"
         },
         {
-          "action": "type “Lease agreement for the apartment on El…” into “Contents”",
+          "action": "choose “Change a file's date” in “Tool to run”",
           "file": "01-a-document-in-the-pane/step-04.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Documents/Bolig/scan_0042.txt” into “Path in the home folder”",
           "file": "01-a-document-in-the-pane/step-05.png"
         },
         {
-          "action": "choose “Change a file's date” in “Tool to run”",
+          "action": "type “today 20:30” into “Date and time, such as 2020-03-03 10:00…”",
           "file": "01-a-document-in-the-pane/step-06.png"
         },
         {
-          "action": "type “Documents/Bolig/scan_0042.txt” into “Path in the home folder”",
+          "action": "click “Run tool”",
           "file": "01-a-document-in-the-pane/step-07.png"
         },
         {
-          "action": "type “today 20:30” into “Date and time, such as 2020-03-03 10:00…”",
+          "action": "wait 4 s",
           "file": "01-a-document-in-the-pane/step-08.png"
         },
         {
-          "action": "click “Run tool”",
-          "file": "01-a-document-in-the-pane/step-09.png"
-        },
-        {
-          "action": "wait 4 s",
-          "file": "01-a-document-in-the-pane/step-10.png"
-        },
-        {
           "action": "type “the lease where we negotiated the depos…” into “Search files by meaning”",
-          "file": "01-a-document-in-the-pane/step-11.png"
-        },
-        {
-          "action": "wait 4 s",
-          "file": "01-a-document-in-the-pane/step-12.png"
+          "file": "01-a-document-in-the-pane/step-09.png"
         }
       ]
     },
@@ -76,58 +64,44 @@
       "file": "02-code-in-the-pane/final.png",
       "doc": "02-code-in-the-pane/README.md",
       "ok": true,
-      "why": "sort.py is the chosen result and the pane shows it. Its preview is in a fixed-width font, unlike the proportional font of the rest of the pane, and is indented as in the file: the body at 4 spaces, 'for j' at 8, 'if' at 12, the swap at 16, 'return numbers' back at 4, and print at 4 under 'if __name__'. Long lines only wrap at the panel's edge.",
+      "why": "sort.py is the chosen result (its row is highlighted and the pane is headed \"sort.py\", \"PY · 329 B\"). Its Preview is in a fixed-width font, and the lines are indented as in the saved file: the docstring, \"for i\" and \"return numbers\" at 4 spaces, \"for j\" at 8, \"if\" at 12 and the swap line at 16, with \"def\" and \"print\" at the margin. Long lines only wrap at the pane's width.",
       "data": [
-        "chose “Copy a sample file” in “Tool to run”",
-        "chose “Save a text file” in “Tool to run”",
         "typed “Documents/sort.py” into “Path in the home folder, such as Docume…”",
         "typed “def bubble_sort(numbers):\n    \"\"\"Sort a…” into “Contents”",
         "chose “Show a file of the home folder” in “Tool to run”",
         "typed “Documents/sort.py” into “Path in the home folder, such as .confi…”",
-        "typed “sort a list of numbers in python” into “Search files by meaning”",
-        "~/Documents/sort.py: a 363 B Python bubble sort with 4-space nested indentation, saved and indexed (footer \"Up to date\") before the search",
-        "search \"sort a list of numbers in python\", which gave sort.py as the only, chosen result (0.80)"
+        "typed “sort a list of numbers” into “Search files by meaning”",
+        "a Python file ~/Documents/sort.py (329 B) with a bubble_sort function indented by 4, 8, 12 and 16 spaces",
+        "the search \"sort a list of numbers\", which found sort.py as its only result"
       ],
       "steps": [
         {
-          "action": "choose “Copy a sample file” in “Tool to run”",
+          "action": "type “Documents/sort.py” into “Path in the home folder, such as Docume…”",
           "file": "02-code-in-the-pane/step-01.png"
         },
         {
-          "action": "choose “Save a text file” in “Tool to run”",
+          "action": "type “def bubble_sort(numbers):\n    \"\"\"Sort a…” into “Contents”",
           "file": "02-code-in-the-pane/step-02.png"
         },
         {
-          "action": "type “Documents/sort.py” into “Path in the home folder, such as Docume…”",
+          "action": "click “Run tool”",
           "file": "02-code-in-the-pane/step-03.png"
         },
         {
-          "action": "type “def bubble_sort(numbers):\n    \"\"\"Sort a…” into “Contents”",
+          "action": "choose “Show a file of the home folder” in “Tool to run”",
           "file": "02-code-in-the-pane/step-04.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Documents/sort.py” into “Path in the home folder, such as .confi…”",
           "file": "02-code-in-the-pane/step-05.png"
         },
         {
-          "action": "choose “Show a file of the home folder” in “Tool to run”",
+          "action": "click “Run tool”",
           "file": "02-code-in-the-pane/step-06.png"
         },
         {
-          "action": "type “Documents/sort.py” into “Path in the home folder, such as .confi…”",
+          "action": "type “sort a list of numbers” into “Search files by meaning”",
           "file": "02-code-in-the-pane/step-07.png"
-        },
-        {
-          "action": "click “Run tool”",
-          "file": "02-code-in-the-pane/step-08.png"
-        },
-        {
-          "action": "type “sort a list of numbers in python” into “Search files by meaning”",
-          "file": "02-code-in-the-pane/step-09.png"
-        },
-        {
-          "action": "wait 3 s",
-          "file": "02-code-in-the-pane/step-10.png"
         }
       ]
     },
@@ -137,14 +111,21 @@
       "file": "03-a-picture-in-the-pane/final.png",
       "doc": "03-a-picture-in-the-pane/README.md",
       "ok": true,
-      "why": "red-circle.png is the chosen (highlighted) result, and the pane shows the picture large under the Match row, centred. Its white background blends into the card, but the circle's proportions against the thumbnail are consistent with a 4:3 picture spanning the pane's full inner width, so as large as fits. Neither \"Why it matched\" nor \"Preview\" appears in the pane, on the screen or in the accessibility tree.",
+      "why": "With rotated.jpg as the chosen result, the pane shows the picture under the Match row, and neither \"Why it matched\" nor \"Preview\" appears. The picture fills the pane's content width: its blue area is centred, with the same white margins as in the file's own thumbnail, and the scrollbar's proportions fit an upright picture drawn at full width. It is taller than the space left, and it scrolled with Page down and back with Page up.",
       "data": [
         "chose “Save a picture” in “Tool to run”",
-        "typed “Pictures/red-circle.png” into “Path in the home folder, such as Pictur…”",
+        "typed “Pictures/red_circle.png” into “Path in the home folder, such as Pictur…”",
         "typed “a red circle” into “What it shows: a red circle, a blue squ…”",
-        "typed “red circle” into “Search files by meaning”",
         "typed “a red circle” into “Search files by meaning”",
-        "a picture of a red circle saved at ~/Pictures/red-circle.png, indexed (footer \"Up to date\") and found by searching \"a red circle\""
+        "typed “red circle” into “Search files by meaning”",
+        "chose “Copy a sample file” in “Tool to run”",
+        "typed “rotated.jpg” into “Sample: speech.wav or speech.mp3 (a wea…”",
+        "typed “Pictures/rotated.jpg” into “Path in the home folder”",
+        "typed “picture” into “Search files by meaning”",
+        "typed “a picture” into “Search files by meaning”",
+        "~/Pictures/red_circle.png, a saved picture of a red circle",
+        "~/Pictures/rotated.jpg, a copied sample picture: a blue area on white, taller than the pane's space",
+        "the search \"a picture\", which listed both pictures, with rotated.jpg then chosen"
       ],
       "steps": [
         {
@@ -152,7 +133,7 @@
           "file": "03-a-picture-in-the-pane/step-01.png"
         },
         {
-          "action": "type “Pictures/red-circle.png” into “Path in the home folder, such as Pictur…”",
+          "action": "type “Pictures/red_circle.png” into “Path in the home folder, such as Pictur…”",
           "file": "03-a-picture-in-the-pane/step-02.png"
         },
         {
@@ -164,7 +145,7 @@
           "file": "03-a-picture-in-the-pane/step-04.png"
         },
         {
-          "action": "type “red circle” into “Search files by meaning”",
+          "action": "type “a red circle” into “Search files by meaning”",
           "file": "03-a-picture-in-the-pane/step-05.png"
         },
         {
@@ -172,22 +153,133 @@
           "file": "03-a-picture-in-the-pane/step-06.png"
         },
         {
-          "action": "type “a red circle” into “Search files by meaning”",
+          "action": "type “” into “Search files by meaning”",
           "file": "03-a-picture-in-the-pane/step-07.png"
         },
         {
-          "action": "1 s after type “a red circle” into “Search files by meaning”",
-          "file": "03-a-picture-in-the-pane/step-08.png",
+          "action": "type “red circle” into “Search files by meaning”",
+          "file": "03-a-picture-in-the-pane/step-08.png"
+        },
+        {
+          "action": "choose “Copy a sample file” in “Tool to run”",
+          "file": "03-a-picture-in-the-pane/step-09.png"
+        },
+        {
+          "action": "type “rotated.jpg” into “Sample: speech.wav or speech.mp3 (a wea…”",
+          "file": "03-a-picture-in-the-pane/step-10.png"
+        },
+        {
+          "action": "type “Pictures/rotated.jpg” into “Path in the home folder”",
+          "file": "03-a-picture-in-the-pane/step-11.png"
+        },
+        {
+          "action": "click “Run tool”",
+          "file": "03-a-picture-in-the-pane/step-12.png"
+        },
+        {
+          "action": "wait 8 s",
+          "file": "03-a-picture-in-the-pane/step-13.png"
+        },
+        {
+          "action": "wait 10 s",
+          "file": "03-a-picture-in-the-pane/step-14.png"
+        },
+        {
+          "action": "wait 15 s",
+          "file": "03-a-picture-in-the-pane/step-15.png"
+        },
+        {
+          "action": "wait 15 s",
+          "file": "03-a-picture-in-the-pane/step-16.png"
+        },
+        {
+          "action": "type “picture” into “Search files by meaning”",
+          "file": "03-a-picture-in-the-pane/step-17.png"
+        },
+        {
+          "action": "1.5 s after type “picture” into “Search files by meaning”",
+          "file": "03-a-picture-in-the-pane/step-18.png",
           "watched": true
         },
         {
-          "action": "2 s after type “a red circle” into “Search files by meaning”",
-          "file": "03-a-picture-in-the-pane/step-09.png",
+          "action": "3.1 s after type “picture” into “Search files by meaning”",
+          "file": "03-a-picture-in-the-pane/step-19.png",
           "watched": true
         },
         {
-          "action": "3 s after type “a red circle” into “Search files by meaning”",
-          "file": "03-a-picture-in-the-pane/step-10.png",
+          "action": "4.6 s after type “picture” into “Search files by meaning”",
+          "file": "03-a-picture-in-the-pane/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "6 s after type “picture” into “Search files by meaning”",
+          "file": "03-a-picture-in-the-pane/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "click “Page down”",
+          "file": "03-a-picture-in-the-pane/step-22.png"
+        },
+        {
+          "action": "type “a picture” into “Search files by meaning”",
+          "file": "03-a-picture-in-the-pane/step-23.png"
+        },
+        {
+          "action": "1 s after type “a picture” into “Search files by meaning”",
+          "file": "03-a-picture-in-the-pane/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after type “a picture” into “Search files by meaning”",
+          "file": "03-a-picture-in-the-pane/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after type “a picture” into “Search files by meaning”",
+          "file": "03-a-picture-in-the-pane/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "click “rotated.jpg”",
+          "file": "03-a-picture-in-the-pane/step-27.png",
+          "watched": true
+        },
+        {
+          "action": "1.1 s after click “rotated.jpg”",
+          "file": "03-a-picture-in-the-pane/step-28.png",
+          "watched": true
+        },
+        {
+          "action": "click “Page down”",
+          "file": "03-a-picture-in-the-pane/step-29.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Page down”",
+          "file": "03-a-picture-in-the-pane/step-30.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Page down”",
+          "file": "03-a-picture-in-the-pane/step-31.png",
+          "watched": true
+        },
+        {
+          "action": "choose “Save a picture” in “Tool to run”",
+          "file": "03-a-picture-in-the-pane/step-32.png"
+        },
+        {
+          "action": "click “Page up”",
+          "file": "03-a-picture-in-the-pane/step-33.png"
+        },
+        {
+          "action": "0.5 s after click “Page up”",
+          "file": "03-a-picture-in-the-pane/step-34.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Page up”",
+          "file": "03-a-picture-in-the-pane/step-35.png",
           "watched": true
         }
       ]
@@ -198,18 +290,18 @@
       "file": "04-the-pane-follows-the-choice/final.png",
       "doc": "04-the-pane-follows-the-choice/README.md",
       "ok": true,
-      "why": "After choosing tractor_repair.txt, the pane shows that file (name \"tractor_repair.txt\", \"~/Documents\", \"TXT · 3 KB · Modified Today 09:18\", match 0.72, the excerpt ending \"The tractor engine was repaired in the workshop with a new fuel pump.\"), and its preview is at the top: the scrollbar thumb is at the top and the scroll bar says only \"more below\", though the preview of tractor_purchase.txt had been scrolled down just before.",
+      "why": "After choosing tractor_manual.txt (its row is highlighted), the pane shows \"tractor_manual.txt\", \"~/Documents\", \"TXT · 3 KB · Modified Today 12:11\", match 0.74 and its own excerpt ending \"This manual explains how to repair the tractor engine and change its oil.\" Its preview is at the top: the first line is fully visible and the scroll bar is at its top, although the preview of tractor_parts.txt had been scrolled down before the choice.",
       "data": [
         "chose “Save a long text file” in “Tool to run”",
-        "typed “Documents/tractor_repair.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Documents/tractor_manual.txt” into “Path in the home folder, such as Docume…”",
         "typed “3000” into “Characters of filler before the ending,…”",
-        "typed “The tractor engine was repaired in the …” into “The ending, a sentence”",
-        "typed “Documents/tractor_purchase.txt” into “Path in the home folder, such as Docume…”",
-        "typed “We bought a used tractor from the deale…” into “The ending, a sentence”",
-        "typed “tractor” into “Search files by meaning”",
-        "~/Documents/tractor_repair.txt: 3000 characters of filler, then \"The tractor engine was repaired in the workshop with a new fuel pump.\", saved while the search box was empty",
-        "~/Documents/tractor_purchase.txt: 3000 characters of filler, then \"We bought a used tractor from the dealer for the farm.\", saved while the search box was empty",
-        "a search for \"tractor\" with both files as results, after the footer read \"Up to date\", the first result's preview scrolled down before choosing the second"
+        "typed “This manual explains how to repair the …” into “The ending, a sentence”",
+        "typed “Documents/tractor_parts.txt” into “Path in the home folder, such as Docume…”",
+        "typed “This catalogue lists spare parts for th…” into “The ending, a sentence”",
+        "typed “tractor engine” into “Search files by meaning”",
+        "~/Documents/tractor_manual.txt: 3000 characters of filler, then \"This manual explains how to repair the tractor engine and change its oil.\"",
+        "~/Documents/tractor_parts.txt: 3000 characters of filler, then \"This catalogue lists spare parts for the tractor engine and their prices.\"",
+        "Both saved while the search box was empty and indexed (footer \"Up to date\") before searching \"tractor engine\""
       ],
       "steps": [
         {
@@ -217,7 +309,7 @@
           "file": "04-the-pane-follows-the-choice/step-01.png"
         },
         {
-          "action": "type “Documents/tractor_repair.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/tractor_manual.txt” into “Path in the home folder, such as Docume…”",
           "file": "04-the-pane-follows-the-choice/step-02.png"
         },
         {
@@ -225,7 +317,7 @@
           "file": "04-the-pane-follows-the-choice/step-03.png"
         },
         {
-          "action": "type “The tractor engine was repaired in the …” into “The ending, a sentence”",
+          "action": "type “This manual explains how to repair the …” into “The ending, a sentence”",
           "file": "04-the-pane-follows-the-choice/step-04.png"
         },
         {
@@ -233,11 +325,11 @@
           "file": "04-the-pane-follows-the-choice/step-05.png"
         },
         {
-          "action": "type “Documents/tractor_purchase.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/tractor_parts.txt” into “Path in the home folder, such as Docume…”",
           "file": "04-the-pane-follows-the-choice/step-06.png"
         },
         {
-          "action": "type “We bought a used tractor from the deale…” into “The ending, a sentence”",
+          "action": "type “This catalogue lists spare parts for th…” into “The ending, a sentence”",
           "file": "04-the-pane-follows-the-choice/step-07.png"
         },
         {
@@ -245,24 +337,20 @@
           "file": "04-the-pane-follows-the-choice/step-08.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "wait 8 s",
           "file": "04-the-pane-follows-the-choice/step-09.png"
         },
         {
-          "action": "type “tractor” into “Search files by meaning”",
+          "action": "type “tractor engine” into “Search files by meaning”",
           "file": "04-the-pane-follows-the-choice/step-10.png"
         },
         {
-          "action": "press Tab on “Search files by meaning”",
+          "action": "click “Page down”",
           "file": "04-the-pane-follows-the-choice/step-11.png"
         },
         {
-          "action": "click “Page down”",
+          "action": "click “tractor_manual.txt”",
           "file": "04-the-pane-follows-the-choice/step-12.png"
-        },
-        {
-          "action": "click “tractor_repair.txt”",
-          "file": "04-the-pane-follows-the-choice/step-13.png"
         }
       ]
     },
@@ -272,13 +360,13 @@
       "file": "05-no-pane-without-results/final.png",
       "doc": "05-no-pane-without-results/README.md",
       "ok": true,
-      "why": "With \"No matching files\" shown (0 results), there is no details pane: no Match, Why it matched, Preview or Open/Show in Files/Copy Path buttons, and the list card fills the full content width (about 133 to 891 in a window from 122 to 902). The hint state on the first screen, before typing, also had no pane and the same full-width card.",
+      "why": "With \"zebra migration\" searched, the launcher shows \"No matching files\" and \"0 results\", with no details pane (no Match, Preview, or Open/Show in Files/Copy Path buttons), and the list card fills the window's width from margin to margin. The hint state on the first screen, before the search, likewise had no pane and a full-width list card.",
       "data": [
-        "typed “zxqv wobblefrotz 99817” into “Search files by meaning”"
+        "typed “zebra migration” into “Search files by meaning”"
       ],
       "steps": [
         {
-          "action": "type “zxqv wobblefrotz 99817” into “Search files by meaning”",
+          "action": "type “zebra migration” into “Search files by meaning”",
           "file": "05-no-pane-without-results/step-01.png"
         }
       ]

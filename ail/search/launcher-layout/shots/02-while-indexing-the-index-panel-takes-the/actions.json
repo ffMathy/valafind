@@ -15,7 +15,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "How many, such as 200",
-  "value": "300"
+  "value": "2000"
  },
  {
   "do": "click",
