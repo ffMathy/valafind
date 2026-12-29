@@ -41,6 +41,8 @@ node SettingsWindow : view   level: 2-experience
                 selectable; the log folder cut in the middle, with "Open log folder"
     footer      its own pale surface under a hairline: an error in red on the leading side, Cancel and the accent Save
                 (both at least 96 wide) on the trailing side
+    accent      the system's own accent colour in every design (a deep blue where the desktop sets none), never the
+                launcher's
     direction   right to left in Arabic and Urdu
     each look   the same window in every design (UiFlavours); on Windows it lets Mica show through the cards
   copy
