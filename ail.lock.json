@@ -929,7 +929,7 @@
       ]
     },
     "MailApps": {
-      "key": "3f615a117db6a3fa5d1f1cca2e20a6d9631a5758cd9c09923526ff36672f975b",
+      "key": "686d72131af775a20b892fde0fa2e0e73deecb46f2f2314a8b2f49c3fae71dca",
       "tests": [
         "a message in Thunderbird is found",
         "Thunderbird's newest message comes first",
@@ -977,7 +977,7 @@
       "key": "61150449984630564e15e989fe49e145e7ff09e821e486a5d08e63c56f9606d6"
     },
     "NarrowResults": {
-      "key": "e4d4cf67c73181a54c6b474fb4045780b173a3854e751fcb57711a5760007aa0",
+      "key": "e7d61f7f266e8f39a8de5ca353b3fc6dc5a45c361ca18b6894bda9b3d489a982",
       "tests": [
         "a kind chip keeps only files of that kind",
         "a kind with no files shows No matching files",
@@ -1068,7 +1068,7 @@
       "key": "d59af5756e4ca42e2542a3bfc431a7061c01fbeda7f09a4ae078ccd602454051"
     },
     "SearchFiles": {
-      "key": "663a25ae351193e2b27f2d9b73bb40482b39fe12c4a39403d189079fff948e89",
+      "key": "35afae07d56903f7481410f399368fed817b5faa5725fc90c6ddeb6185881c1a",
       "tests": [
         "an English question finds a Danish document",
         "the results come best first, with their count and the time the search took",

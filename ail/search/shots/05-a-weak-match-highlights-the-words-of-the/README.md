@@ -1,6 +1,6 @@
 # SearchFiles · a weak match highlights the words of the question
 
-✅ **Holds.** After searching for "pineapple", farm.txt is listed (score 0.68) and under "Why it matched" only the word "pineapple" is highlighted (light blue behind semibold text); the words around it, "The" and "harvest failed in June because of the frost.", and the neighbouring sentences are plain.
+✅ **Holds.** After searching for "pineapple", farm.txt is listed (score 0.68) and under "Why it matched" only the word "pineapple" is highlighted (light blue behind semibold text); the words around it, "The" and "harvest failed in June because of the frost.", are plain. It stayed so on every screen from 2 s after typing until now.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,9 @@ Then the word "pineapple" is highlighted, and the words around it are not
 - typed “Documents/farm.txt” into “Path in the home folder, such as Docume…”
 - typed “Sentence number 1 talks about the weath…” into “Contents”
 - typed “pineapple” into “Search files by meaning”
-- a file ~/Documents/farm.txt on one line: eight sentences about the weather in the north of the country, then "The pineapple harvest failed in June because of the frost.", then four lines about tractor parts for the workshop
+- ~/Documents/farm.txt: eight sentences about the weather, then "The pineapple harvest failed in June because of the frost.", then four lines about tractor parts, all on one line (943 B)
 
-**Steps** (6)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -36,12 +36,21 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: wait 3 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 3 s">
+5. after: wait 5 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 5 s">
 
-6. after: type “pineapple” into “Search files by meaning”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “pineapple” into “Search files by meaning”">
+6. 👁 watched, 1 s after type “pineapple” into “Search files by meaning”<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1 s after type “pineapple” into “Search files by meaning”">
 
-**The screen it ended on**, after: wait 4 s
+7. 👁 watched, 2 s after type “pineapple” into “Search files by meaning”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2 s after type “pineapple” into “Search files by meaning”">
+
+8. 👁 watched, 3.1 s after type “pineapple” into “Search files by meaning”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 3.1 s after type “pineapple” into “Search files by meaning”">
+
+9. 👁 watched, 4.1 s after type “pineapple” into “Search files by meaning”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 4.1 s after type “pineapple” into “Search files by meaning”">
+
+**The screen it ended on**, after: type “pineapple” into “Search files by meaning”
 
 <img src="final.png" width="512" alt="a weak match highlights the words of the question: the final screen">

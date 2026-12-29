@@ -18,14 +18,14 @@
  },
  {
   "do": "wait",
-  "ms": 3000
+  "ms": 8000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "the travel budget was cut",
-  "watch": 4000,
+  "watch": 5000,
   "every": 1000
  }
 ]

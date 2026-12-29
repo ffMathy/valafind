@@ -11,16 +11,37 @@
   "name": "Run tool"
  },
  {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
   "do": "fill",
   "role": "textbox",
-  "name": "Search files by meaning",
-  "value": "budget"
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/pears.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Pears are ripe in the orchard. We pick the pears in September and store the pears in a cool cellar."
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Spreadsheets",
-  "watch": 2000,
-  "every": 500
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "pears"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Spreadsheets"
  }
 ]

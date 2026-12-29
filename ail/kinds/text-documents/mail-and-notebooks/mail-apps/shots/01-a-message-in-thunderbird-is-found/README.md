@@ -1,6 +1,6 @@
 # MailApps · a message in Thunderbird is found
 
-✅ **Holds.** Searching "when do I see the dentist" lists "Inbox" (~/.thunderbird/abcd1234.default-release/Mail/Local Folders) as the one result, and its passage under "Why it matched" says "Your teeth cleaning QX7431 is booked for Tuesday at nine.", which holds the code QX7431.
+✅ **Holds.** After searching "when do I see the dentist", the list shows "Inbox" (~/.thunderbird/abcd1234.default-release/Mail/Local Folders), and its passage reads "Subject: Dentist appointment … Your teeth cleaning QX7431 is booked for Tuesday at nine.", which holds the code. The full passage is visible under "Why it matched" in the details pane.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,15 +18,13 @@ Then the Inbox is listed with a passage that holds the code
 
 - chose “Save an encoded or binary file” in “Tool to run”
 - chose “Save a text file” in “Tool to run”
-- typed “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as Docume…”
-- typed “From - Mon Dec 28 09:15:00 2026
+- typed “From - Mon Dec 28 09:00:00 2026
 X-Mozil…” into “Contents”
-- chose “Show a file of the home folder” in “Tool to run”
-- typed “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as .confi…”
+- typed “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as Docume…”
 - typed “when do I see the dentist” into “Search files by meaning”
-- a Thunderbird Inbox (mbox) at ~/.thunderbird/abcd1234.default-release/Mail/Local Folders/Inbox with one message, "Dentist appointment", from Bright Smile Clinic to Ada Larsen, saying "Your teeth cleaning QX7431 is booked for Tuesday at nine."
+- a Thunderbird Inbox mail folder at ~/.thunderbird/abcd1234.default-release/Mail/Local Folders/Inbox with one message, "Dentist appointment", from Smile Clinic to Ada, saying "Your teeth cleaning QX7431 is booked for Tuesday at nine."
 
-**Steps** (10)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -39,28 +37,16 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: choose “Save a text file” in “Tool to run”<br>
    <img src="step-03.png" width="512" alt="step 3: after: choose “Save a text file” in “Tool to run”">
 
-4. after: type “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as Docume…”">
-
-5. after: type “From - Mon Dec 28 09:15:00 2026
+4. after: type “From - Mon Dec 28 09:00:00 2026
 X-Mozil…” into “Contents”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “From - Mon Dec 28 09:15:00 2026
+   <img src="step-04.png" width="512" alt="step 4: after: type “From - Mon Dec 28 09:00:00 2026
 X-Mozil…” into “Contents”">
+
+5. after: type “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as Docume…”">
 
 6. after: click “Run tool”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
-
-7. after: choose “Show a file of the home folder” in “Tool to run”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: choose “Show a file of the home folder” in “Tool to run”">
-
-8. after: type “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as .confi…”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “.thunderbird/abcd1234.default-release/M…” into “Path in the home folder, such as .confi…”">
-
-9. after: click “Run tool”<br>
-   <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">
-
-10. after: wait 2 s<br>
-   <img src="step-10.png" width="512" alt="step 10: after: wait 2 s">
 
 **The screen it ended on**, after: type “when do I see the dentist” into “Search files by meaning”
 

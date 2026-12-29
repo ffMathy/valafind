@@ -20,9 +20,9 @@ Then its excerpt starts with "…Sentence number 8" and goes on to the pineapple
 - typed “Documents/farm.txt” into “Path in the home folder, such as Docume…”
 - typed “Sentence number 1 talks about the weath…” into “Contents”
 - typed “pineapple” into “Search files by meaning”
-- ~/Documents/farm.txt: eight weather sentences (N from 1 to 8), the pineapple sentence, then four tractor parts lines (N from 1 to 4), all on one line separated by single spaces
+- ~/Documents/farm.txt, one line: eight weather sentences (N from 1 to 8), the pineapple sentence, then four tractor parts sentences (N from 1 to 4), separated by single spaces
 
-**Steps** (14)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -35,38 +35,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: type “Sentence number 1 talks about the weath…” into “Contents”<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “Sentence number 1 talks about the weath…” into “Contents”">
 
-4. 👁 watched, 1 s after click “Run tool”<br>
-   <img src="step-04.png" width="512" alt="step 4: 👁 watched, 1 s after click “Run tool”">
+4. after: click “Run tool”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. 👁 watched, 2.1 s after click “Run tool”<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 2.1 s after click “Run tool”">
+5. after: wait 5 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 5 s">
 
-6. 👁 watched, 3.1 s after click “Run tool”<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 3.1 s after click “Run tool”">
+6. 👁 watched, 1.1 s after type “pineapple” into “Search files by meaning”<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1.1 s after type “pineapple” into “Search files by meaning”">
 
-7. after: click “Run tool”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
+7. 👁 watched, 2 s after type “pineapple” into “Search files by meaning”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 2 s after type “pineapple” into “Search files by meaning”">
 
-8. after: wait 3 s<br>
-   <img src="step-08.png" width="512" alt="step 8: after: wait 3 s">
+8. 👁 watched, 3 s after type “pineapple” into “Search files by meaning”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 3 s after type “pineapple” into “Search files by meaning”">
 
-9. 👁 watched, 0.5 s after type “pineapple” into “Search files by meaning”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 0.5 s after type “pineapple” into “Search files by meaning”">
-
-10. 👁 watched, 1 s after type “pineapple” into “Search files by meaning”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 1 s after type “pineapple” into “Search files by meaning”">
-
-11. 👁 watched, 1.5 s after type “pineapple” into “Search files by meaning”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1.5 s after type “pineapple” into “Search files by meaning”">
-
-12. 👁 watched, 2 s after type “pineapple” into “Search files by meaning”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2 s after type “pineapple” into “Search files by meaning”">
-
-13. 👁 watched, 2.5 s after type “pineapple” into “Search files by meaning”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.5 s after type “pineapple” into “Search files by meaning”">
-
-14. 👁 watched, 3 s after type “pineapple” into “Search files by meaning”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3 s after type “pineapple” into “Search files by meaning”">
+9. 👁 watched, 4 s after type “pineapple” into “Search files by meaning”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 4 s after type “pineapple” into “Search files by meaning”">
 
 **The screen it ended on**, after: type “pineapple” into “Search files by meaning”
 

@@ -1,37 +1,15 @@
 [
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": ".local/share/evolution/mail/local/cur/1767000001.4242_1.desktop:2,S"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Contents",
-  "value": "From: Sam Carter <sam@example.com>\nTo: Ada Miller <ada@example.com>\nSubject: Friday visit\nDate: Mon, 28 Dec 2026 10:00:00 +0000\nMessage-ID: <friday-visit-1@example.com>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\n\nThe plumber QX7391 comes on Friday to fix the sink.\n"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
- },
- {
   "do": "select",
   "role": "combobox",
   "name": "Tool to run",
-  "value": "Show a file of the home folder"
+  "value": "Save an encoded or binary file"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Path in the home folder, such as .config/autostart (a folder lists what it holds)",
-  "value": ".local/share/evolution/mail/local/cur/1767000001.4242_1.desktop:2,S"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
+  "name": "Path in the home folder, such as Logs/run.log",
+  "value": ".local/share/evolution/mail/local/cur/1767000000.4821_1.desktop:2,S"
  },
  {
   "do": "select",
@@ -43,13 +21,30 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": ".local/share/evolution/mail/local/folders-settings.txt"
+  "value": ".local/share/evolution/mail/local/cur/1767000000.4821_1.desktop:2,S"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Kitchen sink repair schedule ZK5820"
+  "value": "From: Sam Porter <sam@example.com>\nTo: Ada Moss <ada@example.com>\nSubject: Friday visit\nDate: Mon, 28 Dec 2026 09:00:00 +0000\nMessage-ID: <plm4821@example.com>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\n\nThe plumber PLM4821 comes on Friday to fix the sink.\n"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": ".local/share/evolution/mail/local/folder-settings.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Kitchen sink repair schedule KSR7390"
  },
  {
   "do": "click",
@@ -60,10 +55,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "who repairs the kitchen sink"
- },
- {
-  "do": "wait",
-  "ms": 4000
+  "value": "who repairs the kitchen sink",
+  "watch": 5000,
+  "every": 1000
  }
 ]

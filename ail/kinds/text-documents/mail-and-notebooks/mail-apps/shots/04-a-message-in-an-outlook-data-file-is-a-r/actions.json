@@ -23,13 +23,10 @@
   "value": "message sent automatically by Outlook while testing"
  },
  {
-  "do": "wait",
-  "ms": 8000
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Open",
+  "do": "press",
+  "key": "Enter",
+  "role": "textbox",
+  "name": "Search files by meaning",
   "watch": 5000,
   "every": 1000
  }

@@ -17,6 +17,23 @@
   "name": "Run tool"
  },
  {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/sort.py"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "def bubble_sort(items):\n    n = len(items)\n    for i in range(n):\n        for j in range(0, n - i - 1):\n            if items[j] > items[j + 1]:\n                items[j], items[j + 1] = items[j + 1], items[j]\n    return items\n"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
   "do": "wait",
   "ms": 5000
  },
@@ -24,10 +41,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "how much was the deposit for the apartment"
- },
- {
-  "do": "wait",
-  "ms": 4000
+  "value": "how much was the deposit for the apartment",
+  "watch": 3000,
+  "every": 1000
  }
 ]

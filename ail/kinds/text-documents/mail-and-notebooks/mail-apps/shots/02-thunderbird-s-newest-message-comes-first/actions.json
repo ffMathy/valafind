@@ -1,15 +1,27 @@
 [
  {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save an encoded or binary file"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": ".thunderbird/k7x2.default-release/Mail/Local Folders/Inbox"
+  "value": ".thunderbird/k7q2.default-release/Mail/Local Folders/Inbox"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "From - Mon Dec 07 09:00:00 2026\nX-Mozilla-Status: 0001\nX-Mozilla-Status2: 00000000\nMessage-ID: <fence-1@example.com>\nFrom: Bob Hill <bob@example.com>\nTo: Ada Lane <ada@example.com>\nSubject: Weekend plans\nDate: Mon, 07 Dec 2026 09:00:00 +0000\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\n\nWe should paint the fence green this weekend.\n\nFrom - Tue Dec 08 10:00:00 2026\nX-Mozilla-Status: 0001\nX-Mozilla-Status2: 00000000\nMessage-ID: <chess-2@example.com>\nFrom: Carol Reed <carol@example.com>\nTo: Ada Lane <ada@example.com>\nSubject: Saturday\nDate: Tue, 08 Dec 2026 10:00:00 +0000\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\n\nThe chess tournament QZ4817 starts at noon.\n\n"
+  "value": "From - Mon Dec 21 10:00:00 2026\nX-Mozilla-Status: 0001\nX-Mozilla-Status2: 00000000\nFrom: Ada Brown <ada@example.com>\nTo: Sam Green <sam@example.com>\nSubject: Weekend plans\nDate: Mon, 21 Dec 2026 10:00:00 +0000\nMessage-ID: <fence-1@example.com>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\n\nWe should paint the fence green this weekend.\n\nFrom - Mon Dec 28 10:00:00 2026\nX-Mozilla-Status: 0001\nX-Mozilla-Status2: 00000000\nFrom: Carl White <carl@example.com>\nTo: Sam Green <sam@example.com>\nSubject: Saturday\nDate: Mon, 28 Dec 2026 10:00:00 +0000\nMessage-ID: <chess-1@example.com>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\n\nThe chess tournament ZX4817 starts at noon.\n\n"
  },
  {
   "do": "click",
@@ -26,7 +38,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as .config/autostart (a folder lists what it holds)",
-  "value": ".thunderbird/k7x2.default-release/Mail/Local Folders/Inbox"
+  "value": ".thunderbird/k7q2.default-release/Mail/Local Folders/Inbox"
  },
  {
   "do": "click",
@@ -37,8 +49,6 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "chess competition",
-  "watch": 4000,
-  "every": 1000
+  "value": "chess competition"
  }
 ]

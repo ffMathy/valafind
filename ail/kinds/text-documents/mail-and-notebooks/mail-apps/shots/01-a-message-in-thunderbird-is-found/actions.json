@@ -14,40 +14,19 @@
  {
   "do": "fill",
   "role": "textbox",
+  "name": "Contents",
+  "value": "From - Mon Dec 28 09:00:00 2026\nX-Mozilla-Status: 0001\nX-Mozilla-Status2: 00000000\nSubject: Dentist appointment\nFrom: Smile Clinic <clinic@example.com>\nTo: Ada <ada@example.com>\nDate: Mon, 28 Dec 2026 09:00:00 +0000\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\n\nYour teeth cleaning QX7431 is booked for Tuesday at nine.\n\n"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
   "value": ".thunderbird/abcd1234.default-release/Mail/Local Folders/Inbox"
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Contents",
-  "value": "From - Mon Dec 28 09:15:00 2026\nX-Mozilla-Status: 0001\nX-Mozilla-Status2: 00000000\nMessage-ID: <dentist-qx7431@example.com>\nDate: Mon, 28 Dec 2026 09:15:00 +0000\nFrom: Bright Smile Clinic <clinic@example.com>\nTo: Ada Larsen <ada@example.com>\nSubject: Dentist appointment\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\n\nYour teeth cleaning QX7431 is booked for Tuesday at nine.\n\n"
- },
- {
   "do": "click",
   "role": "button",
   "name": "Run tool"
- },
- {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
-  "value": "Show a file of the home folder"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as .config/autostart (a folder lists what it holds)",
-  "value": ".thunderbird/abcd1234.default-release/Mail/Local Folders/Inbox"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
- },
- {
-  "do": "wait",
-  "ms": 2000
  },
  {
   "do": "fill",

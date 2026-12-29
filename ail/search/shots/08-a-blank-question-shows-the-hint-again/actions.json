@@ -9,30 +9,46 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The tenant pays a deposit equal to three months of rent for the apartment."
+  "value": "The tenant pays a deposit of three months rent for the apartment, 36,000 kr in total."
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Run tool",
-  "watch": 4000,
-  "every": 1000
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 5000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "deposit",
-  "watch": 3000,
-  "every": 1000
+  "value": "deposit"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "",
-  "watch": 4000,
-  "every": 1000
+  "value": ""
+ },
+ {
+  "do": "press",
+  "key": "Backspace",
+  "role": "textbox",
+  "name": "Search files by meaning"
+ },
+ {
+  "do": "press",
+  "key": "Backspace",
+  "watch": 2000,
+  "every": 500
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "BackSpace"
  },
  {
   "do": "press",
@@ -43,10 +59,8 @@
  {
   "do": "press",
   "key": "Backspace",
-  "role": "textbox",
-  "name": "Search files by meaning",
-  "watch": 2000,
-  "every": 500
+  "watch": 3000,
+  "every": 750
  },
  {
   "do": "fill",
