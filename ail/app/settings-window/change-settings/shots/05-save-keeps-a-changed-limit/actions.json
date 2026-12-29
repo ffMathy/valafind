@@ -2,7 +2,12 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Index status and preferences"
+  "name": "Main menu"
+ },
+ {
+  "do": "click",
+  "role": "menuitem",
+  "name": "Preferences"
  },
  {
   "do": "press",
@@ -22,19 +27,18 @@
   "name": "Save"
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Keys to hold, such as ctrl+v",
-  "value": "ctrl+alt+space"
+  "do": "click",
+  "role": "button",
+  "name": "Tray icon"
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Tap"
+  "name": "Main menu"
  },
  {
   "do": "click",
-  "role": "button",
-  "name": "Index status and preferences"
+  "role": "menuitem",
+  "name": "Preferences"
  }
 ]

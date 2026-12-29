@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The old lighthouse on the cliff guides ships safely past the rocks at night with its bright rotating lamp."
+  "value": "The old lighthouse on the rocky coast guides ships safely home through the fog at night. The lighthouse keeper lights the lamp every evening."
  },
  {
   "do": "click",
@@ -35,34 +35,36 @@
  },
  {
   "do": "wait",
-  "ms": 8000
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Keys to hold, such as ctrl+v",
-  "value": "ctrl+alt+space"
+  "ms": 5000
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Tap"
+  "name": "Tray icon",
+  "watch": 3000,
+  "every": 1000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "old lighthouse on the cliff"
+  "value": "old lighthouse on the rocky coast",
+  "watch": 4000,
+  "every": 1000
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Main menu"
+  "name": "Main menu",
+  "watch": 1000,
+  "every": 500
  },
  {
   "do": "click",
   "role": "menuitem",
-  "name": "Preferences"
+  "name": "Preferences",
+  "watch": 2000,
+  "every": 1000
  },
  {
   "do": "click",
@@ -78,11 +80,15 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Save"
+  "name": "Save",
+  "watch": 3000,
+  "every": 1000
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Tap"
+  "name": "Tray icon",
+  "watch": 3000,
+  "every": 1000
  }
 ]

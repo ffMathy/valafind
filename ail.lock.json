@@ -72,8 +72,8 @@
       "intent": "cda3c02ad2973f2ba19f92db37b521cb02d727e1cee32e2d5c26fec92d8d57b3"
     },
     "ChangeSettings": {
-      "hash": "2a127fd896cea82687dfd9223aa5924d3727c7fe24663f547867e544ca7dc014",
-      "spec": "7c61bbd57402fd231aa6cb04d93ba075dd01ec5f436a62e09da7e5d7a5acf93f",
+      "hash": "54a59b47f5f1696bc397dccfc1ac5be4d9f3c2b1ef1e33d56878f19d0f8d1330",
+      "spec": "331084b1b9719d9306d96b5a617c18bc66a543cb30f0dfbe92b4018f06efaa67",
       "files": {},
       "by": "adopted",
       "adopted": true,
@@ -187,8 +187,8 @@
       "intent": "989962bd73de7f6157f287e0b1d44c7d5815d1d2cf582db64122d19bfaa36c15"
     },
     "Indexing": {
-      "hash": "3d1063599fcccd768be3e146825a7d3f6ca52826ff82cb5d93778feda737838b",
-      "spec": "50cf1437aefd4c24096b51fed80657fd4e698e140cf496a19fd4c1b7b5bab8b5",
+      "hash": "7ae705d0b9a0d19aa3edd6cefe9517691a2fa015000633158647af8181315a20",
+      "spec": "899516fc83f92ad5815099606262caa70a9af93480b905465cd44ce5f53a401d",
       "files": {},
       "by": "adopted",
       "adopted": true,
@@ -525,20 +525,20 @@
       "intent": "88afed9b18e8ec87d0fa1aa169edc8573974611c3f5518c60cbf61b1180908b0"
     },
     "SettingsFile": {
-      "hash": "1b1dc7f238a2741d013182bccf05e3d652ca01af3dfe65d27d4216f9679ac622",
-      "spec": "4319e1065615f1249770a0e5765a486f412caff058ea9bb392bfc373b7ae8237",
+      "hash": "692e12a407240706c788bf2135df9a8bfa85fe55db4d181b04cd00f83f415456",
+      "spec": "ea9c56d1a9f866994e0434399fe4c777781cf6005162803a33aba7700c96bee2",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "intent": "1df05ef812de1014eb51877e76f31e9fb7a201b2b3081205e3c48e03e0b27ac3"
+      "intent": "d6d4f911a191c0964afa1be24aab21e2c6128aa607857f72d91236d03640ff6e"
     },
     "SettingsWindow": {
-      "hash": "fc8079efeb63bf8944806ca89a978710d9e2f9fbfa812e085f2e2e5ecdac798a",
-      "spec": "8a006f4e07923a53d33f40b326e49f4f2cbd9ae1710310e4da6a789c8e2da81d",
+      "hash": "ce3be004ff1fae1b945788df987f5e18ecb810e47667e6c867ad6f718b148dc2",
+      "spec": "b7d6fb1eb4e573f2c68090723ce5841f3c49e933a8474e3e700a6f9ab38ec75a",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "intent": "de2f88a82bc12fc74fcdca5de4d31ad2c34c75b593307cb7642c7c0d2d98843a"
+      "intent": "9e83e202f1545412cf2ab99a49fb090c7080d0ff709ae3317767ce747991119a"
     },
     "ShortcutRules": {
       "hash": "31b50e83be5ef49c7902784546d1d96157d968e574a4d86bd3d4ef29e4d60962",
@@ -667,8 +667,8 @@
       "intent": "e7f0f05403c53c236d6324584d333a7ce94cad87aa9fc9c8730a91e506b65854"
     },
     "Valafind": {
-      "hash": "150bee89a9e17fc80db932b6754045df94f5679f4701c4d92bbeeb9b1b3e262e",
-      "spec": "654cd5395b0b297639a6d9dc28b513b09ad6b9ed7be1860159386bbf56ab3c89",
+      "hash": "5f8dfb7bddd079283b2fc67967b981a1704d889e69879423297d0b6217d78268",
+      "spec": "d311b6cb91d5b3195ca1db1ab47229d418ea7422ab4bf68cc8e4e3597e58268f",
       "files": {},
       "by": "adopted",
       "adopted": true,
@@ -715,12 +715,12 @@
       "intent": "de2bd6d457cba9f6292a5786f6fd6ef85ef7d80ee442e90e0f2a4f9e77be4f12"
     },
     "WhatGetsIndexed": {
-      "hash": "9057c7558c21dff7e14233dee309a13609e1e03e84dc3ad3b5e650f415a5cc69",
-      "spec": "458ea736a488c038361ef67104c295cae1c93c0d7ad1efe854995a590c3369fb",
+      "hash": "939074ebfec72338313d4c93154c6632e5b1f9b29d5077d7b77f1317b9690aef",
+      "spec": "e9fd6c67a495d164eafe8c47328d373316748ce025e1eda3afcb2c5717e3a7ea",
       "files": {},
       "by": "adopted",
       "adopted": true,
-      "intent": "7cafd1d2bfb364da8a8b50693d9f79fcc4a0662d2a09278bb362ebd6db97ac50"
+      "intent": "cd01742628bda15bd19a3be61895dd9c0f81a213f387bbcaf57e9f7ba4d5720e"
     }
   },
   "glue": {},

@@ -10,15 +10,10 @@
   "name": "Global shortcut"
  },
  {
-  "do": "fill",
+  "do": "press",
+  "key": "Control+Escape",
   "role": "textbox",
-  "name": "Keys to hold, such as ctrl+v",
-  "value": "ctrl+Escape"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tap"
+  "name": "Global shortcut"
  },
  {
   "do": "click",

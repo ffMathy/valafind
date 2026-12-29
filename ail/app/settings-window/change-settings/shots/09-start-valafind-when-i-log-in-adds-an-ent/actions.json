@@ -2,11 +2,7 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Main menu"
- },
- {
-  "do": "press",
-  "key": "Enter"
+  "name": "Index status and preferences"
  },
  {
   "do": "click",

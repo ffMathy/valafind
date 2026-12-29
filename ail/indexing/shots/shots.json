@@ -7,14 +7,14 @@
       "file": "01-a-file-saved-in-the-home-folder-can-be-f/final.png",
       "doc": "01-a-file-saved-in-the-home-folder-can-be-f/README.md",
       "ok": true,
-      "why": "After both files were saved and the footer read \"Up to date\", searching \"breakfast with syrup\" shows \"1 result\": pancakes.txt in ~/Recipes, with the pancakes text as its match. The copy in code/app/node_modules is not listed.",
+      "why": "With the footer reading \"Up to date\", searching \"breakfast with syrup\" shows \"1 result\": pancakes.txt in ~/Recipes. The copy saved in code/app/node_modules is not listed.",
       "data": [
         "typed “Recipes/pancakes.txt” into “Path in the home folder, such as Docume…”",
         "typed “Pancakes: mix flour, eggs and milk, the…” into “Contents”",
         "typed “code/app/node_modules/pancakes.txt” into “Path in the home folder, such as Docume…”",
         "typed “breakfast with syrup” into “Search files by meaning”",
         "~/Recipes/pancakes.txt reading \"Pancakes: mix flour, eggs and milk, then fry them in butter and serve with maple syrup.\"",
-        "~/code/app/node_modules/pancakes.txt with the same text, in a skipped folder"
+        "~/code/app/node_modules/pancakes.txt with the same contents, in a skipped folder"
       ],
       "steps": [
         {
@@ -38,11 +38,11 @@
           "file": "01-a-file-saved-in-the-home-folder-can-be-f/step-05.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "wait 3 s",
           "file": "01-a-file-saved-in-the-home-folder-can-be-f/step-06.png"
         },
         {
-          "action": "type “breakfast with syrup” into “Search files by meaning”",
+          "action": "wait 2 s",
           "file": "01-a-file-saved-in-the-home-folder-can-be-f/step-07.png"
         }
       ]

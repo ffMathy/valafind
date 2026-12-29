@@ -2,12 +2,12 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Main menu"
+  "name": "Index status and preferences"
  },
  {
   "do": "click",
-  "role": "menuitem",
-  "name": "Preferences"
+  "role": "button",
+  "name": "Main menu"
  },
  {
   "do": "click",
@@ -15,15 +15,10 @@
   "name": "Global shortcut"
  },
  {
-  "do": "fill",
+  "do": "press",
+  "key": "Control+Alt+K",
   "role": "textbox",
-  "name": "Keys to hold, such as ctrl+v",
-  "value": "ctrl+alt+k"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tap"
+  "name": "Global shortcut"
  },
  {
   "do": "click",

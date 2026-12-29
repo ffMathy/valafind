@@ -1,6 +1,6 @@
 # WhatGetsIndexed · build output next to a project file is skipped, a folder of the same name elsewhere is not
 
-✅ **Holds.** Searching "blueberry pancakes recipe" lists "notes-k7q2.txt" under ~/Notes-k7q2/dist (0.81) and "package.json" under ~/Web-k7q2, 2 results in all, with the footer reading "Up to date". "built-k7q2.txt", saved earlier with the same recipe in ~/Web-k7q2/dist next to package.json, is not listed.
+✅ **Holds.** Searching for "blueberry pancakes recipe" lists "notes-k7m2.txt" under "~/Notes-k7m2/dist" (0.81). The only other result is "package.json" under "~/Web-k7m2". The header says "2 results" and the footer "Up to date"; "built-k7m2.txt", saved earlier with the same recipe in "Web-k7m2/dist", is not listed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,15 +16,15 @@ Then "built-<id>.txt" is not listed
 
 **Test data**
 
-- typed “Web-k7q2/package.json” into “Path in the home folder, such as Docume…”
-- typed “{ "name": "web-k7q2", "version": "1.0.0…” into “Contents”
-- typed “Web-k7q2/dist/built-k7q2.txt” into “Path in the home folder, such as Docume…”
+- typed “Web-k7m2/package.json” into “Path in the home folder, such as Docume…”
+- typed “{"name": "web-k7m2", "version": "1.0.0"}” into “Contents”
+- typed “Web-k7m2/dist/built-k7m2.txt” into “Path in the home folder, such as Docume…”
 - typed “a recipe for blueberry pancakes” into “Contents”
-- typed “Notes-k7q2/dist/notes-k7q2.txt” into “Path in the home folder, such as Docume…”
+- typed “Notes-k7m2/dist/notes-k7m2.txt” into “Path in the home folder, such as Docume…”
 - typed “blueberry pancakes recipe” into “Search files by meaning”
-- ~/Web-k7q2/package.json, a project file: { "name": "web-k7q2", "version": "1.0.0" }
-- ~/Web-k7q2/dist/built-k7q2.txt saying "a recipe for blueberry pancakes"
-- ~/Notes-k7q2/dist/notes-k7q2.txt saying "a recipe for blueberry pancakes", in a folder without a project file
+- ~/Web-k7m2/package.json containing {"name": "web-k7m2", "version": "1.0.0"}
+- ~/Web-k7m2/dist/built-k7m2.txt containing "a recipe for blueberry pancakes"
+- ~/Notes-k7m2/dist/notes-k7m2.txt containing "a recipe for blueberry pancakes", in a folder without a project file
 
 **Steps** (9)
 
@@ -33,17 +33,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “Web-k7q2/package.json” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “Web-k7q2/package.json” into “Path in the home folder, such as Docume…”">
+2. after: type “Web-k7m2/package.json” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “Web-k7m2/package.json” into “Path in the home folder, such as Docume…”">
 
-3. after: type “{ "name": "web-k7q2", "version": "1.0.0…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “{ &quot;name&quot;: &quot;web-k7q2&quot;, &quot;version&quot;: &quot;1.0.0…” into “Contents”">
+3. after: type “{"name": "web-k7m2", "version": "1.0.0"}” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “{&quot;name&quot;: &quot;web-k7m2&quot;, &quot;version&quot;: &quot;1.0.0&quot;}” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: type “Web-k7q2/dist/built-k7q2.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Web-k7q2/dist/built-k7q2.txt” into “Path in the home folder, such as Docume…”">
+5. after: type “Web-k7m2/dist/built-k7m2.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Web-k7m2/dist/built-k7m2.txt” into “Path in the home folder, such as Docume…”">
 
 6. after: type “a recipe for blueberry pancakes” into “Contents”<br>
    <img src="step-06.png" width="512" alt="step 6: after: type “a recipe for blueberry pancakes” into “Contents”">
@@ -51,8 +51,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: type “Notes-k7q2/dist/notes-k7q2.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “Notes-k7q2/dist/notes-k7q2.txt” into “Path in the home folder, such as Docume…”">
+8. after: type “Notes-k7m2/dist/notes-k7m2.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “Notes-k7m2/dist/notes-k7m2.txt” into “Path in the home folder, such as Docume…”">
 
 9. after: click “Run tool”<br>
    <img src="step-09.png" width="512" alt="step 9: after: click “Run tool”">

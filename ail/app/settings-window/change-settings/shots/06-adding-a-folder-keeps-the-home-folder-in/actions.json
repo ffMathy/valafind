@@ -1,19 +1,30 @@
 [
  {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
-  "value": "List the home folder"
+  "do": "click",
+  "role": "button",
+  "name": "Main menu"
+ },
+ {
+  "do": "click",
+  "role": "menuitem",
+  "name": "Preferences"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Projects/notes.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Project notes"
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Index status and preferences"
  },
  {
   "do": "click",
@@ -26,19 +37,9 @@
  },
  {
   "do": "click",
-  "role": "button",
-  "name": "Create Folder"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Text field of dotnet",
-  "value": "Projects"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Create"
+  "role": "cell",
+  "name": "Projects",
+  "nth": 0
  },
  {
   "do": "click",
@@ -50,10 +51,6 @@
   "role": "button",
   "name": "Remove",
   "nth": 0
- },
- {
-  "do": "wait",
-  "ms": 1000
  },
  {
   "do": "click",
