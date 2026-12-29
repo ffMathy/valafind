@@ -9,9 +9,9 @@ node Indexing : flow   level: 2-experience
   why   A search can only find what has been read, so every file the user cares about must get into the index, and
         stay current, without the user ever having to start, stop or babysit it.   <- Valafind
   what
-    The index covers the home folder unless the user picked other folders in Settings, and skips folders that hold
-      no files of the user's own (hidden and app-data folders, installed packages, version control, build output,
-      caches and the Trash).
+    The index covers the home folder (on Windows, the locations Windows itself indexes) unless the user picked other
+      folders in Settings, and skips folders that hold no files of the user's own (hidden and app-data folders,
+      installed packages, version control, build output, caches and the Trash).
     Files used often are read first (Phase 1), then everything else (Phase 2); within that, documents always come
       before pictures, pictures before audio, and audio before video.
     While Valafind runs, a file that is added, changed, moved or deleted is updated within seconds; changes made while

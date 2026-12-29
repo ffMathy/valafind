@@ -519,6 +519,9 @@
   <data name="SettingsRootsHint" xml:space="preserve">
     <value>Индексируются только перечисленные здесь папки — по умолчанию ваша домашняя папка. Другие диски, внешние накопители и сетевые папки добавляйте с помощью «Добавить папку…».</value>
   </data>
+  <data name="SettingsRootsHintWindows" xml:space="preserve">
+    <value>Индексируются только перечисленные здесь папки — по умолчанию расположения, которые индексирует Windows. Другие диски, внешние накопители и сетевые папки добавляйте с помощью «Добавить папку…».</value>
+  </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>Запускать Valafind при входе в систему</value>
   </data>

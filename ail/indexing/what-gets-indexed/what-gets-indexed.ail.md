@@ -1,6 +1,6 @@
 # What gets indexed
 
-The home folder by default, or the folders listed in Settings; inside them every file except those in folders that
+The home folder by default (on Windows, the locations Windows itself indexes), or the folders listed in Settings; inside them every file except those in folders that
 hold no files of the user's own.
 
 ```ail
@@ -35,6 +35,9 @@ node WhatGetsIndexed : flow   level: 2-experience
         not through Settings), and searching for the lighthouse lists "shelf-<id>.txt"
       When the user opens Settings, removes both folders and presses Save
       Then "shelf-<id>.txt" is no longer listed
+    A fresh install on Windows starts with the folders picked in Windows' own Indexing Options, and skips what Windows
+      leaves out of them; when Windows gives no answer, and on Linux and a Mac, it starts with the home folder. They are
+      taken over once: later changes in Windows do not change Valafind's list.
     With no folders listed in Settings the home folder is indexed; adding a folder replaces the home folder, so the
       user adds it too to keep it. A folder listed inside another listed folder counts once.
     Removing a folder from the list removes its files from the index once the folders have been walked again.
@@ -56,6 +59,10 @@ node WhatGetsIndexed : flow   level: 2-experience
         fresh install now lists the home folder, so adding keeps it (UserFileDiscovery ctor; commit d65e7d8 'adding a
         drive keeps it instead of replacing it'; the Mac's sandbox allows picked folders only; inferred, approved by the
         owner 2026-12-11)
+    decide a fresh install on Windows starts with the locations Windows indexes
+      because the user already picked there what is worth searching (owner, 2026-12-29)
+    decide those locations are taken over once, not followed
+      because the list in Settings is the whole set of indexed folders, and the user can change it there
     decide folder-name rules apply only below the folder the user listed, so a listed folder is never skipped for its own name
       because a folder the user picked on purpose must be indexed (ExclusionRules, code comment)
     decide build folders are skipped only next to the project file that makes them
@@ -66,8 +73,8 @@ node WhatGetsIndexed : flow   level: 2-experience
         .local, .Trash, .venv, … and every other dot-directory'; inferred, approved by the owner 2026-12-11)
     decide changes to the folders restart indexing and walk the new folders straight away
       because files newly in scope must not wait for the daily check (PR #1, "Changing roots or excludes triggers a rescan")
-  uses      ExclusionRules, MailApps
-  children  ExclusionRules, FileDiscovery
+  uses      ExclusionRules, MailApps, WindowsLocations
+  children  ExclusionRules, FileDiscovery, WindowsLocations
   sources
     README.md, "What gets indexed" ("Skipped: hidden and app-data folders, node_modules, .git, build output, caches and the Trash")
     GitHub PR #1 (roots and excludes, symlinks never followed)

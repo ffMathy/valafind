@@ -11,7 +11,8 @@ node SettingsFile : data   level: 3-system
       Hotkey starts at nothing, which means DEFAULT_HOTKEY
       Roots starts empty, which means the home folder (nothing at all in the Mac App Store sandbox)
       RootBookmarks starts empty: Mac App Store only, a bookmark per folder in Roots, keyed by its path
-      Excludes starts empty: extra absolute paths or folder names to skip, on top of the built-in ones; only settings.json sets them
+      Excludes starts empty: extra absolute paths or folder names to skip, on top of the built-in ones; only settings.json and the first
+        start on Windows set them, and Save drops one the user listed as a folder
       MaxCpuPercent starts at 30, MaxDiskBusyPercent at 25, MaxGpuPercent at 30
       PauseOnBattery starts at true; UserPaused at false (the tray's and the launcher's pause)
       EmbeddingDimensions starts at 768, one of 768, 512, 256 or 128
@@ -27,6 +28,8 @@ node SettingsFile : data   level: 3-system
     Save in the settings window, in this order:
       the shortcut is checked first (ShortcutRules); a problem keeps the window open and saves nothing
       a shortcut equal to DEFAULT_HOTKEY, ignoring case, or blank is saved as nothing
+      an exclude that is also a listed folder is dropped, and so is one around a listed folder, unless another listed
+        folder holds that exclude
       the three limits are clamped to 5 through 100
       a language of "System default" is saved as nothing
       the file is written; on failure every value is put back and "Could not save settings: {reason}" is shown
@@ -34,26 +37,31 @@ node SettingsFile : data   level: 3-system
       automatic updates turned on start a check now, when the copy can update itself and is idle
       then the change is applied: new Roots, Excludes or EmbeddingDimensions restart indexing; a new Hotkey is registered
     The first start, when settings.json does not exist, and the first start after Valafind installed itself both list
-      the home folder in Roots when Roots is empty, so the indexed folders show it explicitly (not in the Mac App Store
-      sandbox, which indexes only folders the user picks); an empty Roots still means the home folder.
-    listHomeFolder(settings: Settings, foldersNeedGrant: boolean, home: text) -> boolean — true when it changed settings
+      the default folders in Roots when Roots is empty, so the indexed folders show them explicitly (not in the Mac App
+      Store sandbox, which indexes only folders the user picks): on Windows the Folders of WindowsLocations, whose
+      Excludes are added to Excludes, else the home folder. An empty Roots still means the home folder.
+    listDefaultFolders(settings: Settings, foldersNeedGrant: boolean, home: text, windows: WindowsSearchLocations or nothing) -> boolean — true when it changed settings
     The first start, when settings.json does not exist, saves the defaults right after the window system is up.
     examples
       effectiveHotkey(loadSettings("<missing file>")) => "Ctrl+Alt+Space"
       loadSettings("<file holding { not json>").MaxCpuPercent => 30
       loadSettings("<file holding {\"MaxCpuPercent\": 50}>").MaxDiskBusyPercent => 25
       Save with the CPU slider at 3 => MaxCpuPercent 5;  Save with the shortcut "ctrl+alt+space" => Hotkey nothing
-      listHomeFolder({ Roots: [], … }, false, "/home/u") => true, Roots ["/home/u"]
-      listHomeFolder({ Roots: ["/data"], … }, false, "/home/u") => false, Roots ["/data"]
-      listHomeFolder({ Roots: [], … }, true, "/Users/u") => false, Roots []
+      listDefaultFolders({ Roots: [], … }, false, "C:\Users\u", { Folders: ["C:\Users"], Excludes: ["C:\Users\u\Private"] }) => true, Roots ["C:\Users"], Excludes ["C:\Users\u\Private"]
+      listDefaultFolders({ Roots: [], … }, false, "/home/u", nothing) => true, Roots ["/home/u"]
+      listDefaultFolders({ Roots: ["/data"], … }, false, "/home/u", nothing) => false, Roots ["/data"]
+      listDefaultFolders({ Roots: [], … }, true, "/Users/u", nothing) => false, Roots []
     settings.json as the first start writes it, driven on Linux: every field above, in that order, named as above,
       indented by two spaces; Hotkey and Language as JSON's empty value, Roots holding the home folder, the rest at
       their starting values
   how
-    decide a fresh install lists the home folder instead of leaving Roots empty
+    decide a fresh install lists its default folders instead of leaving Roots empty
       because the owner wants the default visible in the settings, so adding a drive keeps the home folder rather than
         silently replacing it (owner, 2026-12-08)
       rejected filling every empty Roots at each start, because a user who removed every folder chose the default
+    decide listing a folder wins over an exclude
+      because the excludes taken over from Windows are not shown in the window, so a folder the user adds on purpose
+        would otherwise silently stay out
     decide a broken settings file falls back to the defaults and is overwritten by the next save
       because a hand-edited or damaged file must never stop the app (ValafindSettings.Load)
     decide write a temporary file and move it over the old one
@@ -64,10 +72,10 @@ node SettingsFile : data   level: 3-system
         Excludes control in any PR; inferred, approved by the owner 2026-12-11)
     decide the dimensions default to 768
       because 768 is the most accurate size (PR #21)
-  uses      DataLocations, ShortcutRules, StartAtLogin, ComputeDevice
+  uses      DataLocations, ShortcutRules, StartAtLogin, ComputeDevice, WindowsLocations
   sources
     src/Valafind.Core/Configuration/ValafindSettings.cs; src/Valafind.App/ViewModels/SettingsViewModel.cs, Save, Capture, Restore
-    src/Valafind.App/Services/AppHost.cs, Create (first run, first install, ListHomeFolder) and SettingsHost.ApplyAsync
+    src/Valafind.App/Services/AppHost.cs, Create (first run, first install, ListDefaultFolders) and SettingsHost.ApplyAsync
     README.md ("UseGpu": false in settings.json); PR #21 (768 by default); PR #25 (GPU limit)
     driven on Linux 2026-11-25: settings.json in .ail/app/data after the first start (only while driving; checks never read it)
 ```

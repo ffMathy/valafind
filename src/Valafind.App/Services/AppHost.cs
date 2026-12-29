@@ -14,6 +14,7 @@ using Valafind.App.Views;
 using Valafind.Core.Abstractions;
 using Valafind.Core.Configuration;
 using Valafind.Core.Indexing;
+using Valafind.Core.Platform;
 using Valafind.App.Localization;
 
 namespace Valafind.App.Services;
@@ -103,10 +104,11 @@ public sealed class AppHost : IAsyncDisposable
             }
         }
 
-        // A fresh install lists the home folder in the indexed folders, so the default is visible (and kept when the
-        // user adds a folder). Mac App Store copies index only folders the user picks.
+        // A fresh install lists its default folders in the indexed folders, so the default is visible (and kept when the
+        // user adds a folder): on Windows the locations picked in Windows' own indexer, elsewhere the home folder.
+        // Mac App Store copies index only folders the user picks.
         var firstInstall = Installation.Startup is { IsInstalledCopy: true, FirstInstall: true };
-        if ((firstRun || firstInstall) && ListHomeFolder(settings, FolderAccess.IsRequired, AppPaths.UserHome) && !firstRun)
+        if ((firstRun || firstInstall) && ListDefaultFolders(settings, FolderAccess.IsRequired, AppPaths.UserHome, WindowsSearchScope.Read) && !firstRun)
         {
             try
             {
@@ -114,7 +116,7 @@ public sealed class AppHost : IAsyncDisposable
             }
             catch (Exception e) when (e is IOException or UnauthorizedAccessException)
             {
-                Log.PlatformCallFailed(loggerFactory.CreateLogger<AppHost>(), "save the home folder as an indexed folder", e);
+                Log.PlatformCallFailed(loggerFactory.CreateLogger<AppHost>(), "save the default indexed folders", e);
             }
         }
 
@@ -133,13 +135,23 @@ public sealed class AppHost : IAsyncDisposable
         return new AppHost(services, instance, startupCommand, firstRun);
     }
 
-    /// <summary>Lists <paramref name="home"/> as the one indexed folder when none is listed (not where folders need the
-    /// user's grant). True when it changed the settings.</summary>
-    internal static bool ListHomeFolder(ValafindSettings settings, bool foldersNeedGrant, string home)
+    /// <summary>Lists the default indexed folders when none is listed (not where folders need the user's grant): the
+    /// locations of Windows' own indexer, with what it leaves out of them, or <paramref name="home"/> when
+    /// <paramref name="windowsLocations"/> has no answer. True when it changed the settings.</summary>
+    internal static bool ListDefaultFolders(ValafindSettings settings, bool foldersNeedGrant, string home,
+        Func<string, WindowsSearchLocations?> windowsLocations)
     {
         if (foldersNeedGrant || string.IsNullOrWhiteSpace(home) || settings.Roots.Any(r => !string.IsNullOrWhiteSpace(r)))
             return false;
-        settings.Roots = [home];
+        if (windowsLocations(home) is { } windows)
+        {
+            settings.Roots = [.. windows.Folders];
+            settings.Excludes = [.. settings.Excludes.Union(windows.Excludes, StringComparer.OrdinalIgnoreCase)];
+        }
+        else
+        {
+            settings.Roots = [home];
+        }
         return true;
     }
 

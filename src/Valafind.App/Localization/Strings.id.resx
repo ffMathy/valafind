@@ -519,6 +519,9 @@
   <data name="SettingsRootsHint" xml:space="preserve">
     <value>Hanya folder yang tercantum di sini yang diindeks — secara default folder rumah Anda. Tambahkan drive lain, disk eksternal, atau folder jaringan dengan “Tambah folder…”.</value>
   </data>
+  <data name="SettingsRootsHintWindows" xml:space="preserve">
+    <value>Hanya folder yang tercantum di sini yang diindeks — secara default lokasi yang diindeks Windows. Tambahkan drive lain, disk eksternal, atau folder jaringan dengan “Tambah folder…”.</value>
+  </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>Jalankan Valafind saat saya masuk</value>
   </data>

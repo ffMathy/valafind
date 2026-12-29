@@ -519,6 +519,9 @@
   <data name="SettingsRootsHint" xml:space="preserve">
     <value>কেবল এখানে তালিকাভুক্ত ফোল্ডারগুলো ইনডেক্স করা হয় — ডিফল্টভাবে আপনার হোম ফোল্ডার। অন্যান্য ড্রাইভ, বাহ্যিক ডিস্ক বা নেটওয়ার্ক ফোল্ডার “ফোল্ডার যোগ করুন…” দিয়ে যোগ করুন।</value>
   </data>
+  <data name="SettingsRootsHintWindows" xml:space="preserve">
+    <value>কেবল এখানে তালিকাভুক্ত ফোল্ডারগুলো ইনডেক্স করা হয় — ডিফল্টভাবে Windows যে অবস্থানগুলো ইনডেক্স করে। অন্যান্য ড্রাইভ, বাহ্যিক ডিস্ক বা নেটওয়ার্ক ফোল্ডার “ফোল্ডার যোগ করুন…” দিয়ে যোগ করুন।</value>
+  </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>লগ ইন করলে Valafind চালু করুন</value>
   </data>

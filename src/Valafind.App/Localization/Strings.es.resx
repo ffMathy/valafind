@@ -519,6 +519,9 @@
   <data name="SettingsRootsHint" xml:space="preserve">
     <value>Solo se indexan las carpetas de esta lista; de forma predeterminada, tu carpeta personal. Añade otras unidades, discos externos o carpetas de red con “Añadir carpeta…”.</value>
   </data>
+  <data name="SettingsRootsHintWindows" xml:space="preserve">
+    <value>Solo se indexan las carpetas de esta lista; de forma predeterminada, las ubicaciones que indexa Windows. Añade otras unidades, discos externos o carpetas de red con “Añadir carpeta…”.</value>
+  </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>Iniciar Valafind al iniciar sesión</value>
   </data>

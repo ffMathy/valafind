@@ -519,6 +519,9 @@
   <data name="SettingsRootsHint" xml:space="preserve">
     <value>Nur die hier aufgeführten Ordner werden indiziert – standardmäßig der persönliche Ordner. Weitere Laufwerke, externe Festplatten oder Netzwerkordner mit „Ordner hinzufügen …“ ergänzen.</value>
   </data>
+  <data name="SettingsRootsHintWindows" xml:space="preserve">
+    <value>Nur die hier aufgeführten Ordner werden indiziert – standardmäßig die Orte, die Windows indiziert. Weitere Laufwerke, externe Festplatten oder Netzwerkordner mit „Ordner hinzufügen …“ ergänzen.</value>
+  </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>Valafind bei der Anmeldung starten</value>
   </data>

@@ -190,6 +190,8 @@ The desktop recognizes the app through the desktop entry the installer writes.
   Uninstalling Valafind gives back the files it still has requested. Documents over 64 MB, media over 1 GB, and any
   file that would leave less than 2 GB free are indexed by name until they are on your device. On macOS, a provider
   that refuses to take a file back is not downloaded from again; its files are indexed by name.
+- **Where:** your home folder. On Windows, a fresh install starts with the locations picked in Windows' own *Indexing
+  Options* instead, without what Windows leaves out of them. Change the folders any time in Settings.
 - **Skipped:** hidden and app-data folders (except the mail apps' mail above), `node_modules`, `.git`, build output,
   caches and the Trash.
 

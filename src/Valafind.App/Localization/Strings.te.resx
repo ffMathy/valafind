@@ -519,6 +519,9 @@
   <data name="SettingsRootsHint" xml:space="preserve">
     <value>ఇక్కడ జాబితా చేసిన ఫోల్డర్‌లు మాత్రమే ఇండెక్స్ చేయబడతాయి — డిఫాల్ట్‌గా మీ హోమ్ ఫోల్డర్. ఇతర డ్రైవ్‌లు, బాహ్య డిస్క్‌లు లేదా నెట్‌వర్క్ ఫోల్డర్‌లను “ఫోల్డర్ జోడించు…” ద్వారా జోడించండి.</value>
   </data>
+  <data name="SettingsRootsHintWindows" xml:space="preserve">
+    <value>ఇక్కడ జాబితా చేసిన ఫోల్డర్‌లు మాత్రమే ఇండెక్స్ చేయబడతాయి — డిఫాల్ట్‌గా Windows ఇండెక్స్ చేసే స్థానాలు. ఇతర డ్రైవ్‌లు, బాహ్య డిస్క్‌లు లేదా నెట్‌వర్క్ ఫోల్డర్‌లను “ఫోల్డర్ జోడించు…” ద్వారా జోడించండి.</value>
+  </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>నేను లాగిన్ అయినప్పుడు Valafind‌ను ప్రారంభించు</value>
   </data>

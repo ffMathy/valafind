@@ -519,6 +519,9 @@
   <data name="SettingsRootsHint" xml:space="preserve">
     <value>Fayilolin ajiya da aka lissafa a nan kawai ake yi wa fihirisa — ta tsoho fayil ɗin ajiya na gidanka. Ƙara wasu faifai, faifan waje ko fayilolin ajiya na hanyar sadarwa da “Ƙara fayil ɗin ajiya…”.</value>
   </data>
+  <data name="SettingsRootsHintWindows" xml:space="preserve">
+    <value>Fayilolin ajiya da aka lissafa a nan kawai ake yi wa fihirisa — ta tsoho wuraren da Windows ke yi wa fihirisa. Ƙara wasu faifai, faifan waje ko fayilolin ajiya na hanyar sadarwa da “Ƙara fayil ɗin ajiya…”.</value>
+  </data>
   <data name="SettingsStartAtLogin" xml:space="preserve">
     <value>Fara Valafind lokacin da na shiga</value>
   </data>
