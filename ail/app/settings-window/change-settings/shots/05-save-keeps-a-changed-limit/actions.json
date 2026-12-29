@@ -22,9 +22,15 @@
   "name": "Save"
  },
  {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+alt+space"
+ },
+ {
   "do": "click",
   "role": "button",
-  "name": "Tray icon"
+  "name": "Tap"
  },
  {
   "do": "click",

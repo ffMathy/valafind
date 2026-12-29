@@ -1,6 +1,6 @@
 # ChangeSettings · Start Valafind when I log in adds an entry that starts it at sign-in
 
-✅ **Holds.** After turning on "Start Valafind when I log in" and saving, ~/.config/autostart held valafind.desktop, with an Exec line that starts Valafind.dll with --background and X-GNOME-Autostart-enabled=true. After turning the switch off and saving, the status says "~/.config/autostart holds:" with nothing listed, so the entry is gone.
+✅ **Holds.** After turning on "Start Valafind when I log in" and clicking Save, ~/.config/autostart held valafind.desktop, whose Exec line starts Valafind with "--background" (Runs 2 and 3). After turning it off and clicking Save, the same listing is empty: "Run 4, Show a file of the home folder: done (~/.config/autostart holds:)" with nothing after it, so the entry is gone.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,9 +20,10 @@ Then the entry is gone
 - chose “Show a file of the home folder” in “Tool to run”
 - typed “.config/autostart” into “Path in the home folder, such as .confi…”
 - typed “.config/autostart/valafind.desktop” into “Path in the home folder, such as .confi…”
-- the start at login setting, turned on and saved, then turned off and saved
+- "Start Valafind when I log in" turned on and saved, which made ~/.config/autostart/valafind.desktop
+- "Start Valafind when I log in" turned off and saved, which removed that entry
 
-**Steps** (25)
+**Steps** (24)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -32,8 +33,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click “Main menu”<br>
    <img src="step-02.png" width="512" alt="step 2: after: click “Main menu”">
 
-3. after: click “Preferences”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click “Preferences”">
+3. after: press Enter<br>
+   <img src="step-03.png" width="512" alt="step 3: after: press Enter">
 
 4. after: click “Page down”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Page down”">
@@ -59,8 +60,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 11. 👁 watched, 1 s after click “Run tool”<br>
    <img src="step-11.png" width="512" alt="step 11: 👁 watched, 1 s after click “Run tool”">
 
-12. 👁 watched, 2.1 s after click “Run tool”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2.1 s after click “Run tool”">
+12. 👁 watched, 2 s after click “Run tool”<br>
+   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 2 s after click “Run tool”">
 
 13. 👁 watched, type “.config/autostart/valafind.desktop” into “Path in the home folder, such as .confi…”<br>
    <img src="step-13.png" width="512" alt="step 13: 👁 watched, type “.config/autostart/valafind.desktop” into “Path in the home folder, such as .confi…”">
@@ -77,29 +78,26 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 17. after: click “Run tool”<br>
    <img src="step-17.png" width="512" alt="step 17: after: click “Run tool”">
 
-18. after: click “Main menu”<br>
-   <img src="step-18.png" width="512" alt="step 18: after: click “Main menu”">
+18. after: click “Index status and preferences”<br>
+   <img src="step-18.png" width="512" alt="step 18: after: click “Index status and preferences”">
 
-19. after: click “Preferences”<br>
-   <img src="step-19.png" width="512" alt="step 19: after: click “Preferences”">
+19. after: click “Page down”<br>
+   <img src="step-19.png" width="512" alt="step 19: after: click “Page down”">
 
-20. after: click “Page down”<br>
-   <img src="step-20.png" width="512" alt="step 20: after: click “Page down”">
+20. after: click “Start Valafind when I log in”<br>
+   <img src="step-20.png" width="512" alt="step 20: after: click “Start Valafind when I log in”">
 
-21. after: click “Start Valafind when I log in”<br>
-   <img src="step-21.png" width="512" alt="step 21: after: click “Start Valafind when I log in”">
+21. after: click “Save”<br>
+   <img src="step-21.png" width="512" alt="step 21: after: click “Save”">
 
-22. after: click “Save”<br>
-   <img src="step-22.png" width="512" alt="step 22: after: click “Save”">
+22. after: type “.config/autostart” into “Path in the home folder, such as .confi…”<br>
+   <img src="step-22.png" width="512" alt="step 22: after: type “.config/autostart” into “Path in the home folder, such as .confi…”">
 
-23. after: type “.config/autostart” into “Path in the home folder, such as .confi…”<br>
-   <img src="step-23.png" width="512" alt="step 23: after: type “.config/autostart” into “Path in the home folder, such as .confi…”">
+23. 👁 watched, 1 s after click “Run tool”<br>
+   <img src="step-23.png" width="512" alt="step 23: 👁 watched, 1 s after click “Run tool”">
 
-24. 👁 watched, 1 s after click “Run tool”<br>
-   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 1 s after click “Run tool”">
-
-25. 👁 watched, 2 s after click “Run tool”<br>
-   <img src="step-25.png" width="512" alt="step 25: 👁 watched, 2 s after click “Run tool”">
+24. 👁 watched, 2 s after click “Run tool”<br>
+   <img src="step-24.png" width="512" alt="step 24: 👁 watched, 2 s after click “Run tool”">
 
 **The screen it ended on**, after: click “Run tool”
 

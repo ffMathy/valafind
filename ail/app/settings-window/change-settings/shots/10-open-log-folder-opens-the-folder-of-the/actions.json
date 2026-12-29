@@ -5,6 +5,11 @@
   "name": "Index status and preferences"
  },
  {
+  "do": "scroll",
+  "role": "button",
+  "name": "Page down"
+ },
+ {
   "do": "click",
   "role": "button",
   "name": "Page down"

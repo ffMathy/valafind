@@ -1,6 +1,6 @@
 # Indexing · a file saved in the home folder can be found by meaning, one in a skipped folder cannot
 
-✅ **Holds.** With the footer reading "Up to date", searching "breakfast with syrup" shows "1 result · 473 ms": a single row, pancakes.txt in ~/Recipes. The copy in code/app/node_modules is not listed.
+✅ **Holds.** After both files were saved and the footer read "Up to date", searching "breakfast with syrup" shows "1 result": pancakes.txt in ~/Recipes, with the pancakes text as its match. The copy in code/app/node_modules is not listed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -22,9 +22,9 @@ Then there is "1 result", pancakes.txt in ~/Recipes
 - typed “code/app/node_modules/pancakes.txt” into “Path in the home folder, such as Docume…”
 - typed “breakfast with syrup” into “Search files by meaning”
 - ~/Recipes/pancakes.txt reading "Pancakes: mix flour, eggs and milk, then fry them in butter and serve with maple syrup."
-- ~/code/app/node_modules/pancakes.txt with the same text
+- ~/code/app/node_modules/pancakes.txt with the same text, in a skipped folder
 
-**Steps** (10)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -48,15 +48,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 7. after: wait 5 s<br>
    <img src="step-07.png" width="512" alt="step 7: after: wait 5 s">
-
-8. 👁 watched, 1.1 s after type “breakfast with syrup” into “Search files by meaning”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.1 s after type “breakfast with syrup” into “Search files by meaning”">
-
-9. 👁 watched, 2 s after type “breakfast with syrup” into “Search files by meaning”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2 s after type “breakfast with syrup” into “Search files by meaning”">
-
-10. 👁 watched, 3.1 s after type “breakfast with syrup” into “Search files by meaning”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3.1 s after type “breakfast with syrup” into “Search files by meaning”">
 
 **The screen it ended on**, after: type “breakfast with syrup” into “Search files by meaning”
 

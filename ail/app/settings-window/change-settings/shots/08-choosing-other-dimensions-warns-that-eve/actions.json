@@ -2,12 +2,7 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Main menu"
- },
- {
-  "do": "click",
-  "role": "menuitem",
-  "name": "Preferences"
+  "name": "Index status and preferences"
  },
  {
   "do": "click",

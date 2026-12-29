@@ -2,12 +2,7 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Main menu"
- },
- {
-  "do": "click",
-  "role": "menuitem",
-  "name": "Preferences"
+  "name": "Index status and preferences"
  },
  {
   "do": "click",
@@ -16,7 +11,7 @@
  },
  {
   "do": "press",
-  "key": "Control+Alt+K",
+  "key": "Control+Alt+k",
   "role": "textbox",
   "name": "Global shortcut"
  },
@@ -29,29 +24,26 @@
   "do": "fill",
   "role": "textbox",
   "name": "Keys to hold, such as ctrl+v",
-  "value": "ctrl+alt+k"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tap"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Close"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Keys to hold, such as ctrl+v",
   "value": "ctrl+alt+space"
  },
  {
   "do": "click",
   "role": "button",
   "name": "Tap",
+  "watch": 2000,
+  "every": 500
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+alt+k"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap",
   "watch": 3000,
-  "every": 1000
+  "every": 750
  }
 ]

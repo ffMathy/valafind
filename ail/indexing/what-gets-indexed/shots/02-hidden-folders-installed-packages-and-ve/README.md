@@ -1,6 +1,6 @@
 # WhatGetsIndexed · hidden folders, installed packages and version control are skipped
 
-✅ **Holds.** Searching "blueberry pancakes recipe" lists "kept-k7q2.txt" under ~/Kitchen/k7q2 as the only result ("1 result"), with the footer reading "Up to date". "hidden-k7q2.txt", "package-k7q2.txt" and "git-k7q2.txt", saved earlier with the same contents, are not listed.
+✅ **Holds.** Searching for "blueberry pancakes recipe" lists "kept-k7q2.txt" under ~/Kitchen/k7q2 as the only match ("1 result"), with the footer reading "Up to date". hidden-k7q2.txt, package-k7q2.txt and git-k7q2.txt, all saved earlier with the same contents, are not listed.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

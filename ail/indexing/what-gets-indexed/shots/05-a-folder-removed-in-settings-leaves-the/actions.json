@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "../Shelf-k7q2/shelf-k7q2.txt"
+  "value": "../Shelf-k7m2/shelf-k7m2.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The old lighthouse keeper climbed the spiral stairs every night to light the lamp that guided ships past the rocky coast."
+  "value": "The old lighthouse on the cliff guides ships safely past the rocks at night with its bright rotating lamp."
  },
  {
   "do": "click",
@@ -26,7 +26,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Folders, one per line: paths in the home folder, such as \".\" for the home folder itself or \"../Shelf\" for a folder next to it; empty for none",
-  "value": ".\n../Shelf-k7q2"
+  "value": ".\n../Shelf-k7m2"
  },
  {
   "do": "click",
@@ -38,17 +38,21 @@
   "ms": 8000
  },
  {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+alt+space"
+ },
+ {
   "do": "click",
   "role": "button",
-  "name": "Tray icon"
+  "name": "Tap"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "old lighthouse keeper",
-  "watch": 4000,
-  "every": 1000
+  "value": "old lighthouse on the cliff"
  },
  {
   "do": "click",
@@ -79,8 +83,6 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Tray icon",
-  "watch": 3000,
-  "every": 1000
+  "name": "Tap"
  }
 ]

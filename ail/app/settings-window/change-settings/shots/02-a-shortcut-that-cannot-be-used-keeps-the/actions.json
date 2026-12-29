@@ -5,25 +5,6 @@
   "name": "Index status and preferences"
  },
  {
-  "do": "press",
-  "key": "Control+Escape",
-  "role": "textbox",
-  "name": "Global shortcut"
- },
- {
-  "do": "wait",
-  "ms": 2000
- },
- {
-  "do": "press",
-  "key": "Control+Alt+Space"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Index status and preferences"
- },
- {
   "do": "click",
   "role": "textbox",
   "name": "Global shortcut"
@@ -37,16 +18,12 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Tap",
-  "watch": 2000,
-  "every": 500
+  "name": "Tap"
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Save",
-  "watch": 2000,
-  "every": 500
+  "name": "Save"
  },
  {
   "do": "fill",
@@ -59,6 +36,6 @@
   "role": "button",
   "name": "Tap",
   "watch": 3000,
-  "every": 750
+  "every": 500
  }
 ]

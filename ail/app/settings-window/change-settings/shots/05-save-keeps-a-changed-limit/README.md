@@ -1,6 +1,6 @@
 # ChangeSettings · Save keeps a changed limit
 
-✅ **Holds.** Maximum disk busy started at 25%, was moved two steps up to 35% and saved, which closed the window. After opening the settings again, Maximum disk busy reads "35%" and its slider is at 35.
+✅ **Holds.** Maximum disk busy was moved two steps up from 25% to 35% and saved, which closed the window. When the settings were opened again from the launcher, "Maximum disk busy" reads "35%" and its slider is at 35.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -14,9 +14,10 @@ Then when the settings open again, Maximum disk busy reads 35%
 
 **Test data**
 
-- Maximum disk busy changed from 25% to 35% and saved in Valafind's settings
+- typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
+- Maximum disk busy limit changed from 25% to 35% and saved in Valafind's settings
 
-**Steps** (6)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -35,8 +36,11 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Save”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Save”">
 
-6. after: click “Tray icon”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: click “Tray icon”">
+6. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+
+7. after: click “Tap”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: click “Tap”">
 
 **The screen it ended on**, after: click “Index status and preferences”
 

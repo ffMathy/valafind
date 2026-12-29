@@ -1,6 +1,6 @@
 # ChangeSettings · Esc forgets a changed limit
 
-✅ **Holds.** Maximum CPU was moved two steps up from 30% to 40% and Esc pressed: the settings window closed, leaving only the panel. With the settings open again, Maximum CPU reads "30%" and its slider is at 30.
+✅ **Holds.** Maximum CPU was moved two steps up, from 30% to 40%, and Esc was pressed: the settings window closed, leaving only the panel. When the settings were opened again, Maximum CPU reads "30%" and its slider is at 30.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,7 +15,7 @@ And when the settings open again, Maximum CPU reads 30%
 
 **Test data**
 
-- Maximum CPU moved from 30% to 40% in the settings window, not saved (dismissed with Esc)
+- nothing typed or made beyond what the steps below show
 
 **Steps** (6)
 
