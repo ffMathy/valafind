@@ -21,20 +21,22 @@
   "do": "click",
   "role": "button",
   "name": "Run tool",
-  "watch": 2000,
-  "every": 500
+  "watch": 4000,
+  "every": 1000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "notes about the workshop",
-  "watch": 1500,
+  "value": "notes",
+  "watch": 3000,
   "every": 500
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Slides"
+  "name": "Slides",
+  "watch": 3000,
+  "every": 500
  }
 ]

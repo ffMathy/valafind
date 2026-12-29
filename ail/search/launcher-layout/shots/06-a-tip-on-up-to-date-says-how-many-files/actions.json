@@ -1,10 +1,6 @@
 [
  {
   "do": "hover",
-  "text": "Up to date"
- },
- {
-  "do": "hover",
   "text": "Up to date",
   "watch": 3000,
   "every": 500
@@ -13,13 +9,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/garden-plan.txt"
+  "value": "Documents/lease.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Garden plan: tomatoes along the south fence, beans by the shed, herbs near the kitchen door."
+  "value": "This lease covers the flat on Mill Road. The deposit is 900 euros and the rent is due monthly."
  },
  {
   "do": "click",
@@ -30,6 +26,50 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Code/hello.py"
+  "value": "Documents/garden.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Plant the tomatoes in May and water the garden beds every evening during the summer."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/hello.py"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "def greet(name): return 'Hello, ' + name"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
+  "do": "hover",
+  "text": "Search your files by meaning",
+  "watch": 1500,
+  "every": 500
+ },
+ {
+  "do": "hover",
+  "text": "Up to date",
+  "watch": 3000,
+  "every": 500
  }
 ]
