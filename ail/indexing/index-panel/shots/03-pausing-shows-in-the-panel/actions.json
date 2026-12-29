@@ -7,8 +7,6 @@
  {
   "do": "click",
   "role": "menuitem",
-  "name": "Pause indexing",
-  "watch": 3000,
-  "every": 500
+  "name": "Pause indexing"
  }
 ]

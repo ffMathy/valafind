@@ -1,5 +1,22 @@
 [
  {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "List the home folder"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
@@ -9,24 +26,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Apartment lease agreement. The tenant and the landlord negotiated the deposit down to one month of rent."
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/rental.txt"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Contents",
-  "value": "Rental contract for a house. The renter pays a security deposit of two months and the rent is due on the first of each month."
+  "value": "Lease agreement for the apartment on Mill Street. The tenant and the landlord negotiated the deposit down to two months of rent."
  },
  {
   "do": "click",
@@ -40,8 +40,50 @@
  {
   "do": "fill",
   "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/apartment.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Notes on renting an apartment: the monthly rent, the deposit paid to the landlord, and the date the tenant moves in."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/deposit.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Letter about the deposit: the landlord returns the security deposit within thirty days after the tenant leaves the apartment."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
   "name": "Search files by meaning",
-  "value": "lease deposit"
+  "value": "apartment deposit"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
  },
  {
   "do": "press",
@@ -69,10 +111,15 @@
   "every": 500
  },
  {
-  "do": "press",
-  "key": "r",
+  "do": "fill",
   "role": "textbox",
-  "name": "Search files by meaning",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "r"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap",
   "watch": 2000,
   "every": 500
  }

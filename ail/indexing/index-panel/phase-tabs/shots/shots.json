@@ -7,12 +7,13 @@
       "file": "01-the-phase-under-way-is-the-open-tab/final.png",
       "doc": "01-the-phase-under-way-is-the-open-tab/README.md",
       "ok": true,
-      "why": "With the launcher open, nothing typed and the 300 notes being indexed, the tabs read \"Phase 1 · Frequently used\" with a green check and \"0 of 0 · done\", and \"Phase 2 · Home folder\" (the open tab) with a \"Now\" badge, 81% and \"9 of 11 · indexing\". The line above the stages reads \"Everything else, in the same order.\" The watched screens showed the same with the count advancing from 6 of 8 to 8 of 9.",
+      "why": "With the launcher open and nothing typed while the notes are indexed, the tabs read \"Phase 1 · Frequently used\" with a green check and \"0 of 0 · done\", and \"Phase 2 · Home folder\" (the open tab) with \"Now\", \"93%\" and \"15 of 16 · indexing\". The line above the stages reads \"Everything else, in the same order.\"",
       "data": [
         "chose “Save many text files” in “Tool to run”",
         "typed “Notes” into “Folder in the home folder, such as Notes”",
         "typed “300” into “How many, such as 200”",
-        "300 new text notes saved in ~/Notes with the desktop tool \"Save many text files\""
+        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+        "300 new text notes saved in the Notes folder of the home folder with the desktop tool \"Save many text files\""
       ],
       "steps": [
         {
@@ -32,67 +33,115 @@
           "file": "01-the-phase-under-way-is-the-open-tab/step-04.png"
         },
         {
-          "action": "0.6 s after click “Run tool”",
+          "action": "1 s after click “Run tool”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-05.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Run tool”",
+          "action": "2 s after click “Run tool”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-06.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Run tool”",
+          "action": "3.1 s after click “Run tool”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-07.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Run tool”",
+          "action": "4 s after click “Run tool”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-08.png",
           "watched": true
         },
         {
-          "action": "2.5 s after click “Run tool”",
+          "action": "5.1 s after click “Run tool”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-09.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click “Run tool”",
+          "action": "6.1 s after click “Run tool”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-10.png",
           "watched": true
         },
         {
-          "action": "wait 0.5 s",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-11.png"
+          "action": "7 s after click “Run tool”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-11.png",
+          "watched": true
         },
         {
-          "action": "0.5 s after wait 0.5 s",
+          "action": "8 s after click “Run tool”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-12.png",
           "watched": true
         },
         {
-          "action": "1 s after wait 0.5 s",
+          "action": "9 s after click “Run tool”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-13.png",
           "watched": true
         },
         {
-          "action": "1.5 s after wait 0.5 s",
+          "action": "10.1 s after click “Run tool”",
           "file": "01-the-phase-under-way-is-the-open-tab/step-14.png",
           "watched": true
         },
         {
-          "action": "2 s after wait 0.5 s",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-15.png",
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-15.png"
+        },
+        {
+          "action": "click “Close”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-16.png"
+        },
+        {
+          "action": "click “Tap”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-17.png"
+        },
+        {
+          "action": "0.5 s after click “Tap”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-18.png",
           "watched": true
         },
         {
-          "action": "2.5 s after wait 0.5 s",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-16.png",
+          "action": "1 s after click “Tap”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-19.png",
           "watched": true
         },
         {
-          "action": "3 s after wait 0.5 s",
-          "file": "01-the-phase-under-way-is-the-open-tab/step-17.png",
+          "action": "1.6 s after click “Tap”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after click “Tap”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-21.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after click “Tap”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-22.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Tap”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-23.png",
+          "watched": true
+        },
+        {
+          "action": "3.5 s after click “Tap”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-24.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after click “Tap”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "4.5 s after click “Tap”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "5.1 s after click “Tap”",
+          "file": "01-the-phase-under-way-is-the-open-tab/step-27.png",
           "watched": true
         }
       ]

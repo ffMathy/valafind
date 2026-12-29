@@ -7,10 +7,10 @@
       "file": "01-the-hint/final.png",
       "doc": "01-the-hint/README.md",
       "ok": true,
-      "why": "With the model ready (an earlier search answered) and the question blank, the list shows \"Search your files by meaning\", \"Describe what you are looking for in your own words — “the lease where we negotiated the deposit”. Everything runs on this computer.\" and \"Summon Valafind from anywhere with Ctrl+Alt+Space.\"",
+      "why": "With the model ready (it had answered a search with \"0 results · 300 ms\") and the question box blank, the list shows \"Search your files by meaning\", \"Describe what you are looking for in your own words — “the lease where we negotiated the deposit”. Everything runs on this computer.\" and \"Summon Valafind from anywhere with Ctrl+Alt+Space.\"",
       "data": [
         "typed “lease deposit” into “Search files by meaning”",
-        "a search for \"lease deposit\" to check that the model was ready, then deleted so the question was blank"
+        "a search for \"lease deposit\", answered with 0 results, to show the model was ready, then cleared"
       ],
       "steps": [
         {
@@ -18,12 +18,58 @@
           "file": "01-the-hint/step-01.png"
         },
         {
-          "action": "press Control+a on “Search files by meaning”",
-          "file": "01-the-hint/step-02.png"
+          "action": "1 s after type “lease deposit” into “Search files by meaning”",
+          "file": "01-the-hint/step-02.png",
+          "watched": true
         },
         {
-          "action": "press Delete on “Search files by meaning”",
-          "file": "01-the-hint/step-03.png"
+          "action": "2 s after type “lease deposit” into “Search files by meaning”",
+          "file": "01-the-hint/step-03.png",
+          "watched": true
+        },
+        {
+          "action": "type “” into “Search files by meaning”",
+          "file": "01-the-hint/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after type “” into “Search files by meaning”",
+          "file": "01-the-hint/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after type “” into “Search files by meaning”",
+          "file": "01-the-hint/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "press Control+a on “Search files by meaning”",
+          "file": "01-the-hint/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "press Backspace on “Search files by meaning”",
+          "file": "01-the-hint/step-08.png"
+        },
+        {
+          "action": "0.5 s after press Backspace on “Search files by meaning”",
+          "file": "01-the-hint/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after press Backspace on “Search files by meaning”",
+          "file": "01-the-hint/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after press Backspace on “Search files by meaning”",
+          "file": "01-the-hint/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "2.1 s after press Backspace on “Search files by meaning”",
+          "file": "01-the-hint/step-12.png",
+          "watched": true
         }
       ]
     },
@@ -33,66 +79,76 @@
       "file": "02-nothing-matched/final.png",
       "doc": "02-nothing-matched/README.md",
       "ok": true,
-      "why": "With the Slides filter chosen and only a text file indexed, searching \"lease deposit\" shows \"No matching files\" and \"Try describing it differently, pick another filter, or wait for indexing to cover more of your files.\" The heading row still reads \"0 results · 250 ms\" beside \"Best matches by meaning\".",
+      "why": "With the Slides filter on and no slides indexed, searching \"lease deposit\" shows \"No matching files\" and \"Try describing it differently, pick another filter, or wait for indexing to cover more of your files.\" The heading row still reads \"Best matches by meaning\" with \"0 results · 581 ms\".",
       "data": [
+        "chose “List the home folder” in “Tool to run”",
+        "chose “Save a text file” in “Tool to run”",
         "typed “Documents/lease.txt” into “Path in the home folder, such as Docume…”",
-        "typed “The lease where we negotiated the depos…” into “Contents”",
+        "typed “This is the lease where we negotiated t…” into “Contents”",
         "typed “lease deposit” into “Search files by meaning”",
-        "a text file ~/Documents/lease.txt reading \"The lease where we negotiated the deposit with the landlord.\", and no slides, so nothing passes the Slides filter"
+        "a text file ~/Documents/lease.txt reading \"This is the lease where we negotiated the deposit with the landlord.\", which the Slides filter leaves out"
       ],
       "steps": [
         {
-          "action": "type “Documents/lease.txt” into “Path in the home folder, such as Docume…”",
+          "action": "choose “List the home folder” in “Tool to run”",
           "file": "02-nothing-matched/step-01.png"
         },
         {
-          "action": "type “The lease where we negotiated the depos…” into “Contents”",
+          "action": "click “Run tool”",
           "file": "02-nothing-matched/step-02.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "choose “Save a text file” in “Tool to run”",
           "file": "02-nothing-matched/step-03.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "type “Documents/lease.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-nothing-matched/step-04.png"
         },
         {
-          "action": "click “Slides”",
+          "action": "type “This is the lease where we negotiated t…” into “Contents”",
           "file": "02-nothing-matched/step-05.png"
         },
         {
-          "action": "type “lease deposit” into “Search files by meaning”",
+          "action": "click “Run tool”",
           "file": "02-nothing-matched/step-06.png"
         },
         {
+          "action": "click “Slides”",
+          "file": "02-nothing-matched/step-07.png"
+        },
+        {
+          "action": "type “lease deposit” into “Search files by meaning”",
+          "file": "02-nothing-matched/step-08.png"
+        },
+        {
           "action": "0.5 s after type “lease deposit” into “Search files by meaning”",
-          "file": "02-nothing-matched/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "1 s after type “lease deposit” into “Search files by meaning”",
-          "file": "02-nothing-matched/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "1.5 s after type “lease deposit” into “Search files by meaning”",
           "file": "02-nothing-matched/step-09.png",
           "watched": true
         },
         {
-          "action": "2 s after type “lease deposit” into “Search files by meaning”",
+          "action": "1 s after type “lease deposit” into “Search files by meaning”",
           "file": "02-nothing-matched/step-10.png",
           "watched": true
         },
         {
-          "action": "2.5 s after type “lease deposit” into “Search files by meaning”",
+          "action": "1.5 s after type “lease deposit” into “Search files by meaning”",
           "file": "02-nothing-matched/step-11.png",
           "watched": true
         },
         {
-          "action": "3 s after type “lease deposit” into “Search files by meaning”",
+          "action": "2.1 s after type “lease deposit” into “Search files by meaning”",
           "file": "02-nothing-matched/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2.6 s after type “lease deposit” into “Search files by meaning”",
+          "file": "02-nothing-matched/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after type “lease deposit” into “Search files by meaning”",
+          "file": "02-nothing-matched/step-14.png",
           "watched": true
         }
       ]
@@ -103,132 +159,141 @@
       "file": "03-a-search-on-the-way-from-the-hint/final.png",
       "doc": "03-a-search-on-the-way-from-the-hint/README.md",
       "ok": true,
-      "why": "With 5 notes indexed and the hint shown (\"Search your files by meaning\"), typing \"notes about the garden\" changed the hint's title to \"Searching…\" (watched screens 13 to 15) while no results were shown yet; it stayed until the results came, and the list now shows 5 results (\"5 results · 383 ms\").",
+      "why": "With 3 files indexed (\"Up to date\") and the hint \"Search your files by meaning\" shown, typing a question changed the hint's title to \"Searching…\" (watched screens 14 and 15) while the first search had not answered; it was then replaced by the results (\"3 results · 486 ms\", lease.txt first).",
       "data": [
-        "chose “Save many text files” in “Tool to run”",
-        "typed “Notes” into “Folder in the home folder, such as Notes”",
-        "typed “5” into “How many, such as 200”",
-        "typed “notes about the garden” into “Search files by meaning”",
-        "5 text notes, note-1.txt to note-5.txt, saved in ~/Notes and indexed (\"Up to date\")"
+        "typed “Documents/lease.txt” into “Path in the home folder, such as Docume…”",
+        "typed “This lease agreement covers the apartme…” into “Contents”",
+        "typed “Documents/recipe.txt” into “Path in the home folder, such as Docume…”",
+        "typed “A recipe for tomato soup: roast the tom…” into “Contents”",
+        "typed “Documents/tractor.txt” into “Path in the home folder, such as Docume…”",
+        "typed “The tractor manual explains how to chan…” into “Contents”",
+        "typed “how much deposit do I pay for the apart…” into “Search files by meaning”",
+        "~/Documents/lease.txt: a text about an apartment lease and its negotiated deposit",
+        "~/Documents/recipe.txt: a tomato soup recipe",
+        "~/Documents/tractor.txt: a text about tractor maintenance"
       ],
       "steps": [
         {
-          "action": "choose “Save many text files” in “Tool to run”",
+          "action": "type “Documents/lease.txt” into “Path in the home folder, such as Docume…”",
           "file": "03-a-search-on-the-way-from-the-hint/step-01.png"
         },
         {
-          "action": "type “Notes” into “Folder in the home folder, such as Notes”",
+          "action": "type “This lease agreement covers the apartme…” into “Contents”",
           "file": "03-a-search-on-the-way-from-the-hint/step-02.png"
         },
         {
-          "action": "type “5” into “How many, such as 200”",
+          "action": "click “Run tool”",
           "file": "03-a-search-on-the-way-from-the-hint/step-03.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Documents/recipe.txt” into “Path in the home folder, such as Docume…”",
           "file": "03-a-search-on-the-way-from-the-hint/step-04.png"
         },
         {
-          "action": "1 s after click “Run tool”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-05.png",
-          "watched": true
+          "action": "type “A recipe for tomato soup: roast the tom…” into “Contents”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-05.png"
         },
         {
-          "action": "2 s after click “Run tool”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-06.png",
-          "watched": true
+          "action": "click “Run tool”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-06.png"
         },
         {
-          "action": "3.1 s after click “Run tool”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-07.png",
-          "watched": true
+          "action": "wait 1.5 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-07.png"
         },
         {
-          "action": "4.1 s after click “Run tool”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-08.png",
-          "watched": true
+          "action": "type “Documents/tractor.txt” into “Path in the home folder, such as Docume…”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-08.png"
         },
         {
-          "action": "wait 8 s",
+          "action": "type “The tractor manual explains how to chan…” into “Contents”",
           "file": "03-a-search-on-the-way-from-the-hint/step-09.png"
         },
         {
-          "action": "type “notes about the garden” into “Search files by meaning”",
+          "action": "click “Run tool”",
           "file": "03-a-search-on-the-way-from-the-hint/step-10.png"
         },
         {
-          "action": "0.2 s after type “notes about the garden” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-11.png",
-          "watched": true
+          "action": "wait 3 s",
+          "file": "03-a-search-on-the-way-from-the-hint/step-11.png"
         },
         {
-          "action": "0.5 s after type “notes about the garden” into “Search files by meaning”",
-          "file": "03-a-search-on-the-way-from-the-hint/step-12.png",
-          "watched": true
+          "action": "type “how much deposit do I pay for the apart…” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-12.png"
         },
         {
-          "action": "0.7 s after type “notes about the garden” into “Search files by meaning”",
+          "action": "0.2 s after type “how much deposit do I pay for the apart…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-13.png",
           "watched": true
         },
         {
-          "action": "0.9 s after type “notes about the garden” into “Search files by meaning”",
+          "action": "0.4 s after type “how much deposit do I pay for the apart…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-14.png",
           "watched": true
         },
         {
-          "action": "1 s after type “notes about the garden” into “Search files by meaning”",
+          "action": "0.6 s after type “how much deposit do I pay for the apart…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-15.png",
           "watched": true
         },
         {
-          "action": "1.2 s after type “notes about the garden” into “Search files by meaning”",
+          "action": "0.8 s after type “how much deposit do I pay for the apart…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-16.png",
           "watched": true
         },
         {
-          "action": "1.4 s after type “notes about the garden” into “Search files by meaning”",
+          "action": "1.1 s after type “how much deposit do I pay for the apart…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-17.png",
           "watched": true
         },
         {
-          "action": "1.7 s after type “notes about the garden” into “Search files by meaning”",
+          "action": "1.2 s after type “how much deposit do I pay for the apart…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-18.png",
           "watched": true
         },
         {
-          "action": "1.8 s after type “notes about the garden” into “Search files by meaning”",
+          "action": "1.5 s after type “how much deposit do I pay for the apart…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-19.png",
           "watched": true
         },
         {
-          "action": "2.1 s after type “notes about the garden” into “Search files by meaning”",
+          "action": "1.7 s after type “how much deposit do I pay for the apart…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-20.png",
           "watched": true
         },
         {
-          "action": "2.3 s after type “notes about the garden” into “Search files by meaning”",
+          "action": "1.9 s after type “how much deposit do I pay for the apart…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-21.png",
           "watched": true
         },
         {
-          "action": "2.4 s after type “notes about the garden” into “Search files by meaning”",
+          "action": "2.1 s after type “how much deposit do I pay for the apart…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-22.png",
           "watched": true
         },
         {
-          "action": "2.6 s after type “notes about the garden” into “Search files by meaning”",
+          "action": "2.3 s after type “how much deposit do I pay for the apart…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-23.png",
           "watched": true
         },
         {
-          "action": "2.9 s after type “notes about the garden” into “Search files by meaning”",
+          "action": "2.5 s after type “how much deposit do I pay for the apart…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-24.png",
           "watched": true
         },
         {
-          "action": "3 s after type “notes about the garden” into “Search files by meaning”",
+          "action": "2.6 s after type “how much deposit do I pay for the apart…” into “Search files by meaning”",
           "file": "03-a-search-on-the-way-from-the-hint/step-25.png",
+          "watched": true
+        },
+        {
+          "action": "2.8 s after type “how much deposit do I pay for the apart…” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-26.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after type “how much deposit do I pay for the apart…” into “Search files by meaning”",
+          "file": "03-a-search-on-the-way-from-the-hint/step-27.png",
           "watched": true
         }
       ]

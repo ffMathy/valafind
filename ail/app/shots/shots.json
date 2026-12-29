@@ -7,7 +7,7 @@
       "file": "01-the-first-start-shows-the-launcher-then/final.png",
       "doc": "01-the-first-start-shows-the-launcher-then/README.md",
       "ok": true,
-      "why": "On its first start Valafind showed the launcher with the search box named \"Search files by meaning\", showing \"Describe what you are looking for\", and the panel held its Tray icon. After the first Ctrl+Alt+Space the launcher was gone and the Tray icon stayed. After the second Ctrl+Alt+Space the launcher is shown again, with the same search box and the Tray icon still in the panel.",
+      "why": "On a first start with an empty data folder the launcher was shown with the search box named \"Search files by meaning\", showing \"Describe what you are looking for\", and Valafind's icon was in the tray. After the first Ctrl+Alt+Space the launcher was gone and the tray icon stayed. After the second Ctrl+Alt+Space the launcher is shown again, with the tray icon still there.",
       "data": [
         "chose “Restart Valafind (also without the mode…” in “Tool to run”",
         "typed “as on its first start” into “How it starts: as normal, without the m…”",
@@ -28,36 +28,38 @@
           "file": "01-the-first-start-shows-the-launcher-then/step-03.png"
         },
         {
-          "action": "wait 5 s",
-          "file": "01-the-first-start-shows-the-launcher-then/step-04.png"
+          "action": "1 s after click “Run tool”",
+          "file": "01-the-first-start-shows-the-launcher-then/step-04.png",
+          "watched": true
         },
         {
-          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
-          "file": "01-the-first-start-shows-the-launcher-then/step-05.png"
+          "action": "2 s after click “Run tool”",
+          "file": "01-the-first-start-shows-the-launcher-then/step-05.png",
+          "watched": true
         },
         {
-          "action": "click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then/step-06.png"
+          "action": "3 s after click “Run tool”",
+          "file": "01-the-first-start-shows-the-launcher-then/step-06.png",
+          "watched": true
         },
         {
-          "action": "0.5 s after click “Tap”",
+          "action": "4 s after click “Run tool”",
           "file": "01-the-first-start-shows-the-launcher-then/step-07.png",
           "watched": true
         },
         {
-          "action": "1 s after click “Tap”",
+          "action": "5.1 s after click “Run tool”",
           "file": "01-the-first-start-shows-the-launcher-then/step-08.png",
           "watched": true
         },
         {
-          "action": "1.5 s after click “Tap”",
+          "action": "6 s after click “Run tool”",
           "file": "01-the-first-start-shows-the-launcher-then/step-09.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then/step-10.png",
-          "watched": true
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+          "file": "01-the-first-start-shows-the-launcher-then/step-10.png"
         },
         {
           "action": "click “Tap”",
@@ -84,13 +86,27 @@
           "watched": true
         },
         {
-          "action": "2.5 s after click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then/step-16.png",
+          "action": "click “Tap”",
+          "file": "01-the-first-start-shows-the-launcher-then/step-16.png"
+        },
+        {
+          "action": "0.5 s after click “Tap”",
+          "file": "01-the-first-start-shows-the-launcher-then/step-17.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Tap”",
-          "file": "01-the-first-start-shows-the-launcher-then/step-17.png",
+          "action": "1 s after click “Tap”",
+          "file": "01-the-first-start-shows-the-launcher-then/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tap”",
+          "file": "01-the-first-start-shows-the-launcher-then/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Tap”",
+          "file": "01-the-first-start-shows-the-launcher-then/step-20.png",
           "watched": true
         }
       ]

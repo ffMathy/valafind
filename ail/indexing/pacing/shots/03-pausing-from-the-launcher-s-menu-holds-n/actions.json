@@ -6,8 +6,7 @@
  },
  {
   "do": "click",
-  "role": "menuitem",
-  "name": "Pause indexing"
+  "text": "Pause indexing"
  },
  {
   "do": "fill",
@@ -19,7 +18,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Notes on the old apple orchard: rows of apple trees behind the farmhouse, pruned in winter, blossoming in spring and picked in September when the apples are ripe."
+  "value": "Notes about our orchard of apple trees: the apple orchard behind the farmhouse has forty old apple trees, which we prune in winter and harvest in September."
  },
  {
   "do": "click",
@@ -45,12 +44,6 @@
   "ms": 15000
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Search files by meaning",
-  "value": "orchard of apple trees"
- },
- {
   "do": "click",
   "role": "button",
   "name": "Resume"
@@ -62,6 +55,10 @@
   "value": ""
  },
  {
+  "do": "wait",
+  "ms": 2000
+ },
+ {
   "do": "press",
   "key": "Control+a",
   "role": "textbox",
@@ -69,9 +66,13 @@
  },
  {
   "do": "press",
-  "key": "Backspace",
+  "key": "Delete",
   "role": "textbox",
   "name": "Search files by meaning"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
  },
  {
   "do": "fill",

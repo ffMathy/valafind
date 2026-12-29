@@ -15,22 +15,18 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder",
-  "value": "Documents/Recipe <code>.odt"
+  "value": "Documents/recipe.odt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Paragraphs, separated by |",
-  "value": "Sourdough bread with a long cold fermentation."
+  "value": "Recipe <code>|Sourdough bread with a long cold fermentation."
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool"
- },
- {
-  "do": "wait",
-  "ms": 5000
  },
  {
   "do": "fill",

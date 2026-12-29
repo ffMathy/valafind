@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Logs/run.log",
-  "value": "Logs/greenhouse-k7m2.log"
+  "value": "Logs/night-K7Q4.log"
  },
  {
   "do": "fill",
@@ -21,7 +21,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Text (for random bytes: how many, such as 4096)",
-  "value": "Night q4x9: the greenhouse heater switched on because frost was coming."
+  "value": "Night M3X9: the greenhouse heater switched on because frost was coming."
  },
  {
   "do": "click",
@@ -33,9 +33,5 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "frost in the greenhouse"
- },
- {
-  "do": "wait",
-  "ms": 5000
  }
 ]

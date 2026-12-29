@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "# Quarterly budget meeting\n\nWe agreed to cut the travel budget by twenty percent next quarter.\n\nMarketing keeps its spend, but the conference booth is cancelled.\n"
+  "value": "# Quarterly budget meeting\n\nWe agreed to cut the travel budget by twenty percent next quarter.\n\nMarketing keeps its spend, but the conference booth is cancelled."
  },
  {
   "do": "click",
@@ -17,13 +17,15 @@
   "name": "Run tool"
  },
  {
+  "do": "wait",
+  "ms": 3000
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "the travel budget was cut"
- },
- {
-  "do": "wait",
-  "ms": 8000
+  "value": "the travel budget was cut",
+  "watch": 4000,
+  "every": 1000
  }
 ]

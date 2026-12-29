@@ -1,6 +1,6 @@
 # Audio · MP3 and FLAC recordings are read too
 
-✅ **Holds.** After searching "a weather forecast", the list shows rec-0418.flac (0.76) and rec-0417.mp3 (0.76), the two forecast recordings, above rec-0419.wav (0.58), the steady tone.
+✅ **Holds.** With the footer reading "Up to date", searching "a weather forecast" lists rec-0528.flac (0.76) and rec-0417.mp3 (0.76), both the forecast, above rec-0639.wav (0.58), the steady tone.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,15 +18,16 @@ Then both forecasts are listed above the tone
 - chose “Make a recording” in “Tool to run”
 - typed “Music/rec-0417.mp3” into “Path in the home folder, such as Music/…”
 - typed “the forecast” into “What it holds: a steady tone, the forec…”
-- typed “Music/rec-0418.flac” into “Path in the home folder, such as Music/…”
-- typed “Music/rec-0419.wav” into “Path in the home folder, such as Music/…”
+- typed “Music/rec-0528.flac” into “Path in the home folder, such as Music/…”
+- typed “Music/rec-0639.wav” into “Path in the home folder, such as Music/…”
 - typed “a steady tone” into “What it holds: a steady tone, the forec…”
 - typed “a weather forecast” into “Search files by meaning”
-- ~/Music/rec-0417.mp3: the spoken weather forecast saved as MP3
-- ~/Music/rec-0418.flac: the same forecast saved as FLAC
-- ~/Music/rec-0419.wav: 5 seconds of a steady 440 Hz tone
+- typed “a steady tone” into “Search files by meaning”
+- ~/Music/rec-0417.mp3: a recording of the forecast, saved as MP3
+- ~/Music/rec-0528.flac: the same forecast, saved as FLAC
+- ~/Music/rec-0639.wav: 5 seconds of a steady 440 Hz tone, saved as WAV
 
-**Steps** (15)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -45,14 +46,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 5. after: click “Run tool”<br>
    <img src="step-05.png" width="512" alt="step 5: after: click “Run tool”">
 
-6. after: type “Music/rec-0418.flac” into “Path in the home folder, such as Music/…”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “Music/rec-0418.flac” into “Path in the home folder, such as Music/…”">
+6. after: type “Music/rec-0528.flac” into “Path in the home folder, such as Music/…”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “Music/rec-0528.flac” into “Path in the home folder, such as Music/…”">
 
 7. after: click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: after: click “Run tool”">
 
-8. after: type “Music/rec-0419.wav” into “Path in the home folder, such as Music/…”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “Music/rec-0419.wav” into “Path in the home folder, such as Music/…”">
+8. after: type “Music/rec-0639.wav” into “Path in the home folder, such as Music/…”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: type “Music/rec-0639.wav” into “Path in the home folder, such as Music/…”">
 
 9. after: type “a steady tone” into “What it holds: a steady tone, the forec…”<br>
    <img src="step-09.png" width="512" alt="step 9: after: type “a steady tone” into “What it holds: a steady tone, the forec…”">
@@ -60,20 +61,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 10. after: click “Run tool”<br>
    <img src="step-10.png" width="512" alt="step 10: after: click “Run tool”">
 
-11. after: wait 8 s<br>
-   <img src="step-11.png" width="512" alt="step 11: after: wait 8 s">
+11. after: type “a weather forecast” into “Search files by meaning”<br>
+   <img src="step-11.png" width="512" alt="step 11: after: type “a weather forecast” into “Search files by meaning”">
 
-12. 👁 watched, 1 s after type “a weather forecast” into “Search files by meaning”<br>
-   <img src="step-12.png" width="512" alt="step 12: 👁 watched, 1 s after type “a weather forecast” into “Search files by meaning”">
+12. after: wait 10 s<br>
+   <img src="step-12.png" width="512" alt="step 12: after: wait 10 s">
 
-13. 👁 watched, 2.1 s after type “a weather forecast” into “Search files by meaning”<br>
-   <img src="step-13.png" width="512" alt="step 13: 👁 watched, 2.1 s after type “a weather forecast” into “Search files by meaning”">
+13. after: type “a steady tone” into “Search files by meaning”<br>
+   <img src="step-13.png" width="512" alt="step 13: after: type “a steady tone” into “Search files by meaning”">
 
-14. 👁 watched, 3.1 s after type “a weather forecast” into “Search files by meaning”<br>
-   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 3.1 s after type “a weather forecast” into “Search files by meaning”">
+14. 👁 watched, 1 s after type “a weather forecast” into “Search files by meaning”<br>
+   <img src="step-14.png" width="512" alt="step 14: 👁 watched, 1 s after type “a weather forecast” into “Search files by meaning”">
 
-15. 👁 watched, 4 s after type “a weather forecast” into “Search files by meaning”<br>
-   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 4 s after type “a weather forecast” into “Search files by meaning”">
+15. 👁 watched, 2 s after type “a weather forecast” into “Search files by meaning”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 2 s after type “a weather forecast” into “Search files by meaning”">
+
+16. 👁 watched, 3 s after type “a weather forecast” into “Search files by meaning”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 3 s after type “a weather forecast” into “Search files by meaning”">
 
 **The screen it ended on**, after: type “a weather forecast” into “Search files by meaning”
 

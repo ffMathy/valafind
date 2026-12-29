@@ -3,13 +3,17 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "lease deposit"
+  "value": "lease deposit",
+  "watch": 3000,
+  "every": 1000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": ""
+  "value": "",
+  "watch": 3000,
+  "every": 1000
  },
  {
   "do": "press",
@@ -19,8 +23,10 @@
  },
  {
   "do": "press",
-  "key": "Delete",
+  "key": "Backspace",
   "role": "textbox",
-  "name": "Search files by meaning"
+  "name": "Search files by meaning",
+  "watch": 2000,
+  "every": 500
  }
 ]

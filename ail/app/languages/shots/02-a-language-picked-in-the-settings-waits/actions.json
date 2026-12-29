@@ -10,10 +10,6 @@
   "name": "Preferences"
  },
  {
-  "do": "wait",
-  "ms": 1500
- },
- {
   "do": "click",
   "role": "button",
   "name": "Page down"
@@ -52,6 +48,21 @@
   "role": "button",
   "name": "Run tool",
   "watch": 3000,
-  "every": 500
+  "every": 1000
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Main menu"
+ },
+ {
+  "do": "click",
+  "role": "menuitem",
+  "name": "Preferences"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Page down"
  }
 ]

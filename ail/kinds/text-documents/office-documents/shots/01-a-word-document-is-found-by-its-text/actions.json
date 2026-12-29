@@ -15,13 +15,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder",
-  "value": "Documents/Beekeeping log QX7314.docx"
+  "value": "Documents/beekeeping.docx"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Paragraphs, separated by |",
-  "value": "Beekeeping log QX7314|The beekeeper harvested honey from twelve hives this autumn."
+  "value": "Beekeeping log <code>|The beekeeper harvested honey from twelve hives this autumn."
  },
  {
   "do": "click",
@@ -33,9 +33,5 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "collecting honey from bees"
- },
- {
-  "do": "wait",
-  "ms": 3000
  }
 ]

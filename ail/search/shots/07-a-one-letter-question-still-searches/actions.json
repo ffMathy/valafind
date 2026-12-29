@@ -9,24 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "A garden needs water and a sunny spot. Plant the tomatoes in May."
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/budget.txt"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Contents",
-  "value": "We agreed to cut the travel budget by twenty percent next quarter. Marketing keeps a small reserve."
+  "value": "The garden needs a new fence before spring. Plant tomatoes along a sunny wall and water them every morning."
  },
  {
   "do": "click",
@@ -43,7 +26,24 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Bake a loaf of bread with flour, yeast and a pinch of salt. Let the dough rest for an hour before it goes in the oven."
+  "value": "Pancake recipe: whisk two eggs with a cup of flour and a glass of milk. Fry in butter until golden."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/trip.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Trip plan: take the morning train to the coast, walk along the beach and visit the old lighthouse."
  },
  {
   "do": "click",
@@ -52,7 +52,7 @@
  },
  {
   "do": "wait",
-  "ms": 3000
+  "ms": 2000
  },
  {
   "do": "fill",
@@ -61,5 +61,9 @@
   "value": "a",
   "watch": 3000,
   "every": 1000
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  }
 ]

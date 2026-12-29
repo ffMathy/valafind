@@ -15,13 +15,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder",
-  "value": "Documents/workshop.pdf"
+  "value": "Documents/Workshop <code>.pdf"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Paragraphs, separated by |",
-  "value": "Workshop QX47|How to change a flat bicycle tyre."
+  "value": "How to change a flat bicycle tyre."
  },
  {
   "do": "click",
@@ -32,10 +32,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "fixing a punctured bike wheel"
- },
- {
-  "do": "wait",
-  "ms": 3000
+  "value": "fixing a punctured bike wheel",
+  "watch": 3000,
+  "every": 1000
  }
 ]

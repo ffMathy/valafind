@@ -5,20 +5,13 @@
   "name": "Index status and preferences"
  },
  {
-  "do": "click",
-  "role": "textbox",
-  "name": "Global shortcut"
- },
- {
-  "do": "press",
-  "key": "Control+Alt+k",
-  "role": "textbox",
-  "name": "Global shortcut"
+  "do": "wait",
+  "ms": 1000
  },
  {
   "do": "click",
-  "role": "button",
-  "name": "Save"
+  "role": "textbox",
+  "name": "Global shortcut"
  },
  {
   "do": "fill",
@@ -34,7 +27,11 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Close"
+  "name": "Save"
+ },
+ {
+  "do": "wait",
+  "ms": 1000
  },
  {
   "do": "fill",
@@ -46,7 +43,20 @@
   "do": "click",
   "role": "button",
   "name": "Tap",
-  "watch": 4000,
-  "every": 1000
+  "watch": 2000,
+  "every": 500
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+alt+k"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap",
+  "watch": 2000,
+  "every": 500
  }
 ]

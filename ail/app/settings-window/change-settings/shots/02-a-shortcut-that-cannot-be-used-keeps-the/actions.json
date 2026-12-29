@@ -6,7 +6,7 @@
  },
  {
   "do": "wait",
-  "ms": 1000
+  "ms": 1500
  },
  {
   "do": "click",
@@ -14,15 +14,10 @@
   "name": "Global shortcut"
  },
  {
-  "do": "fill",
+  "do": "press",
+  "key": "Control+Escape",
   "role": "textbox",
-  "name": "Keys to hold, such as ctrl+v",
-  "value": "ctrl+Escape"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tap"
+  "name": "Global shortcut"
  },
  {
   "do": "click",
@@ -39,7 +34,7 @@
   "do": "click",
   "role": "button",
   "name": "Tap",
-  "watch": 3000,
+  "watch": 2000,
   "every": 500
  }
 ]

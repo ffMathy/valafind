@@ -9,12 +9,16 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Pears are sweet fruit. Notes about growing pears in the orchard."
+  "value": "Pears are sweet fruit. These notes are about growing pears in the orchard and picking ripe pears in autumn."
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
  },
  {
   "do": "fill",
@@ -26,7 +30,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "# Script about pears: counts the pears picked in the orchard\ndef count_pears(baskets):\n    pears = sum(baskets)\n    return pears\n\nprint('pears picked:', count_pears([12, 8, 20]))"
+  "value": "def count_ripe_pears(pears):\n    \"\"\"Count the ripe pears picked in the orchard.\"\"\"\n    return sum(1 for pear in pears if pear.ripe)\n"
  },
  {
   "do": "click",
@@ -41,16 +45,12 @@
  },
  {
   "do": "wait",
-  "ms": 4000
+  "ms": 2000
  },
  {
   "do": "click",
   "role": "button",
   "name": "Code"
- },
- {
-  "do": "wait",
-  "ms": 2000
  },
  {
   "do": "click",
@@ -72,10 +72,6 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "pears orchard"
- },
- {
-  "do": "wait",
-  "ms": 2000
+  "value": "ripe pears"
  }
 ]

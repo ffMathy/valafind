@@ -1,6 +1,6 @@
 # ActOnResult · Enter with no results does nothing
 
-✅ **Holds.** With "No matching files" and "0 results" shown for "zxqvwk plmrtg", Enter was pressed once. Over the 6 s watched and on the screen now, the Valafind window is still open with the same query and the same "No matching files" message, and the desktop lists no other window than Valafind and the xfce4 panel, so nothing was opened.
+✅ **Holds.** With "No matching files" and "0 results" shown, Enter was pressed once. Over the 6 s watched and on the screen now, the Valafind launcher is still open with the same question "zxqvkw plmoknijb" and "No matching files", and no other window opened (only Valafind and the desktop's xfce4-panel are listed).
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,8 +15,8 @@ Then nothing is opened and the launcher stays open
 
 **Test data**
 
-- typed “zxqvwk plmrtg” into “Search files by meaning”
-- a search for the nonsense words "zxqvwk plmrtg", which matches no file
+- typed “zxqvkw plmoknijb” into “Search files by meaning”
+- a search for the nonsense question "zxqvkw plmoknijb", which matches no files
 
 **Steps** (8)
 
@@ -25,8 +25,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 1. at the start<br>
    <img src="step-01.png" width="512" alt="step 1: at the start">
 
-2. after: type “zxqvwk plmrtg” into “Search files by meaning”<br>
-   <img src="step-02.png" width="512" alt="step 2: after: type “zxqvwk plmrtg” into “Search files by meaning”">
+2. after: type “zxqvkw plmoknijb” into “Search files by meaning”<br>
+   <img src="step-02.png" width="512" alt="step 2: after: type “zxqvkw plmoknijb” into “Search files by meaning”">
 
 3. 👁 watched, 1 s after press Enter on “Search files by meaning”<br>
    <img src="step-03.png" width="512" alt="step 3: 👁 watched, 1 s after press Enter on “Search files by meaning”">

@@ -31,21 +31,29 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Run tool"
+  "name": "Run tool",
+  "watch": 3000,
+  "every": 500
  },
  {
-  "do": "click",
-  "role": "button",
-  "name": "Index status and preferences",
-  "watch": 6000,
-  "every": 1000
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Cancel",
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "List the home folder",
   "watch": 2000,
-  "every": 1000
+  "every": 500
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool",
+  "watch": 3000,
+  "every": 500
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Close"
  },
  {
   "do": "fill",
@@ -58,19 +66,6 @@
   "role": "button",
   "name": "Tap",
   "watch": 4000,
-  "every": 500
- },
- {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
-  "value": "List the home folder"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool",
-  "watch": 2000,
   "every": 500
  }
 ]

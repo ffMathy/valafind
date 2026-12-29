@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The red tractor was repaired in the workshop and is ready for ploughing the field."
+  "value": "The red tractor needs a new gearbox before the harvest."
  },
  {
   "do": "click",
@@ -31,7 +31,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/tractor_2020.txt"
+  "value": "Documents/tractor_old.txt"
  },
  {
   "do": "click",
@@ -86,7 +86,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder",
-  "value": "Documents/tractor_2020.txt"
+  "value": "Documents/tractor_old.txt"
  },
  {
   "do": "fill",
@@ -103,10 +103,10 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "tractor repaired in the workshop"
+  "value": "tractor gearbox"
  },
  {
   "do": "wait",
-  "ms": 2000
+  "ms": 3000
  }
 ]

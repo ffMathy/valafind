@@ -1,6 +1,6 @@
 # IndexPanel · the panel gives way to "Up to date"
 
-✅ **Holds.** After the 5 new notes were saved, the Index panel showed while they were indexed (seen at 4 of 5). Once the last was done the panel is gone (no "Index" title, phase tabs or meters above the filter chips) and the footer reads "Up to date", steady over 10 watched screens.
+✅ **Holds.** After 5 new notes were saved, the Index panel showed while they were indexed (seen at 4 of 5). Once the last was done, the panel is gone: nothing stands between the results and the filter chips, and the footer reads "Up to date", steady over 10 watched screens.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

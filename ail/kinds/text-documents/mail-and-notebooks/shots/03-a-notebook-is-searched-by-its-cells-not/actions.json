@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "{\"cells\":[{\"cell_type\":\"markdown\",\"metadata\":{},\"source\":[\"# Training KITE4821: a neural network that recognises cats\"]},{\"cell_type\":\"code\",\"execution_count\":1,\"metadata\":{},\"outputs\":[{\"name\":\"stdout\",\"output_type\":\"stream\",\"text\":[\"accuracy report PLUM7390\\n\"]}],\"source\":[\"model.fit(images, labels)\"]}],\"metadata\":{\"kernelspec\":{\"display_name\":\"Python 3\",\"language\":\"python\",\"name\":\"python3\"},\"language_info\":{\"name\":\"python\"}},\"nbformat\":4,\"nbformat_minor\":5}"
+  "value": "{\"cells\": [{\"cell_type\": \"markdown\", \"metadata\": {}, \"source\": [\"# Training KITE4827: a neural network that recognises cats\"]}, {\"cell_type\": \"code\", \"execution_count\": 1, \"metadata\": {}, \"source\": [\"model.fit(images, labels)\"], \"outputs\": [{\"output_type\": \"stream\", \"name\": \"stdout\", \"text\": [\"accuracy report ZORB9153\"]}]}], \"metadata\": {\"language_info\": {\"name\": \"python\"}}, \"nbformat\": 4, \"nbformat_minor\": 5}"
  },
  {
   "do": "click",

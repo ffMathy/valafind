@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/qx101.png"
+  "value": "Pictures/qz-4101.png"
  },
  {
   "do": "fill",
@@ -26,7 +26,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/qx102.jpg"
+  "value": "Pictures/qz-4102.jpg"
  },
  {
   "do": "click",
@@ -37,22 +37,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/qx103.gif"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
- },
- {
-  "do": "wait",
-  "ms": 1500
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/qx104.bmp"
+  "value": "Pictures/qz-4103.gif"
  },
  {
   "do": "click",
@@ -61,13 +46,13 @@
  },
  {
   "do": "wait",
-  "ms": 1500
+  "ms": 2000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/qx105.webp"
+  "value": "Pictures/qz-4104.bmp"
  },
  {
   "do": "click",
@@ -75,14 +60,21 @@
   "name": "Run tool"
  },
  {
-  "do": "wait",
-  "ms": 1500
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Pictures/beach.jpg",
+  "value": "Pictures/qz-4105.webp"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/qx106.png"
+  "value": "Pictures/qz-4106.png"
  },
  {
   "do": "fill",
@@ -96,8 +88,10 @@
   "name": "Run tool"
  },
  {
-  "do": "wait",
-  "ms": 5000
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "a red circle"
  },
  {
   "do": "wait",
@@ -107,10 +101,20 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "a red circle"
+  "value": ""
  },
  {
-  "do": "wait",
-  "ms": 2000
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "a blue square"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "a red circle",
+  "watch": 3000,
+  "every": 1000
  }
 ]

@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Pictures/beach.jpg",
-  "value": "Pictures/red-circle.png"
+  "value": "Pictures/shape_0017.jpg"
  },
  {
   "do": "fill",
@@ -26,20 +26,18 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "red circle",
-  "watch": 4000,
-  "every": 1000
+  "value": "a red circle"
  },
  {
   "do": "wait",
-  "ms": 4000
+  "ms": 10000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "a red circle",
-  "watch": 3000,
+  "value": "red circle",
+  "watch": 4000,
   "every": 1000
  }
 ]

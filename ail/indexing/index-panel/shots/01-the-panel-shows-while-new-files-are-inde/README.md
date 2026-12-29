@@ -1,6 +1,6 @@
 # IndexPanel · the panel shows while new files are indexed
 
-✅ **Holds.** With 300 new notes saved and the launcher opened from the tray with nothing typed, the "Index" panel shows the tabs "Phase 1 · Frequently used" (0 of 0 · done) and "Phase 2 · Home folder" (15 of 17 · indexing, Now, 88%), the state "Indexing in the background" with a green dot, and the meters CPU 66% and Disk 0.6 MB/s.
+✅ **Holds.** With the launcher reopened and the search box empty, the "Index" panel shows the tabs "Phase 1 · Frequently used" (0 of 0 · done) and "Phase 2 · Home folder" (14 of 16 · indexing) with 87%, the state "Indexing in the background" with a green dot, and the CPU (77%) and Disk (0.8 MB/s) meters.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -19,7 +19,7 @@ the state "Indexing in the background" with the CPU and Disk meters
 - chose “Save many text files” in “Tool to run”
 - typed “Notes” into “Folder in the home folder, such as Notes”
 - typed “300” into “How many, such as 200”
-- 300 new text notes saved in ~/Notes with the desktop tool "Save many text files", after Valafind showed "Up to date"
+- 300 new notes saved in ~/Notes with the desktop tool "Save many text files", after Valafind showed "Up to date"
 
 **Steps** (22)
 
@@ -46,8 +46,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. 👁 watched, 3 s after click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, 3 s after click “Run tool”">
 
-8. 👁 watched, 4.1 s after click “Run tool”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 4.1 s after click “Run tool”">
+8. 👁 watched, 4 s after click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 4 s after click “Run tool”">
 
 9. 👁 watched, 5 s after click “Run tool”<br>
    <img src="step-09.png" width="512" alt="step 9: 👁 watched, 5 s after click “Run tool”">
@@ -85,8 +85,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 20. 👁 watched, 3.1 s after click “Tray icon”<br>
    <img src="step-20.png" width="512" alt="step 20: 👁 watched, 3.1 s after click “Tray icon”">
 
-21. 👁 watched, 3.5 s after click “Tray icon”<br>
-   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 3.5 s after click “Tray icon”">
+21. 👁 watched, 3.6 s after click “Tray icon”<br>
+   <img src="step-21.png" width="512" alt="step 21: 👁 watched, 3.6 s after click “Tray icon”">
 
 22. 👁 watched, 4 s after click “Tray icon”<br>
    <img src="step-22.png" width="512" alt="step 22: 👁 watched, 4 s after click “Tray icon”">

@@ -26,12 +26,18 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "This is the lease where we negotiated the deposit with the landlord down to one month of rent."
+  "value": "This is the lease where we negotiated the deposit with the landlord. The deposit is two months of rent."
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "deposit"
  },
  {
   "do": "wait",
@@ -40,19 +46,14 @@
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Search files by meaning",
-  "value": "lease deposit"
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+Return"
  },
  {
-  "do": "wait",
-  "ms": 3000
- },
- {
-  "do": "press",
-  "key": "Control+Enter",
-  "role": "textbox",
-  "name": "Search files by meaning",
-  "watch": 8000,
+  "do": "click",
+  "role": "button",
+  "name": "Tap",
+  "watch": 9000,
   "every": 1000
  }
 ]

@@ -1,15 +1,32 @@
 [
  {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "List the home folder"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/lease-deposit.txt"
+  "value": "Documents/garden-1.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The lease for the apartment: we negotiated the deposit down to one month of rent."
+  "value": "Growing tomatoes in the garden: water the tomato plants every morning and feed them weekly."
  },
  {
   "do": "click",
@@ -20,13 +37,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/deposit-refund.txt"
+  "value": "Documents/garden-2.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The deposit refund: the landlord returns the deposit within two weeks after moving out."
+  "value": "Tomato seedlings grow best in a sunny garden bed with rich compost and sturdy stakes."
  },
  {
   "do": "click",
@@ -37,13 +54,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/apartment-rent.txt"
+  "value": "Documents/garden-3.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The monthly rent for the apartment is due on the first, and the deposit equals three months of rent."
+  "value": "Harvest ripe tomatoes from the garden in late summer and prune the growing vines every week."
  },
  {
   "do": "click",
@@ -54,15 +71,15 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "deposit"
+  "value": "growing tomatoes"
  },
  {
   "do": "wait",
-  "ms": 2000
+  "ms": 3000
  },
  {
   "do": "click",
-  "text": "apartment-rent.txt"
+  "text": "garden-3.txt"
  },
  {
   "do": "click",
@@ -71,7 +88,7 @@
  },
  {
   "do": "click",
-  "text": "apartment-rent.txt",
+  "text": "garden-3.txt",
   "nth": 0,
   "watch": 5000,
   "every": 500

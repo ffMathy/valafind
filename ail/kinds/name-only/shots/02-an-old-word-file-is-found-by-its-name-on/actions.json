@@ -3,18 +3,22 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/minutes-of-the-board-meeting-KX7341.doc"
+  "value": "Documents/minutes-of-the-board-meeting-K7Q2.doc"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The elephant parade QZ9582 passed the castle gates."
+  "value": "The elephant parade ZX94W passed the castle gates."
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 4000
  },
  {
   "do": "fill",

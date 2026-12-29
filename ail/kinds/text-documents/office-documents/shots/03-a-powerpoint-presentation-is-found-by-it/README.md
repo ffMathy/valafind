@@ -1,6 +1,6 @@
 # OfficeDocuments · a PowerPoint presentation is found by its slides and speaker notes
 
-✅ **Holds.** Searching "volcano field trip" lists review.pptx (1 result, 0.60). Its passage under "Why it matched" reads "Quarterly review Agenda Remind everyone &lt;code&gt; to bring ash masks for the volcano field trip", so it ends in the speaker notes. The file holds a ppt/notesSlides/notesSlide1.xml part, which shows the notes are real speaker notes.
+✅ **Holds.** Searching for "volcano field trip" lists review.pptx (1 result, 0.60). "Why it matched" reads "Quarterly review Agenda Remind everyone &lt;code&gt; to bring ash masks for the volcano field trip": the slides' text first, ending in the speaker notes. The file holds a ppt/notesSlides/notesSlide1.xml part, so the notes are real speaker notes.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -23,7 +23,7 @@ Then the presentation is listed with a passage that ends in its notes
 - typed “volcano field trip” into “Search files by meaning”
 - chose “Show a file of the home folder” in “Tool to run”
 - typed “Documents/review.pptx” into “Path in the home folder, such as .confi…”
-- a PowerPoint presentation ~/Documents/review.pptx with the slides "Quarterly review" and "Agenda" and the speaker notes "Remind everyone &lt;code&gt; to bring ash masks for the volcano field trip"
+- ~/Documents/review.pptx: a presentation with the slides "Quarterly review" and "Agenda" and the speaker notes "Remind everyone &lt;code&gt; to bring ash masks for the volcano field trip"
 
 **Steps** (9)
 

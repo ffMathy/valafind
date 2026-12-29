@@ -5,8 +5,9 @@
   "name": "Main menu"
  },
  {
-  "do": "press",
-  "key": "Enter"
+  "do": "click",
+  "role": "menuitem",
+  "name": "Preferences"
  },
  {
   "do": "click",

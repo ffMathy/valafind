@@ -1,5 +1,22 @@
 [
  {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "List the home folder"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
@@ -9,16 +26,12 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The lease where we negotiated the deposit with the landlord."
+  "value": "This is the lease where we negotiated the deposit with the landlord."
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool"
- },
- {
-  "do": "wait",
-  "ms": 5000
  },
  {
   "do": "click",

@@ -6,22 +6,24 @@
  },
  {
   "do": "click",
-  "text": "Preferences"
+  "role": "menuitem",
+  "name": "Preferences"
+ },
+ {
+  "do": "press",
+  "key": "ArrowRight",
+  "role": "slider",
+  "name": "Maximum CPU percent"
+ },
+ {
+  "do": "press",
+  "key": "ArrowRight",
+  "role": "slider",
+  "name": "Maximum CPU percent"
  },
  {
   "do": "wait",
-  "ms": 2000
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Keys to hold, such as ctrl+v",
-  "value": "ctrl+comma"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tap"
+  "ms": 1500
  },
  {
   "do": "press",
@@ -30,87 +32,25 @@
   "name": "Maximum CPU percent"
  },
  {
+  "do": "wait",
+  "ms": 1500
+ },
+ {
   "do": "press",
-  "key": "ArrowRight",
+  "key": "ArrowLeft",
   "role": "slider",
   "name": "Maximum CPU percent"
  },
  {
   "do": "press",
-  "key": "ArrowRight",
-  "role": "slider",
-  "name": "Maximum CPU percent"
- },
- {
-  "do": "press",
-  "key": "ArrowRight",
+  "key": "ArrowLeft",
   "role": "slider",
   "name": "Maximum CPU percent"
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Cancel"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tap",
-  "watch": 3000,
-  "every": 1000
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tray icon",
-  "watch": 3000,
-  "every": 1000
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tap",
-  "watch": 3000,
-  "every": 1000
- },
- {
-  "do": "press",
-  "key": "ArrowRight",
-  "role": "slider",
-  "name": "Maximum CPU percent",
-  "watch": 2000,
-  "every": 1000
- },
- {
-  "do": "press",
-  "key": "ArrowRight",
-  "role": "slider",
-  "name": "Maximum CPU percent",
-  "watch": 3000,
-  "every": 1000
- },
- {
-  "do": "press",
-  "key": "ArrowRight",
-  "role": "slider",
-  "name": "Maximum CPU percent",
-  "watch": 3000,
-  "every": 1000
- },
- {
-  "do": "press",
-  "key": "ArrowRight",
-  "role": "slider",
-  "name": "Maximum CPU percent",
-  "watch": 3000,
-  "every": 1000
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Save",
-  "watch": 3000,
-  "every": 1000
+  "name": "Save"
  },
  {
   "do": "select",
@@ -133,22 +73,22 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Tray icon",
-  "watch": 2000,
+  "name": "Run tool",
+  "watch": 3000,
   "every": 1000
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Run tool",
-  "watch": 4000,
-  "every": 1000
+  "name": "Tray icon",
+  "watch": 2000,
+  "every": 500
  },
  {
   "do": "hover",
   "role": "progressbar",
   "name": "CPU",
-  "watch": 4000,
-  "every": 1000
+  "watch": 3000,
+  "every": 500
  }
 ]

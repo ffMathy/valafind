@@ -5,9 +5,8 @@
   "name": "Main menu"
  },
  {
-  "do": "click",
-  "role": "menuitem",
-  "name": "Preferences"
+  "do": "press",
+  "key": "Enter"
  },
  {
   "do": "click",
@@ -46,14 +45,14 @@
   "do": "hover",
   "role": "progressbar",
   "name": "CPU",
-  "watch": 2000,
+  "watch": 3000,
   "every": 500
  },
  {
   "do": "hover",
   "role": "progressbar",
   "name": "Disk",
-  "watch": 2500,
+  "watch": 4000,
   "every": 500
  }
 ]

@@ -21,13 +21,25 @@
   "do": "click",
   "role": "button",
   "name": "Run tool",
-  "watch": 3000,
-  "every": 500
+  "watch": 10000,
+  "every": 1000
  },
  {
-  "do": "wait",
-  "ms": 500,
-  "watch": 3000,
+  "do": "fill",
+  "role": "textbox",
+  "name": "Keys to hold, such as ctrl+v",
+  "value": "ctrl+alt+space"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Close"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Tap",
+  "watch": 5000,
   "every": 500
  }
 ]

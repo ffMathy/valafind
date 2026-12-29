@@ -1,6 +1,6 @@
 # OfficeDocuments · an EPUB book is found by its chapters
 
-✅ **Holds.** After searching "pirates looking for treasure", the launcher lists book.epub (~/Documents, 0.70, 1 result) with the passage "Chapter one: the pirate ship sailed into the harbour at dawn. Chapter two &lt;code&gt;: the treasure map.", and "Why it matched" shows the same passage in full.
+✅ **Holds.** Searching for "pirates looking for treasure" lists book.epub (1 result, match 0.70) with its passage; "Why it matched" reads "Chapter one: the pirate ship sailed into the harbour at dawn. Chapter two &lt;code&gt;: the treasure map.", with &lt;code&gt; shown literally.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -23,7 +23,7 @@ Then the book is listed with its passage
 - typed “pirates looking for treasure” into “Search files by meaning”
 - an EPUB book ~/Documents/book.epub with two chapters: "Chapter one: the pirate ship sailed into the harbour at dawn." and "Chapter two &lt;code&gt;: the treasure map."
 
-**Steps** (8)
+**Steps** (9)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -45,12 +45,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click “Run tool”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. after: wait 3 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 3 s">
+7. 👁 watched, 1 s after type “pirates looking for treasure” into “Search files by meaning”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1 s after type “pirates looking for treasure” into “Search files by meaning”">
 
-8. after: type “pirates looking for treasure” into “Search files by meaning”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “pirates looking for treasure” into “Search files by meaning”">
+8. 👁 watched, 2 s after type “pirates looking for treasure” into “Search files by meaning”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after type “pirates looking for treasure” into “Search files by meaning”">
 
-**The screen it ended on**, after: wait 3 s
+9. 👁 watched, 3 s after type “pirates looking for treasure” into “Search files by meaning”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 3 s after type “pirates looking for treasure” into “Search files by meaning”">
+
+**The screen it ended on**, after: type “pirates looking for treasure” into “Search files by meaning”
 
 <img src="final.png" width="512" alt="an EPUB book is found by its chapters: the final screen">

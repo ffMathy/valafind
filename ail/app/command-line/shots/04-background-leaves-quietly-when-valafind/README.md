@@ -1,6 +1,6 @@
 # CommandLine · --background leaves quietly when Valafind already runs
 
-✅ **Holds.** With Valafind running (tray icon present) and its launcher closed, running it once with --background opened nothing: the desktop stayed empty in all 10 screens watched over 5 s and is still empty now, with only the panel and its tray icon. The status says "Run 1, Run Valafind from a terminal: done (valafind --background: exit code 0)".
+✅ **Holds.** With Valafind running (tray icon present) and its launcher closed, running it with --background opened nothing: over 5 s of watched screens and now, the desktop stays empty, with only the panel and its one tray icon. The status says "Run 1, Run Valafind from a terminal: done (valafind --background: exit code 0)".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,6 +17,8 @@ Then nothing opens, and the command ends with exit code 0
 
 - chose “Run Valafind from a terminal” in “Tool to run”
 - typed “--background” into “Options, such as --toggle”
+- the running copy of Valafind with its launcher closed by its Close button
+- one terminal run of valafind --background
 
 **Steps** (14)
 

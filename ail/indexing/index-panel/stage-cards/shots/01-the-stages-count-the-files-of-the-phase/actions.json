@@ -21,20 +21,8 @@
   "do": "click",
   "role": "button",
   "name": "Run tool",
-  "watch": 3000,
-  "every": 500
- },
- {
-  "do": "wait",
-  "ms": 1000,
-  "watch": 8000,
+  "watch": 10000,
   "every": 1000
- },
- {
-  "do": "wait",
-  "ms": 5000,
-  "watch": 8000,
-  "every": 2000
  },
  {
   "do": "click",
@@ -51,7 +39,7 @@
   "do": "click",
   "role": "button",
   "name": "Tap",
-  "watch": 8000,
+  "watch": 10000,
   "every": 1000
  }
 ]

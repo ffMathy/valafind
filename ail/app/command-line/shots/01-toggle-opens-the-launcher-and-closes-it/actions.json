@@ -20,14 +20,14 @@
   "do": "click",
   "role": "button",
   "name": "Run tool",
-  "watch": 3000,
+  "watch": 4000,
   "every": 500
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool",
-  "watch": 3000,
+  "watch": 4000,
   "every": 500
  }
 ]

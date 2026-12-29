@@ -14,22 +14,24 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Run tool",
-  "watch": 6000,
-  "every": 1500
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 8000
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Tray icon",
-  "watch": 3000,
-  "every": 1000
+  "name": "Tray icon"
+ },
+ {
+  "do": "wait",
+  "ms": 1500
  },
  {
   "do": "click",
   "role": "button",
-  "name": "حالة الفهرس والتفضيلات",
-  "watch": 3000,
-  "every": 1000
+  "name": "حالة الفهرس والتفضيلات"
  }
 ]

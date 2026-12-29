@@ -7,11 +7,11 @@
       "file": "01-the-windows-design/final.png",
       "doc": "01-the-windows-design/README.md",
       "ok": true,
-      "why": "After restarting with VALAFIND_UI=windows and opening the launcher for the first time, a wide bar sits in the upper part of the screen with a blue tile holding the magnifier, \"Search files by meaning\" and a gear. The filters (All, Documents, PDFs, Spreadsheets, Slides, Mail, Code, Images) and \"Any time\" sit under the search line. The foot shows keycaps ↑ ↓ \"Navigate\", ↵ \"Open\", Ctrl ↵ \"Show in folder\", Tab \"Preview\", and \"Up to date\".",
+      "why": "After restarting with VALAFIND_UI=windows and opening the launcher from the tray, a wide bar sits in the upper part of the screen with a blue tile holding the magnifier, the placeholder \"Search files by meaning\" and a gear. Under the search line are the filters All, Documents, PDFs, Spreadsheets, Slides, Mail, Code and Images, with \"Any time\" on the right. The foot shows keycaps for \"Navigate\" (↑ ↓), \"Open\" (↵), \"Show in folder\" (Ctrl ↵) and \"Preview\" (Tab), and \"Up to date\" on the right.",
       "data": [
         "chose “Restart Valafind (also without the mode…” in “Tool to run”",
         "typed “with the Windows design” into “How it starts: as normal, without the m…”",
-        "Valafind restarted on Linux with VALAFIND_UI=windows, launcher opened from the tray icon"
+        "Valafind restarted on Linux with the Windows design (VALAFIND_UI=windows)"
       ],
       "steps": [
         {
@@ -27,8 +27,64 @@
           "file": "01-the-windows-design/step-03.png"
         },
         {
+          "action": "1 s after click “Run tool”",
+          "file": "01-the-windows-design/step-04.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Run tool”",
+          "file": "01-the-windows-design/step-05.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Run tool”",
+          "file": "01-the-windows-design/step-06.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after click “Run tool”",
+          "file": "01-the-windows-design/step-07.png",
+          "watched": true
+        },
+        {
+          "action": "5 s after click “Run tool”",
+          "file": "01-the-windows-design/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "6 s after click “Run tool”",
+          "file": "01-the-windows-design/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "7 s after click “Run tool”",
+          "file": "01-the-windows-design/step-10.png",
+          "watched": true
+        },
+        {
           "action": "click “Tray icon”",
-          "file": "01-the-windows-design/step-04.png"
+          "file": "01-the-windows-design/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Tray icon”",
+          "file": "01-the-windows-design/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Tray icon”",
+          "file": "01-the-windows-design/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "3 s after click “Tray icon”",
+          "file": "01-the-windows-design/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "4 s after click “Tray icon”",
+          "file": "01-the-windows-design/step-15.png",
+          "watched": true
         }
       ]
     },
@@ -38,11 +94,11 @@
       "file": "02-the-mac-design/final.png",
       "doc": "02-the-mac-design/README.md",
       "ok": true,
-      "why": "With VALAFIND_UI=mac on Linux, the first opening shows a floating light grey panel in the upper part of the screen with a large \"Describe what you are looking for\" and the filters (All, Documents, PDFs, Spreadsheets, Slides, Mail, Code, Images) under it. The welcome says \"Summon Valafind from anywhere with ⌃⌥Space.\" and the foot also shows \"⌃⌥Space\". The foot has \"Up to date\" on the left and \"Navigate\", \"Open\" and \"Reveal\" on the right.",
+      "why": "After restarting with VALAFIND_UI=mac, the first opening shows a floating light grey panel whose top edge is about a fifth of the way down the screen, with the search line in the upper quarter (the panel is tall, so its body extends past the middle). It shows a large \"Describe what you are looking for\" with the filters All to Images and \"Any time\" under it. The welcome says \"Summon Valafind from anywhere with ⌃⌥Space.\" and the foot also shows \"⌃⌥Space\". The foot has \"Up to date\" on the left and \"↑↓ Navigate\", \"↵ Open\" and \"⌘↵ Reveal\" on the right.",
       "data": [
         "chose “Restart Valafind (also without the mode…” in “Tool to run”",
         "typed “with the Mac design” into “How it starts: as normal, without the m…”",
-        "Valafind restarted with the Mac design (VALAFIND_UI=mac), its launcher then opened for the first time from the tray icon"
+        "Valafind restarted on Linux with VALAFIND_UI=mac, using the desktop tool \"Restart Valafind\" set to \"with the Mac design\""
       ],
       "steps": [
         {
@@ -58,26 +114,83 @@
           "file": "02-the-mac-design/step-03.png"
         },
         {
-          "action": "wait 5 s",
-          "file": "02-the-mac-design/step-04.png"
+          "action": "1 s after click “Run tool”",
+          "file": "02-the-mac-design/step-04.png",
+          "watched": true
         },
         {
-          "action": "click “Tray icon”",
-          "file": "02-the-mac-design/step-05.png"
+          "action": "2.1 s after click “Run tool”",
+          "file": "02-the-mac-design/step-05.png",
+          "watched": true
         },
         {
-          "action": "1 s after click “Tray icon”",
+          "action": "3 s after click “Run tool”",
           "file": "02-the-mac-design/step-06.png",
           "watched": true
         },
         {
-          "action": "2 s after click “Tray icon”",
+          "action": "4 s after click “Run tool”",
           "file": "02-the-mac-design/step-07.png",
           "watched": true
         },
         {
-          "action": "3 s after click “Tray icon”",
+          "action": "5 s after click “Run tool”",
           "file": "02-the-mac-design/step-08.png",
+          "watched": true
+        },
+        {
+          "action": "6 s after click “Run tool”",
+          "file": "02-the-mac-design/step-09.png",
+          "watched": true
+        },
+        {
+          "action": "7 s after click “Run tool”",
+          "file": "02-the-mac-design/step-10.png",
+          "watched": true
+        },
+        {
+          "action": "8 s after click “Run tool”",
+          "file": "02-the-mac-design/step-11.png",
+          "watched": true
+        },
+        {
+          "action": "9 s after click “Run tool”",
+          "file": "02-the-mac-design/step-12.png",
+          "watched": true
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "02-the-mac-design/step-13.png",
+          "watched": true
+        },
+        {
+          "action": "0.5 s after click “Tray icon”",
+          "file": "02-the-mac-design/step-14.png",
+          "watched": true
+        },
+        {
+          "action": "1 s after click “Tray icon”",
+          "file": "02-the-mac-design/step-15.png",
+          "watched": true
+        },
+        {
+          "action": "1.5 s after click “Tray icon”",
+          "file": "02-the-mac-design/step-16.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Tray icon”",
+          "file": "02-the-mac-design/step-17.png",
+          "watched": true
+        },
+        {
+          "action": "2.5 s after click “Tray icon”",
+          "file": "02-the-mac-design/step-18.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Tray icon”",
+          "file": "02-the-mac-design/step-19.png",
           "watched": true
         }
       ]
@@ -88,7 +201,7 @@
       "file": "03-the-linux-design/final.png",
       "doc": "03-the-linux-design/README.md",
       "ok": true,
-      "why": "The launcher shows as a GNOME-style window filling most of the screen. Its grey header bar has a settings button on the left, the search entry in the middle with \"Ctrl+Alt+Space\" in a badge, a menu button and a round close button. \"Best matches by meaning\" heads the results card, and the filters (All to Images, and \"Any time\") sit at the bottom. The foot shows \"Up to date\" and \"navigate\", \"open\", \"show in Files\" and \"preview\" in lower case."
+      "why": "On its first opening the launcher shows the Linux design: a GNOME-style window filling most of the desktop, with a grey header bar holding a settings button on the left, the search entry \"Describe what you are looking for\" in the middle with \"Ctrl+Alt+Space\" in a badge, a menu button and a round close button. \"Best matches by meaning\" heads the results card, and the filters (All, Documents, PDFs, Spreadsheets, Slides, Mail, Code, Images, and Any time) sit at the bottom. The foot shows \"Up to date\" and \"navigate\", \"open\", \"show in Files\" and \"preview\" in lower case."
     }
   ]
 }

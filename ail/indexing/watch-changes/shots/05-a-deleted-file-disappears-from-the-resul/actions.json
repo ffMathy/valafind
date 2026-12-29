@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Inbox/k7q2/deleted-k7q2.txt"
+  "value": "Inbox/pb71/deleted-pb71.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "A polar bear walks slowly across the sea ice, hunting for seals near the edge of the frozen Arctic water. The white polar bear rests on the ice with her cubs."
+  "value": "A polar bear walks across the ice in the Arctic. The white polar bear hunts seals on the frozen sea ice and rests on a drifting ice floe."
  },
  {
   "do": "click",
@@ -17,16 +17,14 @@
   "name": "Run tool"
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Search files by meaning",
-  "value": "polar bear ice"
+  "do": "wait",
+  "ms": 10000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": ""
+  "value": "polar bear ice"
  },
  {
   "do": "select",
@@ -38,7 +36,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder",
-  "value": "Inbox/k7q2/deleted-k7q2.txt"
+  "value": "Inbox/pb71/deleted-pb71.txt"
  },
  {
   "do": "click",
@@ -46,9 +44,10 @@
   "name": "Run tool"
  },
  {
-  "do": "click",
+  "do": "fill",
   "role": "textbox",
-  "name": "Search files by meaning"
+  "name": "Search files by meaning",
+  "value": ""
  },
  {
   "do": "press",
@@ -82,6 +81,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "polar bear ice"
+  "value": "polar bear ice",
+  "watch": 4000,
+  "every": 1000
  }
 ]

@@ -7,7 +7,7 @@
       "file": "01-clicking-the-tray-icon-opens-the-launche/final.png",
       "doc": "01-clicking-the-tray-icon-opens-the-launche/README.md",
       "ok": true,
-      "why": "With the launcher closed and only the tray icon showing, one click on the icon opened the launcher: the \"Window: Valafind\" window is on screen with its focused search field \"Describe what you are looking for\", the \"Best matches by meaning\" list, the filters and \"Up to date\". It is the launcher, not the settings window.",
+      "why": "With the launcher closed and only the tray icon showing in the panel, one click on the tray icon opened the launcher: the Valafind window appeared within about 1 s, with the search field \"Describe what you are looking for\", the filters and \"Up to date\", and it is still open now.",
       "steps": [
         {
           "action": "click “Close”",
@@ -38,7 +38,7 @@
           "watched": true
         },
         {
-          "action": "2.5 s after click “Tray icon”",
+          "action": "2.6 s after click “Tray icon”",
           "file": "01-clicking-the-tray-icon-opens-the-launche/step-07.png",
           "watched": true
         },
@@ -55,7 +55,7 @@
       "file": "02-open-valafind-opens-the-launcher/final.png",
       "doc": "02-open-valafind-opens-the-launcher/README.md",
       "ok": true,
-      "why": "With the launcher closed, the tray menu showed \"Open Valafind\"; after choosing it, the menu closed and the Valafind launcher window opened, showing the search field \"Describe what you are looking for\", \"Best matches by meaning\" and the status \"Up to date\".",
+      "why": "With the launcher closed, choosing \"Open Valafind\" in the tray menu opened the launcher: the Valafind window is shown with its focused search field \"Describe what you are looking for\", the \"Best matches by meaning\" area, the filters and the \"Up to date\" status.",
       "steps": [
         {
           "action": "click “Close”",
@@ -70,41 +70,37 @@
           "file": "02-open-valafind-opens-the-launcher/step-03.png"
         },
         {
-          "action": "wait 1.5 s",
+          "action": "click “Open Valafind”",
           "file": "02-open-valafind-opens-the-launcher/step-04.png"
         },
         {
-          "action": "click “Open Valafind”",
-          "file": "02-open-valafind-opens-the-launcher/step-05.png"
-        },
-        {
           "action": "0.5 s after click “Open Valafind”",
-          "file": "02-open-valafind-opens-the-launcher/step-06.png",
+          "file": "02-open-valafind-opens-the-launcher/step-05.png",
           "watched": true
         },
         {
           "action": "1 s after click “Open Valafind”",
-          "file": "02-open-valafind-opens-the-launcher/step-07.png",
+          "file": "02-open-valafind-opens-the-launcher/step-06.png",
           "watched": true
         },
         {
           "action": "1.5 s after click “Open Valafind”",
-          "file": "02-open-valafind-opens-the-launcher/step-08.png",
+          "file": "02-open-valafind-opens-the-launcher/step-07.png",
           "watched": true
         },
         {
           "action": "2 s after click “Open Valafind”",
-          "file": "02-open-valafind-opens-the-launcher/step-09.png",
+          "file": "02-open-valafind-opens-the-launcher/step-08.png",
           "watched": true
         },
         {
           "action": "2.5 s after click “Open Valafind”",
-          "file": "02-open-valafind-opens-the-launcher/step-10.png",
+          "file": "02-open-valafind-opens-the-launcher/step-09.png",
           "watched": true
         },
         {
           "action": "3 s after click “Open Valafind”",
-          "file": "02-open-valafind-opens-the-launcher/step-11.png",
+          "file": "02-open-valafind-opens-the-launcher/step-10.png",
           "watched": true
         }
       ]
@@ -115,7 +111,7 @@
       "file": "03-pause-indexing-pauses-until-resume-index/final.png",
       "doc": "03-pause-indexing-pauses-until-resume-index/README.md",
       "ok": true,
-      "why": "After choosing \"Pause indexing\" in the tray menu, the launcher said \"Indexing paused\" and \"Paused by you\" with a \"Resume\" button, and the reopened tray menu offered \"Resume indexing\" in place of \"Pause indexing\". After choosing \"Resume indexing\", the launcher no longer says \"Indexing paused\": its footer reads \"Up to date\" and the Resume button is gone.",
+      "why": "After choosing \"Pause indexing\" in the tray menu, the launcher said \"Indexing paused\" and \"Paused by you\" with a \"Resume\" button, and the tray menu offered \"Resume indexing\" in place of \"Pause indexing\". After choosing \"Resume indexing\", the launcher no longer says \"Indexing paused\": its footer reads \"Up to date\" and the Resume button is gone.",
       "steps": [
         {
           "action": "click “Right-click the next click”",
@@ -138,7 +134,7 @@
           "file": "03-pause-indexing-pauses-until-resume-index/step-05.png"
         },
         {
-          "action": "wait 2 s",
+          "action": "click “Resume indexing”",
           "file": "03-pause-indexing-pauses-until-resume-index/step-06.png"
         }
       ]
@@ -149,7 +145,7 @@
       "file": "04-settings-opens-the-settings-and-only-onc/final.png",
       "doc": "04-settings-opens-the-settings-and-only-onc/README.md",
       "ok": true,
-      "why": "Choosing \"Settings…\" in the tray menu opened the \"Valafind Settings\" window. After choosing \"Settings…\" a second time, the desktop still has exactly one \"Valafind Settings\" window, fully visible in front, and no second one opened.",
+      "why": "The first \"Settings…\" in the tray menu opened the \"Valafind Settings\" window. After choosing \"Settings…\" again, the desktop still has exactly one \"Valafind Settings\" window, in front and fully visible, and no second one opened. No other window was covering it before the second choice.",
       "steps": [
         {
           "action": "click “Right-click the next click”",
@@ -160,24 +156,20 @@
           "file": "04-settings-opens-the-settings-and-only-onc/step-02.png"
         },
         {
-          "action": "click “Settings…”",
+          "action": "click “Settings...”",
           "file": "04-settings-opens-the-settings-and-only-onc/step-03.png"
         },
         {
-          "action": "click “Settings...”",
+          "action": "click “Right-click the next click”",
           "file": "04-settings-opens-the-settings-and-only-onc/step-04.png"
         },
         {
-          "action": "click “Right-click the next click”",
+          "action": "click “Tray icon”",
           "file": "04-settings-opens-the-settings-and-only-onc/step-05.png"
         },
         {
-          "action": "click “Tray icon”",
-          "file": "04-settings-opens-the-settings-and-only-onc/step-06.png"
-        },
-        {
           "action": "click “Settings...”",
-          "file": "04-settings-opens-the-settings-and-only-onc/step-07.png"
+          "file": "04-settings-opens-the-settings-and-only-onc/step-06.png"
         }
       ]
     },
@@ -187,7 +179,7 @@
       "file": "05-check-for-updates-opens-the-releases-pag/final.png",
       "doc": "05-check-for-updates-opens-the-releases-pag/README.md",
       "ok": true,
-      "why": "After choosing \"Check for updates...\" in the tray menu, the desktop shows \"Opened by the app: https://github.com/ffMathy/valafind/releases\", the project's releases page on GitHub. Only the launcher window \"Valafind\" is open; no settings window opened during the 6 s watched or on the screen now.",
+      "why": "After choosing \"Check for updates…\" in the tray menu, the desktop shows \"Opened by the app: https://github.com/ffMathy/valafind/releases\", the project's releases page on GitHub. No settings window opened: only the launcher window and the panel are shown, in all watched screens and now.",
       "steps": [
         {
           "action": "click “Right-click the next click”",
@@ -202,22 +194,22 @@
           "file": "05-check-for-updates-opens-the-releases-pag/step-03.png"
         },
         {
-          "action": "1.1 s after click “Check for updates...”",
+          "action": "1 s after click “Check for updates...”",
           "file": "05-check-for-updates-opens-the-releases-pag/step-04.png",
           "watched": true
         },
         {
-          "action": "2.1 s after click “Check for updates...”",
+          "action": "2 s after click “Check for updates...”",
           "file": "05-check-for-updates-opens-the-releases-pag/step-05.png",
           "watched": true
         },
         {
-          "action": "3.1 s after click “Check for updates...”",
+          "action": "3 s after click “Check for updates...”",
           "file": "05-check-for-updates-opens-the-releases-pag/step-06.png",
           "watched": true
         },
         {
-          "action": "4 s after click “Check for updates...”",
+          "action": "4.1 s after click “Check for updates...”",
           "file": "05-check-for-updates-opens-the-releases-pag/step-07.png",
           "watched": true
         },

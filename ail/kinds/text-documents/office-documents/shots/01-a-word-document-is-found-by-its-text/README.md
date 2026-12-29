@@ -1,6 +1,6 @@
 # OfficeDocuments · a Word document is found by its text
 
-✅ **Holds.** Searching for "collecting honey from bees" lists "Beekeeping log QX7314.docx" (1 result, 0.72) with the passage "Beekeeping log QX7314 The beekeeper harvested honey from twelve hives this autumn.", code QX7314 included, both in the list and under "Why it matched".
+✅ **Holds.** Searching for "collecting honey from bees" lists beekeeping.docx (1 result, 0.73) with the passage "Beekeeping log &lt;code&gt; The beekeeper harvested honey from twelve hives this autumn." in both the row and "Why it matched", so the literal "&lt;code&gt;" is included.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,12 +17,12 @@ Then the document is listed with its passage, code included
 
 - chose “Make a document or a zip archive” in “Tool to run”
 - typed “docx” into “Format: docx, xlsx, pptx, odt, epub, rt…”
-- typed “Documents/Beekeeping log QX7314.docx” into “Path in the home folder”
-- typed “Beekeeping log QX7314|The beekeeper har…” into “Paragraphs, separated by |”
+- typed “Documents/beekeeping.docx” into “Path in the home folder”
+- typed “Beekeeping log &lt;code&gt;|The beekeeper har…” into “Paragraphs, separated by |”
 - typed “collecting honey from bees” into “Search files by meaning”
-- a Word document ~/Documents/Beekeeping log QX7314.docx with the paragraphs "Beekeeping log QX7314" and "The beekeeper harvested honey from twelve hives this autumn."
+- a Word document ~/Documents/beekeeping.docx with the paragraphs "Beekeeping log &lt;code&gt;" and "The beekeeper harvested honey from twelve hives this autumn."
 
-**Steps** (7)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -35,18 +35,15 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: type “docx” into “Format: docx, xlsx, pptx, odt, epub, rt…”<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “docx” into “Format: docx, xlsx, pptx, odt, epub, rt…”">
 
-4. after: type “Documents/Beekeeping log QX7314.docx” into “Path in the home folder”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “Documents/Beekeeping log QX7314.docx” into “Path in the home folder”">
+4. after: type “Documents/beekeeping.docx” into “Path in the home folder”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “Documents/beekeeping.docx” into “Path in the home folder”">
 
-5. after: type “Beekeeping log QX7314|The beekeeper har…” into “Paragraphs, separated by |”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Beekeeping log QX7314|The beekeeper har…” into “Paragraphs, separated by |”">
+5. after: type “Beekeeping log &lt;code&gt;|The beekeeper har…” into “Paragraphs, separated by |”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Beekeeping log &lt;code&gt;|The beekeeper har…” into “Paragraphs, separated by |”">
 
 6. after: click “Run tool”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. after: type “collecting honey from bees” into “Search files by meaning”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “collecting honey from bees” into “Search files by meaning”">
-
-**The screen it ended on**, after: wait 3 s
+**The screen it ended on**, after: type “collecting honey from bees” into “Search files by meaning”
 
 <img src="final.png" width="512" alt="a Word document is found by its text: the final screen">

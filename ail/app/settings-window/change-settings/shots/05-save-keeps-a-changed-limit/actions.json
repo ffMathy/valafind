@@ -2,16 +2,7 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Main menu"
- },
- {
-  "do": "click",
-  "role": "menuitem",
-  "name": "Preferences"
- },
- {
-  "do": "wait",
-  "ms": 1000
+  "name": "Index status and preferences"
  },
  {
   "do": "press",
@@ -31,26 +22,9 @@
   "name": "Save"
  },
  {
-  "do": "wait",
-  "ms": 1500
- },
- {
   "do": "click",
   "role": "button",
   "name": "Tray icon"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Main menu"
- },
- {
-  "do": "click",
-  "text": "Preferences"
- },
- {
-  "do": "wait",
-  "ms": 1500
  },
  {
   "do": "click",

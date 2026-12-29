@@ -36,5 +36,9 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "breakfast with syrup"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  }
 ]

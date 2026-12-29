@@ -1,6 +1,6 @@
 # TrayMenu · Pause indexing pauses until Resume indexing
 
-✅ **Holds.** After choosing "Pause indexing" in the tray menu, the launcher said "Indexing paused" and "Paused by you" with a "Resume" button, and the reopened tray menu offered "Resume indexing" in place of "Pause indexing". After choosing "Resume indexing", the launcher no longer says "Indexing paused": its footer reads "Up to date" and the Resume button is gone.
+✅ **Holds.** After choosing "Pause indexing" in the tray menu, the launcher said "Indexing paused" and "Paused by you" with a "Resume" button, and the tray menu offered "Resume indexing" in place of "Pause indexing". After choosing "Resume indexing", the launcher no longer says "Indexing paused": its footer reads "Up to date" and the Resume button is gone.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -41,6 +41,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click “Tray icon”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Tray icon”">
 
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**, after: click “Resume indexing”
 
 <img src="final.png" width="512" alt="Pause indexing pauses until Resume indexing: the final screen">

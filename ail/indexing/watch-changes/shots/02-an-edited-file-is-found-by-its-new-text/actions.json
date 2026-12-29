@@ -17,6 +17,10 @@
   "name": "Run tool"
  },
  {
+  "do": "wait",
+  "ms": 10000
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
@@ -24,7 +28,7 @@
  },
  {
   "do": "wait",
-  "ms": 5000
+  "ms": 4000
  },
  {
   "do": "fill",
@@ -79,10 +83,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "mushroom risotto"
- },
- {
-  "do": "wait",
-  "ms": 4000
+  "value": "mushroom risotto",
+  "watch": 4000,
+  "every": 1000
  }
 ]

@@ -7,7 +7,7 @@
       "file": "01-a-file-saved-in-the-home-folder-can-be-f/final.png",
       "doc": "01-a-file-saved-in-the-home-folder-can-be-f/README.md",
       "ok": true,
-      "why": "With both files saved and the footer reading \"Up to date\", searching \"breakfast with syrup\" shows \"1 result\": pancakes.txt in ~/Recipes. The copy in code/app/node_modules is not listed.",
+      "why": "With the footer reading \"Up to date\", searching \"breakfast with syrup\" shows \"1 result\": pancakes.txt in ~/Recipes. The copy in code/app/node_modules is not listed.",
       "data": [
         "typed “Recipes/pancakes.txt” into “Path in the home folder, such as Docume…”",
         "typed “Pancakes: mix flour, eggs and milk, the…” into “Contents”",
@@ -40,6 +40,10 @@
         {
           "action": "type “breakfast with syrup” into “Search files by meaning”",
           "file": "01-a-file-saved-in-the-home-folder-can-be-f/step-06.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "01-a-file-saved-in-the-home-folder-can-be-f/step-07.png"
         }
       ]
     }

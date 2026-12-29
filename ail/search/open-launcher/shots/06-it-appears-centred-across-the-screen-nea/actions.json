@@ -1,8 +1,9 @@
 [
  {
-  "do": "click",
-  "role": "button",
-  "name": "Close"
+  "do": "press",
+  "key": "Escape",
+  "role": "textbox",
+  "name": "Search files by meaning"
  },
  {
   "do": "fill",

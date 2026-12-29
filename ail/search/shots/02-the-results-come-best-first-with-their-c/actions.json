@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The tenant pays a deposit of three months rent for the apartment, 36,000 kr in total."
+  "value": "The tenant pays a deposit equal to three months of rent for the apartment, in total 36,000 kr."
  },
  {
   "do": "click",
@@ -20,13 +20,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/budget.txt"
+  "value": "Documents/budget.md"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Quarterly budget meeting. We agreed to cut the travel budget by twenty percent next quarter."
+  "value": "We agreed to cut the travel budget by twenty percent next quarter. Marketing keeps its spend, but the conference booth is cancelled."
  },
  {
   "do": "click",
@@ -37,13 +37,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/recipe.txt"
+  "value": "Documents/sort.py"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Pancake recipe: whisk two eggs with milk and flour, then fry in butter until golden."
+  "value": "def bubble_sort(items):\n    for i in range(len(items)):\n        for j in range(len(items) - 1 - i):\n            if items[j] > items[j + 1]:\n                items[j], items[j + 1] = items[j + 1], items[j]\n    return items"
  },
  {
   "do": "click",

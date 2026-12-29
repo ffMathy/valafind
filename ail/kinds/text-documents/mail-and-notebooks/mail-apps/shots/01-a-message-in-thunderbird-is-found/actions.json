@@ -6,22 +6,22 @@
   "value": "Save an encoded or binary file"
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Logs/run.log",
-  "value": ".thunderbird/ab12cd34.default-release/Mail/Local Folders/Inbox"
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Encoding: utf-16le, utf-16be, utf-16 with BOM, latin-1, utf-8 with BOM, or random bytes",
-  "value": "latin-1"
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": ".thunderbird/abcd1234.default-release/Mail/Local Folders/Inbox"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Text (for random bytes: how many, such as 4096)",
-  "value": "From - Mon Dec 28 09:15:00 2026\nX-Mozilla-Status: 0001\nX-Mozilla-Status2: 00000000\nMessage-ID: <dentist-qx7314@example.com>\nDate: Mon, 28 Dec 2026 09:15:00 +0000\nFrom: Smile Clinic <clinic@example.com>\nTo: Ada <ada@example.com>\nSubject: Dentist appointment\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\n\nYour teeth cleaning QX7314 is booked for Tuesday at nine.\n\n"
+  "name": "Contents",
+  "value": "From - Mon Dec 28 09:15:00 2026\nX-Mozilla-Status: 0001\nX-Mozilla-Status2: 00000000\nMessage-ID: <dentist-qx7431@example.com>\nDate: Mon, 28 Dec 2026 09:15:00 +0000\nFrom: Bright Smile Clinic <clinic@example.com>\nTo: Ada Larsen <ada@example.com>\nSubject: Dentist appointment\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\n\nYour teeth cleaning QX7431 is booked for Tuesday at nine.\n\n"
  },
  {
   "do": "click",
@@ -38,12 +38,16 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as .config/autostart (a folder lists what it holds)",
-  "value": ".thunderbird/ab12cd34.default-release/Mail/Local Folders/Inbox"
+  "value": ".thunderbird/abcd1234.default-release/Mail/Local Folders/Inbox"
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 2000
  },
  {
   "do": "fill",

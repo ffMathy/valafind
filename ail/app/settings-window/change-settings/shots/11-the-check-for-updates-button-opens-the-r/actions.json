@@ -13,7 +13,7 @@
   "do": "click",
   "role": "button",
   "name": "Check for updates",
-  "watch": 6000,
+  "watch": 5000,
   "every": 1000
  }
 ]

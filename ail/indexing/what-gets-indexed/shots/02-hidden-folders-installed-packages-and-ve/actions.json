@@ -3,7 +3,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": ".hidden-k7q2/hidden-k7q2.txt"
+  "value": ".hidden-q7x4/hidden-q7x4.txt"
  },
  {
   "do": "fill",
@@ -20,7 +20,22 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "node_modules/k7q2/package-k7q2.txt"
+  "value": "node_modules/q7x4/package-q7x4.txt"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 1500
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": ".git/q7x4/git-q7x4.txt"
  },
  {
   "do": "click",
@@ -31,18 +46,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": ".git/k7q2/git-k7q2.txt"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Kitchen/k7q2/kept-k7q2.txt"
+  "value": "Kitchen/q7x4/kept-q7x4.txt"
  },
  {
   "do": "click",
@@ -54,9 +58,5 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "blueberry pancakes recipe"
- },
- {
-  "do": "wait",
-  "ms": 5000
  }
 ]

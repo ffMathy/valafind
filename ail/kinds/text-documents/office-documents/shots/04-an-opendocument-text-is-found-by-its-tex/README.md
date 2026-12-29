@@ -1,6 +1,6 @@
 # OfficeDocuments · an OpenDocument text is found by its text
 
-✅ **Holds.** After searching for "baking bread", the launcher shows "1 result" and lists "Recipe &lt;code&gt;.odt" (~/Documents) with its passage "Sourdough bread with a long cold fermentation.", which also appears under "Why it matched".
+✅ **Holds.** After searching for "baking bread", the launcher lists recipe.odt (~/Documents, match 0.70, 1 result) with its passage "Recipe &lt;code&gt; Sourdough bread with a long cold fermentation.", and "Why it matched" shows the same passage with the sourdough sentence highlighted.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,12 +17,12 @@ Then the document is listed with its passage
 
 - chose “Make a document or a zip archive” in “Tool to run”
 - typed “odt” into “Format: docx, xlsx, pptx, odt, epub, rt…”
-- typed “Documents/Recipe &lt;code&gt;.odt” into “Path in the home folder”
-- typed “Sourdough bread with a long cold fermen…” into “Paragraphs, separated by |”
+- typed “Documents/recipe.odt” into “Path in the home folder”
+- typed “Recipe &lt;code&gt;|Sourdough bread with a lo…” into “Paragraphs, separated by |”
 - typed “baking bread” into “Search files by meaning”
-- an OpenDocument text ~/Documents/Recipe &lt;code&gt;.odt that says "Sourdough bread with a long cold fermentation."
+- an OpenDocument text ~/Documents/recipe.odt with the paragraphs "Recipe &lt;code&gt;" and "Sourdough bread with a long cold fermentation."
 
-**Steps** (8)
+**Steps** (7)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -35,20 +35,17 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 3. after: type “odt” into “Format: docx, xlsx, pptx, odt, epub, rt…”<br>
    <img src="step-03.png" width="512" alt="step 3: after: type “odt” into “Format: docx, xlsx, pptx, odt, epub, rt…”">
 
-4. after: type “Documents/Recipe &lt;code&gt;.odt” into “Path in the home folder”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: type “Documents/Recipe &lt;code&gt;.odt” into “Path in the home folder”">
+4. after: type “Documents/recipe.odt” into “Path in the home folder”<br>
+   <img src="step-04.png" width="512" alt="step 4: after: type “Documents/recipe.odt” into “Path in the home folder”">
 
-5. after: type “Sourdough bread with a long cold fermen…” into “Paragraphs, separated by |”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “Sourdough bread with a long cold fermen…” into “Paragraphs, separated by |”">
+5. after: type “Recipe &lt;code&gt;|Sourdough bread with a lo…” into “Paragraphs, separated by |”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “Recipe &lt;code&gt;|Sourdough bread with a lo…” into “Paragraphs, separated by |”">
 
 6. after: click “Run tool”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. after: wait 5 s<br>
-   <img src="step-07.png" width="512" alt="step 7: after: wait 5 s">
-
-8. after: type “baking bread” into “Search files by meaning”<br>
-   <img src="step-08.png" width="512" alt="step 8: after: type “baking bread” into “Search files by meaning”">
+7. after: type “baking bread” into “Search files by meaning”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “baking bread” into “Search files by meaning”">
 
 **The screen it ended on**, after: wait 2 s
 

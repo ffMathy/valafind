@@ -15,10 +15,6 @@
   "name": "Tray icon"
  },
  {
-  "do": "wait",
-  "ms": 1500
- },
- {
   "do": "click",
   "role": "menuitem",
   "name": "Open Valafind",

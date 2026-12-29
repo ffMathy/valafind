@@ -1,6 +1,6 @@
 # TrayMenu · Open Valafind opens the launcher
 
-✅ **Holds.** With the launcher closed, the tray menu showed "Open Valafind"; after choosing it, the menu closed and the Valafind launcher window opened, showing the search field "Describe what you are looking for", "Best matches by meaning" and the status "Up to date".
+✅ **Holds.** With the launcher closed, choosing "Open Valafind" in the tray menu opened the launcher: the Valafind window is shown with its focused search field "Describe what you are looking for", the "Best matches by meaning" area, the filters and the "Up to date" status.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -16,7 +16,7 @@ Then the launcher opens
 
 - nothing typed or made beyond what the steps below show
 
-**Steps** (11)
+**Steps** (10)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -32,26 +32,23 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click “Tray icon”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Tray icon”">
 
-5. after: wait 1.5 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 1.5 s">
+5. 👁 watched, 0.5 s after click “Open Valafind”<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.5 s after click “Open Valafind”">
 
-6. 👁 watched, 0.5 s after click “Open Valafind”<br>
-   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 0.5 s after click “Open Valafind”">
+6. 👁 watched, 1 s after click “Open Valafind”<br>
+   <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1 s after click “Open Valafind”">
 
-7. 👁 watched, 1 s after click “Open Valafind”<br>
-   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1 s after click “Open Valafind”">
+7. 👁 watched, 1.5 s after click “Open Valafind”<br>
+   <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.5 s after click “Open Valafind”">
 
-8. 👁 watched, 1.5 s after click “Open Valafind”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 1.5 s after click “Open Valafind”">
+8. 👁 watched, 2 s after click “Open Valafind”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Open Valafind”">
 
-9. 👁 watched, 2 s after click “Open Valafind”<br>
-   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2 s after click “Open Valafind”">
+9. 👁 watched, 2.5 s after click “Open Valafind”<br>
+   <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.5 s after click “Open Valafind”">
 
-10. 👁 watched, 2.5 s after click “Open Valafind”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 2.5 s after click “Open Valafind”">
-
-11. 👁 watched, 3 s after click “Open Valafind”<br>
-   <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3 s after click “Open Valafind”">
+10. 👁 watched, 3 s after click “Open Valafind”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3 s after click “Open Valafind”">
 
 **The screen it ended on**, after: click “Open Valafind”
 

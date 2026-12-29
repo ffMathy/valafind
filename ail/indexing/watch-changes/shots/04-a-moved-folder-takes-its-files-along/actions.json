@@ -3,13 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Inbox/k7m2/Old/moved-k7m2.txt"
+  "value": "Inbox/k7q2/Old/moved-k7q2.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "A desert caravan of camels crossed the sand dunes at dawn, carrying salt and spices to the distant oasis."
+  "value": "The desert caravan crossed the dunes for twelve days, its camels carrying salt and dates from one oasis to the next under the burning sun."
  },
  {
   "do": "click",
@@ -20,7 +20,9 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "desert caravan"
+  "value": "desert caravan",
+  "watch": 10000,
+  "every": 2000
  },
  {
   "do": "fill",
@@ -29,16 +31,12 @@
   "value": ""
  },
  {
-  "do": "press",
-  "key": "Control+a",
+  "do": "fill",
   "role": "textbox",
-  "name": "Search files by meaning"
- },
- {
-  "do": "press",
-  "key": "Backspace",
-  "role": "textbox",
-  "name": "Search files by meaning"
+  "name": "Search files by meaning",
+  "value": "desert caravan",
+  "watch": 6000,
+  "every": 1500
  },
  {
   "do": "select",
@@ -50,13 +48,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder",
-  "value": "Inbox/k7m2/Old"
+  "value": "Inbox/k7q2/Old"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "New path in the home folder",
-  "value": "Inbox/k7m2/New"
+  "value": "Inbox/k7q2/New"
  },
  {
   "do": "click",
@@ -64,8 +62,26 @@
   "name": "Run tool"
  },
  {
-  "do": "wait",
-  "ms": 3000
+  "do": "fill",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "value": "",
+  "watch": 3000,
+  "every": 1000
+ },
+ {
+  "do": "press",
+  "key": "Control+a",
+  "role": "textbox",
+  "name": "Search files by meaning"
+ },
+ {
+  "do": "press",
+  "key": "Backspace",
+  "role": "textbox",
+  "name": "Search files by meaning",
+  "watch": 3000,
+  "every": 1000
  },
  {
   "do": "wait",
@@ -87,6 +103,8 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "desert caravan"
+  "value": "desert caravan",
+  "watch": 5000,
+  "every": 1000
  }
 ]

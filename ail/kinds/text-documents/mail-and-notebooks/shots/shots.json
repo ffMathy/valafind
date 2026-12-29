@@ -7,20 +7,20 @@
       "file": "01-an-e-mail-is-found-by-its-subject-and-bo/final.png",
       "doc": "01-an-e-mail-is-found-by-its-subject-and-bo/README.md",
       "ok": true,
-      "why": "After searching for \"when do I see the dentist\", message-0412.eml is listed (1 result, 0.75). Its passage under \"Why it matched\" starts \"Subject: Dentist appointment\" and ends \"Your teeth cleaning QX7R42 is booked for Tuesday at nine.\", so it holds the code.",
+      "why": "Searching \"when do I see the dentist\" lists dentist.eml (0.77), and its \"Why it matched\" passage reads \"Subject: Dentist appointment From: Smile Clinic <clinic@example.com> To: Ada <ada@example.com> Date: 2026-12-07 10:00 +00:00 Your teeth cleaning QX7431 is booked for Tuesday at nine.\", so it starts with \"Subject: Dentist appointment\" and holds the code QX7431.",
       "data": [
-        "typed “Documents/message-0412.eml” into “Path in the home folder, such as Docume…”",
-        "typed “From: Bright Smile Clinic <reception@br…” into “Contents”",
+        "typed “Documents/dentist.eml” into “Path in the home folder, such as Docume…”",
+        "typed “Subject: Dentist appointment\nFrom: Smil…” into “Contents”",
         "typed “when do I see the dentist” into “Search files by meaning”",
-        "an e-mail file ~/Documents/message-0412.eml from Bright Smile Clinic to Ada Moss, subject \"Dentist appointment\", saying \"Your teeth cleaning QX7R42 is booked for Tuesday at nine.\""
+        "an e-mail file ~/Documents/dentist.eml with the subject \"Dentist appointment\", from Smile Clinic to Ada, saying \"Your teeth cleaning QX7431 is booked for Tuesday at nine.\""
       ],
       "steps": [
         {
-          "action": "type “Documents/message-0412.eml” into “Path in the home folder, such as Docume…”",
+          "action": "type “Documents/dentist.eml” into “Path in the home folder, such as Docume…”",
           "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-01.png"
         },
         {
-          "action": "type “From: Bright Smile Clinic <reception@br…” into “Contents”",
+          "action": "type “Subject: Dentist appointment\nFrom: Smil…” into “Contents”",
           "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-02.png"
         },
         {
@@ -28,32 +28,8 @@
           "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-03.png"
         },
         {
-          "action": "wait 8 s",
-          "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-04.png"
-        },
-        {
           "action": "type “when do I see the dentist” into “Search files by meaning”",
-          "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-05.png"
-        },
-        {
-          "action": "1 s after type “when do I see the dentist” into “Search files by meaning”",
-          "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-06.png",
-          "watched": true
-        },
-        {
-          "action": "2 s after type “when do I see the dentist” into “Search files by meaning”",
-          "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-07.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after type “when do I see the dentist” into “Search files by meaning”",
-          "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-08.png",
-          "watched": true
-        },
-        {
-          "action": "4 s after type “when do I see the dentist” into “Search files by meaning”",
-          "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-09.png",
-          "watched": true
+          "file": "01-an-e-mail-is-found-by-its-subject-and-bo/step-04.png"
         }
       ]
     },
@@ -63,7 +39,7 @@
       "file": "02-every-message-in-a-mailbox-file-is-searc/final.png",
       "doc": "02-every-message-in-a-mailbox-file-is-searc/README.md",
       "ok": true,
-      "why": "Searching for \"chess competition\" lists club-mail.mbox (1 result, 0.61). Its passage in the list and under \"Why it matched\" holds the second message: \"Subject: Message 2 From: Alice Example … The chess tournament KX7Q42 starts at noon.\", with \"chess\" highlighted.",
+      "why": "Searching for \"chess competition\" lists club-mail.mbox (1 result, 0.62), and its passage in the list and under \"Why it matched\" holds the second message: \"Subject: Message 2 From: Alice Example … The chess tournament QX7314 starts at noon.\"",
       "data": [
         "chose “Save an encoded or binary file” in “Tool to run”",
         "chose “Save a text file” in “Tool to run”",
@@ -74,7 +50,7 @@
         "chose “Show a file of the home folder” in “Tool to run”",
         "typed “Documents/club-mail.mbox” into “Path in the home folder, such as .confi…”",
         "typed “chess competition” into “Search files by meaning”",
-        "a mailbox ~/Documents/club-mail.mbox with two messages: Message 1 says \"We should paint the fence green this weekend.\" and Message 2 says \"The chess tournament KX7Q42 starts at noon.\""
+        "a mailbox ~/Documents/club-mail.mbox with two messages: the first says \"We should paint the fence green this weekend.\", the second says \"The chess tournament QX7314 starts at noon.\""
       ],
       "steps": [
         {
@@ -86,48 +62,44 @@
           "file": "02-every-message-in-a-mailbox-file-is-searc/step-02.png"
         },
         {
-          "action": "choose “Save an encoded or binary file” in “Tool to run”",
+          "action": "choose “Make a document or a zip archive” in “Tool to run”",
           "file": "02-every-message-in-a-mailbox-file-is-searc/step-03.png"
         },
         {
-          "action": "choose “Make a document or a zip archive” in “Tool to run”",
+          "action": "type “mbox” into “Format: docx, xlsx, pptx, odt, epub, rt…”",
           "file": "02-every-message-in-a-mailbox-file-is-searc/step-04.png"
         },
         {
-          "action": "type “mbox” into “Format: docx, xlsx, pptx, odt, epub, rt…”",
+          "action": "type “Documents/club-mail.mbox” into “Path in the home folder”",
           "file": "02-every-message-in-a-mailbox-file-is-searc/step-05.png"
         },
         {
-          "action": "type “Documents/club-mail.mbox” into “Path in the home folder”",
+          "action": "type “We should paint the fence green this we…” into “Paragraphs, separated by |”",
           "file": "02-every-message-in-a-mailbox-file-is-searc/step-06.png"
         },
         {
-          "action": "type “We should paint the fence green this we…” into “Paragraphs, separated by |”",
+          "action": "click “Run tool”",
           "file": "02-every-message-in-a-mailbox-file-is-searc/step-07.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "choose “Show a file of the home folder” in “Tool to run”",
           "file": "02-every-message-in-a-mailbox-file-is-searc/step-08.png"
         },
         {
-          "action": "choose “Show a file of the home folder” in “Tool to run”",
+          "action": "type “Documents/club-mail.mbox” into “Path in the home folder, such as .confi…”",
           "file": "02-every-message-in-a-mailbox-file-is-searc/step-09.png"
         },
         {
-          "action": "type “Documents/club-mail.mbox” into “Path in the home folder, such as .confi…”",
+          "action": "click “Run tool”",
           "file": "02-every-message-in-a-mailbox-file-is-searc/step-10.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “chess competition” into “Search files by meaning”",
           "file": "02-every-message-in-a-mailbox-file-is-searc/step-11.png"
         },
         {
-          "action": "type “chess competition” into “Search files by meaning”",
-          "file": "02-every-message-in-a-mailbox-file-is-searc/step-12.png"
-        },
-        {
           "action": "wait 3 s",
-          "file": "02-every-message-in-a-mailbox-file-is-searc/step-13.png"
+          "file": "02-every-message-in-a-mailbox-file-is-searc/step-12.png"
         }
       ]
     },
@@ -137,12 +109,12 @@
       "file": "03-a-notebook-is-searched-by-its-cells-not/final.png",
       "doc": "03-a-notebook-is-searched-by-its-cells-not/README.md",
       "ok": true,
-      "why": "Searching \"teaching a computer to recognise cats\" lists training.ipynb (0.79) with the passage \"# Training KITE4821: a neural network that recognises cats model.fit(images, labels)\". The same text shows in \"Why it matched\" and in the Preview, and neither \"accuracy report\" nor the output's code PLUM7390 appears anywhere in the Valafind window.",
+      "why": "Searching for \"teaching a computer to recognise cats\" lists training.ipynb (1 result, 0.79) with the passage \"# Training KITE4827: a neural network that recognises cats model.fit(images, labels)\". The list, \"Why it matched\" and the full preview show only the two cells' text; the output's code ZORB9153 and \"accuracy report\" appear nowhere in Valafind's window.",
       "data": [
         "typed “Documents/training.ipynb” into “Path in the home folder, such as Docume…”",
-        "typed “{\"cells\":[{\"cell_type\":\"markdown\",\"meta…” into “Contents”",
+        "typed “{\"cells\": [{\"cell_type\": \"markdown\", \"m…” into “Contents”",
         "typed “teaching a computer to recognise cats” into “Search files by meaning”",
-        "a notebook ~/Documents/training.ipynb with a Markdown cell \"# Training KITE4821: a neural network that recognises cats\", a code cell \"model.fit(images, labels)\" and that cell's output \"accuracy report PLUM7390\""
+        "a notebook ~/Documents/training.ipynb with a Markdown cell \"# Training KITE4827: a neural network that recognises cats\", a code cell \"model.fit(images, labels)\" and that cell's output \"accuracy report ZORB9153\""
       ],
       "steps": [
         {
@@ -150,7 +122,7 @@
           "file": "03-a-notebook-is-searched-by-its-cells-not/step-01.png"
         },
         {
-          "action": "type “{\"cells\":[{\"cell_type\":\"markdown\",\"meta…” into “Contents”",
+          "action": "type “{\"cells\": [{\"cell_type\": \"markdown\", \"m…” into “Contents”",
           "file": "03-a-notebook-is-searched-by-its-cells-not/step-02.png"
         },
         {

@@ -3,42 +3,13 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": ".local/share/evolution/mail/local/settings.txt"
+  "value": ".local/share/evolution/mail/local/cur/1767000001.4242_1.desktop:2,S"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Kitchen sink repair schedule QX58213"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Run tool"
- },
- {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
-  "value": "Save an encoded or binary file"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Text (for random bytes: how many, such as 4096)",
-  "value": "Subject: Friday visit\nFrom: Sam Reed <sam@example.com>\nTo: Ada Holm <ada@example.com>\nDate: Mon, 14 Dec 2026 09:00:00 +0000\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\n\nThe plumber PLB74926 comes on Friday to fix the sink.\n"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Path in the home folder, such as Logs/run.log",
-  "value": ".local/share/evolution/mail/local/cur/1700000000.1234_1.host:2,S"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Encoding: utf-16le, utf-16be, utf-16 with BOM, latin-1, utf-8 with BOM, or random bytes",
-  "value": "latin-1"
+  "value": "From: Sam Carter <sam@example.com>\nTo: Ada Miller <ada@example.com>\nSubject: Friday visit\nDate: Mon, 28 Dec 2026 10:00:00 +0000\nMessage-ID: <friday-visit-1@example.com>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\n\nThe plumber QX7391 comes on Friday to fix the sink.\n"
  },
  {
   "do": "click",
@@ -55,7 +26,30 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as .config/autostart (a folder lists what it holds)",
-  "value": ".local/share/evolution/mail/local/cur/1700000000.1234_1.host:2,S"
+  "value": ".local/share/evolution/mail/local/cur/1767000001.4242_1.desktop:2,S"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "select",
+  "role": "combobox",
+  "name": "Tool to run",
+  "value": "Save a text file"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": ".local/share/evolution/mail/local/folders-settings.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "Kitchen sink repair schedule ZK5820"
  },
  {
   "do": "click",
@@ -66,8 +60,10 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "who repairs the kitchen sink",
-  "watch": 4000,
-  "every": 1000
+  "value": "who repairs the kitchen sink"
+ },
+ {
+  "do": "wait",
+  "ms": 4000
  }
 ]

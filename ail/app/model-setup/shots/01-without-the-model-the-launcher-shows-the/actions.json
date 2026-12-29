@@ -14,8 +14,10 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Run tool",
-  "watch": 8000,
-  "every": 1000
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 8000
  }
 ]

@@ -27,9 +27,5 @@
   "do": "click",
   "role": "menuitem",
   "name": "Resume indexing"
- },
- {
-  "do": "wait",
-  "ms": 2000
  }
 ]

@@ -1,6 +1,6 @@
 # ResultRow · the dates
 
-✅ **Holds.** The result rows read "~/Documents · Today 09:12" for tractor_today.txt, "~/Documents · Yesterday" for tractor_yesterday.txt and "~/Documents · 3 Mar 2020" for tractor_2020.txt, matching the three dates the scenario states.
+✅ **Holds.** The rows' captions read "~/Documents · Today 09:12" for tractor_today.txt (changed today at 09:12), "~/Documents · Yesterday" for tractor_yesterday.txt (changed yesterday) and "~/Documents · 3 Mar 2020" for tractor_old.txt (changed on 3 March 2020), as the scenario states.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,20 +15,20 @@ Then their rows read "Today 09:12", "Yesterday" and "3 Mar 2020"
 **Test data**
 
 - typed “Documents/tractor_today.txt” into “Path in the home folder, such as Docume…”
-- typed “The red tractor was repaired in the wor…” into “Contents”
+- typed “The red tractor needs a new gearbox bef…” into “Contents”
 - typed “Documents/tractor_yesterday.txt” into “Path in the home folder, such as Docume…”
-- typed “Documents/tractor_2020.txt” into “Path in the home folder, such as Docume…”
+- typed “Documents/tractor_old.txt” into “Path in the home folder, such as Docume…”
 - chose “Change a file's date” in “Tool to run”
 - typed “Documents/tractor_today.txt” into “Path in the home folder”
 - typed “today 09:12” into “Date and time, such as 2020-03-03 10:00…”
 - typed “Documents/tractor_yesterday.txt” into “Path in the home folder”
 - typed “yesterday 14:00” into “Date and time, such as 2020-03-03 10:00…”
-- typed “Documents/tractor_2020.txt” into “Path in the home folder”
+- typed “Documents/tractor_old.txt” into “Path in the home folder”
 - typed “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”
-- typed “tractor repaired in the workshop” into “Search files by meaning”
-- Documents/tractor_today.txt, a text file about a repaired red tractor, changed today at 09:12
-- Documents/tractor_yesterday.txt, the same text, changed yesterday at 14:00
-- Documents/tractor_2020.txt, the same text, changed on 2020-03-03 at 10:00
+- typed “tractor gearbox” into “Search files by meaning”
+- Documents/tractor_today.txt, "The red tractor needs a new gearbox before the harvest.", changed today at 09:12
+- Documents/tractor_yesterday.txt, same contents, changed yesterday at 14:00
+- Documents/tractor_old.txt, same contents, changed 2020-03-03 at 10:00
 
 **Steps** (20)
 
@@ -40,8 +40,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: type “Documents/tractor_today.txt” into “Path in the home folder, such as Docume…”<br>
    <img src="step-02.png" width="512" alt="step 2: after: type “Documents/tractor_today.txt” into “Path in the home folder, such as Docume…”">
 
-3. after: type “The red tractor was repaired in the wor…” into “Contents”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: type “The red tractor was repaired in the wor…” into “Contents”">
+3. after: type “The red tractor needs a new gearbox bef…” into “Contents”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: type “The red tractor needs a new gearbox bef…” into “Contents”">
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
@@ -52,8 +52,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 6. after: click “Run tool”<br>
    <img src="step-06.png" width="512" alt="step 6: after: click “Run tool”">
 
-7. after: type “Documents/tractor_2020.txt” into “Path in the home folder, such as Docume…”<br>
-   <img src="step-07.png" width="512" alt="step 7: after: type “Documents/tractor_2020.txt” into “Path in the home folder, such as Docume…”">
+7. after: type “Documents/tractor_old.txt” into “Path in the home folder, such as Docume…”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: type “Documents/tractor_old.txt” into “Path in the home folder, such as Docume…”">
 
 8. after: click “Run tool”<br>
    <img src="step-08.png" width="512" alt="step 8: after: click “Run tool”">
@@ -82,8 +82,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 16. after: wait 1.5 s<br>
    <img src="step-16.png" width="512" alt="step 16: after: wait 1.5 s">
 
-17. after: type “Documents/tractor_2020.txt” into “Path in the home folder”<br>
-   <img src="step-17.png" width="512" alt="step 17: after: type “Documents/tractor_2020.txt” into “Path in the home folder”">
+17. after: type “Documents/tractor_old.txt” into “Path in the home folder”<br>
+   <img src="step-17.png" width="512" alt="step 17: after: type “Documents/tractor_old.txt” into “Path in the home folder”">
 
 18. after: type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”<br>
    <img src="step-18.png" width="512" alt="step 18: after: type “2020-03-03 10:00” into “Date and time, such as 2020-03-03 10:00…”">
@@ -91,9 +91,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 19. after: click “Run tool”<br>
    <img src="step-19.png" width="512" alt="step 19: after: click “Run tool”">
 
-20. after: type “tractor repaired in the workshop” into “Search files by meaning”<br>
-   <img src="step-20.png" width="512" alt="step 20: after: type “tractor repaired in the workshop” into “Search files by meaning”">
+20. after: type “tractor gearbox” into “Search files by meaning”<br>
+   <img src="step-20.png" width="512" alt="step 20: after: type “tractor gearbox” into “Search files by meaning”">
 
-**The screen it ended on**, after: wait 2 s
+**The screen it ended on**, after: wait 3 s
 
 <img src="final.png" width="512" alt="the dates: the final screen">

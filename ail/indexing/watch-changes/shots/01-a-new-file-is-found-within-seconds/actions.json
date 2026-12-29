@@ -3,27 +3,31 @@
   "do": "fill",
   "role": "textbox",
   "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Inbox/h7k2/added-h7k2.txt"
+  "value": "Inbox/7342/added-7342.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The harbour was full of sailing boats this morning, their white sails drying in the sun while the crews tied up along the quay."
+  "value": "A quiet harbour full of sailing boats. The sailing boats rock gently at their moorings while the harbour master watches the tide come in."
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Run tool",
-  "watch": 6000,
-  "every": 1000
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 6000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "harbour sailing boats",
-  "watch": 4000,
-  "every": 1000
+  "value": "harbour sailing boats"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  }
 ]

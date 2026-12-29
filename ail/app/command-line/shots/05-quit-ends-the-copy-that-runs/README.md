@@ -1,6 +1,6 @@
 # CommandLine · --quit ends the copy that runs
 
-✅ **Holds.** Valafind was running in the background (launcher closed, tray icon in the panel). After running it once with --quit, the tray icon was gone within about 1 second and stayed gone, so that copy ended, and the status says "valafind --quit: exit code 0".
+✅ **Holds.** Valafind was running in the background (launcher closed, tray icon in the panel). After running it once with --quit, its tray icon was gone within about 1 second and stayed gone, so the running copy ended, and the status says "Run 1, Run Valafind from a terminal: done (valafind --quit: exit code 0)".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,7 +18,7 @@ Then that copy ends within a few seconds, and the command ends with exit code 0
 - chose “Run Valafind from a terminal” in “Tool to run”
 - typed “--quit” into “Options, such as --toggle”
 
-**Steps** (14)
+**Steps** (16)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -34,8 +34,8 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: type “--quit” into “Options, such as --toggle”<br>
    <img src="step-04.png" width="512" alt="step 4: after: type “--quit” into “Options, such as --toggle”">
 
-5. 👁 watched, 0.6 s after click “Run tool”<br>
-   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.6 s after click “Run tool”">
+5. 👁 watched, 0.5 s after click “Run tool”<br>
+   <img src="step-05.png" width="512" alt="step 5: 👁 watched, 0.5 s after click “Run tool”">
 
 6. 👁 watched, 1 s after click “Run tool”<br>
    <img src="step-06.png" width="512" alt="step 6: 👁 watched, 1 s after click “Run tool”">
@@ -43,14 +43,14 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 7. 👁 watched, 1.5 s after click “Run tool”<br>
    <img src="step-07.png" width="512" alt="step 7: 👁 watched, 1.5 s after click “Run tool”">
 
-8. 👁 watched, 2 s after click “Run tool”<br>
-   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2 s after click “Run tool”">
+8. 👁 watched, 2.1 s after click “Run tool”<br>
+   <img src="step-08.png" width="512" alt="step 8: 👁 watched, 2.1 s after click “Run tool”">
 
 9. 👁 watched, 2.5 s after click “Run tool”<br>
    <img src="step-09.png" width="512" alt="step 9: 👁 watched, 2.5 s after click “Run tool”">
 
-10. 👁 watched, 3 s after click “Run tool”<br>
-   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3 s after click “Run tool”">
+10. 👁 watched, 3.1 s after click “Run tool”<br>
+   <img src="step-10.png" width="512" alt="step 10: 👁 watched, 3.1 s after click “Run tool”">
 
 11. 👁 watched, 3.5 s after click “Run tool”<br>
    <img src="step-11.png" width="512" alt="step 11: 👁 watched, 3.5 s after click “Run tool”">
@@ -63,6 +63,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 14. 👁 watched, 5 s after click “Run tool”<br>
    <img src="step-14.png" width="512" alt="step 14: 👁 watched, 5 s after click “Run tool”">
+
+15. 👁 watched, 5.5 s after click “Run tool”<br>
+   <img src="step-15.png" width="512" alt="step 15: 👁 watched, 5.5 s after click “Run tool”">
+
+16. 👁 watched, 6 s after click “Run tool”<br>
+   <img src="step-16.png" width="512" alt="step 16: 👁 watched, 6 s after click “Run tool”">
 
 **The screen it ended on**, after: click “Run tool”
 

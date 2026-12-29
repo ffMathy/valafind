@@ -1,6 +1,6 @@
 # WhatGetsIndexed · a file saved anywhere in the home folder is found
 
-✅ **Holds.** After searching for "blueberry pancakes recipe", the launcher lists "pancakes-k7m2.txt" with the folder "~/Recipes/k7m2" under its name (1 result, match 0.85), as the scenario states.
+✅ **Holds.** With "blueberry pancakes recipe" in the search field, the launcher lists "pancakes-k7m2.txt" with "~/Recipes/k7m2 · Today 11:20" under its name and the snippet "a recipe for blueberry pancakes".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -18,9 +18,9 @@ Then the launcher lists "pancakes-<id>.txt" under "~/Recipes/<id>"
 - typed “Recipes/k7m2/pancakes-k7m2.txt” into “Path in the home folder, such as Docume…”
 - typed “a recipe for blueberry pancakes” into “Contents”
 - typed “blueberry pancakes recipe” into “Search files by meaning”
-- a text file ~/Recipes/k7m2/pancakes-k7m2.txt in the home folder that says "a recipe for blueberry pancakes"
+- a text file ~/Recipes/k7m2/pancakes-k7m2.txt that says "a recipe for blueberry pancakes"
 
-**Steps** (4)
+**Steps** (5)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -36,6 +36,9 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-**The screen it ended on**, after: type “blueberry pancakes recipe” into “Search files by meaning”
+5. after: type “blueberry pancakes recipe” into “Search files by meaning”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: type “blueberry pancakes recipe” into “Search files by meaning”">
+
+**The screen it ended on**, after: wait 3 s
 
 <img src="final.png" width="512" alt="a file saved anywhere in the home folder is found: the final screen">

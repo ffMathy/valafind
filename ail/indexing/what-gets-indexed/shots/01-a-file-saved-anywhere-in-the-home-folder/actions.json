@@ -21,5 +21,9 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "blueberry pancakes recipe"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  }
 ]

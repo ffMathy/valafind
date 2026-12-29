@@ -14,17 +14,15 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Run tool"
- },
- {
-  "do": "wait",
-  "ms": 5000
+  "name": "Run tool",
+  "watch": 10000,
+  "every": 1000
  },
  {
   "do": "click",
   "role": "button",
   "name": "Tray icon",
   "watch": 3000,
-  "every": 1000
+  "every": 500
  }
 ]

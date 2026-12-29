@@ -17,6 +17,10 @@
   "name": "Run tool"
  },
  {
+  "do": "wait",
+  "ms": 5000
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
@@ -24,6 +28,6 @@
  },
  {
   "do": "wait",
-  "ms": 3000
+  "ms": 4000
  }
 ]

@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Notes about plums: the plums in the orchard ripen in late summer and make good jam."
+  "value": "Plums from the old orchard: the plums were ripe and we made plum jam."
  },
  {
   "do": "click",
@@ -55,16 +55,12 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "Fresh notes about plums: ripe plums for the plum jam and a plum cake."
+  "value": "Plums for the new jam: buy ripe plums at the market, stone the plums and simmer them with sugar."
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool"
- },
- {
-  "do": "wait",
-  "ms": 3000
  },
  {
   "do": "fill",
@@ -73,6 +69,10 @@
   "value": "plums"
  },
  {
+  "do": "wait",
+  "ms": 3000
+ },
+ {
   "do": "click",
   "role": "button",
   "name": "Any time"
@@ -91,5 +91,9 @@
   "do": "click",
   "role": "menuitem",
   "name": "Any time"
+ },
+ {
+  "do": "wait",
+  "ms": 1500
  }
 ]

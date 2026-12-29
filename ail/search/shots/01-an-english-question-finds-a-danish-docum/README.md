@@ -1,6 +1,6 @@
 # SearchFiles · an English question finds a Danish document
 
-✅ **Holds.** After searching for "how much was the deposit for the apartment", the launcher shows the heading "Best matches by meaning" with "scan_0042.txt" as the first (and only) result under it, score 0.75, with the Danish sentence "Lejer betaler et depositum svarende til tre måneders husleje, i alt 36.000 kr." as its excerpt.
+✅ **Holds.** After searching for "how much was the deposit for the apartment", the heading reads "Best matches by meaning" and the first result under it is "scan_0042.txt" (score 0.75), showing the Danish sentence "Lejer betaler et depositum svarende til tre måneders husleje, i alt 36.000 kr." It is the only indexed file, so it is the only result.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -20,7 +20,7 @@ Then "scan_0042.txt" is the first result, under "Best matches by meaning"
 - typed “how much was the deposit for the apartm…” into “Search files by meaning”
 - a text file ~/Documents/scan_0042.txt containing "Lejer betaler et depositum svarende til tre måneders husleje, i alt 36.000 kr."
 
-**Steps** (5)
+**Steps** (6)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -36,9 +36,12 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
 
-5. after: type “how much was the deposit for the apartm…” into “Search files by meaning”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: type “how much was the deposit for the apartm…” into “Search files by meaning”">
+5. after: wait 5 s<br>
+   <img src="step-05.png" width="512" alt="step 5: after: wait 5 s">
 
-**The screen it ended on**, after: wait 3 s
+6. after: type “how much was the deposit for the apartm…” into “Search files by meaning”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: type “how much was the deposit for the apartm…” into “Search files by meaning”">
+
+**The screen it ended on**, after: wait 4 s
 
 <img src="final.png" width="512" alt="an English question finds a Danish document: the final screen">

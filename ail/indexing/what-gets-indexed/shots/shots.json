@@ -7,12 +7,12 @@
       "file": "01-a-file-saved-anywhere-in-the-home-folder/final.png",
       "doc": "01-a-file-saved-anywhere-in-the-home-folder/README.md",
       "ok": true,
-      "why": "After searching for \"blueberry pancakes recipe\", the launcher lists \"pancakes-k7m2.txt\" with the folder \"~/Recipes/k7m2\" under its name (1 result, match 0.85), as the scenario states.",
+      "why": "With \"blueberry pancakes recipe\" in the search field, the launcher lists \"pancakes-k7m2.txt\" with \"~/Recipes/k7m2 · Today 11:20\" under its name and the snippet \"a recipe for blueberry pancakes\".",
       "data": [
         "typed “Recipes/k7m2/pancakes-k7m2.txt” into “Path in the home folder, such as Docume…”",
         "typed “a recipe for blueberry pancakes” into “Contents”",
         "typed “blueberry pancakes recipe” into “Search files by meaning”",
-        "a text file ~/Recipes/k7m2/pancakes-k7m2.txt in the home folder that says \"a recipe for blueberry pancakes\""
+        "a text file ~/Recipes/k7m2/pancakes-k7m2.txt that says \"a recipe for blueberry pancakes\""
       ],
       "steps": [
         {
@@ -30,6 +30,10 @@
         {
           "action": "type “blueberry pancakes recipe” into “Search files by meaning”",
           "file": "01-a-file-saved-anywhere-in-the-home-folder/step-04.png"
+        },
+        {
+          "action": "wait 3 s",
+          "file": "01-a-file-saved-anywhere-in-the-home-folder/step-05.png"
         }
       ]
     },
@@ -39,22 +43,22 @@
       "file": "02-hidden-folders-installed-packages-and-ve/final.png",
       "doc": "02-hidden-folders-installed-packages-and-ve/README.md",
       "ok": true,
-      "why": "Searching for \"blueberry pancakes recipe\" lists only \"kept-k7q2.txt\" under ~/Kitchen/k7q2 (\"1 result\", footer \"Up to date\"), also after a further 5 s wait. \"hidden-k7q2.txt\", \"package-k7q2.txt\" and \"git-k7q2.txt\", saved earlier with the same text, are not listed.",
+      "why": "Searching for \"blueberry pancakes recipe\" lists \"kept-q7x4.txt\" under ~/Kitchen/q7x4 as the only match (\"1 result\"), with the footer reading \"Up to date\". \"hidden-q7x4.txt\", \"package-q7x4.txt\" and \"git-q7x4.txt\", all saved earlier with the same recipe, are not listed.",
       "data": [
-        "typed “.hidden-k7q2/hidden-k7q2.txt” into “Path in the home folder, such as Docume…”",
+        "typed “.hidden-q7x4/hidden-q7x4.txt” into “Path in the home folder, such as Docume…”",
         "typed “a recipe for blueberry pancakes” into “Contents”",
-        "typed “node_modules/k7q2/package-k7q2.txt” into “Path in the home folder, such as Docume…”",
-        "typed “.git/k7q2/git-k7q2.txt” into “Path in the home folder, such as Docume…”",
-        "typed “Kitchen/k7q2/kept-k7q2.txt” into “Path in the home folder, such as Docume…”",
+        "typed “node_modules/q7x4/package-q7x4.txt” into “Path in the home folder, such as Docume…”",
+        "typed “.git/q7x4/git-q7x4.txt” into “Path in the home folder, such as Docume…”",
+        "typed “Kitchen/q7x4/kept-q7x4.txt” into “Path in the home folder, such as Docume…”",
         "typed “blueberry pancakes recipe” into “Search files by meaning”",
-        "~/.hidden-k7q2/hidden-k7q2.txt saying \"a recipe for blueberry pancakes\"",
-        "~/node_modules/k7q2/package-k7q2.txt with the same text",
-        "~/.git/k7q2/git-k7q2.txt with the same text",
-        "~/Kitchen/k7q2/kept-k7q2.txt with the same text, saved last"
+        "~/.hidden-q7x4/hidden-q7x4.txt saying \"a recipe for blueberry pancakes\"",
+        "~/node_modules/q7x4/package-q7x4.txt with the same recipe",
+        "~/.git/q7x4/git-q7x4.txt with the same recipe",
+        "~/Kitchen/q7x4/kept-q7x4.txt with the same recipe, saved last"
       ],
       "steps": [
         {
-          "action": "type “.hidden-k7q2/hidden-k7q2.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “.hidden-q7x4/hidden-q7x4.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-hidden-folders-installed-packages-and-ve/step-01.png"
         },
         {
@@ -66,7 +70,7 @@
           "file": "02-hidden-folders-installed-packages-and-ve/step-03.png"
         },
         {
-          "action": "type “node_modules/k7q2/package-k7q2.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “node_modules/q7x4/package-q7x4.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-hidden-folders-installed-packages-and-ve/step-04.png"
         },
         {
@@ -74,27 +78,27 @@
           "file": "02-hidden-folders-installed-packages-and-ve/step-05.png"
         },
         {
-          "action": "type “.git/k7q2/git-k7q2.txt” into “Path in the home folder, such as Docume…”",
+          "action": "wait 1.5 s",
           "file": "02-hidden-folders-installed-packages-and-ve/step-06.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “.git/q7x4/git-q7x4.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-hidden-folders-installed-packages-and-ve/step-07.png"
         },
         {
-          "action": "type “Kitchen/k7q2/kept-k7q2.txt” into “Path in the home folder, such as Docume…”",
+          "action": "click “Run tool”",
           "file": "02-hidden-folders-installed-packages-and-ve/step-08.png"
         },
         {
-          "action": "click “Run tool”",
+          "action": "type “Kitchen/q7x4/kept-q7x4.txt” into “Path in the home folder, such as Docume…”",
           "file": "02-hidden-folders-installed-packages-and-ve/step-09.png"
         },
         {
-          "action": "type “blueberry pancakes recipe” into “Search files by meaning”",
+          "action": "click “Run tool”",
           "file": "02-hidden-folders-installed-packages-and-ve/step-10.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "type “blueberry pancakes recipe” into “Search files by meaning”",
           "file": "02-hidden-folders-installed-packages-and-ve/step-11.png"
         }
       ]
@@ -105,7 +109,7 @@
       "file": "03-build-output-next-to-a-project-file-is-s/final.png",
       "doc": "03-build-output-next-to-a-project-file-is-s/README.md",
       "ok": true,
-      "why": "Searching for \"blueberry pancakes recipe\" lists \"notes-k7q2.txt\" (~/Notes-k7q2/dist, 0.81) and \"package.json\" (~/Web-k7q2), \"2 results\", with the footer at \"Up to date\". \"built-k7q2.txt\", saved earlier with the same recipe in ~/Web-k7q2/dist, is not listed.",
+      "why": "Searching for \"blueberry pancakes recipe\" lists \"notes-k7q2.txt\" under \"~/Notes-k7q2/dist\" and, of the Web-k7q2 folder, only \"package.json\"; the launcher says \"2 results\" and the footer \"Up to date\", and \"built-k7q2.txt\" is not listed although it was saved earlier with the same recipe.",
       "data": [
         "typed “Web-k7q2/package.json” into “Path in the home folder, such as Docume…”",
         "typed “{\"name\": \"web-k7q2\", \"version\": \"1.0.0\"}” into “Contents”",
@@ -113,7 +117,7 @@
         "typed “a recipe for blueberry pancakes” into “Contents”",
         "typed “Notes-k7q2/dist/notes-k7q2.txt” into “Path in the home folder, such as Docume…”",
         "typed “blueberry pancakes recipe” into “Search files by meaning”",
-        "~/Web-k7q2/package.json, a project file: {\"name\": \"web-k7q2\", \"version\": \"1.0.0\"}",
+        "~/Web-k7q2/package.json, a project file with name and version",
         "~/Web-k7q2/dist/built-k7q2.txt saying \"a recipe for blueberry pancakes\"",
         "~/Notes-k7q2/dist/notes-k7q2.txt saying \"a recipe for blueberry pancakes\", in a folder without a project file"
       ],
@@ -153,6 +157,10 @@
         {
           "action": "type “blueberry pancakes recipe” into “Search files by meaning”",
           "file": "03-build-output-next-to-a-project-file-is-s/step-09.png"
+        },
+        {
+          "action": "wait 5 s",
+          "file": "03-build-output-next-to-a-project-file-is-s/step-10.png"
         }
       ]
     },
@@ -162,23 +170,24 @@
       "file": "04-a-folder-added-in-settings-is-indexed-al/final.png",
       "doc": "04-a-folder-added-in-settings-is-indexed-al/README.md",
       "ok": true,
-      "why": "After adding Shelf-k7q2 through \"Add folder…\" so that it was listed with the home folder, and pressing Save, the footer reads \"Up to date\" and searching \"lighthouse guiding ships through the storm\" lists \"shelf-k7q2.txt\" under .../Shelf-k7q2 (1 result, match 0.80).",
+      "why": "After adding Shelf-4821 through \"Add folder…\" so that it was listed with the home folder, and pressing Save, the footer reads \"Up to date\" and searching \"lighthouse keeper\" lists \"shelf-4821.txt\" under /home/user/valafind/.ail/desktop/2/state/Shelf-4821 (1 result, match 0.82).",
       "data": [
-        "typed “../Shelf-k7q2/shelf-k7q2.txt” into “Path in the home folder, such as Docume…”",
-        "typed “The old lighthouse on the rocky coast g…” into “Contents”",
+        "typed “../Shelf-4821/shelf-4821.txt” into “Path in the home folder, such as Docume…”",
+        "typed “The old lighthouse keeper climbs the sp…” into “Contents”",
         "typed “ctrl+l” into “Keys to hold, such as ctrl+v”",
-        "typed “~/../Shelf-k7q2/” into “Text field of dotnet”",
-        "typed “lighthouse guiding ships through the st…” into “Search files by meaning”",
-        "a text file ../Shelf-k7q2/shelf-k7q2.txt next to the home folder, saying \"The old lighthouse on the rocky coast guided ships safely home through the storm with its bright lamp.\"",
-        "the folder Shelf-k7q2 added in Settings alongside the home folder"
+        "typed “~/../Shelf-4821/” into “Text field of dotnet”",
+        "typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
+        "typed “lighthouse keeper” into “Search files by meaning”",
+        "a text file ../Shelf-4821/shelf-4821.txt, next to the home folder, saying \"The old lighthouse keeper climbs the spiral stairs every evening to light the lamp that guides ships safely past the rocky coast.\"",
+        "the folder Shelf-4821 added in Settings next to the home folder"
       ],
       "steps": [
         {
-          "action": "type “../Shelf-k7q2/shelf-k7q2.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “../Shelf-4821/shelf-4821.txt” into “Path in the home folder, such as Docume…”",
           "file": "04-a-folder-added-in-settings-is-indexed-al/step-01.png"
         },
         {
-          "action": "type “The old lighthouse on the rocky coast g…” into “Contents”",
+          "action": "type “The old lighthouse keeper climbs the sp…” into “Contents”",
           "file": "04-a-folder-added-in-settings-is-indexed-al/step-02.png"
         },
         {
@@ -210,7 +219,7 @@
           "file": "04-a-folder-added-in-settings-is-indexed-al/step-09.png"
         },
         {
-          "action": "type “~/../Shelf-k7q2/” into “Text field of dotnet”",
+          "action": "type “~/../Shelf-4821/” into “Text field of dotnet”",
           "file": "04-a-folder-added-in-settings-is-indexed-al/step-10.png"
         },
         {
@@ -222,27 +231,20 @@
           "file": "04-a-folder-added-in-settings-is-indexed-al/step-12.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”",
           "file": "04-a-folder-added-in-settings-is-indexed-al/step-13.png"
         },
         {
-          "action": "type “lighthouse guiding ships through the st…” into “Search files by meaning”",
+          "action": "click “Tap”",
           "file": "04-a-folder-added-in-settings-is-indexed-al/step-14.png"
         },
         {
-          "action": "1.1 s after type “lighthouse guiding ships through the st…” into “Search files by meaning”",
-          "file": "04-a-folder-added-in-settings-is-indexed-al/step-15.png",
-          "watched": true
+          "action": "type “lighthouse keeper” into “Search files by meaning”",
+          "file": "04-a-folder-added-in-settings-is-indexed-al/step-15.png"
         },
         {
-          "action": "2 s after type “lighthouse guiding ships through the st…” into “Search files by meaning”",
-          "file": "04-a-folder-added-in-settings-is-indexed-al/step-16.png",
-          "watched": true
-        },
-        {
-          "action": "3 s after type “lighthouse guiding ships through the st…” into “Search files by meaning”",
-          "file": "04-a-folder-added-in-settings-is-indexed-al/step-17.png",
-          "watched": true
+          "action": "wait 2 s",
+          "file": "04-a-folder-added-in-settings-is-indexed-al/step-16.png"
         }
       ]
     },
@@ -252,19 +254,19 @@
       "file": "05-a-folder-removed-in-settings-leaves-the/final.png",
       "doc": "05-a-folder-removed-in-settings-leaves-the/README.md",
       "ok": true,
-      "why": "After both folders were removed in Settings and Save was pressed, the same search \"lighthouse keeper guiding ships\" shows \"0 results\" and \"No matching files\" with the footer at \"Up to date\"; shelf-k7m2.txt, which this search listed before, is no longer listed.",
+      "why": "After both folders were removed in Settings and Save was pressed, the launcher's search for \"lighthouse keeper\" shows \"No matching files\" and \"0 results\" with the footer at \"Up to date\"; \"shelf-r7k2.txt\", which the same search listed before, is no longer listed.",
       "data": [
-        "typed “../Shelf-k7m2/shelf-k7m2.txt” into “Path in the home folder, such as Docume…”",
+        "typed “../Shelf-r7k2/shelf-r7k2.txt” into “Path in the home folder, such as Docume…”",
         "typed “The old lighthouse keeper climbed the s…” into “Contents”",
         "chose “List folders in Valafind's settings” in “Tool to run”",
-        "typed “.\n../Shelf-k7m2” into “Folders, one per line: paths in the hom…”",
-        "typed “lighthouse keeper guiding ships” into “Search files by meaning”",
-        "a file ~/../Shelf-k7m2/shelf-k7m2.txt next to the home folder, with a text about an old lighthouse keeper",
-        "Valafind's settings listing the home folder and ~/../Shelf-k7m2, set by the desktop tool \"List folders in Valafind's settings\""
+        "typed “.\n../Shelf-r7k2” into “Folders, one per line: paths in the hom…”",
+        "typed “lighthouse keeper” into “Search files by meaning”",
+        "a text file ../Shelf-r7k2/shelf-r7k2.txt next to the home folder, about an old lighthouse keeper",
+        "Valafind's settings listing the home folder and ../Shelf-r7k2, set by the desktop tool \"List folders in Valafind's settings\""
       ],
       "steps": [
         {
-          "action": "type “../Shelf-k7m2/shelf-k7m2.txt” into “Path in the home folder, such as Docume…”",
+          "action": "type “../Shelf-r7k2/shelf-r7k2.txt” into “Path in the home folder, such as Docume…”",
           "file": "05-a-folder-removed-in-settings-leaves-the/step-01.png"
         },
         {
@@ -280,7 +282,7 @@
           "file": "05-a-folder-removed-in-settings-leaves-the/step-04.png"
         },
         {
-          "action": "type “.\n../Shelf-k7m2” into “Folders, one per line: paths in the hom…”",
+          "action": "type “.\n../Shelf-r7k2” into “Folders, one per line: paths in the hom…”",
           "file": "05-a-folder-removed-in-settings-leaves-the/step-05.png"
         },
         {
@@ -288,7 +290,7 @@
           "file": "05-a-folder-removed-in-settings-leaves-the/step-06.png"
         },
         {
-          "action": "wait 5 s",
+          "action": "wait 8 s",
           "file": "05-a-folder-removed-in-settings-leaves-the/step-07.png"
         },
         {
@@ -296,11 +298,11 @@
           "file": "05-a-folder-removed-in-settings-leaves-the/step-08.png"
         },
         {
-          "action": "wait 3 s",
+          "action": "type “lighthouse keeper” into “Search files by meaning”",
           "file": "05-a-folder-removed-in-settings-leaves-the/step-09.png"
         },
         {
-          "action": "type “lighthouse keeper guiding ships” into “Search files by meaning”",
+          "action": "wait 3 s",
           "file": "05-a-folder-removed-in-settings-leaves-the/step-10.png"
         },
         {
@@ -312,20 +314,43 @@
           "file": "05-a-folder-removed-in-settings-leaves-the/step-12.png"
         },
         {
-          "action": "click “Remove”",
+          "action": "wait 2 s",
           "file": "05-a-folder-removed-in-settings-leaves-the/step-13.png"
         },
         {
-          "action": "click “Remove”",
+          "action": "click “Index status and preferences”",
           "file": "05-a-folder-removed-in-settings-leaves-the/step-14.png"
         },
         {
-          "action": "click “Save”",
+          "action": "click “Remove”",
           "file": "05-a-folder-removed-in-settings-leaves-the/step-15.png"
         },
         {
-          "action": "click “Tray icon”",
+          "action": "click “Remove”",
           "file": "05-a-folder-removed-in-settings-leaves-the/step-16.png"
+        },
+        {
+          "action": "click “Save”",
+          "file": "05-a-folder-removed-in-settings-leaves-the/step-17.png"
+        },
+        {
+          "action": "click “Tray icon”",
+          "file": "05-a-folder-removed-in-settings-leaves-the/step-18.png"
+        },
+        {
+          "action": "1.1 s after click “Tray icon”",
+          "file": "05-a-folder-removed-in-settings-leaves-the/step-19.png",
+          "watched": true
+        },
+        {
+          "action": "2 s after click “Tray icon”",
+          "file": "05-a-folder-removed-in-settings-leaves-the/step-20.png",
+          "watched": true
+        },
+        {
+          "action": "3.1 s after click “Tray icon”",
+          "file": "05-a-folder-removed-in-settings-leaves-the/step-21.png",
+          "watched": true
         }
       ]
     }

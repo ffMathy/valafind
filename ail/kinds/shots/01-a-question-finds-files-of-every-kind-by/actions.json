@@ -1,21 +1,15 @@
 [
  {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
-  "value": "Make a recording"
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/item-one.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Path in the home folder, such as Music/a.wav (.wav, .mp3, .flac or .ogg)",
-  "value": "Music/item-one.wav"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "What it holds: a steady tone, the forecast, or 150 seconds of silence, then the forecast",
-  "value": "the forecast"
+  "name": "Contents",
+  "value": "Remember to water the tomato plants every morning before work."
  },
  {
   "do": "click",
@@ -46,27 +40,35 @@
   "name": "Run tool"
  },
  {
+  "do": "wait",
+  "ms": 2000
+ },
+ {
   "do": "select",
   "role": "combobox",
   "name": "Tool to run",
-  "value": "Save a text file"
+  "value": "Make a recording"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Path in the home folder, such as Documents/notes.txt",
-  "value": "Documents/item-three.txt"
+  "name": "Path in the home folder, such as Music/a.wav (.wav, .mp3, .flac or .ogg)",
+  "value": "Music/item-three.wav"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Contents",
-  "value": "Remember to water the tomato plants every morning before work."
+  "name": "What it holds: a steady tone, the forecast, or 150 seconds of silence, then the forecast",
+  "value": "the forecast"
  },
  {
   "do": "click",
   "role": "button",
   "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  },
  {
   "do": "fill",
@@ -82,16 +84,12 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "a red circle",
-  "watch": 4000,
-  "every": 1000
+  "value": "a red circle"
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "a weather forecast",
-  "watch": 4000,
-  "every": 1000
+  "value": "a weather forecast"
  }
 ]

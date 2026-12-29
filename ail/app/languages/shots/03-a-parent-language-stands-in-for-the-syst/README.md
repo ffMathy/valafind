@@ -1,6 +1,6 @@
 # Languages · a parent language stands in for the system's own
 
-✅ **Holds.** After restarting with the system language de-AT (LANG=de_AT.UTF-8), the launcher shows German texts ("Beschreibe, wonach du suchst", "Beste Treffer nach Bedeutung", "Alle", "Dokumente", "Tabellen", "Beliebig", "Aktuell"). It is laid out from left to right: settings button on the left, menu and close buttons on the right, search icon left and shortcut badge right, filters starting from the left with "Alle".
+✅ **Holds.** Valafind was restarted with the system language de-AT (LANG=de_AT.UTF-8) and its launcher opened with all texts in German ("Beschreibe, wonach du suchst", "Beste Treffer nach Bedeutung", "Alle", "Dokumente", "Tabellen", "Beliebig", "Aktuell"). It is laid out left to right: settings button and search icon on the left, menu and close buttons on the right, filters starting from the left with "Alle".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -17,9 +17,9 @@ Then its texts are in German, laid out from left to right
 
 - chose “Restart Valafind (also without the mode…” in “Tool to run”
 - typed “with the system language de-AT” into “How it starts: as normal, without the m…”
-- Valafind restarted with the system language set to Austrian German (de-AT)
+- Valafind restarted with the system language de-AT (LANG=de_AT.UTF-8)
 
-**Steps** (5)
+**Steps** (4)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -34,9 +34,6 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 
 4. after: click “Run tool”<br>
    <img src="step-04.png" width="512" alt="step 4: after: click “Run tool”">
-
-5. after: wait 8 s<br>
-   <img src="step-05.png" width="512" alt="step 5: after: wait 8 s">
 
 **The screen it ended on**, after: click “Tray icon”
 

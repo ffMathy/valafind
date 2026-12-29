@@ -15,12 +15,6 @@
   "do": "select",
   "role": "combobox",
   "name": "Tool to run",
-  "value": "Save an encoded or binary file"
- },
- {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
   "value": "Make a document or a zip archive"
  },
  {
@@ -39,7 +33,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Paragraphs, separated by |",
-  "value": "We should paint the fence green this weekend.|The chess tournament KX7Q42 starts at noon."
+  "value": "We should paint the fence green this weekend.|The chess tournament QX7314 starts at noon."
  },
  {
   "do": "click",

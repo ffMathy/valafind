@@ -1,38 +1,68 @@
 [
  {
-  "do": "select",
-  "role": "combobox",
-  "name": "Tool to run",
-  "value": "Save many text files"
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/lease.txt"
  },
  {
   "do": "fill",
   "role": "textbox",
-  "name": "Folder in the home folder, such as Notes",
-  "value": "Notes"
- },
- {
-  "do": "fill",
-  "role": "textbox",
-  "name": "How many, such as 200",
-  "value": "5"
+  "name": "Contents",
+  "value": "This lease agreement covers the apartment on Elm Street. The tenant and landlord negotiated the deposit down to one month of rent."
  },
  {
   "do": "click",
   "role": "button",
-  "name": "Run tool",
-  "watch": 4000,
-  "every": 1000
+  "name": "Run tool"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/recipe.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "A recipe for tomato soup: roast the tomatoes with garlic and onion, add vegetable stock, simmer for twenty minutes and blend until smooth."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
  },
  {
   "do": "wait",
-  "ms": 8000
+  "ms": 1500
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Path in the home folder, such as Documents/notes.txt",
+  "value": "Documents/tractor.txt"
+ },
+ {
+  "do": "fill",
+  "role": "textbox",
+  "name": "Contents",
+  "value": "The tractor manual explains how to change the engine oil, replace the filter and check the tyre pressure before the harvest."
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Run tool"
+ },
+ {
+  "do": "wait",
+  "ms": 3000
  },
  {
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "notes about the garden",
+  "value": "how much deposit do I pay for the apartment",
   "watch": 3000,
   "every": 100
  }

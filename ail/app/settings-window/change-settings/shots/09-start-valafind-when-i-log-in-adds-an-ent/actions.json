@@ -68,7 +68,7 @@
   "do": "click",
   "role": "button",
   "name": "Run tool",
-  "watch": 3000,
+  "watch": 2000,
   "every": 1000
  },
  {
@@ -111,7 +111,7 @@
   "do": "click",
   "role": "button",
   "name": "Run tool",
-  "watch": 3000,
+  "watch": 2000,
   "every": 1000
  }
 ]
