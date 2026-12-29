@@ -47,7 +47,7 @@ node LauncherLayout : view   level: 2-experience
       because the pane would be an empty box next to them (PR #5)
   look
     a card 1220 wide and 786 tall, light grey, with rounded corners 14 and a soft shadow on a compositing desktop; square, filling the window, without one
-    the header, 50 tall, slightly darker, holds a sliders button at the left, the search box centred (470 wide, 34 tall, rounded 8, a blue focus ring, a magnifier, and the shortcut in a small grey pill at its right end), a menu button and a round close button at the right
+    the header, 50 tall, slightly darker, holds a sliders button at the left, the search box centred in the space between the buttons, so a little left of the window's middle (470 wide, 34 tall, rounded 8, a blue focus ring, a magnifier, and the shortcut in a small grey pill at its right end), a menu button and a round close button at the right
     under the header, 18 from the edges: the heading row ("Best matches by meaning" bold 13 on the left, the count and time in grey 12 on the right)
     then the list in a white rounded card (radius 12) filling the width, and the details pane, 440 wide, to its right while results are shown
     then the chips row: pill buttons 30 tall, the chosen one dark blue with white bold text, the others light grey; the time menu as a grey rounded button with a chevron at the far right

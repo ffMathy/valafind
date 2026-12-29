@@ -43,7 +43,8 @@ node MailApps : flow   level: 2-experience
       Given Thunderbird's Inbox holds a message "We should paint the fence green this weekend.", then a newer
         message "The chess tournament <code> starts at noon."
       When the user searches for "chess competition"
-      Then the Inbox is listed with a passage that starts "Subject:" and holds the code
+      Then the Inbox is listed with a passage that holds the code (the list may cut the passage's start, showing "…")
+      And the preview in the details pane starts "Subject:" and shows the newer message before the older one
     Scenario: a message in Evolution is found, and the rest of its folders are not read
       Given a message in Evolution's local Inbox that says "The plumber <code> comes on Friday to fix the sink."
       And Evolution's settings file next to it, saying "Kitchen sink repair schedule <other code>"
