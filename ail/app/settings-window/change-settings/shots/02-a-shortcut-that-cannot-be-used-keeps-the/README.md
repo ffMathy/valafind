@@ -1,6 +1,6 @@
 # ChangeSettings · a shortcut that cannot be used keeps the window open with the reason
 
-✅ **Holds.** After pressing Ctrl+Escape in the shortcut box and clicking "Save", the Valafind Settings window is still open. Its box reads "Ctrl+Escape" and under it is the message "Escape cannot be used as a global shortcut key." Opening settings had hidden the launcher. Tapping Ctrl+Alt+Space then brought it up in front of the settings window, with its search hint still reading Ctrl+Alt+Space.
+✅ **Holds.** After pressing Ctrl+Escape in the shortcut box and clicking "Save", the settings window stayed open and says "Escape cannot be used as a global shortcut key." Pressing Ctrl+Alt+Space then opened the launcher, which is now in front with its hint still naming Ctrl+Alt+Space, while the settings window is still open behind it.
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 
@@ -15,9 +15,9 @@ And Ctrl+Alt+Space still opens the launcher
 
 **Test data**
 
-- typed “ctrl+alt+space” into “Keys to hold, such as ctrl+v”
+- nothing typed or made beyond what the steps below show
 
-**Steps** (6)
+**Steps** (8)
 
 _Each screen is the app after what happened before it: the agent's action, or a moment while the agent watched._
 
@@ -27,18 +27,24 @@ _Each screen is the app after what happened before it: the agent's action, or a 
 2. after: click “Index status and preferences”<br>
    <img src="step-02.png" width="512" alt="step 2: after: click “Index status and preferences”">
 
-3. after: click “Global shortcut”<br>
-   <img src="step-03.png" width="512" alt="step 3: after: click “Global shortcut”">
+3. after: press Control+Escape on “Global shortcut”<br>
+   <img src="step-03.png" width="512" alt="step 3: after: press Control+Escape on “Global shortcut”">
 
-4. after: press Control+Escape on “Global shortcut”<br>
-   <img src="step-04.png" width="512" alt="step 4: after: press Control+Escape on “Global shortcut”">
+4. after: press Control+Alt+Space<br>
+   <img src="step-04.png" width="512" alt="step 4: after: press Control+Alt+Space">
 
-5. after: click “Save”<br>
-   <img src="step-05.png" width="512" alt="step 5: after: click “Save”">
+5. after: click “Index status and preferences”<br>
+   <img src="step-05.png" width="512" alt="step 5: after: click “Index status and preferences”">
 
-6. after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”<br>
-   <img src="step-06.png" width="512" alt="step 6: after: type “ctrl+alt+space” into “Keys to hold, such as ctrl+v”">
+6. after: click “Global shortcut”<br>
+   <img src="step-06.png" width="512" alt="step 6: after: click “Global shortcut”">
 
-**The screen it ended on**, after: click “Tap”
+7. after: press Control+Escape on “Global shortcut”<br>
+   <img src="step-07.png" width="512" alt="step 7: after: press Control+Escape on “Global shortcut”">
+
+8. after: click “Save”<br>
+   <img src="step-08.png" width="512" alt="step 8: after: click “Save”">
+
+**The screen it ended on**, after: press Control+Alt+Space
 
 <img src="final.png" width="512" alt="a shortcut that cannot be used keeps the window open with the reason: the final screen">

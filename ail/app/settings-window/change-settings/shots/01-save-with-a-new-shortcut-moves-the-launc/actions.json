@@ -10,6 +10,17 @@
   "name": "Global shortcut"
  },
  {
+  "do": "press",
+  "key": "Control+Alt+k",
+  "role": "textbox",
+  "name": "Global shortcut"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Save"
+ },
+ {
   "do": "fill",
   "role": "textbox",
   "name": "Keys to hold, such as ctrl+v",
@@ -18,17 +29,9 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Tap"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Save"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tap"
+  "name": "Tap",
+  "watch": 2000,
+  "every": 500
  },
  {
   "do": "click",
@@ -45,7 +48,7 @@
   "do": "click",
   "role": "button",
   "name": "Tap",
-  "watch": 2000,
-  "every": 500
+  "watch": 4000,
+  "every": 1000
  }
 ]

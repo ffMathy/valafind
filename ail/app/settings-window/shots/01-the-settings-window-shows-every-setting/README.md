@@ -1,6 +1,6 @@
 # SettingsWindow · the settings window shows every setting with its current value
 
-✅ **Holds.** Earlier screen: the shortcut reads Ctrl+Alt+Space with "Default: Ctrl+Alt+Space"; the folders card lists "Your home folder" with its path and "Remove"; CPU reads 30%, disk 25%, GPU 30%; pause on battery is on. This screen: Dimensions reads 768, and the model row says "Detected: /home/user/valafind/.ail/desktop/2/state/data/models/embeddinggemma-2". Language reads "System default", the start at login switch is off and the automatic updates switch is on. Version 1.0.0 and "Logs: …/data/logs" with "Open log folder" are at the end.
+✅ **Holds.** The settings window shows every value the scenario states. Shortcut "Ctrl+Alt+Space" with "Default: Ctrl+Alt+Space" under it; "Your home folder (/home/user/valafind/.ail/desktop/0/state/home)" with "Remove"; Maximum CPU 30%, Maximum disk busy 25%, Maximum GPU 30%; pause on battery on. Scrolled to the end: Dimensions 768, "Detected: /home/user/valafind/.ail/desktop/0/state/data/models/embeddinggemma-2", Language "System default", start at login off, automatic updates on, then Version 1.0.0 and "Logs: /home/user/valafind/.ail/desktop/0/state/data/logs" with "Open log folder".
 
 _An agent performed this in the running app: it read the spec, set the scenario up through the app, and judged the screen it ended on. Nobody wrote a test for it._
 

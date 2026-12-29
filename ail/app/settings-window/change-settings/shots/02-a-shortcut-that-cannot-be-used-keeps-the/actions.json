@@ -5,6 +5,21 @@
   "name": "Index status and preferences"
  },
  {
+  "do": "press",
+  "key": "Control+Escape",
+  "role": "textbox",
+  "name": "Global shortcut"
+ },
+ {
+  "do": "press",
+  "key": "Control+Alt+Space"
+ },
+ {
+  "do": "click",
+  "role": "button",
+  "name": "Index status and preferences"
+ },
+ {
   "do": "click",
   "role": "textbox",
   "name": "Global shortcut"
@@ -21,14 +36,7 @@
   "name": "Save"
  },
  {
-  "do": "fill",
-  "role": "textbox",
-  "name": "Keys to hold, such as ctrl+v",
-  "value": "ctrl+alt+space"
- },
- {
-  "do": "click",
-  "role": "button",
-  "name": "Tap"
+  "do": "press",
+  "key": "Control+Alt+Space"
  }
 ]

@@ -2,12 +2,12 @@
  {
   "do": "click",
   "role": "button",
-  "name": "Index status and preferences"
+  "name": "Main menu"
  },
  {
-  "do": "scroll",
-  "role": "button",
-  "name": "Pause indexing on battery power"
+  "do": "click",
+  "role": "menuitem",
+  "name": "Preferences"
  },
  {
   "do": "click",
@@ -18,7 +18,7 @@
   "do": "click",
   "role": "button",
   "name": "Open log folder",
-  "watch": 4000,
+  "watch": 5000,
   "every": 1000
  }
 ]
