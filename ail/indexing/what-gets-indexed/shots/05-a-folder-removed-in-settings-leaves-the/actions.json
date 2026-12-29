@@ -9,7 +9,7 @@
   "do": "fill",
   "role": "textbox",
   "name": "Contents",
-  "value": "The old lighthouse on the cliff guides ships safely past the rocks at night with its bright rotating lamp. The lighthouse keeper climbs the stairs every evening."
+  "value": "The old lighthouse on the cliff guided ships safely past the rocks with its bright lamp every stormy night."
  },
  {
   "do": "click",
@@ -35,7 +35,7 @@
  },
  {
   "do": "wait",
-  "ms": 8000
+  "ms": 5000
  },
  {
   "do": "click",
@@ -46,7 +46,9 @@
   "do": "fill",
   "role": "textbox",
   "name": "Search files by meaning",
-  "value": "lighthouse on the cliff guides ships"
+  "value": "old lighthouse on the cliff guiding ships",
+  "watch": 3000,
+  "every": 1000
  },
  {
   "do": "click",

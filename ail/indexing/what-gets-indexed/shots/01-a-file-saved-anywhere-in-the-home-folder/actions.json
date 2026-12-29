@@ -21,7 +21,7 @@
   "role": "textbox",
   "name": "Search files by meaning",
   "value": "blueberry pancakes recipe",
-  "watch": 5000,
+  "watch": 3000,
   "every": 1000
  }
 ]
